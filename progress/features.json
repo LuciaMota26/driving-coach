@@ -6,8 +6,8 @@
       "description": "Establish the Flutter Windows application and let users browse the 38 Spanish B driving licence theory topics from a local catalog.",
       "requiresSDD": true,
       "specPath": "specs/f001-syllabus-catalog",
-      "branch": null,
-      "status": "pending",
+      "branch": "feature/f001-syllabus-catalog",
+      "status": "specifying",
       "approvals": [],
       "reviews": []
     }
