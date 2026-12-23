@@ -7,7 +7,7 @@
       "requiresSDD": true,
       "specPath": "specs/f001-syllabus-catalog",
       "branch": "feature/f001-syllabus-catalog",
-      "status": "spec_ready",
+      "status": "specifying",
       "approvals": [
         {
           "gate": "requirements",
