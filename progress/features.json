@@ -100,6 +100,17 @@
           "evidence": "Independent Reviewer ran flutter analyze (no issues), flutter test --reporter expanded --timeout 60s (48 passed), and flutter build windows --release (succeeded) with Flutter 3.47.7 and Dart 3.13.5. Rebuilt executable matched the preserved tested artifact SHA-256 C0B98B9925A27114ED92F71DBBC659D6D1196E29DEAA422D82A702C2146F9913; source and packaged JSON hashes matched, and a case-sensitive ordered comparison to the approved baseline found 0 mismatches across five sections and 38 topics. Human-reported offline Windows first-launch/relaunch smoke test PASS is recorded in commit 2137a872205b7e1851a15a4bd4b8c4a3c8e980a9; the Reviewer did not repeat the manual smoke test. AC-01 through AC-05 passed. Reviewer verified scope, unchanged approved requirements and design, tasks differing only by six checkboxes, clean working tree and fast-forward eligibility. No blocking findings."
         }
       ]
+    },
+    {
+      "id": "F002",
+      "name": "Visual Design System",
+      "description": "Establish a minimalist, reusable Material Design 3 identity with light and dark themes and redesign the home and syllabus screens without changing F001 behavior.",
+      "requiresSDD": true,
+      "specPath": "specs/f002-visual-design-system",
+      "branch": null,
+      "status": "pending",
+      "approvals": [],
+      "reviews": []
     }
   ]
 }
