@@ -7,7 +7,7 @@
       "requiresSDD": true,
       "specPath": "specs/f001-syllabus-catalog",
       "branch": "feature/f001-syllabus-catalog",
-      "status": "awaiting_approval",
+      "status": "done",
       "approvals": [
         {
           "gate": "requirements",
@@ -37,6 +37,14 @@
                 "commit": "e4e81c843ab585b8d6984d9a8dfe8b6795a54675"
               }
             ]
+          }
+        },
+        {
+          "gate": "final_acceptance",
+          "approvedBy": "Human developer",
+          "date": "2026-12-23",
+          "target": {
+            "commit": "1f72d761e754553f87a6a84776bf02753cd01542"
           }
         }
       ],
