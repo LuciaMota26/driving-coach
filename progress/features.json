@@ -107,8 +107,8 @@
       "description": "Establish a minimalist, reusable Material Design 3 identity with light and dark themes and redesign the home and syllabus screens without changing F001 behavior.",
       "requiresSDD": true,
       "specPath": "specs/f002-visual-design-system",
-      "branch": null,
-      "status": "pending",
+      "branch": "feature/f002-visual-design-system",
+      "status": "specifying",
       "approvals": [],
       "reviews": []
     }
