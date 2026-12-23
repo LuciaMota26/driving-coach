@@ -8,7 +8,21 @@
       "specPath": "specs/f001-syllabus-catalog",
       "branch": "feature/f001-syllabus-catalog",
       "status": "specifying",
-      "approvals": [],
+      "approvals": [
+        {
+          "gate": "requirements",
+          "approvedBy": "Human developer",
+          "date": "2026-12-23",
+          "target": {
+            "artifacts": [
+              {
+                "path": "specs/f001-syllabus-catalog/requirements.md",
+                "commit": "bb5699e7f3dc553fc015bbb9c31179c73786b089"
+              }
+            ]
+          }
+        }
+      ],
       "reviews": []
     }
   ]
