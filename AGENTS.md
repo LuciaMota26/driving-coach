@@ -21,6 +21,7 @@ the Spanish B driving licence theory exam.
 - `specs/`: feature specifications, designs and tasks.
 - `progress/features.json`: feature states.
 - `progress/history.md`: development history.
+- `docs/product-vision.md`: product objectives, scope and learning principles.
 
 ## Agent Responsibilities
 
