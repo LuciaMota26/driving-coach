@@ -32,14 +32,15 @@ class _SyllabusCatalogScreenState extends State<SyllabusCatalogScreen> {
           if (snapshot.connectionState == ConnectionState.waiting) {
             return const Center(child: CircularProgressIndicator());
           }
-          if (snapshot.hasError) {
-            // Dedicated failure presentation is added in F001-T05.
-            return const SizedBox.shrink();
+          if (snapshot.hasError || snapshot.data == null) {
+            return const Center(
+              child: Padding(
+                padding: EdgeInsets.all(16),
+                child: Text('No se pudo cargar el temario.'),
+              ),
+            );
           }
-          final sections = snapshot.data;
-          if (sections == null) {
-            return const SizedBox.shrink();
-          }
+          final sections = snapshot.data!;
           return ListView(
             padding: const EdgeInsets.all(16),
             children: [

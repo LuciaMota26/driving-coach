@@ -7,16 +7,23 @@ void main() {
 }
 
 class DrivingCoachApp extends StatelessWidget {
-  const DrivingCoachApp({super.key});
+  const DrivingCoachApp({super.key, this.readAsset});
+
+  final Future<String> Function()? readAsset;
 
   @override
   Widget build(BuildContext context) {
-    return const MaterialApp(title: 'DrivingCoach', home: HomeScreen());
+    return MaterialApp(
+      title: 'DrivingCoach',
+      home: HomeScreen(readAsset: readAsset),
+    );
   }
 }
 
 class HomeScreen extends StatelessWidget {
-  const HomeScreen({super.key});
+  const HomeScreen({super.key, this.readAsset});
+
+  final Future<String> Function()? readAsset;
 
   @override
   Widget build(BuildContext context) {
@@ -27,7 +34,8 @@ class HomeScreen extends StatelessWidget {
           onPressed: () {
             Navigator.of(context).push(
               MaterialPageRoute<void>(
-                builder: (context) => const SyllabusCatalogScreen(),
+                builder: (context) =>
+                    SyllabusCatalogScreen(readAsset: readAsset),
               ),
             );
           },

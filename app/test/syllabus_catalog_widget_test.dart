@@ -1,15 +1,71 @@
+import 'dart:convert';
+
 import 'package:driving_coach/main.dart';
 import 'package:driving_coach/syllabus_catalog.dart';
 import 'package:driving_coach/syllabus_catalog_screen.dart';
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 
+class _TestAssetBundle extends CachingAssetBundle {
+  _TestAssetBundle({this.entries = const <String, String>{}, this.loadError});
+
+  final Map<String, String> entries;
+  final Object? loadError;
+
+  @override
+  Future<ByteData> load(String key) async {
+    final error = loadError;
+    if (error != null) {
+      throw error;
+    }
+
+    final content = entries[key];
+    if (content == null) {
+      throw FlutterError('Unable to load asset: "$key".');
+    }
+
+    return ByteData.sublistView(Uint8List.fromList(utf8.encode(content)));
+  }
+}
+
 void main() {
+  late String validAssetText;
+
+  setUpAll(() async {
+    validAssetText = await readSyllabusCatalogAsset();
+    rootBundle.evict(syllabusCatalogAssetPath);
+  });
+
   Future<String> loadAssetText() {
     rootBundle.evict(syllabusCatalogAssetPath);
     return readSyllabusCatalogAsset();
+  }
+
+  Map<String, dynamic> catalogCopy() {
+    return jsonDecode(validAssetText) as Map<String, dynamic>;
+  }
+
+  List<dynamic> sectionsOf(Map<String, dynamic> catalog) {
+    return catalog['sections'] as List<dynamic>;
+  }
+
+  Map<String, dynamic> sectionAt(Map<String, dynamic> catalog, int index) {
+    return sectionsOf(catalog)[index] as Map<String, dynamic>;
+  }
+
+  List<dynamic> topicsOf(Map<String, dynamic> catalog, int sectionIndex) {
+    return sectionAt(catalog, sectionIndex)['topics'] as List<dynamic>;
+  }
+
+  Map<String, dynamic> topicAt(
+    Map<String, dynamic> catalog,
+    int sectionIndex,
+    int topicIndex,
+  ) {
+    return topicsOf(catalog, sectionIndex)[topicIndex] as Map<String, dynamic>;
   }
 
   Future<void> useViewport(WidgetTester tester, Size size) async {
@@ -25,6 +81,49 @@ void main() {
     await tester.tap(find.text('Temario'));
     await tester.pumpAndSettle();
     return assetText;
+  }
+
+  Future<void> expectCatalogErrorAndBack(
+    WidgetTester tester,
+    Future<String> Function() reader,
+  ) async {
+    await tester.pumpWidget(DrivingCoachApp(readAsset: reader));
+    await tester.tap(find.text('Temario'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('No se pudo cargar el temario.'), findsOneWidget);
+    expect(find.byType(CircularProgressIndicator), findsNothing);
+    expect(find.byType(ListView), findsNothing);
+    for (final label in const [
+      'SECCIÓN 1',
+      'SECCIÓN 2',
+      'SECCIÓN 3',
+      'SECCIÓN 4',
+      'SECCIÓN 5',
+    ]) {
+      expect(find.text(label), findsNothing);
+    }
+    expect(
+      find.text('CONCEPTOS BÁSICOS Y NORMAS DE CIRCULACIÓN'),
+      findsNothing,
+    );
+    expect(find.text('Conceptos básicos'), findsNothing);
+    expect(find.text('1.'), findsNothing);
+    expect(find.text('Comportamiento en caso de accidente'), findsNothing);
+    expect(find.text('38.'), findsNothing);
+    expect(find.byType(FilledButton), findsNothing);
+    expect(find.byType(ElevatedButton), findsNothing);
+    expect(find.byType(OutlinedButton), findsNothing);
+    expect(find.byType(TextButton), findsNothing);
+    expect(find.byType(FloatingActionButton), findsNothing);
+    expect(find.text('Reintentar'), findsNothing);
+    expect(find.byType(BackButton), findsOneWidget);
+
+    await tester.tap(find.byType(BackButton));
+    await tester.pumpAndSettle();
+    expect(find.byType(SyllabusCatalogScreen), findsNothing);
+    expect(find.byType(HomeScreen), findsOneWidget);
+    expect(find.text('Temario'), findsOneWidget);
   }
 
   testWidgets('home appears first with only the syllabus feature action', (
@@ -157,5 +256,102 @@ void main() {
     final lastRect = tester.getRect(lastTitleFinder);
     expect(lastRect.top, greaterThanOrEqualTo(0));
     expect(lastRect.bottom, lessThanOrEqualTo(viewport.height));
+  });
+
+  group('catalog load failures', () {
+    testWidgets('missing asset shows the short error and allows back', (
+      tester,
+    ) async {
+      final bundle = _TestAssetBundle();
+
+      await expectCatalogErrorAndBack(
+        tester,
+        () => readSyllabusCatalogAsset(bundle: bundle),
+      );
+    });
+
+    testWidgets(
+      'unreadable existing asset shows the short error and allows back',
+      (tester) async {
+        final bundle = _TestAssetBundle(
+          entries: {syllabusCatalogAssetPath: validAssetText},
+          loadError: Exception('simulated read error'),
+        );
+
+        await expectCatalogErrorAndBack(
+          tester,
+          () => readSyllabusCatalogAsset(bundle: bundle),
+        );
+      },
+    );
+
+    testWidgets('malformed JSON shows the short error and allows back', (
+      tester,
+    ) async {
+      final trimmed = validAssetText.trimRight();
+      final truncated = trimmed.substring(0, trimmed.length - 1);
+
+      await expectCatalogErrorAndBack(tester, () async => truncated);
+    });
+
+    testWidgets('empty text shows the short error and allows back', (
+      tester,
+    ) async {
+      await expectCatalogErrorAndBack(tester, () async => '');
+    });
+
+    testWidgets('decoded empty catalog shows the short error and allows back', (
+      tester,
+    ) async {
+      await expectCatalogErrorAndBack(
+        tester,
+        () async => jsonEncode({'sections': []}),
+      );
+    });
+
+    testWidgets('missing identifier shows the short error and allows back', (
+      tester,
+    ) async {
+      final catalog = catalogCopy();
+      topicAt(catalog, 0, 0).remove('id');
+
+      await expectCatalogErrorAndBack(tester, () async => jsonEncode(catalog));
+    });
+
+    testWidgets('missing title shows the short error and allows back', (
+      tester,
+    ) async {
+      final catalog = catalogCopy();
+      topicAt(catalog, 0, 0).remove('title');
+
+      await expectCatalogErrorAndBack(tester, () async => jsonEncode(catalog));
+    });
+
+    testWidgets('blank title shows the short error and allows back', (
+      tester,
+    ) async {
+      final catalog = catalogCopy();
+      topicAt(catalog, 2, 1)['title'] = ' \t ';
+
+      await expectCatalogErrorAndBack(tester, () async => jsonEncode(catalog));
+    });
+
+    testWidgets('duplicate identifier shows the short error and allows back', (
+      tester,
+    ) async {
+      final catalog = catalogCopy();
+      topicAt(catalog, 0, 1)['id'] = 1;
+
+      await expectCatalogErrorAndBack(tester, () async => jsonEncode(catalog));
+    });
+
+    testWidgets('valid 37-topic subset shows the short error and allows back', (
+      tester,
+    ) async {
+      final catalog = catalogCopy();
+      topicsOf(catalog, 4).removeLast();
+
+      await expectCatalogErrorAndBack(tester, () async => jsonEncode(catalog));
+    });
   });
 }

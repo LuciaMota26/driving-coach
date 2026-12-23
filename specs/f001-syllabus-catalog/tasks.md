@@ -21,7 +21,7 @@ Start only after human approval of the design and task plan. For each task, reco
   **Depends on:** F001-T03. **Trace:** F001-FR-01–05, F001-NFR-01–03 / F001-AC-01–04 (widget coverage; real Windows check in F001-T06).  
   **Verify:** Replace the demo test. Widget tests assert home appears first with only the syllabus feature action and no placeholders; activating it loads the real registered asset and shows all five groups and 38 matching rows in order. In a constrained viewport verify a long title wraps without truncation and the last row is reachable. Review the asset-to-view wiring for no network fetch or hardcoded catalog rows.
 
-- [ ] **F001-T05 — Verify user-visible load failures.** Connect the loader failure to the short catalog error state and add widget coverage for defective data.  
+- [x] **F001-T05 — Verify user-visible load failures.** Connect the loader failure to the short catalog error state and add widget coverage for defective data.  
   **Depends on:** F001-T03, F001-T04. **Trace:** F001-FR-06 / F001-AC-05.  
   **Verify:** Open the catalog with each input in the design's invalid-data matrix through the same loading path as production, substituting only the reader. For each, assert the short message is visible, no fabricated or partial catalog rows appear and there are no recovery controls. Run the widget tests and record the per-case result.
 
