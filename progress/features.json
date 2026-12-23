@@ -109,7 +109,21 @@
       "specPath": "specs/f002-visual-design-system",
       "branch": "feature/f002-visual-design-system",
       "status": "specifying",
-      "approvals": [],
+      "approvals": [
+        {
+          "gate": "requirements",
+          "approvedBy": "Human developer",
+          "date": "2026-12-23",
+          "target": {
+            "artifacts": [
+              {
+                "path": "specs/f002-visual-design-system/requirements.md",
+                "commit": "73b522d2fe2f8bddbd78ab301950a55db8594868"
+              }
+            ]
+          }
+        }
+      ],
       "reviews": []
     }
   ]
