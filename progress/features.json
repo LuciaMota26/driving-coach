@@ -7,7 +7,7 @@
       "requiresSDD": true,
       "specPath": "specs/f001-syllabus-catalog",
       "branch": "feature/f001-syllabus-catalog",
-      "status": "specifying",
+      "status": "spec_ready",
       "approvals": [
         {
           "gate": "requirements",
@@ -23,7 +23,29 @@
           }
         }
       ],
-      "reviews": []
+      "reviews": [
+        {
+          "phase": "specification",
+          "target": {
+            "artifacts": [
+              {
+                "path": "specs/f001-syllabus-catalog/requirements.md",
+                "commit": "bb5699e7f3dc553fc015bbb9c31179c73786b089"
+              },
+              {
+                "path": "specs/f001-syllabus-catalog/design.md",
+                "commit": "6bf0252575e2912a1a55c9884a548f96c2dca4d7"
+              },
+              {
+                "path": "specs/f001-syllabus-catalog/tasks.md",
+                "commit": "6bf0252575e2912a1a55c9884a548f96c2dca4d7"
+              }
+            ]
+          },
+          "verdict": "PASS",
+          "evidence": "Independent Reviewer verified artifact identities with git ls-tree, git hash-object and clean diffs, and confirmed requirements approval preceded design. Checked project-guideline alignment, scope, coverage of FR-01–06 and NFR-01–04, AC-01–05 verification, and task sequencing and evidence definitions. Planned checks cover real Windows first launch offline and offline relaunch, full comparison with the pinned syllabus, scrolling and title readability, and all requirements-listed invalid-data cases through loader and widget tests. No blocking findings. Non-blocking suggestions include additional malformed-field tests, explicit single-entry/no-placeholder observations in the Windows evidence, and detailed source comparison evidence. No runtime tests were run in this specification review."
+        }
+      ]
     }
   ]
 }
