@@ -22,6 +22,7 @@ the Spanish B driving licence theory exam.
 - `progress/features.json`: feature states.
 - `progress/history.md`: development history.
 - `docs/product-vision.md`: product objectives, scope and learning principles.
+- `docs/technical-overview.md`: technology stack and architectural guidelines.
 
 ## Agent Responsibilities
 
