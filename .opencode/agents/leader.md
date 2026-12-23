@@ -137,6 +137,10 @@ different scope or artifact revision.
   add a commit to the candidate just to record that approval. After merging
   the approved candidate, the Leader commits only the final approval record,
   `done` status and history update on `main`.
+- If an approved merge candidate is superseded before merging,
+  preserve its approval in the feature register before preparing
+  the new candidate for review and approval.
+  Never overwrite previous approval records.
 
 # Restrictions
 
