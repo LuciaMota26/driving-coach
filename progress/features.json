@@ -7,7 +7,7 @@
       "requiresSDD": true,
       "specPath": "specs/f001-syllabus-catalog",
       "branch": "feature/f001-syllabus-catalog",
-      "status": "spec_ready",
+      "status": "in_progress",
       "approvals": [
         {
           "gate": "requirements",
@@ -18,6 +18,23 @@
               {
                 "path": "specs/f001-syllabus-catalog/requirements.md",
                 "commit": "bb5699e7f3dc553fc015bbb9c31179c73786b089"
+              }
+            ]
+          }
+        },
+        {
+          "gate": "design_and_tasks",
+          "approvedBy": "Human developer",
+          "date": "2026-12-23",
+          "target": {
+            "artifacts": [
+              {
+                "path": "specs/f001-syllabus-catalog/design.md",
+                "commit": "e4e81c843ab585b8d6984d9a8dfe8b6795a54675"
+              },
+              {
+                "path": "specs/f001-syllabus-catalog/tasks.md",
+                "commit": "e4e81c843ab585b8d6984d9a8dfe8b6795a54675"
               }
             ]
           }
