@@ -5,7 +5,10 @@ permissions:
     resource: "*"
     effect: deny
   - action: edit
-    resource: "progress/**"
+    resource: "progress/features.json"
+    effect: allow
+  - action: edit
+    resource: "progress/history.md"
     effect: allow
   - action: subagent
     resource: "*"
@@ -66,7 +69,7 @@ Determine whether a requested change requires full SDD.
 16. Resolve any blocking findings and obtain a Reviewer PASS on the corrected candidate before advancing.
 17. Set the status to `awaiting_approval`.
 18. Obtain final human approval of the exact merge candidate identified by commit SHA.
-19. Verify that the approved candidate is still current, then merge it into `main`.
+19. Verify that the approved candidate is still current. Merge into `main` using `git merge --ff-only <approved-sha>` and verify that `main` now points to that exact SHA. If a fast-forward is not possible, prepare an integrated candidate on the feature branch and obtain a fresh Reviewer PASS and final human approval before merging.
 20. Set the status to `done`, record final approval and update the history in a metadata-only closure commit.
 
 # Simplified Workflow
@@ -78,7 +81,7 @@ Use this workflow for a trivial change with a narrow scope and clear acceptance 
 3. Set the status to `in_progress` and delegate implementation within the authorized scope.
 4. Set the status to `in_review` and request independent implementation review against the authorized scope and acceptance criteria. Resolve blocking findings and obtain a Reviewer PASS on the current merge candidate.
 5. Set the status to `awaiting_approval`. Obtain final human approval of the exact merge candidate identified by commit SHA. Pre-implementation authorization does not replace final approval.
-6. Verify that the approved candidate is still current, then merge it into `main`. Set the status to `done`, record final approval and update the history in a metadata-only closure commit.
+6. Verify that the approved candidate is still current. Merge into `main` using `git merge --ff-only <approved-sha>` and verify that `main` now points to that exact SHA. If a fast-forward is not possible, prepare an integrated candidate on the feature branch and obtain a fresh Reviewer PASS and final human approval before merging. Set the status to `done`, record final approval and update the history in a metadata-only closure commit.
 
 # Delegation Rules
 

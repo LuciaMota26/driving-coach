@@ -22,9 +22,15 @@ permissions:
   - action: edit
     resource: "opencode.jsonc"
     effect: deny
+  - action: edit
+    resource: "opencode.json"
+    effect: deny
   - action: subagent
     resource: "*"
     effect: deny
+  - action: shell
+    resource: "*"
+    effect: ask
   - action: shell
     resource: "git push*"
     effect: deny
@@ -82,6 +88,8 @@ Before starting:
 # Restrictions
 
 - Do not modify approved requirements or technical designs.
+- Only modify completion checkboxes in tasks.md.
+  Do not alter task definitions or acceptance criteria.
 - Do not modify the project constitution or harness configuration.
 - Do not manage feature states or development history.
 - Do not implement unapproved functionality.
