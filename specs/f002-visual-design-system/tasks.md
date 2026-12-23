@@ -4,7 +4,7 @@
 
 Plan the Windows checks together: verify before F002-T07's first launch that neither font family is installed, and collect first-launch font evidence for F002-T08 during that run.
 
-1. [ ] **F002-T01 — Bundle the two offline font families and notices.**  
+1. [x] **F002-T01 — Bundle the two offline font families and notices.**  
    **Depends on:** None.  
    **Trace:** F002-NFR-02, F002-NFR-04 / F002-AC-05; F001-NFR-01 / F001-AC-02.  
    **Work and verification:** Add only the two pinned, unmodified upright TTFs and their matching OFL notices; register both faces and both notices in `app/pubspec.yaml`. Record each source revision, filename, checksum and licence. Verify the files and registrations match, both faces load from the Flutter asset bundle, and the notices are included as bundled assets. Confirm the existing catalog asset registration is unchanged. Record the asset/notice checks; defer native glyph and distribution checks to F002-T08.
