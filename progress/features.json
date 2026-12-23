@@ -7,7 +7,7 @@
       "requiresSDD": true,
       "specPath": "specs/f001-syllabus-catalog",
       "branch": "feature/f001-syllabus-catalog",
-      "status": "in_review",
+      "status": "awaiting_approval",
       "approvals": [
         {
           "gate": "requirements",
@@ -82,6 +82,14 @@
           },
           "verdict": "PASS",
           "evidence": "Independent re-review verified artifact identities with git ls-tree and git hash-object, confirmed the approved requirements blob is unchanged and inspected the full artifact diff from 6bf0252. Only the Windows verification paragraph in design and in T06 changed: the human developer may run the smoke test manually on an existing Windows profile with no prior DrivingCoach launch or catalog cache, and a clean profile or VM is optional. The built app, networking disabled before first launch and through relaunch, all acceptance criteria, traceability, observations and evidence remain required. No blocking findings; no runtime tests were run."
+        },
+        {
+          "phase": "implementation",
+          "target": {
+            "commit": "97c5ace9435a58ea45538227254601e3f1ca19a7"
+          },
+          "verdict": "PASS",
+          "evidence": "Independent Reviewer ran flutter analyze (no issues), flutter test --reporter expanded --timeout 60s (48 passed), and flutter build windows --release (succeeded) with Flutter 3.47.7 and Dart 3.13.5. Rebuilt executable matched the preserved tested artifact SHA-256 C0B98B9925A27114ED92F71DBBC659D6D1196E29DEAA422D82A702C2146F9913; source and packaged JSON hashes matched, and a case-sensitive ordered comparison to the approved baseline found 0 mismatches across five sections and 38 topics. Human-reported offline Windows first-launch/relaunch smoke test PASS is recorded in commit 2137a872205b7e1851a15a4bd4b8c4a3c8e980a9; the Reviewer did not repeat the manual smoke test. AC-01 through AC-05 passed. Reviewer verified scope, unchanged approved requirements and design, tasks differing only by six checkboxes, clean working tree and fast-forward eligibility. No blocking findings."
         }
       ]
     }
