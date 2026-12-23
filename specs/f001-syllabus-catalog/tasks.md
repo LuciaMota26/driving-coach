@@ -9,7 +9,7 @@ Start only after human approval of the design and task plan. For each task, reco
   **Depends on:** none. **Trace:** F001-NFR-01 / F001-AC-01 (project setup).  
   **Verify:** Confirm the project location and Windows runner, check the documented Flutter/Dart versions and Windows tooling with `flutter doctor -v` and a Windows target check, then build the scaffold for Windows. Record tool versions and any blocking prerequisite. This task does not verify the feature launch.
 
-- [ ] **F001-T02 — Package the approved index.** Transcribe the five section labels and headings plus the 38 topics into the UTF-8 JSON asset and register it in `pubspec.yaml`.  
+- [x] **F001-T02 — Package the approved index.** Transcribe the five section labels and headings plus the 38 topics into the UTF-8 JSON asset and register it in `pubspec.yaml`.  
   **Depends on:** F001-T01. **Trace:** F001-FR-03, F001-FR-04, F001-NFR-03, F001-NFR-04 / F001-AC-02, F001-AC-03 (data and provenance).  
   **Verify:** Check the asset declaration resolves to the local file. Compare each section label, heading, lesson number and title in the asset directly with the pinned 2026-12-23 tables: five groups in order, ranges 1–8, 9–15, 16–22, 23–29 and 30–38, with exact text including lesson 6's comma and lesson 10's dated suffix. Confirm the URL and date are present in the spec. Record the ordered comparison result; do not treat the live page or the asset itself as the expected baseline.
 

@@ -1,0 +1,186 @@
+{
+  "sections": [
+    {
+      "label": "SECCIÓN 1",
+      "heading": "CONCEPTOS BÁSICOS Y NORMAS DE CIRCULACIÓN",
+      "topics": [
+        {
+          "id": 1,
+          "title": "Conceptos básicos"
+        },
+        {
+          "id": 2,
+          "title": "Requisitos administrativos para conducir un vehículo a motor"
+        },
+        {
+          "id": 3,
+          "title": "El conductor, los demás usuarios y la prioridad de paso"
+        },
+        {
+          "id": 4,
+          "title": "Progresión normal y sentido de circulación"
+        },
+        {
+          "id": 5,
+          "title": "Placas, señales y distintivos en el automóvil"
+        },
+        {
+          "id": 6,
+          "title": "Conducción, económica y circunstancias del medio ambiente"
+        },
+        {
+          "id": 7,
+          "title": "Preparación y desarrollo de un viaje"
+        },
+        {
+          "id": 8,
+          "title": "Factores concernientes a la carga y personas transportados"
+        }
+      ]
+    },
+    {
+      "label": "SECCIÓN 2",
+      "heading": "SEÑALIZACIÓN DE LA VÍA Y VELOCIDAD",
+      "topics": [
+        {
+          "id": 9,
+          "title": "Normas generales de las señales de circulación"
+        },
+        {
+          "id": 10,
+          "title": "Señales verticales de tráfico - Actualizado en 2026"
+        },
+        {
+          "id": 11,
+          "title": "Marcas viales"
+        },
+        {
+          "id": 12,
+          "title": "Los semáforos"
+        },
+        {
+          "id": 13,
+          "title": "Otros dispositivos de señalización en el vehículo"
+        },
+        {
+          "id": 14,
+          "title": "Señalización circunstancial que modifica la utilización de la vía y señales"
+        },
+        {
+          "id": 15,
+          "title": "La velocidad"
+        }
+      ]
+    },
+    {
+      "label": "SECCIÓN 3",
+      "heading": "ELEMENTOS DEL VEHÍCULO",
+      "topics": [
+        {
+          "id": 16,
+          "title": "Mandos y reglajes del automóvil"
+        },
+        {
+          "id": 17,
+          "title": "La visibilidad y elementos transparentes del vehículo"
+        },
+        {
+          "id": 18,
+          "title": "Dispositivos de iluminación en los vehículos"
+        },
+        {
+          "id": 19,
+          "title": "Los neumáticos y la adherencia"
+        },
+        {
+          "id": 20,
+          "title": "Los frenos y su utilización"
+        },
+        {
+          "id": 21,
+          "title": "Funcionamiento y mantenimiento del automóvil"
+        },
+        {
+          "id": 22,
+          "title": "Accesorios, repuestos y herramientas. Inspecciones periódicas"
+        }
+      ]
+    },
+    {
+      "label": "SECCIÓN 4",
+      "heading": "MANIOBRAS Y ÓRDENES DE LOS AGENTES",
+      "topics": [
+        {
+          "id": 23,
+          "title": "Los Adelantamientos"
+        },
+        {
+          "id": 24,
+          "title": "Cambio de sentido y marcha atrás"
+        },
+        {
+          "id": 25,
+          "title": "Detención, parada y estacionamiento"
+        },
+        {
+          "id": 26,
+          "title": "Maniobras de incorporación a la circulación y desplazamientos laterales"
+        },
+        {
+          "id": 27,
+          "title": "Prioridad de paso, intersecciones, pasos a nivel y puentes móviles"
+        },
+        {
+          "id": 28,
+          "title": "Inmovilización de los vehículos por los agentes de la circulación"
+        },
+        {
+          "id": 29,
+          "title": "Señales y órdenes de los agentes de circulación"
+        }
+      ]
+    },
+    {
+      "label": "SECCIÓN 5",
+      "heading": "VEHÍCULOS ESPECIALES, SEGURIDAD AL VOLANTE Y ACCIDENTES DE TRÁFICO",
+      "topics": [
+        {
+          "id": 30,
+          "title": "Vehículos especiales y Vehículos de Movilidad Personal"
+        },
+        {
+          "id": 31,
+          "title": "Los peligros concretos de la vía y su señalización"
+        },
+        {
+          "id": 32,
+          "title": "Factores que disminuyen las aptitudes del conductor"
+        },
+        {
+          "id": 33,
+          "title": "La seguridad pasiva"
+        },
+        {
+          "id": 34,
+          "title": "Sistemas Avanzados de Asistencia al Conductor (ADAS)"
+        },
+        {
+          "id": 35,
+          "title": "La conducción nocturna y en condiciones adversas"
+        },
+        {
+          "id": 36,
+          "title": "La conducción en autopistas y autovías"
+        },
+        {
+          "id": 37,
+          "title": "Elementos que intervienen en los accidentes de circulación"
+        },
+        {
+          "id": 38,
+          "title": "Comportamiento en caso de accidente"
+        }
+      ]
+    }
+  ]
+}
