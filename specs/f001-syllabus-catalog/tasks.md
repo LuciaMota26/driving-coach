@@ -5,7 +5,7 @@
 
 Start only after human approval of the design and task plan. For each task, record the verification result and any gap; leave unchecked if its verification cannot be completed.
 
-- [ ] **F001-T01 — Establish the Windows Flutter project.** Create the Windows-only scaffold under `app/`.  
+- [x] **F001-T01 — Establish the Windows Flutter project.** Create the Windows-only scaffold under `app/`.  
   **Depends on:** none. **Trace:** F001-NFR-01 / F001-AC-01 (project setup).  
   **Verify:** Confirm the project location and Windows runner, check the documented Flutter/Dart versions and Windows tooling with `flutter doctor -v` and a Windows target check, then build the scaffold for Windows. Record tool versions and any blocking prerequisite. This task does not verify the feature launch.
 
