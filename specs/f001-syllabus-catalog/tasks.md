@@ -17,7 +17,7 @@ Start only after human approval of the design and task plan. For each task, reco
   **Depends on:** F001-T02. **Trace:** F001-FR-03, F001-FR-04, F001-FR-06, F001-NFR-03 / F001-AC-02, F001-AC-03, F001-AC-05 (data behavior).  
   **Verify:** Loader tests accept the supplied asset in order and reject every case in the design's invalid-data matrix: missing, unreadable, malformed, empty, missing ID, missing or blank title, duplicate ID, and wrong count including the valid 37-topic subset. Assert failures return no partial list. Run the loader tests.
 
-- [ ] **F001-T04 — Connect home and render the read-only catalog.** Replace the scaffold demo with home and its single syllabus action. Open the catalog, load the registered asset once per visit, and render grouped, numbered, wrapping rows in a scrollable view.  
+- [x] **F001-T04 — Connect home and render the read-only catalog.** Replace the scaffold demo with home and its single syllabus action. Open the catalog, load the registered asset once per visit, and render grouped, numbered, wrapping rows in a scrollable view.  
   **Depends on:** F001-T03. **Trace:** F001-FR-01–05, F001-NFR-01–03 / F001-AC-01–04 (widget coverage; real Windows check in F001-T06).  
   **Verify:** Replace the demo test. Widget tests assert home appears first with only the syllabus feature action and no placeholders; activating it loads the real registered asset and shows all five groups and 38 matching rows in order. In a constrained viewport verify a long title wraps without truncation and the last row is reachable. Review the asset-to-view wiring for no network fetch or hardcoded catalog rows.
 
