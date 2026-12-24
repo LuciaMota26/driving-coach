@@ -14,7 +14,7 @@ Plan the Windows checks together: verify before F002-T07's first launch that nei
    **Trace:** F002-NFR-01–03 / F002-AC-05.  
    **Work and verification:** Define both schemes, typography roles and shared component/spacing settings from the design. Test exact colours and role assignments in both themes, including app-bar resting/scrolled backgrounds, selected/unselected control state colours, focus indicator, tooltip, spinner and error colours. Recompute the contrast table from the defined values; record ratios and assert the 4.5:1 text and 3:1 required non-text minima for the proposed roles (including large titles checked conservatively at 4.5:1). Mark this as token-level evidence, not proof of final state rendering.
 
-3. [ ] **F002-T03 — Implement and test the single-value theme store.**  
+3. [x] **F002-T03 — Implement and test the single-value theme store.**  
    **Depends on:** None; may proceed independently of F002-T01–02.  
    **Trace:** F002-FR-03–04, F002-NFR-04 / F002-AC-02.  
    **Work and verification:** Use the dedicated Windows user-data file and the exact three tokens; write via flushed same-directory temporary file and replace without deleting the prior value first. With temporary test storage, verify a fresh reader restores each valid token, missing storage defaults to `System`, and empty/unknown tokens, invalid UTF-8, unavailable directory and simulated read errors also yield `System` without startup writes. Verify explicit selection replaces bad data when writable; simulate a failed replacement with an existing valid token and check that failure is reported and the prior token remains. Check no persistent fields other than the mode, and cleanup of a failed temporary file when possible.
