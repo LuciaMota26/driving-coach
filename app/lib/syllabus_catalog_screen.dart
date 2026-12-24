@@ -1,11 +1,21 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 
+import 'focus_ring.dart';
 import 'syllabus_catalog.dart';
+import 'theme_menu.dart';
 
 class SyllabusCatalogScreen extends StatefulWidget {
-  const SyllabusCatalogScreen({super.key, this.readAsset});
+  const SyllabusCatalogScreen({
+    super.key,
+    this.readAsset,
+    required this.themeMode,
+    required this.onThemeModeSelected,
+  });
 
   final Future<String> Function()? readAsset;
+  final ValueListenable<ThemeMode> themeMode;
+  final ValueChanged<ThemeMode> onThemeModeSelected;
 
   @override
   State<SyllabusCatalogScreen> createState() => _SyllabusCatalogScreenState();
@@ -13,6 +23,7 @@ class SyllabusCatalogScreen extends StatefulWidget {
 
 class _SyllabusCatalogScreenState extends State<SyllabusCatalogScreen> {
   late final Future<List<SyllabusSection>> _catalogFuture;
+  final FocusNode _backFocusNode = FocusNode(debugLabel: 'Catalog back');
 
   @override
   void initState() {
@@ -23,9 +34,34 @@ class _SyllabusCatalogScreenState extends State<SyllabusCatalogScreen> {
   }
 
   @override
+  void dispose() {
+    _backFocusNode.dispose();
+    super.dispose();
+  }
+
+  @override
   Widget build(BuildContext context) {
+    final String backTooltip = MaterialLocalizations.of(context)
+        .backButtonTooltip;
     return Scaffold(
-      appBar: AppBar(title: const Text('Temario')),
+      appBar: AppBar(
+        leading: FocusRing(
+          focusNode: _backFocusNode,
+          child: IconButton(
+            focusNode: _backFocusNode,
+            tooltip: backTooltip,
+            onPressed: () => Navigator.of(context).maybePop(),
+            icon: Icon(Icons.arrow_back, semanticLabel: backTooltip),
+          ),
+        ),
+        title: const Text('Temario'),
+        actions: <Widget>[
+          ThemeMenu(
+            themeMode: widget.themeMode,
+            onThemeModeSelected: widget.onThemeModeSelected,
+          ),
+        ],
+      ),
       body: FutureBuilder<List<SyllabusSection>>(
         future: _catalogFuture,
         builder: (context, snapshot) {

@@ -1,5 +1,6 @@
 import 'dart:convert';
 
+import 'package:driving_coach/app_theme.dart';
 import 'package:driving_coach/main.dart';
 import 'package:driving_coach/syllabus_catalog.dart';
 import 'package:driving_coach/syllabus_catalog_screen.dart';
@@ -117,9 +118,9 @@ void main() {
     expect(find.byType(TextButton), findsNothing);
     expect(find.byType(FloatingActionButton), findsNothing);
     expect(find.text('Reintentar'), findsNothing);
-    expect(find.byType(BackButton), findsOneWidget);
+    expect(find.byTooltip('Back'), findsOneWidget);
 
-    await tester.tap(find.byType(BackButton));
+    await tester.tap(find.byTooltip('Back'));
     await tester.pumpAndSettle();
     expect(find.byType(SyllabusCatalogScreen), findsNothing);
     expect(find.byType(HomeScreen), findsOneWidget);
@@ -132,12 +133,14 @@ void main() {
     await tester.pumpWidget(const DrivingCoachApp());
 
     expect(find.byType(HomeScreen), findsOneWidget);
+    expect(find.text('DrivingCoach'), findsOneWidget);
     expect(find.text('Temario'), findsOneWidget);
     expect(find.byType(FilledButton), findsOneWidget);
     expect(find.byType(ElevatedButton), findsNothing);
     expect(find.byType(OutlinedButton), findsNothing);
     expect(find.byType(TextButton), findsNothing);
-    expect(find.byType(IconButton), findsNothing);
+    expect(find.byType(IconButton), findsOneWidget);
+    expect(find.byTooltip('Tema'), findsOneWidget);
     expect(find.byType(TextField), findsNothing);
     expect(find.byType(ListView), findsNothing);
     expect(find.text('SECCIÓN 1'), findsNothing);
@@ -182,13 +185,18 @@ void main() {
     final assetText = await loadAssetText();
     var readCount = 0;
     late StateSetter rebuild;
+    final themeMode = ValueNotifier<ThemeMode>(ThemeMode.system);
+    addTearDown(themeMode.dispose);
 
     await tester.pumpWidget(
       MaterialApp(
+        theme: DrivingCoachThemes.light,
         home: StatefulBuilder(
           builder: (context, setState) {
             rebuild = setState;
             return SyllabusCatalogScreen(
+              themeMode: themeMode,
+              onThemeModeSelected: (_) {},
               readAsset: () async {
                 readCount++;
                 return assetText;
