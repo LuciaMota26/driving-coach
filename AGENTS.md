@@ -13,6 +13,33 @@ the Spanish B driving licence theory exam.
 - Respect human approval gates.
 - Provide verifiable evidence of completed work.
 
+## Project Scale and Development Efficiency
+
+DrivingCoach is a small, single-user personal learning
+project, not a production or enterprise application.
+
+- Prioritize simplicity, learning and practical value.
+- Keep specifications, designs and task plans concise.
+- Apply verification proportional to the complexity and
+  risk of each change.
+- Focus reviews on actual defects and approved
+  acceptance criteria, not hypothetical future needs.
+- Report non-blocking improvements without starting
+  unnecessary correction or review cycles.
+- Avoid redundant tool calls, repeated analysis and
+  unnecessary subagent delegation.
+- Minimize context size, token consumption and
+  execution time.
+- Keep reports short and focused on results, blockers
+  and verification evidence.
+- Prefer sensible, reversible defaults for minor
+  decisions instead of asking unnecessary questions.
+- Stop once the approved acceptance criteria are met.
+
+These guidelines do not override the constitution,
+approved specifications, required verification or
+human approval gates.
+
 ## Repository Map
 
 - `.opencode/agents/`: agent definitions.
