@@ -9,7 +9,7 @@ Plan the Windows checks together: verify before F002-T07's first launch that nei
    **Trace:** F002-NFR-02, F002-NFR-04 / F002-AC-05; F001-NFR-01 / F001-AC-02.  
    **Work and verification:** Add only the two pinned, unmodified upright TTFs and their matching OFL notices; register both faces and both notices in `app/pubspec.yaml`. Record each source revision, filename, checksum and licence. Verify the files and registrations match, both faces load from the Flutter asset bundle, and the notices are included as bundled assets. Confirm the existing catalog asset registration is unchanged. Record the asset/notice checks; defer native glyph and distribution checks to F002-T08.
 
-2. [ ] **F002-T02 — Define the reusable Material 3 themes.**  
+2. [x] **F002-T02 — Define the reusable Material 3 themes.**  
    **Depends on:** F002-T01.  
    **Trace:** F002-NFR-01–03 / F002-AC-05.  
    **Work and verification:** Define both schemes, typography roles and shared component/spacing settings from the design. Test exact colours and role assignments in both themes, including app-bar resting/scrolled backgrounds, selected/unselected control state colours, focus indicator, tooltip, spinner and error colours. Recompute the contrast table from the defined values; record ratios and assert the 4.5:1 text and 3:1 required non-text minima for the proposed roles (including large titles checked conservatively at 4.5:1). Mark this as token-level evidence, not proof of final state rendering.
