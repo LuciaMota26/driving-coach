@@ -37,6 +37,7 @@ class FocusRing extends StatelessWidget {
           final double inset =
               -(DrivingCoachSpacing.focusOutlineWidth + _outsideGap);
           return Stack(
+            fit: StackFit.passthrough,
             clipBehavior: Clip.none,
             children: <Widget>[
               child!,
@@ -56,6 +57,7 @@ class FocusRing extends StatelessWidget {
           );
         }
         return Stack(
+          fit: StackFit.passthrough,
           clipBehavior: Clip.none,
           children: <Widget>[
             child!,

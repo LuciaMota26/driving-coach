@@ -440,6 +440,7 @@ ThemeData _build(Brightness brightness) {
       elevation: 0,
       scrolledUnderElevation: 0,
       toolbarHeight: DrivingCoachSpacing.appBarHeight,
+      titleTextStyle: sectionHeadingStyle,
       iconTheme: IconThemeData(color: scheme.onSurface, size: 24),
       actionsIconTheme: IconThemeData(color: scheme.onSurface, size: 24),
     ),

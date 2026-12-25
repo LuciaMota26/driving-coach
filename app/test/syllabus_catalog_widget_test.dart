@@ -150,11 +150,7 @@ void main() {
       findsNothing,
       reason: '$reasonPrefix no last topic',
     );
-    expect(
-      find.text('38'),
-      findsNothing,
-      reason: '$reasonPrefix no lesson 38',
-    );
+    expect(find.text('38'), findsNothing, reason: '$reasonPrefix no lesson 38');
   }
 
   void expectNoRecoveryActions(
@@ -172,6 +168,51 @@ void main() {
     );
     expect(find.byType(ListTile), findsNothing, reason: reasonPrefix);
     expect(find.text('Reintentar'), findsNothing, reason: reasonPrefix);
+  }
+
+  void expectCatalogAppBar(
+    WidgetTester tester, {
+    required String reasonPrefix,
+  }) {
+    final Finder appBar = find.byType(AppBar);
+    expect(appBar, findsOneWidget, reason: '$reasonPrefix app bar');
+    expect(
+      tester.getSize(appBar).height,
+      DrivingCoachSpacing.appBarHeight,
+      reason: '$reasonPrefix app bar height',
+    );
+    final Finder title = find.descendant(
+      of: appBar,
+      matching: find.text('Temario'),
+    );
+    expect(title, findsOneWidget, reason: '$reasonPrefix app bar title');
+    final BuildContext titleContext = tester.element(title);
+    final TextStyle style = DefaultTextStyle.of(titleContext).style;
+    final DrivingCoachThemeTokens tokens = DrivingCoachThemeTokens.of(
+      titleContext,
+    );
+    expect(
+      style.fontFamily,
+      'Bodoni Moda',
+      reason: '$reasonPrefix catalog title font',
+    );
+    expect(
+      style.fontSize,
+      tokens.sectionHeadingStyle.fontSize,
+      reason: '$reasonPrefix catalog title size',
+    );
+    expect(
+      style.fontWeight,
+      tokens.sectionHeadingStyle.fontWeight,
+      reason: '$reasonPrefix catalog title weight',
+    );
+    expect(
+      style.color,
+      Theme.of(titleContext).colorScheme.onSurface,
+      reason: '$reasonPrefix catalog title colour',
+    );
+    expect(find.byTooltip('Back'), findsOneWidget, reason: reasonPrefix);
+    expect(find.byTooltip('Tema'), findsOneWidget, reason: reasonPrefix);
   }
 
   void expectPendingState(
@@ -213,8 +254,7 @@ void main() {
 
     expectNoCatalogRows(tester, reasonPrefix: reasonPrefix);
     expectNoRecoveryActions(tester, reasonPrefix: reasonPrefix);
-    expect(find.byTooltip('Back'), findsOneWidget);
-    expect(find.byTooltip('Tema'), findsOneWidget);
+    expectCatalogAppBar(tester, reasonPrefix: reasonPrefix);
   }
 
   void expectCatalogFailureState(
@@ -255,8 +295,7 @@ void main() {
 
     expectNoCatalogRows(tester, reasonPrefix: reasonPrefix);
     expectNoRecoveryActions(tester, reasonPrefix: reasonPrefix);
-    expect(find.byTooltip('Back'), findsOneWidget);
-    expect(find.byTooltip('Tema'), findsOneWidget);
+    expectCatalogAppBar(tester, reasonPrefix: reasonPrefix);
   }
 
   void expectFailureAccessibleStatus(
@@ -295,6 +334,7 @@ void main() {
     _ThemeCase themeCase,
     Future<String> Function() reader,
   ) async {
+    await useViewport(tester, const Size(1000, 700));
     var readCount = 0;
     final writes = <ThemeMode>[];
     await tester.pumpWidget(
@@ -322,6 +362,30 @@ void main() {
     );
     final catalogState = tester.state(find.byType(SyllabusCatalogScreen));
     final navigatorState = tester.state<NavigatorState>(find.byType(Navigator));
+
+    tester.view.physicalSize = const Size(320, 700);
+    await tester.pumpAndSettle();
+    expect(tester.takeException(), isNull);
+    expect(readCount, 1);
+    expect(
+      tester.state(find.byType(SyllabusCatalogScreen)),
+      same(catalogState),
+    );
+    expectCatalogFailureState(
+      tester,
+      themeCase: themeCase,
+      reasonPrefix: '${themeCase.name} narrow failure',
+    );
+
+    tester.view.physicalSize = const Size(1000, 700);
+    await tester.pumpAndSettle();
+    expect(tester.takeException(), isNull);
+    expect(readCount, 1);
+    expectCatalogFailureState(
+      tester,
+      themeCase: themeCase,
+      reasonPrefix: '${themeCase.name} resized wide failure',
+    );
 
     await tester.tap(find.byTooltip('Tema'));
     await tester.pumpAndSettle();
@@ -405,6 +469,7 @@ void main() {
 
     expect(find.byType(SyllabusCatalogScreen), findsOneWidget);
     expect(find.byType(ListView), findsOneWidget);
+    expectCatalogAppBar(tester, reasonPrefix: 'success');
 
     final renderedTexts = tester
         .widgetList<Text>(

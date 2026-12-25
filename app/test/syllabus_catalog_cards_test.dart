@@ -376,6 +376,25 @@ void _expectApprovedCardSpacingAndShape(
       0,
       reason: '$reasonPrefix ${section.label} card elevation',
     );
+    final List<Divider> dividers = tester
+        .widgetList<Divider>(
+          find.descendant(of: card, matching: find.byType(Divider)),
+        )
+        .toList();
+    expect(
+      dividers,
+      hasLength(section.topics.length),
+      reason: '$reasonPrefix ${section.label} non-interactive separators',
+    );
+    for (final Divider divider in dividers) {
+      expect(divider.height, 1);
+      expect(divider.thickness, 1);
+      expect(
+        divider.color,
+        scheme.outline.withValues(alpha: 0.26),
+        reason: '$reasonPrefix ${section.label} separator colour',
+      );
+    }
     expect(material.shape, isA<RoundedRectangleBorder>());
     expect(
       (material.shape! as RoundedRectangleBorder).borderRadius,

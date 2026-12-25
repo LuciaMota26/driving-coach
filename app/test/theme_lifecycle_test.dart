@@ -8,6 +8,7 @@ import 'package:driving_coach/syllabus_catalog.dart';
 import 'package:driving_coach/syllabus_catalog_screen.dart';
 import 'package:driving_coach/theme_menu.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/semantics.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 
@@ -87,6 +88,33 @@ void main() {
   Brightness catalogBrightness(WidgetTester tester) {
     return Theme.of(tester.element(find.byType(SyllabusCatalogScreen)))
         .brightness;
+  }
+
+  void expectRoleStyle(
+    TextStyle? style, {
+    required String reason,
+    required String fontFamily,
+    required double fontSize,
+    required double lineHeight,
+    required int weight,
+    required Color color,
+  }) {
+    expect(style, isNotNull, reason: reason);
+    expect(style!.fontFamily, fontFamily, reason: reason);
+    expect(style.fontSize, fontSize, reason: reason);
+    expect(
+      style.height! * style.fontSize!,
+      closeTo(lineHeight, 0.01),
+      reason: reason,
+    );
+    expect(style.fontWeight?.value, weight, reason: reason);
+    final wght = (style.fontVariations ?? const <FontVariation>[])
+        .where((FontVariation variation) => variation.axis == 'wght')
+        .toList();
+    expect(wght, hasLength(1), reason: reason);
+    expect(wght.single.value, weight.toDouble(), reason: reason);
+    expect(style.color, color, reason: reason);
+    expect(style.letterSpacing, 0, reason: reason);
   }
 
   Future<void> expectMenuChoices(
@@ -246,6 +274,293 @@ void main() {
     await tester.pumpAndSettle();
     final buttonRect = tester.getRect(buttonFinder);
     expect(buttonRect.center.dy, inInclusiveRange(56, 240));
+  });
+
+  testWidgets('home and catalog resolve approved Bodoni and Inter roles', (
+    tester,
+  ) async {
+    useViewport(tester, const Size(1000, 700));
+    for (final ThemeMode mode in const <ThemeMode>[
+      ThemeMode.light,
+      ThemeMode.dark,
+    ]) {
+      await pumpApp(tester, initialThemeMode: mode);
+      await tester.pumpAndSettle();
+      final ThemeData theme = Theme.of(tester.element(find.byType(HomeScreen)));
+      final ColorScheme scheme = theme.colorScheme;
+      final String prefix = mode.name;
+
+      expectRoleStyle(
+        tester.widget<Text>(find.text('¡Hola, Lucía!')).style,
+        reason: '$prefix home page title',
+        fontFamily: 'Bodoni Moda',
+        fontSize: 32,
+        lineHeight: 40,
+        weight: 600,
+        color: scheme.onSurface,
+      );
+      expectRoleStyle(
+        tester.widget<Text>(find.text('Comenzar lección')).style,
+        reason: '$prefix lesson preview title',
+        fontFamily: 'Bodoni Moda',
+        fontSize: 28,
+        lineHeight: 33.6,
+        weight: 700,
+        color: scheme.onPrimary,
+      );
+      expectRoleStyle(
+        tester
+            .widget<Text>(
+              find.descendant(
+                of: find.widgetWithText(FilledButton, 'Temario'),
+                matching: find.text('Temario'),
+              ),
+            )
+            .style,
+        reason: '$prefix actionable Temario card title',
+        fontFamily: 'Bodoni Moda',
+        fontSize: 22,
+        lineHeight: 28,
+        weight: 700,
+        color: scheme.onSurface,
+      );
+      expectRoleStyle(
+        tester.widget<Text>(find.text('Planificación')).style,
+        reason: '$prefix Planificación card title',
+        fontFamily: 'Bodoni Moda',
+        fontSize: 22,
+        lineHeight: 28,
+        weight: 700,
+        color: scheme.onSurface,
+      );
+
+      expectRoleStyle(
+        tester.widget<Text>(find.text('DrivingCoach')).style,
+        reason: '$prefix app bar brand label',
+        fontFamily: 'Inter',
+        fontSize: 14,
+        lineHeight: 20,
+        weight: 600,
+        color: scheme.onSurface,
+      );
+      expectRoleStyle(
+        tester.widget<Text>(find.text('38 temas')).style,
+        reason: '$prefix Temario subtitle',
+        fontFamily: 'Inter',
+        fontSize: 16,
+        lineHeight: 24,
+        weight: 400,
+        color: scheme.onSurface,
+      );
+      expectRoleStyle(
+        tester.widget<Text>(find.text('Tu próxima sesión · 30 min')).style,
+        reason: '$prefix lesson preview subtitle',
+        fontFamily: 'Inter',
+        fontSize: 16,
+        lineHeight: 24,
+        weight: 400,
+        color: scheme.onPrimary,
+      );
+      expectRoleStyle(
+        tester.widget<Text>(find.text('Próximamente')).style,
+        reason: '$prefix lesson preview status',
+        fontFamily: 'Inter',
+        fontSize: 14,
+        lineHeight: 20,
+        weight: 600,
+        color: scheme.onPrimary,
+      );
+      expectRoleStyle(
+        tester
+            .widget<Text>(find.text('Calendario de estudio · Próximamente'))
+            .style,
+        reason: '$prefix planning subtitle',
+        fontFamily: 'Inter',
+        fontSize: 16,
+        lineHeight: 24,
+        weight: 400,
+        color: scheme.onSurface,
+      );
+
+      await tester.tap(find.widgetWithText(FilledButton, 'Temario'));
+      await tester.pumpAndSettle();
+      final Finder catalogTitle = find.descendant(
+        of: find.byType(AppBar),
+        matching: find.text('Temario'),
+      );
+      expect(catalogTitle, findsOneWidget);
+      expectRoleStyle(
+        DefaultTextStyle.of(tester.element(catalogTitle)).style,
+        reason: '$prefix catalog screen title',
+        fontFamily: 'Bodoni Moda',
+        fontSize: 22,
+        lineHeight: 28,
+        weight: 700,
+        color: scheme.onSurface,
+      );
+      await tester.pumpWidget(const SizedBox.shrink());
+    }
+  });
+
+  testWidgets('home copy, previews and layouts match wide and narrow design', (
+    tester,
+  ) async {
+    tester.view.devicePixelRatio = 1.0;
+    addTearDown(tester.view.resetPhysicalSize);
+    addTearDown(tester.view.resetDevicePixelRatio);
+    const layouts = <({String name, Size size, bool wide})>[
+      (name: 'wide', size: Size(1000, 700), wide: true),
+      (name: 'narrow', size: Size(320, 900), wide: false),
+    ];
+    for (final layout in layouts) {
+      tester.view.physicalSize = layout.size;
+      await pumpApp(tester);
+      await tester.pumpAndSettle();
+      final String prefix = layout.name;
+
+      for (final String copy in const <String>[
+        'DrivingCoach',
+        '¡Hola, Lucía!',
+        'Comenzar lección',
+        'Tu próxima sesión · 30 min',
+        'Próximamente',
+        'Temario',
+        '38 temas',
+        'Planificación',
+        'Calendario de estudio · Próximamente',
+      ]) {
+        expect(
+          find.text(copy),
+          findsOneWidget,
+          reason: '$prefix fixed home copy "$copy"',
+        );
+      }
+      expect(find.byType(FilledButton), findsOneWidget);
+      expect(find.byType(ElevatedButton), findsNothing);
+      expect(find.byType(OutlinedButton), findsNothing);
+      expect(find.byType(TextButton), findsNothing);
+      expect(find.byType(IconButton), findsOneWidget);
+      expect(find.byType(TextField), findsNothing);
+
+      final semantics = tester.ensureSemantics();
+      try {
+        final SemanticsData temarioData = tester
+            .getSemantics(find.widgetWithText(FilledButton, 'Temario'))
+            .getSemanticsData();
+        expect(
+          temarioData.flagsCollection.isButton,
+          isTrue,
+          reason: '$prefix Temario button semantics',
+        );
+        expect(
+          temarioData.hasAction(SemanticsAction.tap),
+          isTrue,
+          reason: '$prefix Temario tap action',
+        );
+        for (final String preview in const <String>[
+          'Comenzar lección',
+          'Tu próxima sesión · 30 min',
+          'Próximamente',
+          'Planificación',
+          'Calendario de estudio · Próximamente',
+        ]) {
+          final SemanticsData data = tester
+              .getSemantics(find.text(preview))
+              .getSemanticsData();
+          expect(
+            data.flagsCollection.isButton,
+            isFalse,
+            reason: '$prefix preview "$preview" is not a button',
+          );
+          expect(
+            data.hasAction(SemanticsAction.tap),
+            isFalse,
+            reason: '$prefix preview "$preview" has no tap action',
+          );
+        }
+      } finally {
+        semantics.dispose();
+      }
+
+      await tester.tap(find.text('Comenzar lección'));
+      await tester.pumpAndSettle();
+      expect(find.byType(HomeScreen), findsOneWidget);
+      await tester.tap(find.text('Planificación'));
+      await tester.pumpAndSettle();
+      expect(find.byType(HomeScreen), findsOneWidget);
+      expect(find.byType(SyllabusCatalogScreen), findsNothing);
+
+      final Set<String?> focusLabels = <String?>{};
+      var reachedTemario = false;
+      for (var i = 0; i < 6; i++) {
+        await tester.sendKeyEvent(LogicalKeyboardKey.tab);
+        await tester.pump();
+        final String? label = FocusManager.instance.primaryFocus?.debugLabel;
+        focusLabels.add(label);
+        if (label == 'Temario') {
+          reachedTemario = true;
+        }
+      }
+      expect(
+        reachedTemario,
+        isTrue,
+        reason: '$prefix Temario reachable by keyboard',
+      );
+      expect(
+        focusLabels.difference(<String?>{'Theme menu', 'Temario', null}),
+        isEmpty,
+        reason: '$prefix only actionable controls receive focus: $focusLabels',
+      );
+
+      final Rect temarioRect = tester.getRect(
+        find.widgetWithText(FilledButton, 'Temario'),
+      );
+      final Rect planningRect = tester.getRect(
+        find.ancestor(
+          of: find.text('Planificación'),
+          matching: find.byType(Card),
+        ),
+      );
+      if (layout.wide) {
+        expect(
+          temarioRect.top,
+          closeTo(planningRect.top, 0.01),
+          reason: '$prefix paired card tops',
+        );
+        expect(
+          temarioRect.height,
+          closeTo(planningRect.height, 0.01),
+          reason: '$prefix paired card heights',
+        );
+        expect(
+          temarioRect.width,
+          closeTo(planningRect.width, 0.01),
+          reason: '$prefix paired card widths',
+        );
+        expect(
+          temarioRect.right + DrivingCoachSpacing.cardGap,
+          closeTo(planningRect.left, 0.01),
+          reason: '$prefix paired card gap',
+        );
+      } else {
+        expect(
+          planningRect.top,
+          closeTo(temarioRect.bottom + DrivingCoachSpacing.cardGap, 0.01),
+          reason: '$prefix stacked card order and gap',
+        );
+        expect(
+          temarioRect.left,
+          closeTo(planningRect.left, 0.01),
+          reason: '$prefix stacked card left alignment',
+        );
+        expect(
+          temarioRect.width,
+          closeTo(planningRect.width, 0.01),
+          reason: '$prefix stacked card widths',
+        );
+      }
+      expect(tester.takeException(), isNull);
+    }
   });
 
   testWidgets(

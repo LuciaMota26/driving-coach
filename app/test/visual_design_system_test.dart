@@ -1,10 +1,20 @@
 import 'dart:math' as math;
 
 import 'package:driving_coach/app_theme.dart';
+import 'package:driving_coach/focus_ring.dart';
+import 'package:driving_coach/main.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 typedef _ThemeCase = ({String name, ThemeData theme, Brightness brightness});
+
+typedef _StateContrast = ({
+  String label,
+  Set<WidgetState> states,
+  Color fill,
+  double light,
+  double dark,
+});
 
 final List<_ThemeCase> _themeCases = <_ThemeCase>[
   (
@@ -170,6 +180,26 @@ void _expectContrast(
     actual,
     greaterThanOrEqualTo(threshold),
     reason: '$detail must meet $threshold:1',
+  );
+}
+
+void _expectComputedRatio(
+  String label, {
+  required Color foreground,
+  required Color background,
+  required double light,
+  required double dark,
+  required Brightness brightness,
+}) {
+  final double actual = _contrast(foreground, background);
+  final double expected = brightness == Brightness.light ? light : dark;
+  final double rounded = (actual * 100).round() / 100;
+  expect(
+    rounded,
+    closeTo(expected, 0.0001),
+    reason:
+        '$label (${brightness.name}): ${actual.toStringAsFixed(4)}:1 '
+        'rounded ${rounded.toStringAsFixed(2)}:1',
   );
 }
 
@@ -569,6 +599,15 @@ void main() {
         expect(appBar.elevation, 0);
         expect(appBar.scrolledUnderElevation, 0);
         expect(appBar.toolbarHeight, DrivingCoachSpacing.appBarHeight);
+        _expectRoleStyle(
+          appBar.titleTextStyle,
+          reason: 'app bar screen title',
+          fontFamily: 'Bodoni Moda',
+          fontSize: 22,
+          lineHeight: 28,
+          weight: 700,
+          color: scheme.onSurface,
+        );
         expect(appBar.iconTheme!.color, scheme.onSurface);
         expect(appBar.actionsIconTheme!.color, scheme.onSurface);
 
@@ -957,6 +996,332 @@ void main() {
         expect(appBarMaterial().color, theme.colorScheme.surface);
         expect(appBarMaterial().surfaceTintColor, Colors.transparent);
         expect(appBarMaterial().elevation, 0);
+      },
+    );
+
+    testWidgets(
+      '${themeCase.name} actual home and menu widget mappings match design pairs',
+      (WidgetTester tester) async {
+        final ThemeData theme = themeCase.theme;
+        final Brightness brightness = themeCase.brightness;
+        final ColorScheme scheme = theme.colorScheme;
+        final DrivingCoachThemeTokens tokens = theme
+            .extension<DrivingCoachThemeTokens>()!;
+        final ValueNotifier<ThemeMode> themeMode = ValueNotifier<ThemeMode>(
+          ThemeMode.system,
+        );
+        addTearDown(themeMode.dispose);
+        await tester.pumpWidget(
+          MaterialApp(
+            theme: theme,
+            home: HomeScreen(themeMode: themeMode, onThemeModeSelected: (_) {}),
+          ),
+        );
+
+        final Finder temarioFinder = find.widgetWithText(
+          FilledButton,
+          'Temario',
+        );
+        final FilledButton temario = tester.widget<FilledButton>(temarioFinder);
+        final ButtonStyle temarioStyle = temario.style!;
+        Color temarioBackground(Set<WidgetState> states) =>
+            temarioStyle.backgroundColor!.resolve(states)!;
+        for (final Set<WidgetState> states in const <Set<WidgetState>>[
+          <WidgetState>{},
+          <WidgetState>{WidgetState.focused},
+        ]) {
+          expect(temarioBackground(states), scheme.surfaceContainerLow);
+          expect(
+            temarioStyle.foregroundColor!.resolve(states),
+            scheme.onSurface,
+          );
+        }
+        expect(
+          temarioBackground(<WidgetState>{WidgetState.hovered}),
+          tokens.controlHover,
+        );
+        expect(
+          temarioBackground(<WidgetState>{WidgetState.pressed}),
+          tokens.controlPressed,
+        );
+
+        final Text temarioTitle = tester.widget<Text>(
+          find.descendant(of: temarioFinder, matching: find.text('Temario')),
+        );
+        final Text temarioSubtitle = tester.widget<Text>(
+          find.descendant(of: temarioFinder, matching: find.text('38 temas')),
+        );
+        expect(temarioTitle.style!.color, scheme.onSurface);
+        expect(temarioSubtitle.style!.color, scheme.onSurface);
+        final Finder arrowFinder = find.descendant(
+          of: temarioFinder,
+          matching: find.byIcon(Icons.arrow_forward),
+        );
+        expect(arrowFinder, findsOneWidget);
+        final Color arrowColor = tester.widget<Icon>(arrowFinder).color!;
+        expect(arrowColor, scheme.onSurface);
+
+        final List<_StateContrast> temarioStates = <_StateContrast>[
+          (
+            label: 'rest',
+            states: <WidgetState>{},
+            fill: temarioBackground(<WidgetState>{}),
+            light: 14.78,
+            dark: 11.03,
+          ),
+          (
+            label: 'hover',
+            states: <WidgetState>{WidgetState.hovered},
+            fill: temarioBackground(<WidgetState>{WidgetState.hovered}),
+            light: 11.64,
+            dark: 9.45,
+          ),
+          (
+            label: 'pressed',
+            states: <WidgetState>{WidgetState.pressed},
+            fill: temarioBackground(<WidgetState>{WidgetState.pressed}),
+            light: 10.45,
+            dark: 8.47,
+          ),
+        ];
+        for (final _StateContrast state in temarioStates) {
+          _expectContrast(
+            'Temario title/subtitle / ${state.label} fill',
+            foreground: temarioTitle.style!.color!,
+            background: state.fill,
+            threshold: 4.5,
+            light: state.light,
+            dark: state.dark,
+            brightness: brightness,
+          );
+          _expectContrast(
+            'Temario arrow / ${state.label} fill',
+            foreground: arrowColor,
+            background: state.fill,
+            threshold: 3,
+            light: state.light,
+            dark: state.dark,
+            brightness: brightness,
+          );
+        }
+        // The card edge alone is not an action cue; assert the documented
+        // low-contrast values instead of applying a 3:1 edge threshold.
+        _expectComputedRatio(
+          'Temario card fill / surface at rest',
+          foreground: temarioBackground(<WidgetState>{}),
+          background: scheme.surface,
+          light: 1.13,
+          dark: 1.18,
+          brightness: brightness,
+        );
+        _expectComputedRatio(
+          'Temario card fill / surface on hover',
+          foreground: temarioBackground(<WidgetState>{WidgetState.hovered}),
+          background: scheme.surface,
+          light: 1.12,
+          dark: 1.38,
+          brightness: brightness,
+        );
+        _expectComputedRatio(
+          'Temario card fill / surface on press',
+          foreground: temarioBackground(<WidgetState>{WidgetState.pressed}),
+          background: scheme.surface,
+          light: 1.25,
+          dark: 1.54,
+          brightness: brightness,
+        );
+
+        final Finder lessonCard = find.ancestor(
+          of: find.text('Comenzar lección'),
+          matching: find.byType(Card),
+        );
+        final Material lessonMaterial = tester.widget<Material>(
+          find
+              .descendant(of: lessonCard, matching: find.byType(Material))
+              .first,
+        );
+        expect(lessonMaterial.color, scheme.primary);
+        for (final String copy in const <String>[
+          'Comenzar lección',
+          'Tu próxima sesión · 30 min',
+          'Próximamente',
+        ]) {
+          expect(
+            tester.widget<Text>(find.text(copy)).style!.color,
+            scheme.onPrimary,
+          );
+        }
+        _expectContrast(
+          'Lesson preview copy / primary',
+          foreground: scheme.onPrimary,
+          background: scheme.primary,
+          threshold: 4.5,
+          light: 14.13,
+          dark: 6.37,
+          brightness: brightness,
+        );
+
+        temario.focusNode!.requestFocus();
+        await tester.pump();
+        final FocusRingIndicator ring = tester.widget<FocusRingIndicator>(
+          find.byType(FocusRingIndicator),
+        );
+        expect(ring.color, tokens.focusOutline);
+        final Positioned positioned = tester.widget<Positioned>(
+          find.ancestor(
+            of: find.byType(FocusRingIndicator),
+            matching: find.byType(Positioned),
+          ),
+        );
+        expect(
+          <double?>[
+            positioned.left,
+            positioned.top,
+            positioned.right,
+            positioned.bottom,
+          ],
+          <double>[-4, -4, -4, -4],
+        );
+        _expectContrast(
+          'Temario focus outline / canvas',
+          foreground: ring.color,
+          background: scheme.surface,
+          threshold: 3,
+          light: 7.97,
+          dark: 10.43,
+          brightness: brightness,
+        );
+
+        await tester.tap(find.byTooltip('Tema'));
+        await tester.pumpAndSettle();
+        final Finder selectedOption = find.widgetWithText(
+          MenuItemButton,
+          'System',
+        );
+        final Finder unselectedOption = find.widgetWithText(
+          MenuItemButton,
+          'Light',
+        );
+        final ButtonStyle selectedStyle = tester
+            .widget<MenuItemButton>(selectedOption)
+            .style!;
+        final ButtonStyle unselectedStyle = tester
+            .widget<MenuItemButton>(unselectedOption)
+            .style!;
+        Color menuBackground(ButtonStyle style, Set<WidgetState> states) =>
+            style.backgroundColor!.resolve(states)!;
+        expect(
+          menuBackground(selectedStyle, <WidgetState>{}),
+          scheme.secondaryContainer,
+        );
+        expect(
+          menuBackground(selectedStyle, <WidgetState>{WidgetState.hovered}),
+          tokens.selectedMenuItemHover,
+        );
+        expect(
+          menuBackground(selectedStyle, <WidgetState>{WidgetState.pressed}),
+          tokens.selectedMenuItemPressed,
+        );
+        expect(
+          selectedStyle.foregroundColor!.resolve(<WidgetState>{}),
+          scheme.onSecondaryContainer,
+        );
+        expect(
+          tester
+              .widget<Icon>(
+                find.descendant(
+                  of: selectedOption,
+                  matching: find.byIcon(Icons.check),
+                ),
+              )
+              .color,
+          scheme.onSecondaryContainer,
+        );
+        final List<_StateContrast> selectedStates = <_StateContrast>[
+          (
+            label: 'rest',
+            states: <WidgetState>{},
+            fill: scheme.secondaryContainer,
+            light: 11.62,
+            dark: 7.45,
+          ),
+          (
+            label: 'hover',
+            states: <WidgetState>{WidgetState.hovered},
+            fill: tokens.selectedMenuItemHover,
+            light: 10.20,
+            dark: 7.18,
+          ),
+          (
+            label: 'pressed',
+            states: <WidgetState>{WidgetState.pressed},
+            fill: tokens.selectedMenuItemPressed,
+            light: 8.73,
+            dark: 6.60,
+          ),
+        ];
+        for (final _StateContrast state in selectedStates) {
+          expect(menuBackground(selectedStyle, state.states), state.fill);
+          _expectContrast(
+            'Selected menu label/checkmark / ${state.label} fill',
+            foreground: scheme.onSecondaryContainer,
+            background: state.fill,
+            threshold: 4.5,
+            light: state.light,
+            dark: state.dark,
+            brightness: brightness,
+          );
+        }
+        expect(
+          menuBackground(unselectedStyle, <WidgetState>{}),
+          Colors.transparent,
+        );
+        expect(
+          menuBackground(unselectedStyle, <WidgetState>{WidgetState.hovered}),
+          tokens.controlHover,
+        );
+        expect(
+          menuBackground(unselectedStyle, <WidgetState>{WidgetState.pressed}),
+          tokens.controlPressed,
+        );
+        final List<_StateContrast> unselectedStates = <_StateContrast>[
+          (
+            label: 'rest',
+            states: <WidgetState>{},
+            fill: scheme.surfaceContainerLow,
+            light: 14.78,
+            dark: 11.03,
+          ),
+          (
+            label: 'hover',
+            states: <WidgetState>{WidgetState.hovered},
+            fill: tokens.controlHover,
+            light: 11.64,
+            dark: 9.45,
+          ),
+          (
+            label: 'pressed',
+            states: <WidgetState>{WidgetState.pressed},
+            fill: tokens.controlPressed,
+            light: 10.45,
+            dark: 8.47,
+          ),
+        ];
+        for (final _StateContrast state in unselectedStates) {
+          expect(
+            unselectedStyle.foregroundColor!.resolve(state.states),
+            scheme.onSurface,
+          );
+          _expectContrast(
+            'Unselected menu label / ${state.label} fill',
+            foreground: scheme.onSurface,
+            background: state.fill,
+            threshold: 4.5,
+            light: state.light,
+            dark: state.dark,
+            brightness: brightness,
+          );
+        }
       },
     );
   }
