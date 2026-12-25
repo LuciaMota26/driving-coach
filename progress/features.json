@@ -108,7 +108,7 @@
       "requiresSDD": true,
       "specPath": "specs/f002-visual-design-system",
       "branch": "feature/f002-visual-design-system",
-      "status": "specifying",
+      "status": "spec_ready",
       "approvals": [
         {
           "gate": "requirements",
@@ -175,6 +175,27 @@
           },
           "verdict": "PASS",
           "evidence": "Independent Reviewer verified exact artifacts and approval ordering, unchanged approved F001 regression baseline, traceability of every F002 requirement and acceptance criterion and all F001 criteria, and coherent task dependencies. Recomputed all proposed WCAG contrast ratios (matched to two decimals), confirmed pinned upstream fonts and SIL OFL 1.1 notices, and checked Flutter 3.47.7 Windows brightness/current app preference and normal-close callback feasibility in source. No blocking findings. Non-blocking suggestions concern explicit pending-state and persistence-only evidence, typography role evidence for the icon-only app bars, non-persistent diagnostics, distinct font notice paths, and coordination of first-launch and responsive Windows evidence. Runtime checks remain planned, not performed."
+        },
+        {
+          "phase": "specification",
+          "target": {
+            "artifacts": [
+              {
+                "path": "specs/f002-visual-design-system/requirements.md",
+                "commit": "19a2b4795cd8de88869b5ba129fda7f0c2efd6d1"
+              },
+              {
+                "path": "specs/f002-visual-design-system/design.md",
+                "commit": "38de8501af7d57766c37d77ddb7523d0c436bfab"
+              },
+              {
+                "path": "specs/f002-visual-design-system/tasks.md",
+                "commit": "38de8501af7d57766c37d77ddb7523d0c436bfab"
+              }
+            ]
+          },
+          "verdict": "PASS",
+          "evidence": "Independent re-review verified exact artifacts and renewed approval, aligned the human visual commit with the targeted specification delta and sole F001 home-preview exception, and recomputed all listed contrast ratios to two decimals. It confirmed the plan separates source-colour calculations and T01 through T06 evidence from candidate checks in T06A through T08. No specification blockers. Static inspection indicates the catalog screen title may resolve to Inter; if confirmed, this is an implementation defect against the retained Bodoni Moda requirement and blocks T06A closure and Windows acceptance until corrected. No runtime tests were run."
         }
       ]
     }
