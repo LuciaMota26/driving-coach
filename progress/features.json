@@ -139,6 +139,19 @@
               }
             ]
           }
+        },
+        {
+          "gate": "requirements",
+          "approvedBy": "Human developer",
+          "date": "2026-12-25",
+          "target": {
+            "artifacts": [
+              {
+                "path": "specs/f002-visual-design-system/requirements.md",
+                "commit": "19a2b4795cd8de88869b5ba129fda7f0c2efd6d1"
+              }
+            ]
+          }
         }
       ],
       "reviews": [
