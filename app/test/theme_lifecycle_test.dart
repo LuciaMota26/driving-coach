@@ -177,7 +177,7 @@ void main() {
     final tokens = DrivingCoachThemeTokens.of(
       tester.element(find.byType(HomeScreen)),
     );
-    final titleFinder = find.text('DrivingCoach');
+    final titleFinder = find.text('¡Hola, Lucía!');
     expect(tester.widget<Text>(titleFinder).style, tokens.pageTitleStyle);
     expect(tester.widget<Text>(titleFinder).style?.fontFamily, 'Bodoni Moda');
 
@@ -192,23 +192,49 @@ void main() {
     expect(find.byType(TextButton), findsNothing);
     expect(find.byType(IconButton), findsOneWidget);
     expect(
-      Theme.of(tester.element(buttonFinder)).filledButtonTheme.style?.shape
+      tester
+          .widget<FilledButton>(buttonFinder)
+          .style
+          ?.shape
           ?.resolve(<WidgetState>{}),
-      isA<StadiumBorder>(),
+      isA<RoundedRectangleBorder>(),
     );
-
-    expect(tester.getCenter(titleFinder).dx, 500);
-    expect(tester.getCenter(buttonFinder).dx, 500);
-    final columnFinder = find.ancestor(
-      of: buttonFinder,
-      matching: find.byType(Column),
-    );
+    expect(find.text('Comenzar lección'), findsOneWidget);
+    expect(find.text('Planificación'), findsOneWidget);
+    expect(find.byType(FilledButton), findsOneWidget);
+    final module = find.byKey(const ValueKey('home-module'));
+    expect(tester.getCenter(module).dx, 500);
     expect(
-      tester.getSize(columnFinder.first).width,
+      tester.getSize(module).width,
       lessThanOrEqualTo(DrivingCoachSpacing.homeContentMaxWidth),
     );
+    expect(
+      tester.getRect(buttonFinder).top,
+      tester
+          .getRect(
+            find.ancestor(
+              of: find.text('Planificación'),
+              matching: find.byType(Card),
+            ),
+          )
+          .top,
+    );
+    expect(
+      tester.getRect(buttonFinder).height,
+      closeTo(
+        tester
+            .getRect(
+              find.ancestor(
+                of: find.text('Planificación'),
+                matching: find.byType(Card),
+              ),
+            )
+            .height,
+        0.01,
+      ),
+    );
 
-    tester.view.physicalSize = const Size(800, 160);
+    tester.view.physicalSize = const Size(800, 240);
     await tester.pumpAndSettle();
     final scrollable = tester.state<ScrollableState>(find.byType(Scrollable));
     expect(scrollable.position.maxScrollExtent, greaterThan(0));
@@ -219,7 +245,7 @@ void main() {
     );
     await tester.pumpAndSettle();
     final buttonRect = tester.getRect(buttonFinder);
-    expect(buttonRect.bottom, lessThanOrEqualTo(160));
+    expect(buttonRect.center.dy, inInclusiveRange(56, 240));
   });
 
   testWidgets(

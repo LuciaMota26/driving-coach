@@ -90,6 +90,7 @@ void main() {
   Future<String> openCatalog(WidgetTester tester) async {
     final assetText = await loadAssetText();
     await tester.pumpWidget(const DrivingCoachApp());
+    await tester.ensureVisible(find.text('Temario'));
     await tester.tap(find.text('Temario'));
     await tester.pumpAndSettle();
     return assetText;
@@ -107,7 +108,7 @@ void main() {
         section.label,
         section.heading,
         for (final topic in section.topics) ...<String>[
-          '${topic.id}.',
+          '${topic.id}',
           topic.title,
         ],
       ],
@@ -143,14 +144,14 @@ void main() {
       findsNothing,
       reason: '$reasonPrefix no first topic',
     );
-    expect(find.text('1.'), findsNothing, reason: '$reasonPrefix no lesson 1');
+    expect(find.text('1'), findsNothing, reason: '$reasonPrefix no lesson 1');
     expect(
       find.text('Comportamiento en caso de accidente'),
       findsNothing,
       reason: '$reasonPrefix no last topic',
     );
     expect(
-      find.text('38.'),
+      find.text('38'),
       findsNothing,
       reason: '$reasonPrefix no lesson 38',
     );
@@ -375,7 +376,16 @@ void main() {
     expect(find.byType(HomeScreen), findsOneWidget);
     expect(find.text('DrivingCoach'), findsOneWidget);
     expect(find.text('Temario'), findsOneWidget);
+    expect(find.text('Comenzar lección'), findsOneWidget);
+    expect(find.text('Planificación'), findsOneWidget);
     expect(find.byType(FilledButton), findsOneWidget);
+    expect(find.widgetWithText(FilledButton, 'Temario'), findsOneWidget);
+    await tester.tap(find.text('Comenzar lección'));
+    await tester.pumpAndSettle();
+    expect(find.byType(HomeScreen), findsOneWidget);
+    await tester.tap(find.text('Planificación'));
+    await tester.pumpAndSettle();
+    expect(find.byType(HomeScreen), findsOneWidget);
     expect(find.byType(ElevatedButton), findsNothing);
     expect(find.byType(OutlinedButton), findsNothing);
     expect(find.byType(TextButton), findsNothing);
@@ -410,7 +420,7 @@ void main() {
       for (final section in expectedSections) ...[
         section.label,
         section.heading,
-        for (final topic in section.topics) ...['${topic.id}.', topic.title],
+        for (final topic in section.topics) ...['${topic.id}', topic.title],
       ],
     ];
 
@@ -670,7 +680,7 @@ void main() {
     await openCatalog(tester);
 
     expect(find.text('Comportamiento en caso de accidente'), findsNothing);
-    expect(find.text('38.'), findsNothing);
+    expect(find.text('38'), findsNothing);
 
     const longTitle =
         'Maniobras de incorporación a la circulación y desplazamientos '
@@ -695,7 +705,7 @@ void main() {
     expect(longTitleRender.didExceedMaxLines, isFalse);
     expect(
       tester.getSize(longTitleFinder).height,
-      greaterThan(tester.getSize(find.text('26.')).height),
+      greaterThan(tester.getSize(find.text('26')).height),
     );
 
     final lastTitleFinder = find.text('Comportamiento en caso de accidente');
@@ -707,7 +717,7 @@ void main() {
     await tester.pumpAndSettle();
 
     expect(lastTitleFinder, findsOneWidget);
-    expect(find.text('38.'), findsOneWidget);
+    expect(find.text('38'), findsOneWidget);
     final lastRect = tester.getRect(lastTitleFinder);
     expect(lastRect.top, greaterThanOrEqualTo(0));
     expect(lastRect.bottom, lessThanOrEqualTo(viewport.height));

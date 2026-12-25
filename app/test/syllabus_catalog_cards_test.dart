@@ -122,7 +122,7 @@ List<String> _pinnedTexts(List<_PinnedSection> sections) {
       section.label,
       section.heading,
       for (final _PinnedTopic topic in section.topics) ...<String>[
-        '${topic.id}.',
+        '${topic.id}',
         topic.title,
       ],
     ],
@@ -135,7 +135,7 @@ List<String> _pinnedSectionLabels(List<_PinnedSection> sections) {
       section.label,
       section.heading,
       for (final _PinnedTopic topic in section.topics)
-        '${topic.id}.\n${topic.title}',
+        '${topic.id}\n${topic.title}',
     ],
   ];
 }
@@ -239,7 +239,7 @@ void _expectSemantics(
         sections[i].label,
         sections[i].heading,
         for (final _PinnedTopic topic in sections[i].topics)
-          '${topic.id}.\n${topic.title}',
+          '${topic.id}\n${topic.title}',
       ];
       expect(
         labels,
@@ -403,7 +403,7 @@ void _expectApprovedCardSpacingAndShape(
 
     expect(
       labelRect.left - cardRect.left,
-      closeTo(DrivingCoachSpacing.cardPadding, 0.01),
+      closeTo(DrivingCoachSpacing.cardPadding + 44 + 14, 0.01),
       reason: '$reasonPrefix ${section.label} card left padding',
     );
     expect(
@@ -411,19 +411,29 @@ void _expectApprovedCardSpacingAndShape(
       closeTo(DrivingCoachSpacing.cardPadding, 0.01),
       reason: '$reasonPrefix ${section.label} card top padding',
     );
+    final Finder iconBadge = find.byKey(
+      ValueKey('section-icon-${sections.indexOf(section)}'),
+    );
+    expect(iconBadge, findsOneWidget);
+    final Rect iconRect = tester.getRect(iconBadge);
     expect(
-      headingRect.top - labelRect.bottom,
+      math.min(headingRect.top, iconRect.top) - labelRect.bottom,
       closeTo(DrivingCoachSpacing.labelToHeadingGap, 0.01),
-      reason: '$reasonPrefix ${section.label} label-to-heading gap',
+      reason: '$reasonPrefix ${section.label} label-to-heading row gap',
+    );
+    expect(
+      iconRect.center.dy,
+      closeTo(headingRect.center.dy, 0.01),
+      reason: '$reasonPrefix ${section.label} icon aligned with title',
     );
 
     final _PinnedTopic firstTopic = section.topics[0];
     final _PinnedTopic secondTopic = section.topics[1];
     final Text firstNumber = texts[textIndex++];
-    expect(firstNumber.data, '${firstTopic.id}.');
+    expect(firstNumber.data, '${firstTopic.id}');
     expect(
       firstNumber.style,
-      same(tokens.lessonNumberStyle),
+      tokens.lessonNumberStyle.copyWith(color: scheme.onSecondaryContainer),
       reason: '$reasonPrefix ${section.label} lesson number style',
     );
     final Text firstTitle = texts[textIndex++];
@@ -433,14 +443,20 @@ void _expectApprovedCardSpacingAndShape(
       same(tokens.bodyStyle),
       reason: '$reasonPrefix ${section.label} topic title style',
     );
-    final Rect numberRect = tester.getRect(find.text('${firstTopic.id}.'));
+    final Rect numberRect = tester.getRect(
+      find.byKey(ValueKey('lesson-number-${firstTopic.id}')),
+    );
+    expect(
+      find.descendant(of: iconBadge, matching: find.byType(Icon)),
+      findsOneWidget,
+    );
     final Rect titleRect = tester.getRect(find.text(firstTopic.title));
 
     final Text secondNumber = texts[textIndex++];
-    expect(secondNumber.data, '${secondTopic.id}.');
+    expect(secondNumber.data, '${secondTopic.id}');
     expect(
       secondNumber.style,
-      same(tokens.lessonNumberStyle),
+      tokens.lessonNumberStyle.copyWith(color: scheme.onSecondaryContainer),
       reason: '$reasonPrefix ${section.label} second lesson number style',
     );
     final Text secondTitle = texts[textIndex++];
@@ -453,10 +469,11 @@ void _expectApprovedCardSpacingAndShape(
     final Rect secondTitleRect = tester.getRect(find.text(secondTopic.title));
 
     expect(
-      titleRect.top - headingRect.bottom,
+      titleRect.top - math.max(headingRect.bottom, iconRect.bottom),
       closeTo(
         DrivingCoachSpacing.headingToTopicsGap +
-            DrivingCoachSpacing.topicRowVerticalPadding,
+            DrivingCoachSpacing.topicRowVerticalPadding +
+            1,
         0.01,
       ),
       reason: '$reasonPrefix ${section.label} heading-to-topics gap',
@@ -468,16 +485,16 @@ void _expectApprovedCardSpacingAndShape(
     );
     expect(
       secondTitleRect.top - titleRect.bottom,
-      closeTo(DrivingCoachSpacing.topicRowVerticalPadding * 2, 0.01),
+      closeTo(DrivingCoachSpacing.topicRowVerticalPadding * 2 + 1, 0.01),
       reason: '$reasonPrefix ${section.label} topic row padding',
     );
 
     for (final _PinnedTopic topic in section.topics.skip(2)) {
       final Text number = texts[textIndex++];
-      expect(number.data, '${topic.id}.');
+      expect(number.data, '${topic.id}');
       expect(
         number.style,
-        same(tokens.lessonNumberStyle),
+        tokens.lessonNumberStyle.copyWith(color: scheme.onSecondaryContainer),
         reason: '$reasonPrefix ${section.label} number style',
       );
       final Text title = texts[textIndex++];
@@ -633,10 +650,15 @@ void _expectViewportGeometry(
       );
       expect(
         row.crossAxisAlignment,
-        CrossAxisAlignment.start,
-        reason: '$reasonPrefix wide row $rowStart top alignment mode',
+        CrossAxisAlignment.stretch,
+        reason: '$reasonPrefix wide row $rowStart equal height mode',
       );
       expect(row.children.whereType<Expanded>(), hasLength(2));
+      expect(
+        second.height,
+        closeTo(first.height, 0.01),
+        reason: '$reasonPrefix wide row $rowStart equal card heights',
+      );
     }
 
     final Rect lastCard = cards[4];
@@ -665,7 +687,7 @@ void _expectAllRenderedTextIsContained(
   required String reasonPrefix,
 }) {
   final Finder richTextFinder = find.descendant(
-    of: find.byType(ListView),
+    of: find.descendant(of: find.byType(ListView), matching: find.byType(Text)),
     matching: find.byType(RichText),
   );
   expect(
@@ -730,7 +752,7 @@ Future<void> _expectReachable(
 
   final _PinnedTopic lastTopic = sections.last.topics.last;
   final Finder lastTitle = find.text(lastTopic.title);
-  final Finder lastNumber = find.text('${lastTopic.id}.');
+  final Finder lastNumber = find.text('${lastTopic.id}');
   await tester.scrollUntilVisible(
     lastTitle,
     300,

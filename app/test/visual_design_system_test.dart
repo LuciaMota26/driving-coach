@@ -511,19 +511,19 @@ void main() {
   test('shared spacing and shape tokens match the F002 design', () {
     expect(DrivingCoachSpacing.appBarHeight, 56);
     expect(DrivingCoachSpacing.minimumControlSize, 48);
-    expect(DrivingCoachSpacing.homeContentMaxWidth, 480);
+    expect(DrivingCoachSpacing.homeContentMaxWidth, 720);
     expect(DrivingCoachSpacing.catalogContentMaxWidth, 1120);
     expect(DrivingCoachSpacing.wideLayoutBreakpoint, 800);
     expect(DrivingCoachSpacing.narrowGutter, 16);
     expect(DrivingCoachSpacing.wideGutter, 24);
     expect(DrivingCoachSpacing.pageVerticalPadding, 24);
     expect(DrivingCoachSpacing.cardRadius, 20);
-    expect(DrivingCoachSpacing.cardPadding, 16);
+    expect(DrivingCoachSpacing.cardPadding, 20);
     expect(DrivingCoachSpacing.cardGap, 16);
     expect(DrivingCoachSpacing.labelToHeadingGap, 4);
-    expect(DrivingCoachSpacing.headingToTopicsGap, 12);
-    expect(DrivingCoachSpacing.topicRowVerticalPadding, 4);
-    expect(DrivingCoachSpacing.lessonNumberGap, 8);
+    expect(DrivingCoachSpacing.headingToTopicsGap, 16);
+    expect(DrivingCoachSpacing.topicRowVerticalPadding, 8);
+    expect(DrivingCoachSpacing.lessonNumberGap, 12);
     expect(DrivingCoachSpacing.focusOutlineWidth, 2);
   });
 
@@ -802,7 +802,7 @@ void main() {
           fontFamily: 'Bodoni Moda',
           fontSize: 22,
           lineHeight: 28,
-          weight: 600,
+          weight: 700,
           color: scheme.onSurface,
         );
         _expectRoleStyle(
@@ -866,7 +866,7 @@ void main() {
           fontFamily: 'Bodoni Moda',
           fontSize: 22,
           lineHeight: 28,
-          weight: 600,
+          weight: 700,
           color: scheme.onSurface,
         );
         _expectRoleStyle(

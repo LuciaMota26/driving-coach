@@ -45,7 +45,12 @@ class FocusRing extends StatelessWidget {
                 top: inset,
                 right: inset,
                 bottom: inset,
-                child: FocusRingIndicator(color: color),
+                child: FocusRingIndicator(
+                  color: color,
+                  borderRadius: borderRadius
+                      ?.add(BorderRadius.circular(-inset))
+                      .resolve(Directionality.of(context)),
+                ),
               ),
             ],
           );

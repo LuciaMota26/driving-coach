@@ -233,13 +233,15 @@ class _CardRow extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Row(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: <Widget>[
-        Expanded(child: first),
-        const SizedBox(width: DrivingCoachSpacing.cardGap),
-        Expanded(child: second),
-      ],
+    return IntrinsicHeight(
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: <Widget>[
+          Expanded(child: first),
+          const SizedBox(width: DrivingCoachSpacing.cardGap),
+          Expanded(child: second),
+        ],
+      ),
     );
   }
 }
@@ -253,26 +255,71 @@ class _SectionCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final tokens = DrivingCoachThemeTokens.of(context);
+    final scheme = Theme.of(context).colorScheme;
+    const icons = [
+      Icons.menu_book_outlined,
+      Icons.traffic_outlined,
+      Icons.directions_car_outlined,
+      Icons.alt_route,
+      Icons.health_and_safety_outlined,
+    ];
+    final dividerColor = scheme.outline.withValues(alpha: 0.26);
     return Semantics(
       container: true,
       explicitChildNodes: true,
       sortKey: OrdinalSortKey(index.toDouble(), name: 'syllabus-section'),
       child: Card(
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(DrivingCoachSpacing.cardRadius),
+          side: BorderSide(color: dividerColor),
+        ),
         child: Padding(
           padding: const EdgeInsets.all(DrivingCoachSpacing.cardPadding),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: <Widget>[
-              Text(section.label, style: tokens.sectionLabelStyle),
+              Padding(
+                padding: const EdgeInsets.only(left: 58),
+                child: Text(section.label, style: tokens.sectionLabelStyle),
+              ),
               const SizedBox(height: DrivingCoachSpacing.labelToHeadingGap),
-              Semantics(
-                container: true,
-                header: true,
-                headingLevel: 2,
-                child: Text(section.heading, style: tokens.sectionHeadingStyle),
+              Row(
+                crossAxisAlignment: CrossAxisAlignment.center,
+                children: [
+                  ExcludeSemantics(
+                    child: Container(
+                      key: ValueKey('section-icon-$index'),
+                      padding: const EdgeInsets.all(10),
+                      decoration: BoxDecoration(
+                        color: scheme.primary,
+                        borderRadius: BorderRadius.circular(12),
+                      ),
+                      child: Icon(
+                        icons[index],
+                        color: scheme.onPrimary,
+                        size: 24,
+                      ),
+                    ),
+                  ),
+                  const SizedBox(width: 14),
+                  Expanded(
+                    child: Semantics(
+                      container: true,
+                      header: true,
+                      headingLevel: 2,
+                      child: Text(
+                        section.heading,
+                        style: tokens.sectionHeadingStyle,
+                      ),
+                    ),
+                  ),
+                ],
               ),
               const SizedBox(height: DrivingCoachSpacing.headingToTopicsGap),
-              for (final topic in section.topics)
+              Divider(height: 1, thickness: 1, color: dividerColor),
+              for (var i = 0; i < section.topics.length; i++) ...[
+                if (i > 0)
+                  Divider(height: 1, thickness: 1, color: dividerColor),
                 MergeSemantics(
                   child: Padding(
                     padding: const EdgeInsets.symmetric(
@@ -281,17 +328,41 @@ class _SectionCard extends StatelessWidget {
                     child: Row(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: <Widget>[
-                        Text('${topic.id}.', style: tokens.lessonNumberStyle),
+                        Container(
+                          key: ValueKey(
+                            'lesson-number-${section.topics[i].id}',
+                          ),
+                          constraints: BoxConstraints(
+                            minWidth: MediaQuery.textScalerOf(context)
+                                .scale(34),
+                          ),
+                          padding: const EdgeInsets.symmetric(horizontal: 6),
+                          decoration: BoxDecoration(
+                            color: scheme.secondaryContainer,
+                            borderRadius: BorderRadius.circular(8),
+                          ),
+                          child: Text(
+                            '${section.topics[i].id}',
+                            textAlign: TextAlign.center,
+                            style: tokens.lessonNumberStyle.copyWith(
+                              color: scheme.onSecondaryContainer,
+                            ),
+                          ),
+                        ),
                         const SizedBox(
                           width: DrivingCoachSpacing.lessonNumberGap,
                         ),
                         Expanded(
-                          child: Text(topic.title, style: tokens.bodyStyle),
+                          child: Text(
+                            section.topics[i].title,
+                            style: tokens.bodyStyle,
+                          ),
                         ),
                       ],
                     ),
                   ),
                 ),
+              ],
             ],
           ),
         ),

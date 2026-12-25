@@ -138,9 +138,56 @@ class _HomeScreenState extends State<HomeScreen> {
 
   @override
   Widget build(BuildContext context) {
-    final DrivingCoachThemeTokens tokens = DrivingCoachThemeTokens.of(context);
+    final tokens = DrivingCoachThemeTokens.of(context);
+    final scheme = Theme.of(context).colorScheme;
+    final radius = BorderRadius.circular(DrivingCoachSpacing.cardRadius);
+    final temario = FocusRing(
+      focusNode: _temarioFocusNode,
+      outside: true,
+      borderRadius: radius,
+      child: FilledButton(
+        focusNode: _temarioFocusNode,
+        onPressed: _openCatalog,
+        style: ButtonStyle(
+          shape: WidgetStatePropertyAll<RoundedRectangleBorder>(
+            RoundedRectangleBorder(borderRadius: radius),
+          ),
+          backgroundColor: WidgetStateProperty.resolveWith<Color>((states) {
+            if (states.contains(WidgetState.pressed)) {
+              return tokens.controlPressed;
+            }
+            if (states.contains(WidgetState.hovered)) {
+              return tokens.controlHover;
+            }
+            return scheme.surfaceContainerLow;
+          }),
+          foregroundColor: WidgetStatePropertyAll<Color>(scheme.onSurface),
+          padding: const WidgetStatePropertyAll<EdgeInsetsGeometry>(
+            EdgeInsets.all(20),
+          ),
+          alignment: Alignment.topLeft,
+        ),
+        child: _HomeTile(
+          icon: Icons.menu_book_outlined,
+          title: 'Temario',
+          subtitle: '38 temas',
+          trailing: Icons.arrow_forward,
+        ),
+      ),
+    );
+    final planning = Card(
+      child: Padding(
+        padding: const EdgeInsets.all(20),
+        child: _HomeTile(
+          icon: Icons.calendar_month_outlined,
+          title: 'Planificación',
+          subtitle: 'Calendario de estudio · Próximamente',
+        ),
+      ),
+    );
     return Scaffold(
       appBar: AppBar(
+        title: Text('DrivingCoach', style: tokens.actionLabelStyle),
         actions: <Widget>[
           ThemeMenu(
             themeMode: widget.themeMode,
@@ -148,53 +195,141 @@ class _HomeScreenState extends State<HomeScreen> {
           ),
         ],
       ),
-      body: LayoutBuilder(
-        builder: (BuildContext context, BoxConstraints constraints) {
-          final double minHeight =
-              (constraints.maxHeight -
-                      DrivingCoachSpacing.pageVerticalPadding * 2)
-                  .clamp(0.0, double.infinity);
-          return SingleChildScrollView(
-            padding: const EdgeInsets.symmetric(
-              vertical: DrivingCoachSpacing.pageVerticalPadding,
-              horizontal: DrivingCoachSpacing.narrowGutter,
+      body: SingleChildScrollView(
+        padding: const EdgeInsets.symmetric(
+          horizontal: DrivingCoachSpacing.narrowGutter,
+          vertical: DrivingCoachSpacing.pageVerticalPadding,
+        ),
+        child: Align(
+          alignment: Alignment.topCenter,
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(
+              maxWidth: DrivingCoachSpacing.homeContentMaxWidth,
             ),
-            child: ConstrainedBox(
-              constraints: BoxConstraints(minHeight: minHeight),
-              child: Center(
-                child: ConstrainedBox(
-                  constraints: const BoxConstraints(
-                    maxWidth: DrivingCoachSpacing.homeContentMaxWidth,
-                  ),
-                  child: Column(
-                    mainAxisSize: MainAxisSize.min,
-                    children: <Widget>[
-                      Semantics(
-                        header: true,
-                        child: Text(
-                          'DrivingCoach',
-                          textAlign: TextAlign.center,
-                          style: tokens.pageTitleStyle,
+            child: LayoutBuilder(
+              builder: (context, constraints) {
+                final wide = constraints.maxWidth >= 520;
+                return Column(
+                  key: const ValueKey('home-module'),
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    Semantics(
+                      header: true,
+                      child: Text(
+                        '¡Hola, Lucía!',
+                        style: tokens.pageTitleStyle,
+                      ),
+                    ),
+                    const SizedBox(height: 20),
+                    Card(
+                      color: scheme.primary,
+                      child: Padding(
+                        padding: const EdgeInsets.all(20),
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Icon(
+                              Icons.auto_stories_outlined,
+                              color: scheme.onPrimary,
+                              size: 32,
+                            ),
+                            const SizedBox(height: 12),
+                            Text(
+                              'Comenzar lección',
+                              style: tokens.sectionHeadingStyle.copyWith(
+                                color: scheme.onPrimary,
+                                fontSize: 28,
+                                height: 1.2,
+                              ),
+                            ),
+                            const SizedBox(height: 8),
+                            Text(
+                              'Tu próxima sesión · 30 min',
+                              style: tokens.bodyStyle.copyWith(
+                                color: scheme.onPrimary,
+                              ),
+                            ),
+                            const SizedBox(height: 8),
+                            Text(
+                              'Próximamente',
+                              style: tokens.actionLabelStyle.copyWith(
+                                color: scheme.onPrimary,
+                              ),
+                            ),
+                          ],
                         ),
                       ),
-                      const SizedBox(height: 24),
-                      FocusRing(
-                        focusNode: _temarioFocusNode,
-                        outside: true,
-                        child: FilledButton(
-                          focusNode: _temarioFocusNode,
-                          onPressed: _openCatalog,
-                          child: const Text('Temario'),
+                    ),
+                    const SizedBox(height: DrivingCoachSpacing.cardGap),
+                    if (wide)
+                      IntrinsicHeight(
+                        child: Row(
+                          crossAxisAlignment: CrossAxisAlignment.stretch,
+                          children: [
+                            Expanded(child: temario),
+                            const SizedBox(width: DrivingCoachSpacing.cardGap),
+                            Expanded(child: planning),
+                          ],
                         ),
-                      ),
+                      )
+                    else ...[
+                      temario,
+                      const SizedBox(height: DrivingCoachSpacing.cardGap),
+                      planning,
                     ],
-                  ),
-                ),
-              ),
+                  ],
+                );
+              },
             ),
-          );
-        },
+          ),
+        ),
       ),
+    );
+  }
+}
+
+class _HomeTile extends StatelessWidget {
+  const _HomeTile({
+    required this.icon,
+    required this.title,
+    required this.subtitle,
+    this.trailing,
+  });
+
+  final IconData icon;
+  final String title;
+  final String subtitle;
+  final IconData? trailing;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    final tokens = DrivingCoachThemeTokens.of(context);
+    return Column(
+      mainAxisSize: MainAxisSize.min,
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        ExcludeSemantics(
+          child: Container(
+            padding: const EdgeInsets.all(10),
+            decoration: BoxDecoration(
+              color: scheme.secondaryContainer,
+              borderRadius: BorderRadius.circular(12),
+            ),
+            child: Icon(icon, color: scheme.onSecondaryContainer, size: 24),
+          ),
+        ),
+        const SizedBox(height: 12),
+        Row(
+          children: [
+            Expanded(child: Text(title, style: tokens.sectionHeadingStyle)),
+            if (trailing != null)
+              ExcludeSemantics(child: Icon(trailing, color: scheme.onSurface)),
+          ],
+        ),
+        const SizedBox(height: 4),
+        Text(subtitle, style: tokens.bodyStyle),
+      ],
     );
   }
 }

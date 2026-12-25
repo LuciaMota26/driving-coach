@@ -12,19 +12,19 @@ abstract final class DrivingCoachPalette {
 abstract final class DrivingCoachSpacing {
   static const double appBarHeight = 56;
   static const double minimumControlSize = 48;
-  static const double homeContentMaxWidth = 480;
+  static const double homeContentMaxWidth = 720;
   static const double catalogContentMaxWidth = 1120;
   static const double wideLayoutBreakpoint = 800;
   static const double narrowGutter = 16;
   static const double wideGutter = 24;
   static const double pageVerticalPadding = 24;
   static const double cardRadius = 20;
-  static const double cardPadding = 16;
+  static const double cardPadding = 20;
   static const double cardGap = 16;
   static const double labelToHeadingGap = 4;
-  static const double headingToTopicsGap = 12;
-  static const double topicRowVerticalPadding = 4;
-  static const double lessonNumberGap = 8;
+  static const double headingToTopicsGap = 16;
+  static const double topicRowVerticalPadding = 8;
+  static const double lessonNumberGap = 12;
   static const double focusOutlineWidth = 2;
 }
 
@@ -282,7 +282,7 @@ ThemeData _build(Brightness brightness) {
     fontFamily: 'Bodoni Moda',
     fontSize: 22,
     lineHeight: 28,
-    fontWeight: FontWeight.w600,
+    fontWeight: FontWeight.w700,
     color: scheme.onSurface,
   );
   final TextStyle bodyStyle = _roleStyle(
