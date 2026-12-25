@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:convert';
 
 import 'package:driving_coach/app_theme.dart';
@@ -31,6 +32,16 @@ class _TestAssetBundle extends CachingAssetBundle {
     return ByteData.sublistView(Uint8List.fromList(utf8.encode(content)));
   }
 }
+
+typedef _ThemeCase = ({String name, ThemeMode mode, Brightness brightness});
+
+final List<_ThemeCase> _themeCases = <_ThemeCase>[
+  (name: 'light', mode: ThemeMode.light, brightness: Brightness.light),
+  (name: 'dark', mode: ThemeMode.dark, brightness: Brightness.dark),
+];
+
+const String _pendingStatus = 'Cargando temario…';
+const String _errorMessage = 'No se pudo cargar el temario.';
 
 void main() {
   late String validAssetText;
@@ -84,17 +95,35 @@ void main() {
     return assetText;
   }
 
-  Future<void> expectCatalogErrorAndBack(
-    WidgetTester tester,
-    Future<String> Function() reader,
-  ) async {
-    await tester.pumpWidget(DrivingCoachApp(readAsset: reader));
-    await tester.tap(find.text('Temario'));
-    await tester.pumpAndSettle();
+  Future<void> pumpWhileAnimating(WidgetTester tester) async {
+    for (var i = 0; i < 8; i++) {
+      await tester.pump(const Duration(milliseconds: 100));
+    }
+  }
 
-    expect(find.text('No se pudo cargar el temario.'), findsOneWidget);
-    expect(find.byType(CircularProgressIndicator), findsNothing);
-    expect(find.byType(ListView), findsNothing);
+  List<String> expectedCatalogTexts(List<SyllabusSection> sections) {
+    return <String>[
+      for (final section in sections) ...<String>[
+        section.label,
+        section.heading,
+        for (final topic in section.topics) ...<String>[
+          '${topic.id}.',
+          topic.title,
+        ],
+      ],
+    ];
+  }
+
+  void expectNoCatalogRows(
+    WidgetTester tester, {
+    required String reasonPrefix,
+  }) {
+    expect(
+      find.byType(ListView),
+      findsNothing,
+      reason: '$reasonPrefix no list',
+    );
+    expect(find.byType(Card), findsNothing, reason: '$reasonPrefix no cards');
     for (final label in const [
       'SECCIÓN 1',
       'SECCIÓN 2',
@@ -102,29 +131,240 @@ void main() {
       'SECCIÓN 4',
       'SECCIÓN 5',
     ]) {
-      expect(find.text(label), findsNothing);
+      expect(find.text(label), findsNothing, reason: '$reasonPrefix no $label');
     }
     expect(
       find.text('CONCEPTOS BÁSICOS Y NORMAS DE CIRCULACIÓN'),
       findsNothing,
+      reason: '$reasonPrefix no first heading',
     );
-    expect(find.text('Conceptos básicos'), findsNothing);
-    expect(find.text('1.'), findsNothing);
-    expect(find.text('Comportamiento en caso de accidente'), findsNothing);
-    expect(find.text('38.'), findsNothing);
-    expect(find.byType(FilledButton), findsNothing);
-    expect(find.byType(ElevatedButton), findsNothing);
-    expect(find.byType(OutlinedButton), findsNothing);
-    expect(find.byType(TextButton), findsNothing);
-    expect(find.byType(FloatingActionButton), findsNothing);
-    expect(find.text('Reintentar'), findsNothing);
+    expect(
+      find.text('Conceptos básicos'),
+      findsNothing,
+      reason: '$reasonPrefix no first topic',
+    );
+    expect(find.text('1.'), findsNothing, reason: '$reasonPrefix no lesson 1');
+    expect(
+      find.text('Comportamiento en caso de accidente'),
+      findsNothing,
+      reason: '$reasonPrefix no last topic',
+    );
+    expect(
+      find.text('38.'),
+      findsNothing,
+      reason: '$reasonPrefix no lesson 38',
+    );
+  }
+
+  void expectNoRecoveryActions(
+    WidgetTester tester, {
+    required String reasonPrefix,
+  }) {
+    expect(find.byType(FilledButton), findsNothing, reason: reasonPrefix);
+    expect(find.byType(ElevatedButton), findsNothing, reason: reasonPrefix);
+    expect(find.byType(OutlinedButton), findsNothing, reason: reasonPrefix);
+    expect(find.byType(TextButton), findsNothing, reason: reasonPrefix);
+    expect(
+      find.byType(FloatingActionButton),
+      findsNothing,
+      reason: reasonPrefix,
+    );
+    expect(find.byType(ListTile), findsNothing, reason: reasonPrefix);
+    expect(find.text('Reintentar'), findsNothing, reason: reasonPrefix);
+  }
+
+  void expectPendingState(
+    WidgetTester tester, {
+    required _ThemeCase themeCase,
+    required String reasonPrefix,
+  }) {
+    expect(
+      find.byType(SyllabusCatalogScreen),
+      findsOneWidget,
+      reason: '$reasonPrefix catalog route',
+    );
+    final BuildContext context = tester.element(
+      find.byType(SyllabusCatalogScreen),
+    );
+    final ThemeData theme = Theme.of(context);
+    final tokens = DrivingCoachThemeTokens.of(context);
+    expect(
+      theme.brightness,
+      themeCase.brightness,
+      reason: '$reasonPrefix brightness',
+    );
+    expect(theme.scaffoldBackgroundColor, theme.colorScheme.surface);
+    expect(theme.progressIndicatorTheme.color, theme.colorScheme.primary);
+
+    final statusFinder = find.text(_pendingStatus);
+    expect(statusFinder, findsOneWidget, reason: '$reasonPrefix status');
+    final Text status = tester.widget<Text>(statusFinder);
+    expect(status.style, same(tokens.bodyStyle), reason: '$reasonPrefix style');
+    expect(
+      status.style!.color,
+      theme.colorScheme.onSurface,
+      reason: '$reasonPrefix colour',
+    );
+    expect(status.textAlign, TextAlign.center);
+    expect(status.maxLines, isNull);
+    expect(find.byType(CircularProgressIndicator), findsOneWidget);
+    expect(find.text(_errorMessage), findsNothing);
+
+    expectNoCatalogRows(tester, reasonPrefix: reasonPrefix);
+    expectNoRecoveryActions(tester, reasonPrefix: reasonPrefix);
     expect(find.byTooltip('Back'), findsOneWidget);
+    expect(find.byTooltip('Tema'), findsOneWidget);
+  }
+
+  void expectCatalogFailureState(
+    WidgetTester tester, {
+    required _ThemeCase themeCase,
+    required String reasonPrefix,
+  }) {
+    expect(
+      find.byType(SyllabusCatalogScreen),
+      findsOneWidget,
+      reason: '$reasonPrefix catalog route',
+    );
+    final BuildContext context = tester.element(
+      find.byType(SyllabusCatalogScreen),
+    );
+    final ThemeData theme = Theme.of(context);
+    final tokens = DrivingCoachThemeTokens.of(context);
+    expect(
+      theme.brightness,
+      themeCase.brightness,
+      reason: '$reasonPrefix brightness',
+    );
+    expect(theme.scaffoldBackgroundColor, theme.colorScheme.surface);
+
+    final errorFinder = find.text(_errorMessage);
+    expect(errorFinder, findsOneWidget, reason: '$reasonPrefix error text');
+    final Text error = tester.widget<Text>(errorFinder);
+    expect(error.style, same(tokens.errorStyle), reason: '$reasonPrefix style');
+    expect(
+      error.style!.color,
+      theme.colorScheme.error,
+      reason: '$reasonPrefix colour',
+    );
+    expect(error.textAlign, TextAlign.center);
+    expect(error.maxLines, isNull);
+    expect(find.text(_pendingStatus), findsNothing);
+    expect(find.byType(CircularProgressIndicator), findsNothing);
+
+    expectNoCatalogRows(tester, reasonPrefix: reasonPrefix);
+    expectNoRecoveryActions(tester, reasonPrefix: reasonPrefix);
+    expect(find.byTooltip('Back'), findsOneWidget);
+    expect(find.byTooltip('Tema'), findsOneWidget);
+  }
+
+  void expectFailureAccessibleStatus(
+    WidgetTester tester, {
+    required String reasonPrefix,
+  }) {
+    final SemanticsHandle handle = tester.ensureSemantics();
+    try {
+      final errorFinder = find.bySemanticsLabel(_errorMessage);
+      expect(
+        errorFinder,
+        findsOneWidget,
+        reason: '$reasonPrefix error semantics',
+      );
+      final SemanticsData data = tester
+          .getSemantics(errorFinder)
+          .getSemanticsData();
+      expect(data.label, _errorMessage, reason: '$reasonPrefix label');
+      expect(
+        data.flagsCollection.isLiveRegion,
+        isTrue,
+        reason: '$reasonPrefix live region',
+      );
+      expect(
+        find.bySemanticsLabel('Tema'),
+        findsOneWidget,
+        reason: '$reasonPrefix theme control semantics',
+      );
+    } finally {
+      handle.dispose();
+    }
+  }
+
+  Future<void> expectCatalogErrorAndBack(
+    WidgetTester tester,
+    _ThemeCase themeCase,
+    Future<String> Function() reader,
+  ) async {
+    var readCount = 0;
+    final writes = <ThemeMode>[];
+    await tester.pumpWidget(
+      DrivingCoachApp(
+        initialThemeMode: themeCase.mode,
+        writeThemeMode: (mode) async => writes.add(mode),
+        readAsset: () {
+          readCount++;
+          return reader();
+        },
+      ),
+    );
+    await tester.tap(find.text('Temario'));
+    await tester.pumpAndSettle();
+
+    expect(readCount, 1);
+    expectCatalogFailureState(
+      tester,
+      themeCase: themeCase,
+      reasonPrefix: '${themeCase.name} initial failure',
+    );
+    expectFailureAccessibleStatus(
+      tester,
+      reasonPrefix: '${themeCase.name} initial failure',
+    );
+    final catalogState = tester.state(find.byType(SyllabusCatalogScreen));
+    final navigatorState = tester.state<NavigatorState>(find.byType(Navigator));
+
+    await tester.tap(find.byTooltip('Tema'));
+    await tester.pumpAndSettle();
+    for (final label in const ['System', 'Light', 'Dark']) {
+      expect(
+        find.widgetWithText(MenuItemButton, label),
+        findsOneWidget,
+        reason: '${themeCase.name} menu option $label after failure',
+      );
+    }
+    final targetCase = themeCase.mode == ThemeMode.light
+        ? _themeCases.firstWhere((c) => c.mode == ThemeMode.dark)
+        : _themeCases.firstWhere((c) => c.mode == ThemeMode.light);
+    final targetLabel = targetCase.mode == ThemeMode.dark ? 'Dark' : 'Light';
+    await tester.tap(find.widgetWithText(MenuItemButton, targetLabel));
+    await tester.pumpAndSettle();
+
+    expect(writes, <ThemeMode>[targetCase.mode]);
+    expect(readCount, 1);
+    expect(find.byType(SyllabusCatalogScreen), findsOneWidget);
+    expect(
+      tester.state(find.byType(SyllabusCatalogScreen)),
+      same(catalogState),
+    );
+    expect(
+      tester.state<NavigatorState>(find.byType(Navigator)),
+      same(navigatorState),
+    );
+    expectCatalogFailureState(
+      tester,
+      themeCase: targetCase,
+      reasonPrefix: '${themeCase.name} failure after theme change',
+    );
+    expectFailureAccessibleStatus(
+      tester,
+      reasonPrefix: '${themeCase.name} failure after theme change',
+    );
 
     await tester.tap(find.byTooltip('Back'));
     await tester.pumpAndSettle();
     expect(find.byType(SyllabusCatalogScreen), findsNothing);
     expect(find.byType(HomeScreen), findsOneWidget);
     expect(find.text('Temario'), findsOneWidget);
+    expect(readCount, 1);
   }
 
   testWidgets('home appears first with only the syllabus feature action', (
@@ -215,6 +455,213 @@ void main() {
     expect(readCount, 1);
   });
 
+  for (final _ThemeCase themeCase in _themeCases) {
+    testWidgets(
+      '${themeCase.name} pending state is visible and accessible, shows no '
+      'rows, and survives resize and theme changes',
+      (tester) async {
+        useViewport(tester, const Size(1000, 10000));
+        final assetText = await loadAssetText();
+        final expectedSections = await loadSyllabusCatalog(
+          () async => assetText,
+        );
+        final completer = Completer<String>();
+        var readCount = 0;
+        final writes = <ThemeMode>[];
+
+        await tester.pumpWidget(
+          DrivingCoachApp(
+            initialThemeMode: themeCase.mode,
+            writeThemeMode: (mode) async => writes.add(mode),
+            readAsset: () {
+              readCount++;
+              return completer.future;
+            },
+          ),
+        );
+        await tester.tap(find.text('Temario'));
+        await tester.pump();
+        await pumpWhileAnimating(tester);
+
+        expect(readCount, 1);
+        expectPendingState(
+          tester,
+          themeCase: themeCase,
+          reasonPrefix: '${themeCase.name} initial pending',
+        );
+
+        final catalogState = tester.state(find.byType(SyllabusCatalogScreen));
+        final navigatorState = tester.state<NavigatorState>(
+          find.byType(Navigator),
+        );
+        final semantics = tester.ensureSemantics();
+        try {
+          final statusFinder = find.bySemanticsLabel(_pendingStatus);
+          expect(statusFinder, findsOneWidget);
+          final SemanticsData statusData = tester
+              .getSemantics(statusFinder)
+              .getSemanticsData();
+          expect(statusData.label, _pendingStatus);
+          expect(statusData.flagsCollection.isLiveRegion, isTrue);
+          expect(find.bySemanticsLabel('Tema'), findsOneWidget);
+        } finally {
+          semantics.dispose();
+        }
+
+        tester.view.physicalSize = const Size(320, 10000);
+        await tester.pump();
+        expect(tester.takeException(), isNull);
+        expect(readCount, 1);
+        expectPendingState(
+          tester,
+          themeCase: themeCase,
+          reasonPrefix: '${themeCase.name} narrow pending',
+        );
+        expect(
+          tester.state(find.byType(SyllabusCatalogScreen)),
+          same(catalogState),
+        );
+
+        tester.view.physicalSize = const Size(1000, 10000);
+        await tester.pump();
+        expect(tester.takeException(), isNull);
+        expectPendingState(
+          tester,
+          themeCase: themeCase,
+          reasonPrefix: '${themeCase.name} resized wide pending',
+        );
+
+        await tester.tap(find.byTooltip('Tema'));
+        await tester.pump();
+        await pumpWhileAnimating(tester);
+        for (final label in const ['System', 'Light', 'Dark']) {
+          expect(find.widgetWithText(MenuItemButton, label), findsOneWidget);
+        }
+        final targetCase = themeCase.mode == ThemeMode.light
+            ? _themeCases.firstWhere((c) => c.mode == ThemeMode.dark)
+            : _themeCases.firstWhere((c) => c.mode == ThemeMode.light);
+        final targetLabel = targetCase.mode == ThemeMode.dark
+            ? 'Dark'
+            : 'Light';
+        await tester.tap(find.widgetWithText(MenuItemButton, targetLabel));
+        await tester.pump();
+        await pumpWhileAnimating(tester);
+
+        expect(writes, <ThemeMode>[targetCase.mode]);
+        expect(readCount, 1);
+        expect(
+          tester.state(find.byType(SyllabusCatalogScreen)),
+          same(catalogState),
+        );
+        expect(
+          tester.state<NavigatorState>(find.byType(Navigator)),
+          same(navigatorState),
+        );
+        expectPendingState(
+          tester,
+          themeCase: targetCase,
+          reasonPrefix: '${themeCase.name} pending after theme change',
+        );
+
+        completer.complete(assetText);
+        await tester.pump();
+        await tester.pumpAndSettle();
+
+        expect(readCount, 1);
+        expect(tester.takeException(), isNull);
+        expect(
+          tester.state(find.byType(SyllabusCatalogScreen)),
+          same(catalogState),
+        );
+        expect(find.byType(Card), findsNWidgets(5));
+        final renderedTexts = tester
+            .widgetList<Text>(
+              find.descendant(
+                of: find.byType(ListView),
+                matching: find.byType(Text),
+              ),
+            )
+            .map((text) => text.data)
+            .toList();
+        expect(renderedTexts, expectedCatalogTexts(expectedSections));
+        expect(
+          Theme.of(tester.element(find.byType(ListView))).brightness,
+          targetCase.brightness,
+        );
+      },
+    );
+
+    testWidgets(
+      '${themeCase.name} back works while loading and a revisit reads once '
+      'for the new visit',
+      (tester) async {
+        useViewport(tester, const Size(1000, 10000));
+        final assetText = await loadAssetText();
+        final expectedSections = await loadSyllabusCatalog(
+          () async => assetText,
+        );
+        final completers = <Completer<String>>[];
+        var readCount = 0;
+
+        await tester.pumpWidget(
+          DrivingCoachApp(
+            initialThemeMode: themeCase.mode,
+            writeThemeMode: (_) async {},
+            readAsset: () {
+              readCount++;
+              final completer = Completer<String>();
+              completers.add(completer);
+              return completer.future;
+            },
+          ),
+        );
+        await tester.tap(find.text('Temario'));
+        await tester.pump();
+        await pumpWhileAnimating(tester);
+
+        expect(readCount, 1);
+        expectPendingState(
+          tester,
+          themeCase: themeCase,
+          reasonPrefix: '${themeCase.name} first pending visit',
+        );
+
+        await tester.tap(find.byTooltip('Back'));
+        await tester.pump();
+        await pumpWhileAnimating(tester);
+        expect(find.byType(SyllabusCatalogScreen), findsNothing);
+        expect(find.byType(HomeScreen), findsOneWidget);
+        expect(readCount, 1);
+
+        await tester.tap(find.text('Temario'));
+        await tester.pump();
+        await pumpWhileAnimating(tester);
+        expect(readCount, 2);
+        expectPendingState(
+          tester,
+          themeCase: themeCase,
+          reasonPrefix: '${themeCase.name} revisited pending visit',
+        );
+
+        completers[1].complete(assetText);
+        await tester.pump();
+        await tester.pumpAndSettle();
+        expect(readCount, 2);
+        expect(find.byType(Card), findsNWidgets(5));
+        final renderedTexts = tester
+            .widgetList<Text>(
+              find.descendant(
+                of: find.byType(ListView),
+                matching: find.byType(Text),
+              ),
+            )
+            .map((text) => text.data)
+            .toList();
+        expect(renderedTexts, expectedCatalogTexts(expectedSections));
+      },
+    );
+  }
+
   testWidgets('constrained viewport wraps long titles and reaches lesson 38', (
     tester,
   ) async {
@@ -266,100 +713,191 @@ void main() {
     expect(lastRect.bottom, lessThanOrEqualTo(viewport.height));
   });
 
-  group('catalog load failures', () {
-    testWidgets('missing asset shows the short error and allows back', (
-      tester,
-    ) async {
-      final bundle = _TestAssetBundle();
-
-      await expectCatalogErrorAndBack(
+  for (final _ThemeCase themeCase in _themeCases) {
+    group('${themeCase.name} appearance catalog load failures', () {
+      testWidgets('missing asset shows the short error and allows back', (
         tester,
-        () => readSyllabusCatalogAsset(bundle: bundle),
-      );
-    });
-
-    testWidgets(
-      'unreadable existing asset shows the short error and allows back',
-      (tester) async {
-        final bundle = _TestAssetBundle(
-          entries: {syllabusCatalogAssetPath: validAssetText},
-          loadError: Exception('simulated read error'),
-        );
+      ) async {
+        final bundle = _TestAssetBundle();
 
         await expectCatalogErrorAndBack(
           tester,
+          themeCase,
           () => readSyllabusCatalogAsset(bundle: bundle),
         );
-      },
-    );
+      });
 
-    testWidgets('malformed JSON shows the short error and allows back', (
-      tester,
-    ) async {
-      final trimmed = validAssetText.trimRight();
-      final truncated = trimmed.substring(0, trimmed.length - 1);
+      testWidgets(
+        'unreadable existing asset shows the short error and allows back',
+        (tester) async {
+          final bundle = _TestAssetBundle(
+            entries: {syllabusCatalogAssetPath: validAssetText},
+            loadError: Exception('simulated read error'),
+          );
 
-      await expectCatalogErrorAndBack(tester, () async => truncated);
-    });
+          await expectCatalogErrorAndBack(
+            tester,
+            themeCase,
+            () => readSyllabusCatalogAsset(bundle: bundle),
+          );
+        },
+      );
 
-    testWidgets('empty text shows the short error and allows back', (
-      tester,
-    ) async {
-      await expectCatalogErrorAndBack(tester, () async => '');
-    });
-
-    testWidgets('decoded empty catalog shows the short error and allows back', (
-      tester,
-    ) async {
-      await expectCatalogErrorAndBack(
+      testWidgets('malformed JSON shows the short error and allows back', (
         tester,
-        () async => jsonEncode({'sections': []}),
+      ) async {
+        final trimmed = validAssetText.trimRight();
+        final truncated = trimmed.substring(0, trimmed.length - 1);
+
+        await expectCatalogErrorAndBack(
+          tester,
+          themeCase,
+          () async => truncated,
+        );
+      });
+
+      testWidgets('empty text shows the short error and allows back', (
+        tester,
+      ) async {
+        await expectCatalogErrorAndBack(tester, themeCase, () async => '');
+      });
+
+      testWidgets(
+        'decoded empty catalog shows the short error and allows back',
+        (tester) async {
+          await expectCatalogErrorAndBack(
+            tester,
+            themeCase,
+            () async => jsonEncode({'sections': []}),
+          );
+        },
+      );
+
+      testWidgets('missing identifier shows the short error and allows back', (
+        tester,
+      ) async {
+        final catalog = catalogCopy();
+        topicAt(catalog, 0, 0).remove('id');
+
+        await expectCatalogErrorAndBack(
+          tester,
+          themeCase,
+          () async => jsonEncode(catalog),
+        );
+      });
+
+      testWidgets('missing title shows the short error and allows back', (
+        tester,
+      ) async {
+        final catalog = catalogCopy();
+        topicAt(catalog, 0, 0).remove('title');
+
+        await expectCatalogErrorAndBack(
+          tester,
+          themeCase,
+          () async => jsonEncode(catalog),
+        );
+      });
+
+      testWidgets('blank title shows the short error and allows back', (
+        tester,
+      ) async {
+        final catalog = catalogCopy();
+        topicAt(catalog, 2, 1)['title'] = ' \t ';
+
+        await expectCatalogErrorAndBack(
+          tester,
+          themeCase,
+          () async => jsonEncode(catalog),
+        );
+      });
+
+      testWidgets(
+        'duplicate identifier shows the short error and allows back',
+        (tester) async {
+          final catalog = catalogCopy();
+          topicAt(catalog, 0, 1)['id'] = 1;
+
+          await expectCatalogErrorAndBack(
+            tester,
+            themeCase,
+            () async => jsonEncode(catalog),
+          );
+        },
+      );
+
+      testWidgets(
+        'valid 37-topic subset shows the short error and allows back',
+        (tester) async {
+          final catalog = catalogCopy();
+          topicsOf(catalog, 4).removeLast();
+
+          await expectCatalogErrorAndBack(
+            tester,
+            themeCase,
+            () async => jsonEncode(catalog),
+          );
+        },
+      );
+
+      testWidgets(
+        'failed visit can be revisited and starts the loader once for the '
+        'new visit',
+        (tester) async {
+          useViewport(tester, const Size(1000, 10000));
+          final assetText = await loadAssetText();
+          final secondVisit = Completer<String>();
+          var readCount = 0;
+
+          await tester.pumpWidget(
+            DrivingCoachApp(
+              initialThemeMode: themeCase.mode,
+              writeThemeMode: (_) async {},
+              readAsset: () async {
+                readCount++;
+                if (readCount == 1) {
+                  throw StateError('missing catalog');
+                }
+                return await secondVisit.future;
+              },
+            ),
+          );
+          await tester.tap(find.text('Temario'));
+          await tester.pumpAndSettle();
+
+          expect(readCount, 1);
+          expectCatalogFailureState(
+            tester,
+            themeCase: themeCase,
+            reasonPrefix: '${themeCase.name} first failed visit',
+          );
+
+          await tester.tap(find.byTooltip('Back'));
+          await tester.pumpAndSettle();
+          expect(find.byType(HomeScreen), findsOneWidget);
+          expect(readCount, 1);
+
+          await tester.tap(find.text('Temario'));
+          await tester.pump();
+          await pumpWhileAnimating(tester);
+
+          expect(readCount, 2);
+          expectPendingState(
+            tester,
+            themeCase: themeCase,
+            reasonPrefix: '${themeCase.name} revisited pending visit',
+          );
+
+          secondVisit.complete(assetText);
+          await tester.pump();
+          await tester.pumpAndSettle();
+
+          expect(readCount, 2);
+          expect(find.byType(Card), findsNWidgets(5));
+          expect(find.text(_errorMessage), findsNothing);
+          expect(find.text(_pendingStatus), findsNothing);
+        },
       );
     });
-
-    testWidgets('missing identifier shows the short error and allows back', (
-      tester,
-    ) async {
-      final catalog = catalogCopy();
-      topicAt(catalog, 0, 0).remove('id');
-
-      await expectCatalogErrorAndBack(tester, () async => jsonEncode(catalog));
-    });
-
-    testWidgets('missing title shows the short error and allows back', (
-      tester,
-    ) async {
-      final catalog = catalogCopy();
-      topicAt(catalog, 0, 0).remove('title');
-
-      await expectCatalogErrorAndBack(tester, () async => jsonEncode(catalog));
-    });
-
-    testWidgets('blank title shows the short error and allows back', (
-      tester,
-    ) async {
-      final catalog = catalogCopy();
-      topicAt(catalog, 2, 1)['title'] = ' \t ';
-
-      await expectCatalogErrorAndBack(tester, () async => jsonEncode(catalog));
-    });
-
-    testWidgets('duplicate identifier shows the short error and allows back', (
-      tester,
-    ) async {
-      final catalog = catalogCopy();
-      topicAt(catalog, 0, 1)['id'] = 1;
-
-      await expectCatalogErrorAndBack(tester, () async => jsonEncode(catalog));
-    });
-
-    testWidgets('valid 37-topic subset shows the short error and allows back', (
-      tester,
-    ) async {
-      final catalog = catalogCopy();
-      topicsOf(catalog, 4).removeLast();
-
-      await expectCatalogErrorAndBack(tester, () async => jsonEncode(catalog));
-    });
-  });
+  }
 }

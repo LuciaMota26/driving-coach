@@ -78,15 +78,10 @@ class _SyllabusCatalogScreenState extends State<SyllabusCatalogScreen> {
           future: _catalogFuture,
           builder: (context, snapshot) {
             if (snapshot.connectionState == ConnectionState.waiting) {
-              return const Center(child: CircularProgressIndicator());
+              return const _CatalogPending();
             }
             if (snapshot.hasError || snapshot.data == null) {
-              return const Center(
-                child: Padding(
-                  padding: EdgeInsets.all(16),
-                  child: Text('No se pudo cargar el temario.'),
-                ),
-              );
+              return const _CatalogError();
             }
             return Focus(
               focusNode: _catalogFocusNode,
@@ -98,6 +93,69 @@ class _SyllabusCatalogScreenState extends State<SyllabusCatalogScreen> {
               ),
             );
           },
+        ),
+      ),
+    );
+  }
+}
+
+class _CatalogPending extends StatelessWidget {
+  const _CatalogPending();
+
+  static const String status = 'Cargando temario…';
+
+  @override
+  Widget build(BuildContext context) {
+    final tokens = DrivingCoachThemeTokens.of(context);
+    return Center(
+      child: Padding(
+        padding: const EdgeInsets.symmetric(
+          horizontal: DrivingCoachSpacing.narrowGutter,
+        ),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: <Widget>[
+            Semantics(
+              liveRegion: true,
+              child: const CircularProgressIndicator(semanticsLabel: status),
+            ),
+            const SizedBox(height: 16),
+            ExcludeSemantics(
+              child: Text(
+                status,
+                textAlign: TextAlign.center,
+                style: tokens.bodyStyle,
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+class _CatalogError extends StatelessWidget {
+  const _CatalogError();
+
+  static const String message = 'No se pudo cargar el temario.';
+
+  @override
+  Widget build(BuildContext context) {
+    final tokens = DrivingCoachThemeTokens.of(context);
+    return Center(
+      child: Padding(
+        padding: const EdgeInsets.symmetric(
+          horizontal: DrivingCoachSpacing.narrowGutter,
+          vertical: DrivingCoachSpacing.pageVerticalPadding,
+        ),
+        child: Semantics(
+          container: true,
+          liveRegion: true,
+          child: Text(
+            message,
+            textAlign: TextAlign.center,
+            style: tokens.errorStyle,
+          ),
         ),
       ),
     );
