@@ -21,3 +21,12 @@ completed features and verification results.
   The human developer passed the offline first-launch and relaunch smoke test.
 - The human developer approved `1f72d761e754553f87a6a84776bf02753cd01542`.
   Fast-forwarded `main` to that exact commit before recording closure.
+
+## 2026-12-26 — F002: Visual Design System
+
+- Added light and dark Material 3 themes, bundled fonts, a locally remembered
+  theme preference, and responsive home and syllabus cards.
+- Independent implementation review passed with 114 tracked tests, the human
+  Windows acceptance run, and controlled painted contrast evidence.
+- The human developer approved `6c2609c18e1f6716cc7e905b98200a4b30e538de`.
+  Fast-forwarded `main` to that exact commit before recording closure.

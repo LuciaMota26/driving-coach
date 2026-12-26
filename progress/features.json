@@ -108,7 +108,7 @@
       "requiresSDD": true,
       "specPath": "specs/f002-visual-design-system",
       "branch": "feature/f002-visual-design-system",
-      "status": "awaiting_approval",
+      "status": "done",
       "approvals": [
         {
           "gate": "requirements",
@@ -198,6 +198,14 @@
                 "commit": "6e416b061751f7d3109dc3aa4282e7904abe774b"
               }
             ]
+          }
+        },
+        {
+          "gate": "final_acceptance",
+          "approvedBy": "Human developer",
+          "date": "2026-12-26",
+          "target": {
+            "commit": "6c2609c18e1f6716cc7e905b98200a4b30e538de"
           }
         }
       ],
