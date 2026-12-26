@@ -108,7 +108,7 @@
       "requiresSDD": true,
       "specPath": "specs/f002-visual-design-system",
       "branch": "feature/f002-visual-design-system",
-      "status": "in_review",
+      "status": "awaiting_approval",
       "approvals": [
         {
           "gate": "requirements",
@@ -272,6 +272,14 @@
           },
           "verdict": "PASS",
           "evidence": "Independent delta review verified exact revisions, renewed requirements approval, unchanged functional scope, design and contrast thresholds, and traceability of human Windows PASS reuse, bundled font and controlled rendered-role checks, and painted contrast. T08 requires a durable candidate-linked record and targeted checks for missing pairs including text, scrollbar and combined focus/pressed states. No blocking specification findings and no runtime checks. Reviewer noted the Windows attestation is a summary, not a record of each T07 substep. This PASS does not close T08 or grant design and task approval."
+        },
+        {
+          "phase": "implementation",
+          "target": {
+            "commit": "f9a7a7046acdbac48866714ae107061fce697010"
+          },
+          "verdict": "PASS",
+          "evidence": "Independent Reviewer verified the app tree is unchanged from Windows-tested 432d5e0, so prior analysis and 114 tracked tests were reused. Verified approved artifacts and unchecked-to-checked T08-only plan delta, the human Windows PASS in 6525eb8, release executable and bundled catalog/font/notice hashes, and absence of the two installed font families. Inspected the candidate-linked painted evidence in a1ecbe711e1131953253b0d8d321571ea83d210c and the controlled logs/captures, confirming the prior text, scrollbar and combined focus/pressed gaps were covered and recomputing 19 paint pairs within 0.01 of recorded values. No additional Windows launch, build, or test rerun. No blocking findings. Main is a fast-forward ancestor; three unstaged generated files were EOL-only and not candidate changes."
         }
       ]
     }
