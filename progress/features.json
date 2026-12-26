@@ -108,7 +108,7 @@
       "requiresSDD": true,
       "specPath": "specs/f002-visual-design-system",
       "branch": "feature/f002-visual-design-system",
-      "status": "spec_ready",
+      "status": "in_progress",
       "approvals": [
         {
           "gate": "requirements",
@@ -179,6 +179,23 @@
               {
                 "path": "specs/f002-visual-design-system/requirements.md",
                 "commit": "14560e968cce30ce127a281cf62cf9f1a975e886"
+              }
+            ]
+          }
+        },
+        {
+          "gate": "design_and_tasks",
+          "approvedBy": "Human developer",
+          "date": "2026-12-26",
+          "target": {
+            "artifacts": [
+              {
+                "path": "specs/f002-visual-design-system/design.md",
+                "commit": "6e416b061751f7d3109dc3aa4282e7904abe774b"
+              },
+              {
+                "path": "specs/f002-visual-design-system/tasks.md",
+                "commit": "6e416b061751f7d3109dc3aa4282e7904abe774b"
               }
             ]
           }
