@@ -213,6 +213,14 @@
           },
           "verdict": "PASS",
           "evidence": "Independent re-review verified exact artifacts and renewed approval, aligned the human visual commit with the targeted specification delta and sole F001 home-preview exception, and recomputed all listed contrast ratios to two decimals. It confirmed the plan separates source-colour calculations and T01 through T06 evidence from candidate checks in T06A through T08. No specification blockers. Static inspection indicates the catalog screen title may resolve to Inter; if confirmed, this is an implementation defect against the retained Bodoni Moda requirement and blocks T06A closure and Windows acceptance until corrected. No runtime tests were run."
+        },
+        {
+          "phase": "implementation",
+          "target": {
+            "commit": "6525eb8f1e71da9bc66602338926cbed4100a511"
+          },
+          "verdict": "FAIL",
+          "evidence": "Independent evidence assessment found no blocking code defects, confirmed the catalog title uses Bodoni Moda, and ran Flutter analysis on lib and the seven tracked test files (no issues) and Flutter tests on those files (114 passed). The app tree matches the T07 Windows-tested revision 432d5e0; the human Windows PASS is recorded in 6525eb8. Existing controlled Flutter render evidence is not native Windows capture and does not cover all required text pairs or the rendered scrollbar track and combined focus/pressed states. The current record also lacks the detailed Windows appearance and width records and the native first-offline-use typography observation. The scratch render log's passing output is not an assertion-based result. AC preamble and AC-05, plus corresponding design and T08 clauses, need explicit revision to accept the alternate evidence method; AC-04 is supported by tracked controlled tests. T08 remains unchecked; this was not a merge-gate PASS."
         }
       ]
     }
