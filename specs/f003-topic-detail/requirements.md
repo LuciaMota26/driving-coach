@@ -1,0 +1,20 @@
+# F003 — Topic Detail
+
+**Status:** Proposed for combined human approval with [design](design.md) and [tasks](tasks.md).
+
+**Objective:** Let a learner open a topic from `Temario` and read a short sample of Spanish driving theory offline, without suggesting that the full syllabus is available to study.
+
+## Requirements and acceptance
+
+| ID | EARS requirement | Acceptance check |
+|---|---|---|
+| F003-FR-01 | **When** `Temario` loads successfully, DrivingCoach **shall** identify lesson 1, `Conceptos básicos`, as the only topic with a study sample. Lessons 2–38 shall remain static index rows. **When** the learner activates lesson 1 with a mouse or keyboard, DrivingCoach **shall** open its detail. | A short Spanish catalog notice states that only lesson 1 has a sample. Its row has a visible action cue, keyboard focus and actionable semantics. The other 37 rows have no action or tab stop; clicking them does not open a placeholder. The same five cards, 38 number-only badges, IDs, verbatim titles and reading order remain. |
+| F003-FR-02 | **When** the bundled lesson 1 sample loads successfully, DrivingCoach **shall** show the catalog number and title, a Spanish notice that this is only a sample, and short original Spanish explanations from the bundled JSON. | On an offline Windows launch without a prior content load, read two short subsections covering `calzada` and `carril`, then `acera` and `arcén`, with one brief illustrative example. The view expressly says it does not cover the whole topic. The sample shows the BOE reference, edition date and content review date. Verify the explanations and example against the cited definitions and confirm that no commercial lesson text, illustrations or full study material were copied. |
+| F003-FR-03 | **When** the learner goes back from the detail, DrivingCoach **shall** return to the same catalog visit, without reloading it; ordinary back from `Temario` shall still return home. **While** detail is open, it **shall** use the shared F002 theme and theme utility in all states. | Back works during pending, success and failure. On a keyboard round trip focus returns to the lesson 1 action. Theme changes apply in place without restarting the content read. In light and dark, including at the existing 320-logical-pixel supported width, detail headings, body and source note wrap and are reachable by vertical scrolling, without clipping, ellipses or horizontal scrolling. Reuse F002 type and contrast roles. |
+| F003-FR-04 | **While** the bundled sample is being read, DrivingCoach **shall** show a short Spanish loading indication. **If** the content is missing, unreadable, malformed, incomplete or does not match the requested ID, DrivingCoach **shall** show a short Spanish detail-load error, with no fabricated or partial sample. | Simulated pending and failed reads produce only the appropriate body state and retain Back and the theme utility. Returning to the catalog still shows the normal 38 rows. No retry controls or network fallback. |
+
+**Source baseline:** Agencia Estatal Boletín Oficial del Estado, [Real Decreto Legislativo 6/2015, anexo I, puntos 55, 56, 58 y 61](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722&p=20260626&tn=1#ani), consolidated edition published 26 June 2026. Record the date the shipped copy is checked against that edition. The F001 PracticaTest index supplies titles and numbering only, not study prose.
+
+**Narrow supersession:** F003 expands [F001’s](../f001-syllabus-catalog/requirements.md#out-of-scope) index-only scope and supersedes [F002’s](../f002-visual-design-system/requirements.md#out-of-scope) non-interactive topic-row and home/catalog-only limits only for lesson 1’s action and its detail route. Section cards, headings, icons, badges and separators are not separate controls. All unrelated F001/F002 behavior remains, including the home previews, catalog asset validation/loading/error behavior, layout/reflow and theme persistence.
+
+**Out of scope:** Full lesson 1 coverage, content or detail for lessons 2–38, quizzes, AI, progress tracking, new persistence, search, editing and remote content or updates.

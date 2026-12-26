@@ -298,7 +298,7 @@
       "requiresSDD": true,
       "specPath": "specs/f003-topic-detail",
       "branch": "feature/f003-topic-detail",
-      "status": "specifying",
+      "status": "spec_ready",
       "approvals": [],
       "reviews": []
     }
