@@ -108,7 +108,7 @@
       "requiresSDD": true,
       "specPath": "specs/f002-visual-design-system",
       "branch": "feature/f002-visual-design-system",
-      "status": "in_progress",
+      "status": "specifying",
       "approvals": [
         {
           "gate": "requirements",
