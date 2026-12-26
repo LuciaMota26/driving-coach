@@ -9,17 +9,19 @@
 
 ## II. Specification-Driven Development
 
-- Apply full SDD to non-trivial features.
+- Apply lightweight full SDD to non-trivial features: concise requirements,
+  design and tasks prepared together.
 - Use a simplified workflow for minor changes.
 - Maintain consistency between specifications, code and tests.
 - Resolve ambiguities before implementation.
 
 ## III. Human in the Loop
 
-- Requirements, technical designs and task plans require
-  human approval before implementation.
-- Changes to approved requirements or designs require
-  additional approval.
+- Obtain one combined human approval of requirements, design and task plan
+  (or scope and acceptance criteria for minor work) before implementation.
+- Material changes to approved scope, requirements, design decisions or
+  verification require renewed approval; editorial changes and completion
+  checkboxes do not.
 - Final feature acceptance belongs to the human developer.
 
 ## IV. Separation of Concerns
@@ -33,7 +35,10 @@
 - Every change requires proportional validation.
 - Tests must verify expected behaviour and acceptance criteria.
 - Failed tests must not be ignored or hidden.
-- A feature cannot be completed without independent review.
+- A feature cannot be completed without independent implementation review.
+- Separate specification review is reserved for material risk or human request.
+- Use existing evidence for unchanged behavior; do not invent extra acceptance
+  criteria or require redundant verification.
 
 ## VI. Context and Traceability
 

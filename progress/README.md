@@ -19,8 +19,9 @@ register. Preserve existing entry fields, including `name`, `description`,
 | `reviews` | Independent review records; empty until a review is returned. |
 
 Statuses are `pending`, `specifying`, `spec_ready`, `in_progress`, `in_review`,
-`awaiting_approval` and `done`. `spec_ready` means independent specification
-review passed but human design and task approval is still pending. Simplified
+`awaiting_approval` and `done`. For new work, `spec_ready` means the complete
+specification is ready for one combined human approval, including any optional
+independent specification review when required by the Leader. Simplified
 work skips `specifying` and `spec_ready`. Follow the Leader workflow for
 rollback, re-review and renewed approval. Only mark an entry `done` after the
 approved merge.
@@ -32,8 +33,9 @@ Use one of these gate and target combinations:
 
 | `gate` | `target` |
 | --- | --- |
-| `requirements` | `artifacts`: the repository-relative requirements file path and its full Git commit SHA. |
-| `design_and_tasks` | `artifacts`: the repository-relative design and task file paths, each with its full Git commit SHA. |
+| `specification` | `artifacts`: all three requirements, design and task file paths, each with its full Git commit SHA. |
+| `requirements` | Legacy gate: requirements file path and full SHA. Preserve historical records. |
+| `design_and_tasks` | Legacy gate: design and task paths and full SHAs. Preserve historical records. |
 | `simplified_authorization` | `scope` and `acceptanceCriteria`: the exact wording authorized by the human. |
 | `final_acceptance` | `commit`: the full Git SHA of the candidate approved for merge. |
 
@@ -42,9 +44,10 @@ the human actually approved; a feature name, branch name or moving file path
 alone is not sufficient. Append renewed approvals rather than overwriting old
 ones. An older approval does not authorize changed artifacts or scope.
 
-Updating completion checkboxes in `tasks.md` does not invalidate approval
-of the task plan, provided that task definitions, scope and acceptance
-criteria remain unchanged.
+For new full SDD work record a single `specification` approval. Use legacy
+gates only to interpret historical records, not as additional approvals.
+Checkbox updates or purely editorial clarifications do not invalidate approval
+when behaviour, design decisions, task scope and verification remain unchanged.
 
 ## Review records
 
@@ -53,7 +56,8 @@ a `verdict` (`PASS` or `FAIL`) and `evidence`. For specification review, use
 `target.artifacts` to identify every reviewed path and commit. For
 implementation review, use `target.commit` for the reviewed candidate SHA.
 
-Keep the evidence in the register or point to a repository-relative report
+A specification review is optional for routine work; independent implementation
+review is required. Keep the evidence concise in the register or point to a repository-relative report
 at an exact commit. Include the relevant checks and results: artifact and
 verification-plan checks for specification review; commands and actual
 results for implementation review. Append re-reviews rather than overwriting
@@ -93,20 +97,22 @@ Illustrative only; do not add this entry to `features.json`.
 ## Commit ownership
 
 The Leader commits specification and progress records; the Implementer
-commits verified task changes. After the approved merge, the Leader records
+commits verified logical task batches. After the approved merge, the Leader records
 final acceptance, `done` status and the history update in a metadata-only
 closure commit on `main`.
 
 ## Manual verification
 
-Walk through a simplified change without authorization, a failed
-implementation review, and a review that changes approved requirements.
+Walk through an ordinary full SDD feature (one combined approval), a simplified
+change without authorization, a failed implementation review and a material
+change to approved requirements.
 
 Confirm that:
 
 - None can advance on stale evidence.
 - Each approval identifies exactly what was approved.
-- A specification review can pass without runtime results.
+- Ordinary work needs only the independent final implementation review; an
+  optional specification review can pass without runtime results.
 - Every change has an assigned commit owner.
 - Updating task completion checkboxes does not invalidate the approved
   task plan.
