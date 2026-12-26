@@ -290,6 +290,17 @@
           "evidence": "Independent Reviewer verified the app tree is unchanged from Windows-tested 432d5e0, so prior analysis and 114 tracked tests were reused. Verified approved artifacts and unchecked-to-checked T08-only plan delta, the human Windows PASS in 6525eb8, release executable and bundled catalog/font/notice hashes, and absence of the two installed font families. Inspected the candidate-linked painted evidence in a1ecbe711e1131953253b0d8d321571ea83d210c and the controlled logs/captures, confirming the prior text, scrollbar and combined focus/pressed gaps were covered and recomputing 19 paint pairs within 0.01 of recorded values. No additional Windows launch, build, or test rerun. No blocking findings. Main is a fast-forward ancestor; three unstaged generated files were EOL-only and not candidate changes."
         }
       ]
+    },
+    {
+      "id": "F003",
+      "name": "Topic Detail",
+      "description": "Open a topic from Temario and read a small sample of offline study content.",
+      "requiresSDD": true,
+      "specPath": "specs/f003-topic-detail",
+      "branch": null,
+      "status": "pending",
+      "approvals": [],
+      "reviews": []
     }
   ]
 }
