@@ -297,8 +297,8 @@
       "description": "Open a topic from Temario and read a small sample of offline study content.",
       "requiresSDD": true,
       "specPath": "specs/f003-topic-detail",
-      "branch": null,
-      "status": "pending",
+      "branch": "feature/f003-topic-detail",
+      "status": "specifying",
       "approvals": [],
       "reviews": []
     }
