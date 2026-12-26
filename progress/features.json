@@ -298,8 +298,30 @@
       "requiresSDD": true,
       "specPath": "specs/f003-topic-detail",
       "branch": "feature/f003-topic-detail",
-      "status": "spec_ready",
-      "approvals": [],
+      "status": "in_progress",
+      "approvals": [
+        {
+          "gate": "specification",
+          "approvedBy": "Human developer",
+          "date": "2026-12-26",
+          "target": {
+            "artifacts": [
+              {
+                "path": "specs/f003-topic-detail/requirements.md",
+                "commit": "506f96996a4824023b8e851265ca6a8c7660b215"
+              },
+              {
+                "path": "specs/f003-topic-detail/design.md",
+                "commit": "506f96996a4824023b8e851265ca6a8c7660b215"
+              },
+              {
+                "path": "specs/f003-topic-detail/tasks.md",
+                "commit": "506f96996a4824023b8e851265ca6a8c7660b215"
+              }
+            ]
+          }
+        }
+      ],
       "reviews": []
     }
   ]
