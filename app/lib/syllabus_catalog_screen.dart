@@ -6,16 +6,20 @@ import 'app_theme.dart';
 import 'focus_ring.dart';
 import 'syllabus_catalog.dart';
 import 'theme_menu.dart';
+import 'topic_detail.dart';
+import 'topic_detail_screen.dart';
 
 class SyllabusCatalogScreen extends StatefulWidget {
   const SyllabusCatalogScreen({
     super.key,
     this.readAsset,
+    this.readTopicAsset,
     required this.themeMode,
     required this.onThemeModeSelected,
   });
 
   final Future<String> Function()? readAsset;
+  final Future<String> Function()? readTopicAsset;
   final ValueListenable<ThemeMode> themeMode;
   final ValueChanged<ThemeMode> onThemeModeSelected;
 
@@ -28,6 +32,9 @@ class _SyllabusCatalogScreenState extends State<SyllabusCatalogScreen> {
   final FocusNode _backFocusNode = FocusNode(debugLabel: 'Catalog back');
   final FocusNode _catalogFocusNode = FocusNode(
     debugLabel: 'Catalog scroll area',
+  );
+  final FocusNode _lessonOneFocusNode = FocusNode(
+    debugLabel: 'Lesson 1 action',
   );
   final ScrollController _scrollController = ScrollController(
     debugLabel: 'Catalog scroll',
@@ -45,8 +52,25 @@ class _SyllabusCatalogScreenState extends State<SyllabusCatalogScreen> {
   void dispose() {
     _backFocusNode.dispose();
     _catalogFocusNode.dispose();
+    _lessonOneFocusNode.dispose();
     _scrollController.dispose();
     super.dispose();
+  }
+
+  Future<void> _openLessonOne(SyllabusTopic topic) async {
+    await Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (BuildContext context) => TopicDetailScreen(
+          topic: topic,
+          readAsset: widget.readTopicAsset,
+          themeMode: widget.themeMode,
+          onThemeModeSelected: widget.onThemeModeSelected,
+        ),
+      ),
+    );
+    if (mounted) {
+      _lessonOneFocusNode.requestFocus();
+    }
   }
 
   @override
@@ -90,6 +114,8 @@ class _SyllabusCatalogScreenState extends State<SyllabusCatalogScreen> {
               child: _CatalogContent(
                 sections: snapshot.data!,
                 controller: _scrollController,
+                lessonOneFocusNode: _lessonOneFocusNode,
+                onOpenTopic: _openLessonOne,
               ),
             );
           },
@@ -162,11 +188,41 @@ class _CatalogError extends StatelessWidget {
   }
 }
 
+const String _sampleAvailabilityNotice =
+    'Solo el tema 1 incluye una muestra de estudio. '
+    'Los demás temas se muestran solo en el índice.';
+
+class _CatalogAvailabilityNotice extends StatelessWidget {
+  const _CatalogAvailabilityNotice();
+
+  @override
+  Widget build(BuildContext context) {
+    final tokens = DrivingCoachThemeTokens.of(context);
+    return Text(_sampleAvailabilityNotice, style: tokens.bodyStyle);
+  }
+}
+
 class _CatalogContent extends StatelessWidget {
-  const _CatalogContent({required this.sections, required this.controller});
+  const _CatalogContent({
+    required this.sections,
+    required this.controller,
+    required this.lessonOneFocusNode,
+    required this.onOpenTopic,
+  });
 
   final List<SyllabusSection> sections;
   final ScrollController controller;
+  final FocusNode lessonOneFocusNode;
+  final ValueChanged<SyllabusTopic> onOpenTopic;
+
+  Widget _sectionCard(int index) {
+    return _SectionCard(
+      section: sections[index],
+      index: index,
+      lessonOneFocusNode: lessonOneFocusNode,
+      onOpenTopic: onOpenTopic,
+    );
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -177,19 +233,13 @@ class _CatalogContent extends StatelessWidget {
         final double gutter = wide
             ? DrivingCoachSpacing.wideGutter
             : DrivingCoachSpacing.narrowGutter;
-        final List<Widget> children = wide
+        final List<Widget> cards = wide
             ? <Widget>[
-                _CardRow(
-                  first: _SectionCard(section: sections[0], index: 0),
-                  second: _SectionCard(section: sections[1], index: 1),
-                ),
+                _CardRow(first: _sectionCard(0), second: _sectionCard(1)),
                 const SizedBox(height: DrivingCoachSpacing.cardGap),
-                _CardRow(
-                  first: _SectionCard(section: sections[2], index: 2),
-                  second: _SectionCard(section: sections[3], index: 3),
-                ),
+                _CardRow(first: _sectionCard(2), second: _sectionCard(3)),
                 const SizedBox(height: DrivingCoachSpacing.cardGap),
-                _SectionCard(section: sections[4], index: 4),
+                _sectionCard(4),
               ]
             : <Widget>[
                 for (
@@ -199,9 +249,14 @@ class _CatalogContent extends StatelessWidget {
                 ) ...<Widget>[
                   if (index > 0)
                     const SizedBox(height: DrivingCoachSpacing.cardGap),
-                  _SectionCard(section: sections[index], index: index),
+                  _sectionCard(index),
                 ],
               ];
+        final List<Widget> children = <Widget>[
+          const _CatalogAvailabilityNotice(),
+          const SizedBox(height: DrivingCoachSpacing.cardGap),
+          ...cards,
+        ];
 
         return Center(
           child: ConstrainedBox(
@@ -247,10 +302,17 @@ class _CardRow extends StatelessWidget {
 }
 
 class _SectionCard extends StatelessWidget {
-  const _SectionCard({required this.section, required this.index});
+  const _SectionCard({
+    required this.section,
+    required this.index,
+    required this.lessonOneFocusNode,
+    required this.onOpenTopic,
+  });
 
   final SyllabusSection section;
   final int index;
+  final FocusNode lessonOneFocusNode;
+  final ValueChanged<SyllabusTopic> onOpenTopic;
 
   @override
   Widget build(BuildContext context) {
@@ -320,50 +382,97 @@ class _SectionCard extends StatelessWidget {
               for (var i = 0; i < section.topics.length; i++) ...[
                 if (i > 0)
                   Divider(height: 1, thickness: 1, color: dividerColor),
-                MergeSemantics(
-                  child: Padding(
-                    padding: const EdgeInsets.symmetric(
-                      vertical: DrivingCoachSpacing.topicRowVerticalPadding,
-                    ),
-                    child: Row(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: <Widget>[
-                        Container(
-                          key: ValueKey(
-                            'lesson-number-${section.topics[i].id}',
-                          ),
-                          constraints: BoxConstraints(
-                            minWidth: MediaQuery.textScalerOf(context)
-                                .scale(34),
-                          ),
-                          padding: const EdgeInsets.symmetric(horizontal: 6),
-                          decoration: BoxDecoration(
-                            color: scheme.secondaryContainer,
-                            borderRadius: BorderRadius.circular(8),
-                          ),
-                          child: Text(
-                            '${section.topics[i].id}',
-                            textAlign: TextAlign.center,
-                            style: tokens.lessonNumberStyle.copyWith(
-                              color: scheme.onSecondaryContainer,
-                            ),
-                          ),
-                        ),
-                        const SizedBox(
-                          width: DrivingCoachSpacing.lessonNumberGap,
-                        ),
-                        Expanded(
-                          child: Text(
-                            section.topics[i].title,
-                            style: tokens.bodyStyle,
-                          ),
-                        ),
-                      ],
-                    ),
-                  ),
+                _TopicRow(
+                  topic: section.topics[i],
+                  focusNode: lessonOneFocusNode,
+                  onOpenTopic: onOpenTopic,
                 ),
               ],
             ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _TopicRow extends StatelessWidget {
+  const _TopicRow({
+    required this.topic,
+    required this.focusNode,
+    required this.onOpenTopic,
+  });
+
+  final SyllabusTopic topic;
+  final FocusNode focusNode;
+  final ValueChanged<SyllabusTopic> onOpenTopic;
+
+  @override
+  Widget build(BuildContext context) {
+    final tokens = DrivingCoachThemeTokens.of(context);
+    final scheme = Theme.of(context).colorScheme;
+    final bool actionable = topic.id == topicDetailTopicId;
+    final Widget row = Padding(
+      padding: const EdgeInsets.symmetric(
+        vertical: DrivingCoachSpacing.topicRowVerticalPadding,
+      ),
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: <Widget>[
+          Container(
+            key: ValueKey('lesson-number-${topic.id}'),
+            constraints: BoxConstraints(
+              minWidth: MediaQuery.textScalerOf(context).scale(34),
+            ),
+            padding: const EdgeInsets.symmetric(horizontal: 6),
+            decoration: BoxDecoration(
+              color: scheme.secondaryContainer,
+              borderRadius: BorderRadius.circular(8),
+            ),
+            child: Text(
+              '${topic.id}',
+              textAlign: TextAlign.center,
+              style: tokens.lessonNumberStyle.copyWith(
+                color: scheme.onSecondaryContainer,
+              ),
+            ),
+          ),
+          const SizedBox(width: DrivingCoachSpacing.lessonNumberGap),
+          Expanded(child: Text(topic.title, style: tokens.bodyStyle)),
+          if (actionable) ...<Widget>[
+            const SizedBox(width: 8),
+            ExcludeSemantics(
+              child: Icon(
+                Icons.arrow_forward,
+                color: scheme.onSurface,
+                size: 20,
+              ),
+            ),
+          ],
+        ],
+      ),
+    );
+
+    if (!actionable) {
+      return MergeSemantics(child: row);
+    }
+
+    return MergeSemantics(
+      child: Semantics(
+        button: true,
+        child: FocusRing(
+          focusNode: focusNode,
+          borderRadius: BorderRadius.circular(12),
+          child: InkWell(
+            key: ValueKey('lesson-action-${topic.id}'),
+            focusNode: focusNode,
+            onTap: () => onOpenTopic(topic),
+            borderRadius: BorderRadius.circular(12),
+            hoverColor: tokens.controlHover,
+            highlightColor: tokens.controlPressed,
+            splashColor: Colors.transparent,
+            focusColor: Colors.transparent,
+            child: row,
           ),
         ),
       ),

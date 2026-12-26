@@ -42,6 +42,9 @@ final List<_ThemeCase> _themeCases = <_ThemeCase>[
 
 const String _pendingStatus = 'Cargando temario…';
 const String _errorMessage = 'No se pudo cargar el temario.';
+const String _catalogNotice =
+    'Solo el tema 1 incluye una muestra de estudio. '
+    'Los demás temas se muestran solo en el índice.';
 
 void main() {
   late String validAssetText;
@@ -104,6 +107,7 @@ void main() {
 
   List<String> expectedCatalogTexts(List<SyllabusSection> sections) {
     return <String>[
+      _catalogNotice,
       for (final section in sections) ...<String>[
         section.label,
         section.heading,
@@ -145,6 +149,11 @@ void main() {
       reason: '$reasonPrefix no first topic',
     );
     expect(find.text('1'), findsNothing, reason: '$reasonPrefix no lesson 1');
+    expect(
+      find.text(_catalogNotice),
+      findsNothing,
+      reason: '$reasonPrefix no sample notice',
+    );
     expect(
       find.text('Comportamiento en caso de accidente'),
       findsNothing,
@@ -482,6 +491,7 @@ void main() {
         .toList();
 
     final expectedTexts = <String>[
+      _catalogNotice,
       for (final section in expectedSections) ...[
         section.label,
         section.heading,
@@ -490,7 +500,7 @@ void main() {
     ];
 
     expect(expectedSections, hasLength(5));
-    expect(expectedTexts, hasLength(86));
+    expect(expectedTexts, hasLength(87));
     expect(renderedTexts, expectedTexts);
   });
 

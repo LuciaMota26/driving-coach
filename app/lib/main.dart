@@ -25,11 +25,13 @@ class DrivingCoachApp extends StatefulWidget {
   const DrivingCoachApp({
     super.key,
     this.readAsset,
+    this.readTopicAsset,
     this.initialThemeMode = ThemeMode.system,
     this.writeThemeMode,
   });
 
   final Future<String> Function()? readAsset;
+  final Future<String> Function()? readTopicAsset;
   final ThemeMode initialThemeMode;
   final Future<void> Function(ThemeMode mode)? writeThemeMode;
 
@@ -90,6 +92,7 @@ class _DrivingCoachAppState extends State<DrivingCoachApp> {
           themeAnimationStyle: AnimationStyle.noAnimation,
           home: HomeScreen(
             readAsset: widget.readAsset,
+            readTopicAsset: widget.readTopicAsset,
             themeMode: _themeMode,
             onThemeModeSelected: _selectThemeMode,
           ),
@@ -103,11 +106,13 @@ class HomeScreen extends StatefulWidget {
   const HomeScreen({
     super.key,
     this.readAsset,
+    this.readTopicAsset,
     required this.themeMode,
     required this.onThemeModeSelected,
   });
 
   final Future<String> Function()? readAsset;
+  final Future<String> Function()? readTopicAsset;
   final ValueListenable<ThemeMode> themeMode;
   final ValueChanged<ThemeMode> onThemeModeSelected;
 
@@ -129,6 +134,7 @@ class _HomeScreenState extends State<HomeScreen> {
       MaterialPageRoute<void>(
         builder: (BuildContext context) => SyllabusCatalogScreen(
           readAsset: widget.readAsset,
+          readTopicAsset: widget.readTopicAsset,
           themeMode: widget.themeMode,
           onThemeModeSelected: widget.onThemeModeSelected,
         ),
