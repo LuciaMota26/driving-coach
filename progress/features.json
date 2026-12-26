@@ -108,7 +108,7 @@
       "requiresSDD": true,
       "specPath": "specs/f002-visual-design-system",
       "branch": "feature/f002-visual-design-system",
-      "status": "specifying",
+      "status": "spec_ready",
       "approvals": [
         {
           "gate": "requirements",
@@ -234,6 +234,27 @@
           },
           "verdict": "FAIL",
           "evidence": "Independent evidence assessment found no blocking code defects, confirmed the catalog title uses Bodoni Moda, and ran Flutter analysis on lib and the seven tracked test files (no issues) and Flutter tests on those files (114 passed). The app tree matches the T07 Windows-tested revision 432d5e0; the human Windows PASS is recorded in 6525eb8. Existing controlled Flutter render evidence is not native Windows capture and does not cover all required text pairs or the rendered scrollbar track and combined focus/pressed states. The current record also lacks the detailed Windows appearance and width records and the native first-offline-use typography observation. The scratch render log's passing output is not an assertion-based result. AC preamble and AC-05, plus corresponding design and T08 clauses, need explicit revision to accept the alternate evidence method; AC-04 is supported by tracked controlled tests. T08 remains unchecked; this was not a merge-gate PASS."
+        },
+        {
+          "phase": "specification",
+          "target": {
+            "artifacts": [
+              {
+                "path": "specs/f002-visual-design-system/requirements.md",
+                "commit": "14560e968cce30ce127a281cf62cf9f1a975e886"
+              },
+              {
+                "path": "specs/f002-visual-design-system/design.md",
+                "commit": "6e416b061751f7d3109dc3aa4282e7904abe774b"
+              },
+              {
+                "path": "specs/f002-visual-design-system/tasks.md",
+                "commit": "6e416b061751f7d3109dc3aa4282e7904abe774b"
+              }
+            ]
+          },
+          "verdict": "PASS",
+          "evidence": "Independent delta review verified exact revisions, renewed requirements approval, unchanged functional scope, design and contrast thresholds, and traceability of human Windows PASS reuse, bundled font and controlled rendered-role checks, and painted contrast. T08 requires a durable candidate-linked record and targeted checks for missing pairs including text, scrollbar and combined focus/pressed states. No blocking specification findings and no runtime checks. Reviewer noted the Windows attestation is a summary, not a record of each T07 substep. This PASS does not close T08 or grant design and task approval."
         }
       ]
     }
