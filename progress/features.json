@@ -298,7 +298,7 @@
       "requiresSDD": true,
       "specPath": "specs/f003-topic-detail",
       "branch": "feature/f003-topic-detail",
-      "status": "awaiting_approval",
+      "status": "done",
       "approvals": [
         {
           "gate": "specification",
@@ -319,6 +319,14 @@
                 "commit": "506f96996a4824023b8e851265ca6a8c7660b215"
               }
             ]
+          }
+        },
+        {
+          "gate": "final_acceptance",
+          "approvedBy": "Human developer",
+          "date": "2026-12-27",
+          "target": {
+            "commit": "6fe4e7b2879f7477a25b74dc91dcae4d9677ebe0"
           }
         }
       ],

@@ -30,3 +30,11 @@ completed features and verification results.
   Windows acceptance run, and controlled painted contrast evidence.
 - The human developer approved `6c2609c18e1f6716cc7e905b98200a4b30e538de`.
   Fast-forwarded `main` to that exact commit before recording closure.
+
+## 2026-12-27 - F003: Topic Detail
+
+- Added an offline Spanish study sample for `Conceptos básicos`; lessons 2–38
+  remain static index entries.
+- Independent implementation review passed with clean analysis and 137 focused
+  tests, using the existing 176-test regression and human Windows smoke PASS.
+- Fast-forwarded `main` to the human-approved `6fe4e7b2879f7477a25b74dc91dcae4d9677ebe0`.
