@@ -348,8 +348,30 @@
       "requiresSDD": true,
       "specPath": "specs/f004-visual-learning-content",
       "branch": "feature/f004-visual-learning-content",
-      "status": "spec_ready",
-      "approvals": [],
+      "status": "in_progress",
+      "approvals": [
+        {
+          "gate": "specification",
+          "approvedBy": "Human developer",
+          "date": "2026-12-27",
+          "target": {
+            "artifacts": [
+              {
+                "path": "specs/f004-visual-learning-content/requirements.md",
+                "commit": "1133bd4a3ca73a4c8869daa16a5edf120e1fe87f"
+              },
+              {
+                "path": "specs/f004-visual-learning-content/design.md",
+                "commit": "1133bd4a3ca73a4c8869daa16a5edf120e1fe87f"
+              },
+              {
+                "path": "specs/f004-visual-learning-content/tasks.md",
+                "commit": "1133bd4a3ca73a4c8869daa16a5edf120e1fe87f"
+              }
+            ]
+          }
+        }
+      ],
       "reviews": []
     }
   ]
