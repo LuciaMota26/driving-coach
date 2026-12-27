@@ -2,159 +2,316 @@ import 'dart:convert';
 
 import 'package:flutter/services.dart';
 
-const int topicDetailTopicId = 1;
-const String topicDetailAssetPath = 'assets/topic_1.json';
+/// Content is published incrementally; expand this set with verified lessons.
+const Set<int> availableTopicIds = {1};
+
+String topicDetailAssetPath(int topicId) => 'assets/topics/$topicId.json';
 
 class TopicDetail {
   TopicDetail({
     required this.topicId,
+    required this.overview,
+    required List<String> overviewSourceIds,
     required List<TopicDetailSection> sections,
-    required this.source,
-  }) : sections = List.unmodifiable(sections);
+    required List<TopicDetailSource> sources,
+  }) : overviewSourceIds = List.unmodifiable(overviewSourceIds),
+       sections = List.unmodifiable(sections),
+       sources = List.unmodifiable(sources);
 
   final int topicId;
+  final String overview;
+  final List<String> overviewSourceIds;
   final List<TopicDetailSection> sections;
-  final TopicDetailSource source;
+  final List<TopicDetailSource> sources;
 }
 
 class TopicDetailSection {
-  const TopicDetailSection({
+  TopicDetailSection({
     required this.id,
     required this.heading,
-    required this.body,
-  });
+    required List<TopicConcept> concepts,
+  }) : concepts = List.unmodifiable(concepts);
 
   final String id;
   final String heading;
-  final String body;
+  final List<TopicConcept> concepts;
+}
+
+class TopicConcept {
+  TopicConcept({
+    required this.id,
+    required this.heading,
+    required List<String> sourceIds,
+    required List<LearningBlock> blocks,
+  }) : sourceIds = List.unmodifiable(sourceIds),
+       blocks = List.unmodifiable(blocks);
+
+  final String id;
+  final String heading;
+  final List<String> sourceIds;
+  final List<LearningBlock> blocks;
+}
+
+enum LearningBlockType { text, points, example, note, table, diagram }
+
+class DiagramLabel {
+  const DiagramLabel(this.label, this.explanation);
+  final String label;
+  final String explanation;
+}
+
+class LearningBlock {
+  LearningBlock({
+    required this.type,
+    this.text,
+    this.title,
+    this.image,
+    this.description,
+    List<String> items = const [],
+    List<String> columns = const [],
+    List<List<String>> rows = const [],
+    List<DiagramLabel> labels = const [],
+  }) : items = List.unmodifiable(items),
+       columns = List.unmodifiable(columns),
+       rows = List.unmodifiable(
+         rows.map((row) => List<String>.unmodifiable(row)),
+       ),
+       labels = List.unmodifiable(labels);
+
+  final LearningBlockType type;
+  final String? text;
+  final String? title;
+  final String? image;
+  final String? description;
+  final List<String> items;
+  final List<String> columns;
+  final List<List<String>> rows;
+  final List<DiagramLabel> labels;
 }
 
 class TopicDetailSource {
   const TopicDetailSource({
+    required this.id,
     required this.citation,
     required this.url,
-    required this.editionDate,
+    this.editionDate,
     required this.reviewDate,
   });
 
+  final String id;
   final String citation;
   final String url;
-  final String editionDate;
+  final String? editionDate;
   final String reviewDate;
 }
 
-Future<String> readTopicDetailAsset({AssetBundle? bundle}) {
-  return (bundle ?? rootBundle).loadString(topicDetailAssetPath);
+Future<String> readTopicDetailAsset({int topicId = 1, AssetBundle? bundle}) {
+  return (bundle ?? rootBundle).loadString(topicDetailAssetPath(topicId));
 }
 
 Future<TopicDetail> loadTopicDetail(
   Future<String> Function() readAsset, {
-  int expectedTopicId = topicDetailTopicId,
+  required int expectedTopicId,
 }) async {
-  if (expectedTopicId != topicDetailTopicId) {
-    throw FormatException('Unsupported topic ID $expectedTopicId.');
+  if (expectedTopicId < 1 || expectedTopicId > 38) {
+    throw const FormatException('Unsupported topic ID.');
   }
-
-  final text = await readAsset();
-  final decoded = jsonDecode(text);
-  if (decoded is! Map<String, dynamic>) {
-    throw const FormatException('Topic detail root must be a JSON object.');
+  final root = _object(jsonDecode(await readAsset()), 'Topic');
+  if (root['topicId'] is! int || root['topicId'] != expectedTopicId) {
+    throw const FormatException('Topic ID does not match request.');
   }
-
-  final topicId = decoded['topicId'];
-  if (topicId is! int) {
-    throw const FormatException('Topic detail must have an integer topicId.');
-  }
-  if (topicId != expectedTopicId) {
-    throw FormatException(
-      'Topic detail topicId $topicId does not match requested ID '
-      '$expectedTopicId.',
+  final sources = <TopicDetailSource>[];
+  final sourceIds = <String>{};
+  for (final entry in _list(root['sources'], 'Sources')) {
+    final source = _object(entry, 'Source');
+    final id = _id(source, sourceIds, 'Source');
+    final url = _text(source['url'], 'Source URL');
+    final uri = Uri.tryParse(url);
+    if (uri == null ||
+        uri.scheme != 'https' ||
+        !uri.hasAuthority ||
+        uri.host.isEmpty ||
+        uri.userInfo.isNotEmpty) {
+      throw const FormatException('Invalid source URL.');
+    }
+    sources.add(
+      TopicDetailSource(
+        id: id,
+        citation: _text(source['citation'], 'Source citation'),
+        url: url,
+        editionDate: source['editionDate'] == null
+            ? null
+            : _date(source['editionDate'], 'Edition date'),
+        reviewDate: _date(source['reviewDate'], 'Review date'),
+      ),
     );
   }
-
-  final sectionsValue = decoded['sections'];
-  if (sectionsValue is! List) {
-    throw const FormatException('Topic detail sections must be a list.');
-  }
-  if (sectionsValue.length != 2) {
-    throw const FormatException(
-      'Topic detail must contain exactly two sections.',
-    );
+  List<String> refs(Object? value) {
+    final ids = _strings(value, 'Source references');
+    if (ids.toSet().length != ids.length || !sourceIds.containsAll(ids)) {
+      throw const FormatException('Unknown or duplicate source reference.');
+    }
+    return ids;
   }
 
-  final sections = <TopicDetailSection>[];
   final sectionIds = <String>{};
-  for (var index = 0; index < sectionsValue.length; index++) {
-    final sectionValue = sectionsValue[index];
-    final location = 'Section $index';
-    if (sectionValue is! Map<String, dynamic>) {
-      throw FormatException('$location must be a JSON object.');
+  final conceptIds = <String>{};
+  final sections = <TopicDetailSection>[];
+  for (final entry in _list(root['sections'], 'Sections')) {
+    final section = _object(entry, 'Section');
+    final id = _id(section, sectionIds, 'Section');
+    final concepts = <TopicConcept>[];
+    for (final item in _list(section['concepts'], 'Concepts')) {
+      final concept = _object(item, 'Concept');
+      concepts.add(
+        TopicConcept(
+          id: _id(concept, conceptIds, 'Concept'),
+          heading: _text(concept['heading'], 'Concept heading'),
+          sourceIds: refs(concept['sourceIds']),
+          blocks: _list(concept['blocks'], 'Blocks').map(_block).toList(),
+        ),
+      );
     }
-    final id = _requireNonBlankString(sectionValue, 'id', location);
-    if (!sectionIds.add(id)) {
-      throw FormatException('$location has duplicate id "$id".');
-    }
-    final heading = _requireNonBlankString(sectionValue, 'heading', location);
-    final body = _requireNonBlankString(sectionValue, 'body', location);
-    sections.add(TopicDetailSection(id: id, heading: heading, body: body));
-  }
-
-  final sourceValue = decoded['source'];
-  if (sourceValue is! Map<String, dynamic>) {
-    throw const FormatException('Topic detail source must be a JSON object.');
-  }
-  final citation = _requireNonBlankString(sourceValue, 'citation', 'Source');
-  final url = _requireNonBlankString(sourceValue, 'url', 'Source');
-  final uri = Uri.tryParse(url);
-  if (uri == null ||
-      !uri.hasScheme ||
-      uri.scheme != 'https' ||
-      !uri.hasAuthority ||
-      uri.host.isEmpty ||
-      uri.fragment.isEmpty) {
-    throw const FormatException(
-      'Source url must be an absolute https URL with a fragment.',
+    sections.add(
+      TopicDetailSection(
+        id: id,
+        heading: _text(section['heading'], 'Section heading'),
+        concepts: concepts,
+      ),
     );
   }
-  final editionDate = _requireIsoDate(sourceValue, 'editionDate');
-  final reviewDate = _requireIsoDate(sourceValue, 'reviewDate');
-
+  final overview = _object(root['overview'], 'Overview');
   return TopicDetail(
-    topicId: topicId,
+    topicId: expectedTopicId,
+    overview: _text(overview['summary'], 'Overview summary'),
+    overviewSourceIds: refs(overview['sourceIds']),
     sections: sections,
-    source: TopicDetailSource(
-      citation: citation,
-      url: url,
-      editionDate: editionDate,
-      reviewDate: reviewDate,
-    ),
+    sources: sources,
   );
 }
 
-String _requireNonBlankString(
-  Map<String, dynamic> value,
-  String key,
-  String location,
-) {
-  final field = value[key];
-  if (field is! String || field.trim().isEmpty) {
-    throw FormatException('$location must have a non-blank string $key.');
+LearningBlock _block(Object? value) {
+  final block = _object(value, 'Block');
+  switch (block['type']) {
+    case 'text':
+      return LearningBlock(
+        type: LearningBlockType.text,
+        text: _text(block['text'], 'Text block'),
+      );
+    case 'points':
+      return LearningBlock(
+        type: LearningBlockType.points,
+        title: _text(block['title'], 'Points title'),
+        items: _strings(block['items'], 'Points'),
+      );
+    case 'example':
+    case 'note':
+      return LearningBlock(
+        type: block['type'] == 'example'
+            ? LearningBlockType.example
+            : LearningBlockType.note,
+        title: _text(block['title'], 'Callout title'),
+        text: _text(block['text'], 'Callout text'),
+      );
+    case 'table':
+      final columns = _strings(block['columns'], 'Table columns');
+      if (columns.length < 2 || columns.toSet().length != columns.length) {
+        throw const FormatException('Invalid table columns.');
+      }
+      final rows = _list(block['rows'], 'Table rows').map((row) {
+        final cells = _strings(row, 'Table row');
+        if (cells.length != columns.length) {
+          throw const FormatException('Table row length mismatch.');
+        }
+        return cells;
+      }).toList();
+      return LearningBlock(
+        type: LearningBlockType.table,
+        title: _text(block['title'], 'Table title'),
+        columns: columns,
+        rows: rows,
+      );
+    case 'diagram':
+      final image = block['image'] == null
+          ? null
+          : _text(block['image'], 'Diagram image');
+      if (image != null &&
+          !RegExp(r'^assets/illustrations/[a-zA-Z0-9_-]+\.(png|webp|jpg)$')
+              .hasMatch(image)) {
+        throw const FormatException('Diagram must use a bundled illustration.');
+      }
+      final labels = <DiagramLabel>[];
+      final seen = <String>{};
+      if (block['labels'] != null) {
+        for (final entry in _list(block['labels'], 'Diagram labels')) {
+          final label = _object(entry, 'Diagram label');
+          final name = _text(label['label'], 'Label');
+          if (!seen.add(name)) {
+            throw const FormatException('Duplicate diagram label.');
+          }
+          labels.add(
+            DiagramLabel(
+              name,
+              _text(label['explanation'], 'Label explanation'),
+            ),
+          );
+        }
+      }
+      if (image == null && labels.isEmpty) {
+        throw const FormatException('Diagram requires image or labels.');
+      }
+      return LearningBlock(
+        type: LearningBlockType.diagram,
+        title: _text(block['title'], 'Diagram title'),
+        image: image,
+        description: _text(block['description'], 'Diagram description'),
+        labels: labels,
+      );
+    default:
+      throw const FormatException('Unknown learning block type.');
   }
-  return field;
 }
 
-String _requireIsoDate(Map<String, dynamic> value, String key) {
-  final field = _requireNonBlankString(value, key, 'Source');
-  final match = RegExp(r'^(\d{4})-(\d{2})-(\d{2})$').firstMatch(field);
-  if (match == null) {
-    throw FormatException('Source $key must use ISO YYYY-MM-DD format.');
+Map<String, dynamic> _object(Object? value, String location) {
+  if (value is! Map<String, dynamic>) {
+    throw FormatException('$location must be an object.');
   }
-  final year = int.parse(match.group(1)!);
-  final month = int.parse(match.group(2)!);
-  final day = int.parse(match.group(3)!);
-  final parsed = DateTime.utc(year, month, day);
-  if (parsed.year != year || parsed.month != month || parsed.day != day) {
-    throw FormatException('Source $key is not a valid calendar date.');
+  return value;
+}
+
+List<dynamic> _list(Object? value, String location) {
+  if (value is! List || value.isEmpty) {
+    throw FormatException('$location must be a non-empty list.');
   }
-  return field;
+  return value;
+}
+
+String _text(Object? value, String location) {
+  if (value is! String || value.trim().isEmpty) {
+    throw FormatException('$location must be non-blank text.');
+  }
+  return value.trim();
+}
+
+List<String> _strings(Object? value, String location) =>
+    _list(value, location).map((item) => _text(item, location)).toList();
+
+String _id(Map<String, dynamic> value, Set<String> seen, String location) {
+  final id = _text(value['id'], '$location ID');
+  if (!RegExp(r'^[a-z0-9][a-z0-9-]*$').hasMatch(id) || !seen.add(id)) {
+    throw FormatException('Invalid or duplicate $location ID.');
+  }
+  return id;
+}
+
+String _date(Object? value, String location) {
+  final date = _text(value, location);
+  if (!RegExp(r'^\d{4}-\d{2}-\d{2}$').hasMatch(date)) {
+    throw FormatException('Invalid $location.');
+  }
+  final parsed = DateTime.tryParse(date);
+  if (parsed == null || parsed.toIso8601String().substring(0, 10) != date) {
+    throw FormatException('Invalid $location.');
+  }
+  return date;
 }

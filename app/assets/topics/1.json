@@ -1,0 +1,58 @@
+{
+  "topicId": 1,
+  "overview": {
+    "summary": "Muestra de estudio: las partes de la vía. Consulta las dos secciones disponibles.",
+    "sourceIds": [
+      "boe-anexo-i"
+    ]
+  },
+  "sections": [
+    {
+      "id": "calzada-y-carriles",
+      "heading": "La calzada y los carriles",
+      "concepts": [
+        {
+          "id": "calzada-y-carriles-definiciones",
+          "heading": "Definiciones",
+          "sourceIds": [
+            "boe-anexo-i"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "La calzada es la parte de la carretera dedicada a la circulación de vehículos y está formada por uno o varios carriles. El carril es una banda longitudinal de la calzada, delimitada o no por marcas viales longitudinales, que tiene anchura suficiente para que circule una fila de automóviles que no sean motocicletas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acera-y-arcen",
+      "heading": "La acera y el arcén",
+      "concepts": [
+        {
+          "id": "acera-y-arcen-definiciones",
+          "heading": "Definiciones",
+          "sourceIds": [
+            "boe-anexo-i"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "La acera es la zona longitudinal de la carretera, elevada o no, destinada al tránsito de peatones. El arcén es una franja longitudinal afirmada y contigua a la calzada; no está destinada al uso de vehículos automóviles, salvo en circunstancias excepcionales.\n\nEjemplo: en una carretera con una calzada de dos carriles, una acera junto a un lado y un arcén afirmado junto al otro, los turismos circulan por la calzada, las personas caminan por la acera y los automóviles solo usan el arcén en circunstancias excepcionales."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "boe-anexo-i",
+      "citation": "Agencia Estatal Boletín Oficial del Estado. Real Decreto Legislativo 6/2015, anexo I, puntos 55, 56, 58 y 61.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722&p=20260626&tn=1#ani",
+      "editionDate": "2026-06-26",
+      "reviewDate": "2026-12-26"
+    }
+  ]
+}

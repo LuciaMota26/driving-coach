@@ -33,9 +33,10 @@ class _SyllabusCatalogScreenState extends State<SyllabusCatalogScreen> {
   final FocusNode _catalogFocusNode = FocusNode(
     debugLabel: 'Catalog scroll area',
   );
-  final FocusNode _lessonOneFocusNode = FocusNode(
-    debugLabel: 'Lesson 1 action',
-  );
+  final Map<int, FocusNode> _topicFocusNodes = {
+    for (final id in availableTopicIds)
+      id: FocusNode(debugLabel: 'Lesson $id action'),
+  };
   final ScrollController _scrollController = ScrollController(
     debugLabel: 'Catalog scroll',
   );
@@ -52,12 +53,14 @@ class _SyllabusCatalogScreenState extends State<SyllabusCatalogScreen> {
   void dispose() {
     _backFocusNode.dispose();
     _catalogFocusNode.dispose();
-    _lessonOneFocusNode.dispose();
+    for (final node in _topicFocusNodes.values) {
+      node.dispose();
+    }
     _scrollController.dispose();
     super.dispose();
   }
 
-  Future<void> _openLessonOne(SyllabusTopic topic) async {
+  Future<void> _openTopic(SyllabusTopic topic) async {
     await Navigator.of(context).push(
       MaterialPageRoute<void>(
         builder: (BuildContext context) => TopicDetailScreen(
@@ -69,7 +72,7 @@ class _SyllabusCatalogScreenState extends State<SyllabusCatalogScreen> {
       ),
     );
     if (mounted) {
-      _lessonOneFocusNode.requestFocus();
+      _topicFocusNodes[topic.id]?.requestFocus();
     }
   }
 
@@ -114,8 +117,8 @@ class _SyllabusCatalogScreenState extends State<SyllabusCatalogScreen> {
               child: _CatalogContent(
                 sections: snapshot.data!,
                 controller: _scrollController,
-                lessonOneFocusNode: _lessonOneFocusNode,
-                onOpenTopic: _openLessonOne,
+                topicFocusNodes: _topicFocusNodes,
+                onOpenTopic: _openTopic,
               ),
             );
           },
@@ -198,7 +201,12 @@ class _CatalogAvailabilityNotice extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final tokens = DrivingCoachThemeTokens.of(context);
-    return Text(_sampleAvailabilityNotice, style: tokens.bodyStyle);
+    return Text(
+      availableTopicIds.length == 1
+          ? _sampleAvailabilityNotice
+          : 'Algunos temas aún están en preparación.',
+      style: tokens.bodyStyle,
+    );
   }
 }
 
@@ -206,20 +214,20 @@ class _CatalogContent extends StatelessWidget {
   const _CatalogContent({
     required this.sections,
     required this.controller,
-    required this.lessonOneFocusNode,
+    required this.topicFocusNodes,
     required this.onOpenTopic,
   });
 
   final List<SyllabusSection> sections;
   final ScrollController controller;
-  final FocusNode lessonOneFocusNode;
+  final Map<int, FocusNode> topicFocusNodes;
   final ValueChanged<SyllabusTopic> onOpenTopic;
 
   Widget _sectionCard(int index) {
     return _SectionCard(
       section: sections[index],
       index: index,
-      lessonOneFocusNode: lessonOneFocusNode,
+      topicFocusNodes: topicFocusNodes,
       onOpenTopic: onOpenTopic,
     );
   }
@@ -253,8 +261,10 @@ class _CatalogContent extends StatelessWidget {
                 ],
               ];
         final List<Widget> children = <Widget>[
-          const _CatalogAvailabilityNotice(),
-          const SizedBox(height: DrivingCoachSpacing.cardGap),
+          if (availableTopicIds.length < 38) ...[
+            const _CatalogAvailabilityNotice(),
+            const SizedBox(height: DrivingCoachSpacing.cardGap),
+          ],
           ...cards,
         ];
 
@@ -305,13 +315,13 @@ class _SectionCard extends StatelessWidget {
   const _SectionCard({
     required this.section,
     required this.index,
-    required this.lessonOneFocusNode,
+    required this.topicFocusNodes,
     required this.onOpenTopic,
   });
 
   final SyllabusSection section;
   final int index;
-  final FocusNode lessonOneFocusNode;
+  final Map<int, FocusNode> topicFocusNodes;
   final ValueChanged<SyllabusTopic> onOpenTopic;
 
   @override
@@ -384,7 +394,7 @@ class _SectionCard extends StatelessWidget {
                   Divider(height: 1, thickness: 1, color: dividerColor),
                 _TopicRow(
                   topic: section.topics[i],
-                  focusNode: lessonOneFocusNode,
+                  focusNode: topicFocusNodes[section.topics[i].id],
                   onOpenTopic: onOpenTopic,
                 ),
               ],
@@ -404,14 +414,14 @@ class _TopicRow extends StatelessWidget {
   });
 
   final SyllabusTopic topic;
-  final FocusNode focusNode;
+  final FocusNode? focusNode;
   final ValueChanged<SyllabusTopic> onOpenTopic;
 
   @override
   Widget build(BuildContext context) {
     final tokens = DrivingCoachThemeTokens.of(context);
     final scheme = Theme.of(context).colorScheme;
-    final bool actionable = topic.id == topicDetailTopicId;
+    final bool actionable = focusNode != null;
     final Widget row = Padding(
       padding: const EdgeInsets.symmetric(
         vertical: DrivingCoachSpacing.topicRowVerticalPadding,
@@ -461,7 +471,7 @@ class _TopicRow extends StatelessWidget {
       child: Semantics(
         button: true,
         child: FocusRing(
-          focusNode: focusNode,
+          focusNode: focusNode!,
           borderRadius: BorderRadius.circular(12),
           child: InkWell(
             key: ValueKey('lesson-action-${topic.id}'),
