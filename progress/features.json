@@ -298,7 +298,7 @@
       "requiresSDD": true,
       "specPath": "specs/f003-topic-detail",
       "branch": "feature/f003-topic-detail",
-      "status": "in_review",
+      "status": "awaiting_approval",
       "approvals": [
         {
           "gate": "specification",
@@ -322,7 +322,16 @@
           }
         }
       ],
-      "reviews": []
+      "reviews": [
+        {
+          "phase": "implementation",
+          "target": {
+            "commit": "b942f8717ee9200394b8c8600c92e67217dafbd1"
+          },
+          "verdict": "PASS",
+          "evidence": "Independent Reviewer ran flutter analyze (no issues) and focused Flutter tests for topic detail and syllabus catalog (137 passed), verified the Spanish sample against the pinned BOE definitions, and confirmed approved scope, checkbox-only task updates and fast-forward eligibility. Reused the full 176-test run, verified Windows release artifact and human offline smoke PASS recorded in 03cd3a4 on the identical app tree. No blocking findings."
+        }
+      ]
     }
   ]
 }
