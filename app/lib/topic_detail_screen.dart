@@ -107,7 +107,7 @@ class _TopicDetailScreenState extends State<TopicDetailScreen> {
 class _TopicDetailPending extends StatelessWidget {
   const _TopicDetailPending();
 
-  static const String status = 'Cargando muestra…';
+  static const String status = 'Cargando tema…';
 
   @override
   Widget build(BuildContext context) {
@@ -142,7 +142,7 @@ class _TopicDetailPending extends StatelessWidget {
 class _TopicDetailError extends StatelessWidget {
   const _TopicDetailError();
 
-  static const String message = 'No se pudo cargar la muestra.';
+  static const String message = 'No se pudo cargar el tema.';
 
   @override
   Widget build(BuildContext context) {
@@ -386,13 +386,6 @@ class _TopicDetailContentState extends State<_TopicDetailContent> {
                 ),
                 const SizedBox(height: 16),
               ],
-              if (availableTopicIds.length == 1) ...[
-                Text(
-                  'Esta es solo una muestra del tema 1: no cubre todo su contenido.',
-                  style: tokens.sectionLabelStyle,
-                ),
-                const SizedBox(height: 12),
-              ],
               Semantics(
                 header: true,
                 child: Text(
@@ -403,6 +396,22 @@ class _TopicDetailContentState extends State<_TopicDetailContent> {
               const SizedBox(height: 16),
               if (section == null) ...[
                 Text(widget.detail.overview, style: tokens.bodyStyle),
+                for (
+                  var index = 0;
+                  index < widget.detail.overviewBlocks.length;
+                  index++
+                ) ...[
+                  const SizedBox(height: 16),
+                  Card(
+                    child: Padding(
+                      padding: const EdgeInsets.all(20),
+                      child: LearningBlockView(
+                        key: ValueKey('overview-$index'),
+                        block: widget.detail.overviewBlocks[index],
+                      ),
+                    ),
+                  ),
+                ],
                 const SizedBox(height: 24),
                 _sourceNote(context, widget.detail.overviewSourceIds),
               ] else ...[

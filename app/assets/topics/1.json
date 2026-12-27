@@ -1,26 +1,590 @@
 {
   "topicId": 1,
   "overview": {
-    "summary": "Muestra de estudio: las partes de la vía. Consulta las dos secciones disponibles.",
+    "summary": "Aprende a reconocer quién circula, qué vehículo utiliza y por qué tipo de vía se desplaza. Estas tres preguntas son la base de casi todas las normas de circulación.",
     "sourceIds": [
-      "boe-anexo-i"
+      "boe-anexo-i",
+      "rgv-anexo-ii"
+    ],
+    "blocks": [
+      {
+        "type": "diagram",
+        "title": "El mapa del tema",
+        "image": "assets/illustrations/tema1-mapa.png",
+        "description": "Tres grupos de conceptos: personas, vehículos y vías. Cada grupo reúne definiciones y clasificaciones que se desarrollan en los apartados.",
+        "labels": [
+          {
+            "label": "Personas",
+            "explanation": "Conductor, peatón, titular y tomador del seguro."
+          },
+          {
+            "label": "Vehículos",
+            "explanation": "Clasificación legal, conjuntos, especiales y masas."
+          },
+          {
+            "label": "Vías",
+            "explanation": "Partes, carriles, trazado y tipos de carretera."
+          }
+        ]
+      },
+      {
+        "type": "points",
+        "title": "Cifras para el repaso",
+        "items": [
+          "25 km/h y 250 W: pedaleo asistido.",
+          "45 km/h por construcción: dato clave para distinguir ciclomotores.",
+          "9 plazas contando al conductor: límite de turismo.",
+          "750 kg de MMA: remolque ligero (excepto agrícolas)."
+        ]
+      }
     ]
   },
   "sections": [
     {
-      "id": "calzada-y-carriles",
-      "heading": "La calzada y los carriles",
+      "id": "usuarios",
+      "heading": "1. Personas y responsabilidades",
       "concepts": [
         {
-          "id": "calzada-y-carriles-definiciones",
-          "heading": "Definiciones",
+          "id": "usuarios-conductor",
+          "heading": "¿Quién es el conductor?",
+          "sourceIds": [
+            "boe-anexo-i",
+            "rgv-v13"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Es quien gobierna un vehículo o tiene a su cargo uno o varios animales. En un vehículo de enseñanza con dobles mandos, la ley considera conductor a quien controla los mandos adicionales."
+            },
+            {
+              "type": "table",
+              "title": "Tres situaciones que conviene distinguir",
+              "columns": [
+                "Tipo",
+                "Cómo identificarlo"
+              ],
+              "rows": [
+                [
+                  "Habitual",
+                  "Persona autorizada que usa normalmente el vehículo; se comunica al registro con su consentimiento."
+                ],
+                [
+                  "Profesional",
+                  "Conduce vehículos de motor de transporte de personas o mercancías como actividad laboral principal. Su definición legal se emplea para el permiso por puntos."
+                ],
+                [
+                  "Novel",
+                  "Durante el primer año desde la primera obtención del permiso debe llevarse la señal V-13 (L), salvo las excepciones previstas para permisos anteriores o suspensión del cómputo."
+                ]
+              ]
+            },
+            {
+              "type": "example",
+              "title": "Ejemplo",
+              "text": "Una persona puede ser conductora profesional y habitual al mismo tiempo. No son categorías excluyentes."
+            }
+          ]
+        },
+        {
+          "id": "usuarios-peatones",
+          "heading": "Peatones y acompañantes",
           "sourceIds": [
             "boe-anexo-i"
           ],
           "blocks": [
             {
               "type": "text",
-              "text": "La calzada es la parte de la carretera dedicada a la circulación de vehículos y está formada por uno o varios carriles. El carril es una banda longitudinal de la calzada, delimitada o no por marcas viales longitudinales, que tiene anchura suficiente para que circule una fila de automóviles que no sean motocicletas."
+              "text": "Un peatón se desplaza a pie y no ejerce en ese momento la función de conductor. El término abarca también algunos casos que a primera vista parecen vehículos."
+            },
+            {
+              "type": "points",
+              "title": "También se consideran peatones",
+              "items": [
+                "Quien lleva a pie una bicicleta o un ciclomotor de dos ruedas.",
+                "Quien empuja un cochecito infantil u otro pequeño vehículo no motorizado.",
+                "Una persona con discapacidad que se desplaza al paso en silla de ruedas, motorizada o no."
+              ]
+            },
+            {
+              "type": "example",
+              "title": "Montar no es lo mismo que empujar",
+              "text": "Si vas montada en la bicicleta, eres conductora de un ciclo. Si bajas y la llevas andando, eres peatona."
+            }
+          ]
+        },
+        {
+          "id": "usuarios-titular-seguro",
+          "heading": "Titular, usuario y seguro",
+          "sourceIds": [
+            "boe-anexo-i",
+            "contrato-seguro"
+          ],
+          "blocks": [
+            {
+              "type": "table",
+              "title": "Cada papel tiene su función",
+              "columns": [
+                "Papel",
+                "Función"
+              ],
+              "rows": [
+                [
+                  "Titular",
+                  "El vehículo figura a su nombre en el registro oficial; tiene deberes de mantenimiento e inspección."
+                ],
+                [
+                  "Conductor",
+                  "Se ocupa de conducir con cuidado y atención."
+                ],
+                [
+                  "Tomador del seguro",
+                  "Contrata la póliza con la aseguradora; puede ser una persona distinta de la asegurada."
+                ]
+              ]
+            },
+            {
+              "type": "example",
+              "title": "No siempre eres titular",
+              "text": "Puedes conducir el coche de otra persona y no ser quien contrató su seguro. Los tres papeles no tienen por qué coincidir."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "categorias",
+      "heading": "2. Clasificación de vehículos",
+      "concepts": [
+        {
+          "id": "vehiculos-familias",
+          "heading": "Vehículo, vehículo a motor y automóvil",
+          "sourceIds": [
+            "boe-anexo-i",
+            "rgv-anexo-ii"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Vehículo es la categoría amplia. Un vehículo a motor usa propulsión motorizada y pertenece a esa categoría legal; un automóvil es un tipo de vehículo a motor destinado normalmente a transportar personas, mercancías o a arrastrar otros vehículos con ese fin. Los vehículos especiales no son automóviles."
+            },
+            {
+              "type": "diagram",
+              "title": "Mapa de familias",
+              "image": "assets/illustrations/tema1-familias.png",
+              "description": "El conjunto de vehículos incluye los vehículos a motor y otros tipos excluidos de esa definición. Los automóviles y los especiales autopropulsados son ejemplos de vehículos a motor.",
+              "labels": [
+                {
+                  "label": "Vehículo",
+                  "explanation": "Categoría general: incluye también bicicletas y remolques."
+                },
+                {
+                  "label": "Vehículo a motor",
+                  "explanation": "La definición reglamentaria excluye expresamente cinco grupos, aunque tengan motor."
+                },
+                {
+                  "label": "Automóvil",
+                  "explanation": "Turismo, moto, autobús, camión y otros vehículos destinados al transporte."
+                },
+                {
+                  "label": "Vehículo especial",
+                  "explanation": "Diseñado para tareas concretas, como trabajar en el campo o realizar obras."
+                }
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Trampa de examen",
+              "text": "Según el Reglamento General de Vehículos, no se clasifican como vehículos a motor los ciclomotores, tranvías, vehículos para personas de movilidad reducida, ciclos de pedaleo asistido ni VMP. El remolque, por su parte, no es autopropulsado."
+            }
+          ]
+        },
+        {
+          "id": "vehiculos-ligeros",
+          "heading": "Ciclos, ciclomotores y movilidad personal",
+          "sourceIds": [
+            "boe-anexo-i",
+            "rgv-anexo-ii"
+          ],
+          "blocks": [
+            {
+              "type": "table",
+              "title": "Cifras para distinguirlos",
+              "columns": [
+                "Categoría",
+                "Dato clave"
+              ],
+              "rows": [
+                [
+                  "Ciclo / bicicleta",
+                  "El ciclo se mueve principalmente por esfuerzo muscular; la bicicleta es un ciclo de dos ruedas."
+                ],
+                [
+                  "Pedaleo asistido",
+                  "Motor auxiliar de hasta 250 W de potencia nominal continua; deja de asistir al dejar de pedalear o antes de llegar a 25 km/h."
+                ],
+                [
+                  "Ciclomotor (2 ruedas)",
+                  "Velocidad de fabricación de hasta 45 km/h; combustión hasta 50 cm³ o eléctrico hasta 4 kW de potencia nominal continua según la Ley de Tráfico."
+                ],
+                [
+                  "Ciclomotor (3 ruedas)",
+                  "Hasta 45 km/h; límite de 50 cm³ en motores de chispa o 4 kW para los demás, según el tipo de potencia definido legalmente."
+                ],
+                [
+                  "Cuadriciclo ligero",
+                  "Categoría europea L6e. El RGV indica hasta 45 km/h, dos plazas y 425 kg en orden de marcha (sin baterías en eléctricos); potencia de hasta 4 o 6 kW según homologación."
+                ],
+                [
+                  "VMP",
+                  "Una plaza, propulsión eléctrica y velocidad de diseño entre 6 y 25 km/h. Admite sillín solo si tiene autoequilibrado."
+                ],
+                [
+                  "Movilidad reducida",
+                  "Diseñado específicamente para personas con limitación física; tara hasta 350 kg y velocidad de construcción en llano hasta 45 km/h."
+                ]
+              ]
+            },
+            {
+              "type": "note",
+              "title": "No mezcles magnitudes",
+              "text": "El anexo I de la Ley de Tráfico describe el ciclomotor de cuatro ruedas con un límite de 350 kg de masa en vacío sin baterías. La clasificación vigente del RGV utiliza 425 kg en orden de marcha para el cuadriciclo ligero. Son conceptos y textos distintos; identifica cuál pregunta el test."
+            },
+            {
+              "type": "note",
+              "title": "Vehículo personal ligero",
+              "text": "La clasificación añadida al RGV distingue velocidad de fabricación de 6–25 km/h si su peso es inferior a 25 kg, o de 6–14 km/h si es superior a 25 kg. Es una subcategoría distinta de la definición general de VMP; las reglas específicas se estudian en el tema 30."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "automoviles-conjuntos",
+      "heading": "3. Automóviles y conjuntos",
+      "concepts": [
+        {
+          "id": "automoviles-tipos",
+          "heading": "Transporte de personas y mercancías",
+          "sourceIds": [
+            "boe-anexo-i",
+            "rgv-anexo-ii"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Una motocicleta puede tener dos ruedas o sidecar con tres ruedas asimétricas. Se distingue del ciclomotor si supera 50 cm³ en combustión o 45 km/h por construcción. El automóvil de tres ruedas tiene las ruedas colocadas simétricamente; el cuadriciclo pesado pertenece a la categoría L7e."
+            },
+            {
+              "type": "table",
+              "title": "Identifica la finalidad y las plazas",
+              "columns": [
+                "Vehículo",
+                "Característica distintiva"
+              ],
+              "rows": [
+                [
+                  "Turismo",
+                  "Personas: mínimo cuatro ruedas, hasta 9 plazas contando al conductor."
+                ],
+                [
+                  "Autobús / autocar",
+                  "Personas y equipajes: más de 9 plazas; incluye al trolebús."
+                ],
+                [
+                  "Autobús articulado",
+                  "Dos partes rígidas conectadas por una articulación que permite el paso de pasajeros."
+                ],
+                [
+                  "Camión",
+                  "Mercancías: cabina separada de la carrocería, cuatro ruedas o más, hasta 9 plazas."
+                ],
+                [
+                  "Furgón / furgoneta",
+                  "Mercancías: cabina integrada en la carrocería, cuatro ruedas o más, hasta 9 plazas."
+                ],
+                [
+                  "Mixto adaptable",
+                  "Personas y/o mercancías, hasta 9 plazas; permite cambiar parte de la zona de carga por asientos."
+                ],
+                [
+                  "Derivado de turismo",
+                  "Carrocería de turismo, una sola fila de asientos y uso de servicios o mercancías."
+                ],
+                [
+                  "Autocaravana",
+                  "Vehículo adaptado como alojamiento: zona para sentarse, dormir, cocinar y guardar objetos."
+                ]
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Dato clave",
+              "text": "El número de plazas cuenta al conductor. La diferencia entre camión y furgón no se basa solo en su tamaño: fíjate en la integración de la cabina."
+            }
+          ]
+        },
+        {
+          "id": "automoviles-remolques",
+          "heading": "Remolques y conjuntos",
+          "sourceIds": [
+            "boe-anexo-i",
+            "rgv-anexo-ii"
+          ],
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Dos formas de enganchar una carga",
+              "image": "assets/illustrations/tema1-conjuntos.png",
+              "description": "Un tren de carretera lleva un remolque apoyado en sus ruedas. En un vehículo articulado, el semirremolque apoya una parte sustancial de su masa sobre el tractocamión.",
+              "labels": [
+                {
+                  "label": "Remolque",
+                  "explanation": "No tiene propulsión propia. Lo arrastra otro vehículo."
+                },
+                {
+                  "label": "Semirremolque",
+                  "explanation": "Parte de su masa descansa sobre el automóvil que lo arrastra."
+                },
+                {
+                  "label": "Tractocamión",
+                  "explanation": "Vehículo diseñado principalmente para arrastrar semirremolques."
+                }
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Clasificación de conjuntos",
+              "columns": [
+                "Conjunto",
+                "Composición"
+              ],
+              "rows": [
+                [
+                  "Tren de carretera",
+                  "Vehículo de motor + remolque."
+                ],
+                [
+                  "Vehículo articulado",
+                  "Vehículo de motor + semirremolque."
+                ],
+                [
+                  "Caravana",
+                  "Remolque o semirremolque acondicionado como vivienda, para usar su habitáculo estacionado."
+                ]
+              ]
+            },
+            {
+              "type": "note",
+              "title": "750 kg",
+              "text": "Un remolque ligero tiene una MMA de hasta 750 kg (excluidos los agrícolas en esta clasificación). No confundas su MMA con el peso real que tenga en ese momento."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "especiales-masas",
+      "heading": "4. Vehículos especiales y masas",
+      "concepts": [
+        {
+          "id": "especiales-funciones",
+          "heading": "Vehículos especiales",
+          "sourceIds": [
+            "boe-anexo-i",
+            "rgv-anexo-ii"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Se construyen para labores concretas y pueden quedar exceptuados de determinadas exigencias técnicas o sobrepasar permanentemente límites de dimensiones o masas. Pueden ser autopropulsados o remolcados."
+            },
+            {
+              "type": "table",
+              "title": "Clasifícalos por el trabajo que hacen",
+              "columns": [
+                "Tipo",
+                "Función"
+              ],
+              "rows": [
+                [
+                  "Tractor agrícola",
+                  "Arrastra, empuja, lleva o acciona equipos para trabajos agrícolas."
+                ],
+                [
+                  "Tractocarro",
+                  "Transporta productos dentro del campo."
+                ],
+                [
+                  "Motocultor",
+                  "Máquina de un eje que suele manejarse a pie mediante manceras."
+                ],
+                [
+                  "Máquina agrícola automotriz / portador",
+                  "Realiza tareas agrícolas o transporta máquinas agrícolas."
+                ],
+                [
+                  "Remolque agrícola",
+                  "Transporta carga y se engancha a otro vehículo agrícola."
+                ],
+                [
+                  "Tractor de obras / servicios",
+                  "Arrastra o empuja equipos destinados a obras o a servicios."
+                ],
+                [
+                  "Máquina automotriz de obras / servicios",
+                  "Realiza con propulsión propia el trabajo para el que fue construida."
+                ],
+                [
+                  "Máquina remolcada de obras / servicios",
+                  "Necesita ser arrastrada o empujada al trasladarse."
+                ]
+              ]
+            },
+            {
+              "type": "note",
+              "title": "No todos los aperos son vehículos",
+              "text": "Los útiles agrícolas sin motor destinados a preparar o trabajar el terreno están excluidos de la definición de vehículo; también se excluye cierta maquinaria agrícola remolcada de menos de 750 kg de masa."
+            }
+          ]
+        },
+        {
+          "id": "masas-definiciones",
+          "heading": "Tara, masa real y MMA",
+          "sourceIds": [
+            "boe-anexo-i"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "La masa máxima autorizada (MMA) es un límite administrativo; la masa en carga cambia con lo que transportas. La tara incluye el vehículo equipado, sin carga ni personas y con la dotación reglamentaria completa."
+            },
+            {
+              "type": "diagram",
+              "title": "Una misma furgoneta, tres magnitudes",
+              "image": "assets/illustrations/tema1-masas.png",
+              "description": "Ejemplo hipotético con tara 1.500 kg, conductor y carga de 600 kg en total, y MMA 2.800 kg. La masa real es 2.100 kg.",
+              "labels": [
+                {
+                  "label": "Tara",
+                  "explanation": "1.500 kg: vehículo equipado, sin ocupantes ni mercancías."
+                },
+                {
+                  "label": "Masa en carga",
+                  "explanation": "2.100 kg: tara más 600 kg de personas y carga."
+                },
+                {
+                  "label": "MMA",
+                  "explanation": "2.800 kg: máximo autorizado para ese vehículo cargado."
+                }
+              ]
+            },
+            {
+              "type": "example",
+              "title": "Cuenta la carga disponible",
+              "text": "Con una MMA hipotética de 2.800 kg y una masa real de 2.100 kg quedan 700 kg de margen respecto al total autorizado. También hay que respetar los límites que correspondan a cada eje."
+            },
+            {
+              "type": "points",
+              "title": "Términos adicionales",
+              "items": [
+                "Masa por eje: peso transmitido al suelo por las ruedas de ese eje.",
+                "Grupo de dos ejes: tándem; de tres ejes: tándem triaxial."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calzada-y-carriles",
+      "heading": "5. Calzada, carriles y plataforma",
+      "concepts": [
+        {
+          "id": "calzada-y-carriles-definiciones",
+          "heading": "Anatomía de la carretera",
+          "sourceIds": [
+            "boe-anexo-i",
+            "ley-carreteras"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "La calzada es la zona por la que circulan vehículos. Cada carril es una banda longitudinal suficientemente ancha para una fila de automóviles distintos de las motocicletas. No necesita estar delimitado por pintura para ser un carril."
+            },
+            {
+              "type": "diagram",
+              "title": "Vista superior de una carretera",
+              "image": "assets/illustrations/tema1-via.png",
+              "description": "De arriba abajo: arcén, carril, carril y arcén. La calzada comprende los dos carriles; la plataforma, según la definición de tráfico, reúne calzada y arcenes.",
+              "labels": [
+                {
+                  "label": "Calzada",
+                  "explanation": "Espacio formado por los carriles."
+                },
+                {
+                  "label": "Carril",
+                  "explanation": "Una parte longitudinal de la calzada."
+                },
+                {
+                  "label": "Arcén",
+                  "explanation": "Franja afirmada contigua a la calzada; no es un carril ordinario."
+                },
+                {
+                  "label": "Plataforma",
+                  "explanation": "Calzada más arcenes en la definición de la Ley de Tráfico."
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "title": "Otros elementos",
+              "items": [
+                "Mediana: separa dos calzadas y no está destinada a circular.",
+                "Berma: zona situada entre el arcén exterior y la cuneta o el talud.",
+                "Firme: estructura de capas que soporta el tránsito."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Dos definiciones de plataforma",
+              "text": "En la Ley de Tráfico se define como calzada más arcenes. La terminología técnica de la Ley de Carreteras incluye también mediana y bermas afirmadas. Para preguntas de tráfico, identifica el contexto."
+            }
+          ]
+        },
+        {
+          "id": "calzada-carriles-especiales",
+          "heading": "Carriles con una finalidad concreta",
+          "sourceIds": [
+            "boe-anexo-i",
+            "ley-carreteras",
+            "rgc"
+          ],
+          "blocks": [
+            {
+              "type": "table",
+              "title": "No todos los carriles hacen lo mismo",
+              "columns": [
+                "Tipo",
+                "Finalidad"
+              ],
+              "rows": [
+                [
+                  "Aceleración",
+                  "Adaptar la velocidad al incorporarse a la calzada principal; quien se incorpora debe ceder el paso."
+                ],
+                [
+                  "Deceleración",
+                  "Permitir salir de la calzada principal y reducir la velocidad en el carril de salida."
+                ],
+                [
+                  "VAO",
+                  "Reservado o habilitado para vehículos de alta ocupación según las condiciones señalizadas."
+                ],
+                [
+                  "Adicional para circulación lenta",
+                  "Permite separar los vehículos más lentos del tráfico principal."
+                ]
+              ]
             }
           ]
         }
@@ -28,18 +592,236 @@
     },
     {
       "id": "acera-y-arcen",
-      "heading": "La acera y el arcén",
+      "heading": "6. Otros espacios y trazado",
       "concepts": [
         {
           "id": "acera-y-arcen-definiciones",
-          "heading": "Definiciones",
+          "heading": "Peatones, ciclistas y arcén",
+          "sourceIds": [
+            "boe-anexo-i",
+            "rgc"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "La acera se destina a peatones; una zona peatonal puede incluir aceras, plazas y paseos. El refugio protege al peatón dentro de la propia calzada. El arcén, en cambio, es una franja de la carretera contigua a la calzada."
+            },
+            {
+              "type": "note",
+              "title": "Uso del arcén",
+              "text": "Los ciclos, ciclomotores, vehículos de tracción animal, determinados vehículos especiales y otros usuarios previstos en el art. 36 deben usar el arcén derecho cuando no tengan una vía propia y sea transitable y suficiente. Si no lo es, emplean solo la parte imprescindible de calzada. No es un carril normal para turismos."
+            },
+            {
+              "type": "table",
+              "title": "Vías ciclistas",
+              "columns": [
+                "Tipo",
+                "Ubicación"
+              ],
+              "rows": [
+                [
+                  "Carril-bici",
+                  "Junto a la calzada."
+                ],
+                [
+                  "Carril-bici protegido",
+                  "Separado físicamente de la calzada y de la acera."
+                ],
+                [
+                  "Acera-bici",
+                  "Sobre la acera y señalizada."
+                ],
+                [
+                  "Pista-bici",
+                  "Independiente de las carreteras, segregada del tráfico motorizado."
+                ],
+                [
+                  "Senda ciclable",
+                  "Compartida por peatones y ciclos, separada del tráfico motorizado, suele estar en zonas abiertas."
+                ]
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Otros vehículos",
+              "text": "La circulación de otros vehículos en vías ciclistas requiere la autorización y señalización que corresponda. En una zona de plataforma única, los peatones tienen prioridad en cualquier punto de la calzada."
+            }
+          ]
+        },
+        {
+          "id": "via-cruces",
+          "heading": "Cruces y espacios auxiliares",
+          "sourceIds": [
+            "boe-anexo-i",
+            "ley-carreteras"
+          ],
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Reconoce cada lugar",
+              "items": [
+                "Intersección: cruce de trayectorias de vehículos al mismo nivel.",
+                "Glorieta: intersección con circulación alrededor de una isleta central. Las glorietas partidas no son propiamente glorietas.",
+                "Paso a nivel: cruce de carretera o vía con ferrocarril a la misma altura.",
+                "Enlace: alguna trayectoria cruza otra a distinto nivel (por ejemplo, con un puente).",
+                "Isleta: zona que separa o guía los movimientos de vehículos.",
+                "Apartadero: ensanche destinado a que un vehículo pueda apartarse.",
+                "Parada de transporte público y zona de estacionamiento: espacios habilitados para esas funciones."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Palabras que parecen iguales",
+              "text": "La parada de transporte público es un lugar. En cambio, parada como inmovilización significa menos de dos minutos sin que el conductor abandone el vehículo. Una detención responde a necesidades del tráfico, una norma o una emergencia; estacionamiento es el resto de inmovilizaciones."
+            }
+          ]
+        },
+        {
+          "id": "via-perfil",
+          "heading": "Cambios de dirección y pendiente",
+          "sourceIds": [
+            "ley-carreteras",
+            "norma-perfil"
+          ],
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Perfil y trazado",
+              "image": "assets/illustrations/tema1-perfil.png",
+              "description": "Una recta mantiene la dirección; una curva la modifica. En el perfil vertical, un resalto sobresale hacia arriba y un badén baja respecto al nivel próximo.",
+              "labels": [
+                {
+                  "label": "Recta / curva",
+                  "explanation": "Cambio de dirección visto desde arriba."
+                },
+                {
+                  "label": "Rasante",
+                  "explanation": "Perfil longitudinal de la carretera; puede ascender, descender o ser horizontal."
+                },
+                {
+                  "label": "Cambio de rasante",
+                  "explanation": "Transición entre pendientes diferentes; una cresta puede reducir la visibilidad."
+                },
+                {
+                  "label": "Resalto / badén",
+                  "explanation": "Abultamiento hacia arriba frente a depresión hacia abajo."
+                }
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Visibilidad",
+              "text": "No presupongas que una curva o una cresta permiten ver la trayectoria completa. Los perfiles del esquema son didácticos, no representan una carretera a escala."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tipos-vias",
+      "heading": "7. Tipos de vías",
+      "concepts": [
+        {
+          "id": "vias-poblado",
+          "heading": "Dentro y fuera de poblado",
           "sourceIds": [
             "boe-anexo-i"
           ],
           "blocks": [
             {
               "type": "text",
-              "text": "La acera es la zona longitudinal de la carretera, elevada o no, destinada al tránsito de peatones. El arcén es una franja longitudinal afirmada y contigua a la calzada; no está destinada al uso de vehículos automóviles, salvo en circunstancias excepcionales.\n\nEjemplo: en una carretera con una calzada de dos carriles, una acera junto a un lado y un arcén afirmado junto al otro, los turismos circulan por la calzada, las personas caminan por la acera y los automóviles solo usan el arcén en circunstancias excepcionales."
+              "text": "Las señales de entrada y salida delimitan el poblado a efectos de tráfico. Una travesía es un tramo de carretera que atraviesa ese espacio, salvo cuando dispone de una variante accesible que excluye su consideración como tal."
+            },
+            {
+              "type": "diagram",
+              "title": "Ubicación de las vías",
+              "image": "assets/illustrations/tema1-poblado.png",
+              "description": "Un tramo de carretera atraviesa una población; las calles interiores son vías urbanas y los tramos públicos fuera de poblado son interurbanos.",
+              "labels": [
+                {
+                  "label": "Vía urbana",
+                  "explanation": "Dentro de poblado, excluidas las travesías."
+                },
+                {
+                  "label": "Travesía",
+                  "explanation": "Tramo de carretera que discurre por poblado, con la excepción legal de la alternativa viaria con acceso."
+                },
+                {
+                  "label": "Vía interurbana",
+                  "explanation": "Vía pública situada fuera de poblado."
+                }
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Situaciones especiales",
+              "text": "Un área de prioridad residencial puede restringir accesos o circulación por decisión municipal. Una ruta escolar segura favorece desplazamientos escolares a pie, en transporte público o por medios no motorizados."
+            }
+          ]
+        },
+        {
+          "id": "vias-carreteras",
+          "heading": "Autopista, autovía y convencional",
+          "sourceIds": [
+            "boe-anexo-i",
+            "ley-carreteras"
+          ],
+          "blocks": [
+            {
+              "type": "table",
+              "title": "Compara su estructura",
+              "columns": [
+                "Tipo",
+                "Calzadas y accesos"
+              ],
+              "rows": [
+                [
+                  "Autopista",
+                  "Calzadas separadas por sentido (salvo excepciones), sin acceso de propiedades colindantes ni cruces a nivel; para automóviles."
+                ],
+                [
+                  "Autovía",
+                  "Calzadas separadas por sentido (salvo excepciones), accesos a propiedades limitados y sin cruces a nivel."
+                ],
+                [
+                  "Vía para automóviles",
+                  "Una única calzada, acceso totalmente limitado a propiedades y uso exclusivo para automóviles; se identifica por su señalización específica."
+                ],
+                [
+                  "Carretera convencional",
+                  "No cumple las características de ninguna de las tres anteriores."
+                ]
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Trampa frecuente",
+              "text": "No se distinguen autopistas y autovías por el número de carriles ni por el peaje. La diferencia que debes recordar aquí es el régimen de acceso a las propiedades colindantes."
+            }
+          ]
+        },
+        {
+          "id": "vias-servicios",
+          "heading": "Vías complementarias y descanso",
+          "sourceIds": [
+            "ley-carreteras"
+          ],
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Nombres que conviene reconocer",
+              "items": [
+                "Circunvalación: rodea total o parcialmente una población y conecta carreteras.",
+                "Vía de servicio: tramo paralelo y secundario, conectado a la carretera en ciertos puntos, que da acceso a propiedades cercanas.",
+                "Camino de servicio: vía auxiliar para accesos o actividades específicas; un camino agrícola sirve a las explotaciones del campo.",
+                "Área de servicio: puede incluir combustible, restauración, alojamiento y reparación.",
+                "Área de descanso: permite parar temporalmente fuera de la zona de circulación para descansar."
+              ]
+            },
+            {
+              "type": "example",
+              "title": "Recapitulación",
+              "text": "Antes de aplicar una norma, identifica quién circula, qué clase de vehículo utiliza, qué parte de la vía ocupa y qué tipo de carretera es. Esa clasificación será la base de las reglas de los temas siguientes."
             }
           ]
         }
@@ -49,10 +831,50 @@
   "sources": [
     {
       "id": "boe-anexo-i",
-      "citation": "Agencia Estatal Boletín Oficial del Estado. Real Decreto Legislativo 6/2015, anexo I, puntos 55, 56, 58 y 61.",
+      "citation": "BOE · Real Decreto Legislativo 6/2015, Ley de Tráfico, arts. 2, 3 y 10; anexo I, puntos 1–39 y 54–85.",
       "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722&p=20260626&tn=1#ani",
-      "editionDate": "2026-06-26",
-      "reviewDate": "2026-12-26"
+      "reviewDate": "2026-12-27",
+      "editionDate": "2026-06-26"
+    },
+    {
+      "id": "rgv-anexo-ii",
+      "citation": "BOE · Real Decreto 2822/1998, Reglamento General de Vehículos, anexo II (A: definiciones; B: clasificación por construcción).",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826&p=20260626&tn=1#iia",
+      "reviewDate": "2026-12-27",
+      "editionDate": "2026-06-26"
+    },
+    {
+      "id": "rgv-v13",
+      "citation": "BOE · Reglamento General de Vehículos, anexo XI, señal V-13 (conductor novel).",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826&p=20260626&tn=1#v-13",
+      "reviewDate": "2026-12-27",
+      "editionDate": "2026-06-26"
+    },
+    {
+      "id": "contrato-seguro",
+      "citation": "BOE · Ley 50/1980, de Contrato de Seguro, arts. 7 y 8.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1980-22501#a7",
+      "reviewDate": "2026-12-27"
+    },
+    {
+      "id": "ley-carreteras",
+      "citation": "BOE · Ley 37/2015, de Carreteras, arts. 2, 3 y 26 y anexo I (definiciones).",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10439#ani",
+      "reviewDate": "2026-12-27"
+    },
+    {
+      "id": "rgc",
+      "citation": "BOE · Real Decreto 1428/2003, Reglamento General de Circulación, arts. 35, 36, 72 y 77.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-27",
+      "editionDate": "2026-06-26"
+    },
+    {
+      "id": "norma-perfil",
+      "citation": "BOE · Orden FOM/534/2014, Norma 8.1-IC de señalización vertical, apartados 7.6 y 7.7 (perfil e inclinación).",
+      "url": "https://www.boe.es/boe/dias/2014/04/05/pdfs/BOE-A-2014-3654.pdf#page=209",
+      "reviewDate": "2026-12-27",
+      "editionDate": "2014-04-05"
     }
   ]
 }

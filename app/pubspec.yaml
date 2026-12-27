@@ -60,6 +60,7 @@ flutter:
   assets:
     - assets/syllabus_catalog.json
     - assets/topics/
+    - assets/illustrations/
     - assets/fonts/bodonimoda/OFL.txt
     - assets/fonts/inter/OFL.txt
 

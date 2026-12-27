@@ -192,7 +192,7 @@ class _CatalogError extends StatelessWidget {
 }
 
 const String _sampleAvailabilityNotice =
-    'Solo el tema 1 incluye una muestra de estudio. '
+    'El tema 1 ya está disponible para estudiar. '
     'Los demás temas se muestran solo en el índice.';
 
 class _CatalogAvailabilityNotice extends StatelessWidget {

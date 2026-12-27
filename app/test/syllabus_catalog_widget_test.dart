@@ -43,7 +43,7 @@ final List<_ThemeCase> _themeCases = <_ThemeCase>[
 const String _pendingStatus = 'Cargando temario…';
 const String _errorMessage = 'No se pudo cargar el temario.';
 const String _catalogNotice =
-    'Solo el tema 1 incluye una muestra de estudio. '
+    'El tema 1 ya está disponible para estudiar. '
     'Los demás temas se muestran solo en el índice.';
 
 void main() {

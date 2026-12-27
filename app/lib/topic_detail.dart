@@ -12,15 +12,18 @@ class TopicDetail {
     required this.topicId,
     required this.overview,
     required List<String> overviewSourceIds,
+    List<LearningBlock> overviewBlocks = const [],
     required List<TopicDetailSection> sections,
     required List<TopicDetailSource> sources,
   }) : overviewSourceIds = List.unmodifiable(overviewSourceIds),
+       overviewBlocks = List.unmodifiable(overviewBlocks),
        sections = List.unmodifiable(sections),
        sources = List.unmodifiable(sources);
 
   final int topicId;
   final String overview;
   final List<String> overviewSourceIds;
+  final List<LearningBlock> overviewBlocks;
   final List<TopicDetailSection> sections;
   final List<TopicDetailSource> sources;
 }
@@ -185,6 +188,9 @@ Future<TopicDetail> loadTopicDetail(
     topicId: expectedTopicId,
     overview: _text(overview['summary'], 'Overview summary'),
     overviewSourceIds: refs(overview['sourceIds']),
+    overviewBlocks: overview['blocks'] == null
+        ? const []
+        : _list(overview['blocks'], 'Overview blocks').map(_block).toList(),
     sections: sections,
     sources: sources,
   );

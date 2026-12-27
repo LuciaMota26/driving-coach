@@ -36,7 +36,7 @@ final List<_ThemeCase> _themeCases = <_ThemeCase>[
 const List<double> _responsiveWidths = <double>[320, 799, 800, 1400];
 
 const String _catalogNotice =
-    'Solo el tema 1 incluye una muestra de estudio. '
+    'El tema 1 ya está disponible para estudiar. '
     'Los demás temas se muestran solo en el índice.';
 
 File _findPinnedRequirements() {

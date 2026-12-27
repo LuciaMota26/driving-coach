@@ -2,6 +2,7 @@ import 'dart:convert';
 
 import 'package:driving_coach/topic_detail.dart';
 import 'package:flutter/foundation.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {
@@ -24,7 +25,7 @@ void main() {
       loadTopicDetail(() async => jsonEncode(value), expectedTopicId: id);
 
   test(
-    'reads published assets and keeps original sample definitions and source',
+    'reads published assets and retains stable original section IDs',
     () async {
       for (final id in availableTopicIds) {
         final result = await loadTopicDetail(
@@ -41,14 +42,20 @@ void main() {
         containsAll(['calzada-y-carriles', 'acera-y-arcen']),
       );
       expect(
-        result.sections.first.concepts.first.blocks.first.text,
+        result.sections
+            .singleWhere((s) => s.id == 'calzada-y-carriles')
+            .concepts
+            .first
+            .blocks
+            .first
+            .text,
         contains('calzada'),
       );
       expect(
         result.sources.first.citation,
         contains('Real Decreto Legislativo 6/2015'),
       );
-      expect(result.sources.first.reviewDate, '2026-12-26');
+      expect(result.sources.first.reviewDate, '2026-12-27');
       expect(() => result.sections.clear(), throwsUnsupportedError);
       expect(
         () => result.sections.first.concepts.clear(),
@@ -59,8 +66,26 @@ void main() {
 
   test('can load a different catalog ID and variable section count', () async {
     final value = record()..['topicId'] = 38;
-    (value['sections'] as List).removeLast();
+    final sections = value['sections'] as List;
+    sections.removeRange(1, sections.length);
     expect((await load(value, id: 38)).sections, hasLength(1));
+  });
+
+  test('pilot includes seven sections and all diagrams are bundled', () async {
+    final result = await load(record());
+    expect(result.sections, hasLength(7));
+    expect(result.overviewBlocks, isNotEmpty);
+    final diagrams = [
+      ...result.overviewBlocks,
+      ...result.sections.expand((s) => s.concepts).expand((c) => c.blocks),
+    ].where((b) => b.type == LearningBlockType.diagram);
+    expect(diagrams, hasLength(7));
+    for (final diagram in diagrams) {
+      expect(diagram.labels, isNotEmpty);
+      expect(diagram.image, isNotNull);
+      final bytes = await rootBundle.load(diagram.image!);
+      expect(bytes.lengthInBytes, greaterThan(0));
+    }
   });
 
   test('rejects invalid ID and missing data', () async {

@@ -124,7 +124,7 @@ void main() {
     await tester.tap(find.byKey(section1));
     await tester.pumpAndSettle();
     expect(
-      find.text(detail.sections.last.concepts.first.blocks.first.text!),
+      find.text(detail.sections[1].concepts.first.blocks.first.text!),
       findsOneWidget,
     );
   });
@@ -155,14 +155,14 @@ void main() {
       await tester.tap(find.byKey(section1));
       await tester.pumpAndSettle();
       expect(
-        find.text(detail.sections.last.concepts.first.blocks.first.text!),
+        find.text(detail.sections[1].concepts.first.blocks.first.text!),
         findsOneWidget,
       );
       tester.view.physicalSize = const Size(1200, 800);
       await tester.pumpAndSettle();
       expect(find.byKey(sidebar), findsOneWidget);
       expect(
-        find.text(detail.sections.last.concepts.first.blocks.first.text!),
+        find.text(detail.sections[1].concepts.first.blocks.first.text!),
         findsOneWidget,
       );
       expect(reads, 1);
@@ -209,7 +209,10 @@ void main() {
       findsOneWidget,
     );
     expect(
-      find.descendant(of: detailScreen, matching: find.byIcon(Icons.arrow_back)),
+      find.descendant(
+        of: detailScreen,
+        matching: find.byIcon(Icons.arrow_back),
+      ),
       findsOneWidget,
     );
     pending.complete(content);
@@ -221,7 +224,7 @@ void main() {
     testWidgets('invalid content shows a safe error: $invalid', (tester) async {
       await start(tester, readTopic: () async => invalid);
       await openTopic(tester);
-      expect(find.text('No se pudo cargar la muestra.'), findsOneWidget);
+      expect(find.text('No se pudo cargar el tema.'), findsOneWidget);
       expect(find.text(detail.overview), findsNothing);
       expect(find.byKey(sidebar), findsNothing);
       await back(tester);
@@ -236,6 +239,7 @@ void main() {
       final section = (data['sections'] as List).first as Map<String, dynamic>;
       final concept =
           (section['concepts'] as List).first as Map<String, dynamic>;
+      section['concepts'] = [concept];
       concept['blocks'] = [
         {'type': 'text', 'text': 'Plain text'},
         {
