@@ -1,0 +1,351 @@
+{
+  "topicId": 4,
+  "overview": {
+    "summary": "Aprende a elegir el carril correcto, circular por el arcén cuando corresponda y reconocer las vías y carriles especiales. El espacio de seguridad y la anticipación son tan importantes como la posición del vehículo.",
+    "sourceIds": [
+      "rgc",
+      "reforma"
+    ],
+    "blocks": [
+      {
+        "type": "points",
+        "title": "Mapa del tema",
+        "items": [
+          "Posición en la calzada",
+          "Usuarios del arcén",
+          "Carriles especiales",
+          "Emergencias y separaciones"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "rgc",
+      "citation": "BOE — Reglamento General de Circulación, RD 1428/2003, texto consolidado y reforma de 2026.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-27"
+    },
+    {
+      "id": "reforma",
+      "citation": "BOE — RD 518/2026, protección de usuarios vulnerables; vigente desde octubre de 2026.",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-27"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sentido",
+      "heading": "1. Sentido y posición",
+      "concepts": [
+        {
+          "id": "derecha",
+          "heading": "Circulación por la derecha",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Como norma general, circula por la derecha y lo más cerca posible del borde, manteniendo un margen seguro. En una calzada de doble sentido no invadas el sentido contrario salvo cuando una maniobra permitida lo requiera."
+            },
+            {
+              "type": "points",
+              "title": "Según la vía",
+              "items": [
+                "Con dos carriles, uno en cada sentido, utiliza el de tu derecha.",
+                "Con tres carriles delimitados por líneas discontinuas y doble sentido, el central se reserva para adelantamientos y giros a la izquierda; nunca circules por el situado más a tu izquierda.",
+                "Rodea isletas y refugios por la derecha, salvo que la señalización o el sentido único permitan otra opción."
+              ]
+            },
+            {
+              "type": "diagram",
+              "title": "Carriles y sentido",
+              "image": "assets/illustrations/tema4-carriles.png",
+              "description": "La posición depende del sentido y del número de carriles.",
+              "labels": [
+                {
+                  "label": "Derecha",
+                  "explanation": "Carril ordinario fuera de poblado."
+                },
+                {
+                  "label": "Centro",
+                  "explanation": "En una calzada de tres carriles de doble sentido, solo para maniobras permitidas."
+                }
+              ]
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "reforma"
+          ]
+        },
+        {
+          "id": "varios",
+          "heading": "Varios carriles en el mismo sentido",
+          "blocks": [
+            {
+              "type": "table",
+              "title": "Elección de carril",
+              "columns": [
+                "Situación",
+                "Regla general"
+              ],
+              "rows": [
+                [
+                  "Fuera de poblado",
+                  "Derecho; otros si lo aconsejan tráfico o vía sin entorpecer."
+                ],
+                [
+                  "En poblado (no autopista/autovía)",
+                  "Con carriles delimitados, el que convenga al destino; no cambiar sin motivo."
+                ],
+                [
+                  "Tres o más carriles fuera de poblado",
+                  "Camiones y furgones de MMA > 3.500 kg, especiales no obligados a arcén y conjuntos de más de 7 m: derecho y contiguo."
+                ]
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Carril no es arcén",
+              "text": "Los carriles están destinados a la circulación normal; el arcén tiene reglas propias."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "reforma"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arcen",
+      "heading": "2. Utilización del arcén",
+      "concepts": [
+        {
+          "id": "obligados",
+          "heading": "Quién debe usarlo",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Si no hay espacio específicamente destinado",
+              "items": [
+                "Ciclos, ciclomotores, vehículos de tracción animal, vehículos para personas de movilidad reducida y especiales de MMA hasta 3.500 kg.",
+                "Vehículos en seguimiento de ciclistas.",
+                "Vehículos de MMA hasta 3.500 kg que, por emergencia, circulan anormalmente despacio y perturban gravemente el tráfico."
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Utiliza el arcén derecho si es suficiente y transitable; si no, solo la parte imprescindible de la calzada. Los ciclistas pueden circular en columna de dos; si falta un arcén suficiente, deben ponerse en fila de uno en tramos sin visibilidad, cuando afecten a la fluidez o con oscuridad o mala visibilidad. En autovías, cuando se permita su circulación, deben ir por el arcén."
+            },
+            {
+              "type": "note",
+              "title": "Adelantamientos entre usuarios del arcén",
+              "text": "Salvo bicicletas, los vehículos obligados a usar el arcén no pueden adelantar si permanecen en paralelo más de 15 segundos o recorren así más de 200 m."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "reforma"
+          ]
+        },
+        {
+          "id": "motos",
+          "heading": "Motocicletas y retenciones",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Desde octubre de 2026, en los tramos habilitados y señalizados, las motocicletas pueden utilizar el arcén derecho en retenciones con tráfico detenido, en fila de una, sin superar 30 km/h y respetando a quienes deben usar el arcén."
+            },
+            {
+              "type": "note",
+              "title": "No es general",
+              "text": "No convierte el arcén en un carril libre para evitar cualquier atasco."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "reforma"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "especiales",
+      "heading": "3. Carriles especiales",
+      "concepts": [
+        {
+          "id": "reservados",
+          "heading": "Bus, VAO y carriles reservados",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Respeta la señalización",
+              "items": [
+                "Bus y taxi: solo vehículos autorizados por la señal; no invadir para circular.",
+                "Carril bici: espacio reservado a ciclos según señalización.",
+                "VAO: motocicletas, turismos sin remolque y mixtos adaptables, con ocupación mínima según señalización. Vehículos autorizados con V-15 o tarjeta de estacionamiento de movilidad reducida pueden ir con solo su conductor; autobuses de MMA superior a 3.500 kg y articulados si se autoriza el tramo, así como emergencias en servicio."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "VAO",
+              "text": "La ocupación y las excepciones concretas se comprueban en la señalización del tramo."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "reforma"
+          ]
+        },
+        {
+          "id": "variables",
+          "heading": "Reversible, sentido contrario y adicional",
+          "blocks": [
+            {
+              "type": "table",
+              "title": "Diferencias",
+              "columns": [
+                "Tipo",
+                "Usuarios / condiciones"
+              ],
+              "rows": [
+                [
+                  "Reversible",
+                  "Delimitación con marcas dobles discontinuas y semáforos de carril. Luz de cruce día y noche."
+                ],
+                [
+                  "Sentido contrario al habitual por fluidez",
+                  "Turismos sin remolque y motocicletas; 60–80 km/h salvo señal inferior. Luz de cruce siempre."
+                ],
+                [
+                  "Sentido contrario por obras",
+                  "Pueden admitirse todos los vehículos autorizados en la vía si no se prohíbe."
+                ],
+                [
+                  "Adicional circunstancial",
+                  "Luz de cruce día y noche; 60–80 km/h salvo señal inferior."
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "text": "En los carriles de sentido normal contiguos al habilitado en sentido contrario también se usa la luz de cruce; si queda un solo carril en ese sentido, se aplican los límites 60–80 salvo señalización inferior."
+            },
+            {
+              "type": "note",
+              "title": "No confundir",
+              "text": "El mero hecho de estar en un reversible no impone automáticamente la horquilla 60–80."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "reforma"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "retenciones",
+      "heading": "4. Retenciones y condiciones adversas",
+      "concepts": [
+        {
+          "id": "corredor",
+          "heading": "Corredor de emergencia",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "En retenciones en autopista o autovía, facilita el paso de vehículos prioritarios: abre un corredor entre el carril más a la izquierda y el inmediatamente contiguo."
+            },
+            {
+              "type": "diagram",
+              "title": "Abrir un corredor",
+              "image": "assets/illustrations/tema4-emergencia.png",
+              "description": "Desplaza los vehículos hacia los lados sin bloquear el paso.",
+              "labels": [
+                {
+                  "label": "Carril izquierdo",
+                  "explanation": "Se aproxima al lado izquierdo."
+                },
+                {
+                  "label": "Demás carriles",
+                  "explanation": "Se aproximan hacia su derecha."
+                }
+              ]
+            },
+            {
+              "type": "note",
+              "title": "No lo ocupes",
+              "text": "El hueco es para la emergencia, no para avanzar más rápido."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "reforma"
+          ]
+        },
+        {
+          "id": "nieve",
+          "heading": "Nieve y hielo",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Con nieve o hielo, adapta la velocidad y evita maniobras bruscas. Desde octubre de 2026, si la nieve dificulta la circulación en autopista o autovía, está prohibido adelantar y se debe circular por el carril derecho; con tres o más carriles por sentido también puede usarse el contiguo al derecho."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "reforma"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distancias",
+      "heading": "5. Separaciones de seguridad",
+      "concepts": [
+        {
+          "id": "frontal",
+          "heading": "Distancia longitudinal",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Deja espacio para detenerte si frena el vehículo de delante, considerando velocidad, adherencia, visibilidad y tiempo de reacción."
+            },
+            {
+              "type": "points",
+              "title": "Margen para adelantamientos",
+              "items": [
+                "Si no pretendes adelantar, deja espacio para que otro pueda adelantarte con seguridad.",
+                "Vehículos de MMA superior a 3.500 kg o conjuntos/vehículos de más de 10 m: al menos 50 m en los casos en que rige esta regla.",
+                "Excepciones al margen para adelantar: poblado, prohibición de adelantar, varios carriles en el mismo sentido o tráfico saturado."
+              ]
+            },
+            {
+              "type": "example",
+              "title": "Calzada mojada",
+              "text": "Aumenta la separación porque aumenta la distancia de frenado."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "reforma"
+          ]
+        },
+        {
+          "id": "lateral",
+          "heading": "Distancia lateral",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Deja margen lateral suficiente. Para adelantar ciclistas, cumple la separación mínima de 1,5 m y las reglas de cambio de carril y velocidad estudiadas en el tema 3."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "reforma"
+          ]
+        }
+      ]
+    }
+  ]
+}

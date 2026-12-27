@@ -1,0 +1,213 @@
+{
+  "topicId": 14,
+  "overview": {
+    "summary": "Cuando se altera el uso normal de la carretera, la señalización provisional y los elementos de balizamiento te indican por dónde circular, dónde no entrar y cómo superar el peligro.",
+    "sourceIds": [
+      "rgc",
+      "senales"
+    ],
+    "blocks": [
+      {
+        "type": "points",
+        "title": "Identifica",
+        "items": [
+          "Señalización provisional",
+          "Delimitadores y barreras",
+          "Guías del trazado",
+          "Sistemas de contención"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "rgc",
+      "citation": "BOE — Reglamento General de Circulación, RD 1428/2003, texto consolidado y reforma de 2026.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-27"
+    },
+    {
+      "id": "senales",
+      "citation": "BOE — RD 465/2025, nuevo catálogo oficial de señales y marcas viales (anexo I), vigente desde julio de 2025.",
+      "url": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-27"
+    }
+  ],
+  "sections": [
+    {
+      "id": "circunstancial",
+      "heading": "1. Señalización circunstancial",
+      "concepts": [
+        {
+          "id": "obras",
+          "heading": "Obras y otras incidencias",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Fondos de señalización provisional",
+              "image": "assets/illustrations/tema14-fondos.png",
+              "description": "Distingue obras de otras alteraciones temporales.",
+              "labels": [
+                {
+                  "label": "Amarillo",
+                  "explanation": "Obras o conservación en señales cuyo fondo habitual sería blanco."
+                },
+                {
+                  "label": "Naranja",
+                  "explanation": "Otras circunstancias que modifican el régimen habitual."
+                },
+                {
+                  "label": "Señal habitual",
+                  "explanation": "Sigue siendo válida si no contradice la provisional."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "La señalización circunstancial y el balizamiento que modifican la utilización normal de la vía prevalecen sobre semáforos, señales verticales y marcas viales. Las órdenes de los agentes prevalecen sobre todas."
+            },
+            {
+              "type": "note",
+              "title": "Paneles de mensaje variable",
+              "text": "También pueden imponer instrucciones obligatorias. No todos sus mensajes son simples recomendaciones."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "senales"
+          ]
+        },
+        {
+          "id": "personal",
+          "heading": "Señales del personal autorizado",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "En obras, los trabajadores habilitados pueden regular el paso mediante paletas reglamentarias; en otros supuestos, personal autorizado puede señalizar conforme al reglamento. Obedece sus indicaciones cuando actúen dentro de sus funciones."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "senales"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "delimitadores",
+      "heading": "2. Dispositivos delimitadores y de barrera",
+      "concepts": [
+        {
+          "id": "barreras",
+          "heading": "Elementos que cierran el paso",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Delimitación de una zona cerrada",
+              "image": "assets/illustrations/tema14-barreras.png",
+              "description": "Ejemplos esquemáticos de balizamiento.",
+              "labels": [
+                {
+                  "label": "Barrera",
+                  "explanation": "No pasar cuando la vía o carril está cerrado."
+                },
+                {
+                  "label": "Conos",
+                  "explanation": "Delimitan el espacio utilizable."
+                },
+                {
+                  "label": "Panel direccional provisional",
+                  "explanation": "Indica por dónde no se puede pasar y guía el recorrido."
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "title": "Otros dispositivos",
+              "items": [
+                "Barrera o semibarrera móvil: prohíbe temporalmente el paso si cierra o se mueve.",
+                "Luces rojas fijas: impiden el paso.",
+                "Luces amarillas fijas o intermitentes: impiden pasar por la línea imaginaria que las une, cuando constituyen un cierre de balizamiento."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "senales"
+          ]
+        },
+        {
+          "id": "borde",
+          "heading": "Guía y percepción del trazado",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Señales de balizamiento",
+              "items": [
+                "Hitos de arista: señalan los bordes de la carretera.",
+                "Hitos de vértice: marcan separación de corrientes de tráfico.",
+                "Paneles direccionales permanentes: guían la curva y advierten de su peligrosidad.",
+                "Captafaros y balizas: ayudan a percibir el trazado, sobre todo de noche."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Guía no es acceso",
+              "text": "No circules por la zona que los dispositivos delimitan como cerrada."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "senales"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "contencion",
+      "heading": "3. Sistemas de contención y paso seguro",
+      "concepts": [
+        {
+          "id": "proteccion",
+          "heading": "Barreras de seguridad",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Barreras metálicas, pretiles y otros sistemas de contención limitan las consecuencias de una salida de vía o impacto. No son zonas destinadas a circular; conserva distancia lateral y evita detenerte junto a ellas si existe un lugar más seguro."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "senales"
+          ]
+        },
+        {
+          "id": "paso",
+          "heading": "Cómo atravesar un tramo de obras",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Secuencia práctica",
+              "items": [
+                "Observa la preseñalización y reduce velocidad progresivamente.",
+                "Respeta límites temporales y separación.",
+                "Sigue el carril guiado por conos, paneles o marcas.",
+                "Mantén margen con trabajadores, maquinaria y otros usuarios.",
+                "Recupera el régimen ordinario cuando la señalización lo indique."
+              ]
+            },
+            {
+              "type": "example",
+              "title": "Marcas blancas y amarillas incompatibles",
+              "text": "Sigue las temporales aplicables de la obra, no las antiguas que conducen hacia la zona cerrada."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "senales"
+          ]
+        }
+      ]
+    }
+  ]
+}

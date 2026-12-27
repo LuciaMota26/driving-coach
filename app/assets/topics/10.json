@@ -1,0 +1,601 @@
+{
+  "topicId": 10,
+  "overview": {
+    "summary": "Aprende a reconocer las señales por forma, color y función antes de memorizar los pictogramas. El catálogo oficial se actualizó en julio de 2025; en 2026 deben estudiarse también sus novedades.",
+    "sourceIds": [
+      "rgc",
+      "senales",
+      "dgt-catalogo"
+    ],
+    "blocks": [
+      {
+        "type": "points",
+        "title": "Estudia por familias",
+        "items": [
+          "Peligro: anticipar",
+          "Prioridad: quién pasa",
+          "Prohibición: qué no puedes hacer",
+          "Obligación: qué debes hacer",
+          "Indicación: información y orientación"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "rgc",
+      "citation": "BOE — Reglamento General de Circulación, RD 1428/2003, texto consolidado y reforma de 2026.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-27"
+    },
+    {
+      "id": "senales",
+      "citation": "BOE — RD 465/2025, nuevo catálogo oficial de señales y marcas viales (anexo I), vigente desde julio de 2025.",
+      "url": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-27"
+    },
+    {
+      "id": "dgt-catalogo",
+      "citation": "DGT — Actualización del catálogo oficial de señales de tráfico, junio de 2025.",
+      "url": "https://www.dgt.es/comunicacion/notas-de-prensa/20250610-el-gobierno-aprueba-la-actualizacion-del-catalogo-oficial-de-senales-de-trafico/index.html",
+      "reviewDate": "2026-12-27"
+    }
+  ],
+  "sections": [
+    {
+      "id": "familias",
+      "heading": "1. Lenguaje visual",
+      "concepts": [
+        {
+          "id": "formas",
+          "heading": "Familias de señales",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Forma y función",
+              "image": "assets/illustrations/tema10-formas.png",
+              "description": "Reconoce la familia antes de interpretar el símbolo.",
+              "labels": [
+                {
+                  "label": "Triángulo rojo",
+                  "explanation": "Advertencia de peligro."
+                },
+                {
+                  "label": "Círculo rojo",
+                  "explanation": "Prohibición o restricción."
+                },
+                {
+                  "label": "Círculo azul",
+                  "explanation": "Obligación."
+                },
+                {
+                  "label": "Rectángulo",
+                  "explanation": "Indicación, orientación o información."
+                },
+                {
+                  "label": "STOP",
+                  "explanation": "Octógono rojo: detención obligatoria."
+                }
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Excepciones importantes",
+              "text": "El ceda el paso es un triángulo invertido, STOP es octogonal y la calzada con prioridad se indica con un rombo amarillo. No todas las señales azules son obligaciones: distingue el círculo del rectángulo."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "senales",
+            "dgt-catalogo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "peligro",
+      "heading": "2. Advertencia de peligro (P)",
+      "concepts": [
+        {
+          "id": "anticipacion",
+          "heading": "Intersecciones, geometría y firme",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Peligros frecuentes",
+              "items": [
+                "P-1 y variantes: intersección con prioridad sobre otras vías; P-2: intersección con prioridad a la derecha.",
+                "P-3: proximidad de semáforos; P-4: glorieta.",
+                "P-13/P-14: curvas peligrosas; P-15: perfil irregular; P-16: fuerte pendiente.",
+                "P-17: estrechamiento; P-18: obras; P-19: firme deslizante.",
+                "P-25: circulación en ambos sentidos; P-26: desprendimientos; P-27: muelle.",
+                "P-28: proyección de gravilla; P-29: viento transversal; P-31: congestión."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Qué exige un peligro",
+              "text": "Reduce la velocidad y adapta tu conducción al riesgo; una señal de peligro no establece por sí sola una cifra de velocidad."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "senales",
+            "dgt-catalogo"
+          ]
+        },
+        {
+          "id": "vulnerables",
+          "heading": "Usuarios y nuevos riesgos",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Otros peligros",
+              "items": [
+                "P-20a: paso para peatones; P-20b: zona con elevado tránsito peatonal; P-20c: pasos para peatones y ciclistas.",
+                "P-21: niños; P-22: ciclistas; P-23: animales domésticos; P-24: animales en libertad.",
+                "P-24a: jabalíes; P-33: visibilidad reducida; P-35: trenzado de trayectorias.",
+                "P-5 a P-11: puentes móviles y cruces ferroviarios, entre otros. P-50: otros peligros."
+              ]
+            },
+            {
+              "type": "diagram",
+              "title": "Peligros: ejemplos visuales",
+              "image": "assets/illustrations/tema10-peligros.png",
+              "description": "Ilustraciones didácticas simplificadas; consulta el catálogo oficial para los pictogramas exactos.",
+              "labels": [
+                {
+                  "label": "Curva",
+                  "explanation": "Anticipa y reduce antes de entrar."
+                },
+                {
+                  "label": "Obras",
+                  "explanation": "Adapta velocidad y sigue balizamiento."
+                },
+                {
+                  "label": "Semáforo",
+                  "explanation": "Prepárate para detenerte."
+                }
+              ]
+            },
+            {
+              "type": "diagram",
+              "title": "Nuevos riesgos del catálogo",
+              "image": "assets/illustrations/tema10-novedades.png",
+              "description": "Pictogramas esquemáticos de tres novedades o rediseños.",
+              "labels": [
+                {
+                  "label": "P-24a",
+                  "explanation": "Posible cruce de jabalíes."
+                },
+                {
+                  "label": "P-33",
+                  "explanation": "Tramo con pérdida frecuente de visibilidad."
+                },
+                {
+                  "label": "P-35",
+                  "explanation": "Trayectorias que se entrecruzan entre confluencia y bifurcación."
+                }
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Novedades",
+              "text": "El catálogo es único y se está implantando progresivamente; no presupongas que todas las señales antiguas han desaparecido."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "senales",
+            "dgt-catalogo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prioridad",
+      "heading": "3. Señales de prioridad",
+      "concepts": [
+        {
+          "id": "ceder",
+          "heading": "Ceda el paso y STOP",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Prioridad en intersecciones",
+              "image": "assets/illustrations/tema10-prioridad.png",
+              "description": "Dos formas diferentes y dos obligaciones diferentes.",
+              "labels": [
+                {
+                  "label": "R-1",
+                  "explanation": "Ceder el paso; detenerse solo si hace falta."
+                },
+                {
+                  "label": "R-2",
+                  "explanation": "Detención completa obligatoria y ceder el paso."
+                },
+                {
+                  "label": "R-3",
+                  "explanation": "Calzada con prioridad."
+                },
+                {
+                  "label": "R-4",
+                  "explanation": "Fin de calzada con prioridad."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "En STOP detente en la línea de detención o, si no la hay, antes de la intersección. Si desde allí no ves suficientemente, vuelve a detenerte en el lugar seguro donde tengas visibilidad."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "senales",
+            "dgt-catalogo"
+          ]
+        },
+        {
+          "id": "estrecho",
+          "heading": "Pasos estrechos",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "R-5 indica que debes ceder el paso al sentido contrario antes de entrar si impedirías su paso. R-6 indica que tienes prioridad respecto al sentido contrario. No fuerces el paso si otro vehículo ya está dentro."
+            },
+            {
+              "type": "example",
+              "title": "Puente estrecho",
+              "text": "La flecha roja relativa a tu dirección advierte de que no tienes preferencia."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "senales",
+            "dgt-catalogo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prohibiciones",
+      "heading": "4. Prohibiciones y restricciones (R)",
+      "concepts": [
+        {
+          "id": "entrada",
+          "heading": "Prohibición de entrada",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Acceso prohibido",
+              "image": "assets/illustrations/tema10-entrada.png",
+              "description": "Ejemplos de prohibición según el destinatario.",
+              "labels": [
+                {
+                  "label": "R-100",
+                  "explanation": "Circulación prohibida para todos en ambos sentidos."
+                },
+                {
+                  "label": "R-101",
+                  "explanation": "Entrada prohibida desde ese acceso."
+                },
+                {
+                  "label": "R-102",
+                  "explanation": "Entrada prohibida a vehículos de motor."
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "title": "Otras prohibiciones",
+              "items": [
+                "El símbolo determina a qué tipo de vehículo o usuario se dirige: motocicletas, camiones, ciclos, peatones o VMP, entre otros.",
+                "Las señales relativas a mercancías peligrosas distinguen categorías específicas.",
+                "R-120 regula la entrada de vehículos según criterios ambientales; atiende las condiciones del panel y la normativa local."
+              ]
+            },
+            {
+              "type": "diagram",
+              "title": "Nuevos modos de movilidad",
+              "image": "assets/illustrations/tema10-movilidad.png",
+              "description": "Prohibiciones específicas del catálogo actualizado.",
+              "labels": [
+                {
+                  "label": "R-118",
+                  "explanation": "Prohíbe entrada a VMP."
+                },
+                {
+                  "label": "R-119",
+                  "explanation": "Prohíbe entrada a ciclos y VMP."
+                },
+                {
+                  "label": "R-120",
+                  "explanation": "Prohíbe según criterios ambientales especificados en panel o cartel."
+                }
+              ]
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "senales",
+            "dgt-catalogo"
+          ]
+        },
+        {
+          "id": "limites",
+          "heading": "Restricciones de paso y velocidad",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Restricciones cuantitativas",
+              "image": "assets/illustrations/tema10-restricciones.png",
+              "description": "Compara la característica de tu vehículo con el límite indicado.",
+              "labels": [
+                {
+                  "label": "R-201",
+                  "explanation": "Prohíbe pasar si la masa real en carga supera la indicada (no la MMA)."
+                },
+                {
+                  "label": "R-203",
+                  "explanation": "Longitud máxima."
+                },
+                {
+                  "label": "R-204",
+                  "explanation": "Anchura máxima."
+                },
+                {
+                  "label": "R-205",
+                  "explanation": "Altura máxima."
+                }
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Otros límites",
+              "columns": [
+                "Señal",
+                "Significado"
+              ],
+              "rows": [
+                [
+                  "R-200",
+                  "Prohibido pasar sin detenerse."
+                ],
+                [
+                  "R-202",
+                  "Límite de masa por eje."
+                ],
+                [
+                  "R-300",
+                  "Separación mínima entre vehículos."
+                ],
+                [
+                  "R-301",
+                  "Velocidad máxima."
+                ],
+                [
+                  "R-302 / R-303",
+                  "Giro a derecha / izquierda prohibido; izquierda también impide cambio de sentido."
+                ],
+                [
+                  "R-304",
+                  "Cambio de sentido prohibido."
+                ],
+                [
+                  "R-305 / R-306",
+                  "Adelantamiento prohibido / para camiones."
+                ]
+              ]
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "senales",
+            "dgt-catalogo"
+          ]
+        },
+        {
+          "id": "parada",
+          "heading": "Parada y estacionamiento",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Parada frente a estacionamiento",
+              "image": "assets/illustrations/tema10-parking.png",
+              "description": "Fíjate en el número de trazos rojos.",
+              "labels": [
+                {
+                  "label": "R-307",
+                  "explanation": "No parar ni estacionar."
+                },
+                {
+                  "label": "R-308",
+                  "explanation": "No estacionar; parada permitida si no está prohibida por otra norma."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Las variantes con fechas o zonas delimitan el periodo de prohibición. La regla se aplica en el lado de la calzada donde está la señal, desde ella hasta la siguiente intersección salvo indicación distinta."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "senales",
+            "dgt-catalogo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "obligaciones",
+      "heading": "5. Obligación y fin",
+      "concepts": [
+        {
+          "id": "obligatorias",
+          "heading": "Señales circulares azules",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Obligaciones",
+              "image": "assets/illustrations/tema10-obligacion.png",
+              "description": "La forma circular azul impone una conducta.",
+              "labels": [
+                {
+                  "label": "Dirección",
+                  "explanation": "Solo los movimientos que permite la flecha."
+                },
+                {
+                  "label": "Glorieta",
+                  "explanation": "Sentido obligatorio de giro."
+                },
+                {
+                  "label": "Velocidad mínima",
+                  "explanation": "No circular por debajo salvo justificación."
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "title": "Más casos",
+              "items": [
+                "Paso obligatorio por el lado indicado de un refugio.",
+                "Vías reservadas para determinados usuarios.",
+                "Cadenas u otros dispositivos antideslizantes cuando se exige.",
+                "Alumbrado de corto alcance obligatorio."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "No confundir",
+              "text": "La velocidad recomendada suele ser una indicación rectangular, no una obligación circular."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "senales",
+            "dgt-catalogo"
+          ]
+        },
+        {
+          "id": "fin",
+          "heading": "Fin de una restricción",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Las señales R-500 y siguientes ponen fin a las restricciones concretas o a las prohibiciones que indica su significado. El fin de una limitación específica de velocidad no elimina los límites genéricos."
+            },
+            {
+              "type": "example",
+              "title": "Fin de 60",
+              "text": "Vuelves al límite aplicable por vía y vehículo, sin superar otra señal vigente."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "senales",
+            "dgt-catalogo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "indicaciones",
+      "heading": "6. Indicación, orientación y paneles",
+      "concepts": [
+        {
+          "id": "orientacion",
+          "heading": "Información y servicios",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Qué indican",
+              "items": [
+                "Inicio y fin de autopista, autovía o vía reservada para automóviles.",
+                "Poblado, sentido único, zonas peatonales o de circulación especial, túnel y carriles.",
+                "Estacionamiento, parada de transporte público, servicios y áreas de descanso.",
+                "Preseñalización de destinos, direcciones, localización, confirmación y rutas."
+              ]
+            },
+            {
+              "type": "diagram",
+              "title": "Señales de indicación",
+              "image": "assets/illustrations/tema10-indicaciones.png",
+              "description": "Ejemplos de señales rectangulares y cuadradas.",
+              "labels": [
+                {
+                  "label": "P",
+                  "explanation": "Estacionamiento."
+                },
+                {
+                  "label": "Flecha",
+                  "explanation": "Sentido único."
+                },
+                {
+                  "label": "70",
+                  "explanation": "Velocidad aconsejada, no límite máximo."
+                }
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Colores de orientación",
+              "text": "En general, los carteles de autopista y autovía son azules; los de carretera convencional, blancos. Pueden existir colores específicos de destinos turísticos, urbanos o servicios."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "senales",
+            "dgt-catalogo"
+          ]
+        },
+        {
+          "id": "paneles",
+          "heading": "Paneles complementarios",
+          "blocks": [
+            {
+              "type": "table",
+              "title": "Cómo cambian la señal",
+              "columns": [
+                "Panel",
+                "Interpretación"
+              ],
+              "rows": [
+                [
+                  "Distancia",
+                  "Desde aquí hasta comienzo de la condición indicada."
+                ],
+                [
+                  "Longitud",
+                  "Extensión del tramo afectado."
+                ],
+                [
+                  "Horario o fecha",
+                  "Cuándo resulta aplicable."
+                ],
+                [
+                  "Símbolo de vehículo",
+                  "Destinatario de la señal."
+                ],
+                [
+                  "EXCEPTO",
+                  "Usuarios que quedan fuera de la prescripción."
+                ]
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Consulta completa",
+              "text": "Hay centenares de señales y variantes. Las familias y ejemplos de esta lección son una guía de estudio; el catálogo oficial del BOE, incluido en las referencias, es el inventario completo."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "senales",
+            "dgt-catalogo"
+          ]
+        }
+      ]
+    }
+  ]
+}

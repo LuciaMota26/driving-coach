@@ -1,0 +1,460 @@
+{
+  "topicId": 5,
+  "overview": {
+    "summary": "Las señales y distintivos del propio vehículo identifican su función, sus características o un peligro. Aprende a distinguirlos de las señales verticales de la vía.",
+    "sourceIds": [
+      "rgv",
+      "rgc",
+      "v16",
+      "eco"
+    ],
+    "blocks": [
+      {
+        "type": "points",
+        "title": "Distingue cuatro familias",
+        "items": [
+          "Matrículas",
+          "Función y características",
+          "Peligro y carga",
+          "Clasificación ambiental"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "rgv",
+      "citation": "BOE — Reglamento General de Vehículos, RD 2822/1998, anexos IX, XI, XII y XVIII.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826&p=20260626&tn=1",
+      "reviewDate": "2026-12-27"
+    },
+    {
+      "id": "rgc",
+      "citation": "BOE — Reglamento General de Circulación, RD 1428/2003, texto consolidado y reforma de 2026.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-27"
+    },
+    {
+      "id": "v16",
+      "citation": "DGT — Dispositivos de preseñalización V16 conectados y certificados.",
+      "url": "https://www.dgt.es/muevete-con-seguridad/tecnologia-e-innovacion-en-carretera/dispositivos-de-presenalizacion-v16/",
+      "reviewDate": "2026-12-27"
+    },
+    {
+      "id": "eco",
+      "citation": "DGT — Distintivo ambiental.",
+      "url": "https://www.dgt.es/nuestros-servicios/tu-vehiculo/tus-vehiculos/distintivo-ambiental/",
+      "reviewDate": "2026-12-27"
+    }
+  ],
+  "sections": [
+    {
+      "id": "matriculas",
+      "heading": "1. Matrículas",
+      "concepts": [
+        {
+          "id": "placas",
+          "heading": "Identificación del vehículo",
+          "blocks": [
+            {
+              "type": "table",
+              "title": "Placas habituales",
+              "columns": [
+                "Vehículo",
+                "Aspecto y ubicación"
+              ],
+              "rows": [
+                [
+                  "Turismo",
+                  "Blanca con caracteres negros, delante y detrás."
+                ],
+                [
+                  "Motocicleta",
+                  "Blanca con caracteres negros, detrás."
+                ],
+                [
+                  "Ciclomotor",
+                  "Amarilla con caracteres negros, detrás."
+                ],
+                [
+                  "Remolque hasta 750 kg MMA",
+                  "Repite matrícula del tractor, detrás."
+                ],
+                [
+                  "Remolque de más de 750 kg MMA",
+                  "Matrícula propia roja y también la del tractor, detrás."
+                ],
+                [
+                  "Vehículo especial",
+                  "Fondo blanco y caracteres rojos."
+                ]
+              ]
+            },
+            {
+              "type": "diagram",
+              "title": "Remolques y matrículas",
+              "image": "assets/illustrations/tema5-remolques.png",
+              "description": "La MMA determina si se necesita matrícula propia.",
+              "labels": [
+                {
+                  "label": "≤ 750 kg",
+                  "explanation": "Solo la que identifica al vehículo tractor."
+                },
+                {
+                  "label": "> 750 kg",
+                  "explanation": "Propia del remolque y del tractor."
+                }
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Visibilidad",
+              "text": "Deben ser legibles, no quedar cubiertas por carga ni por accesorios."
+            },
+            {
+              "type": "note",
+              "title": "Viajes por la Unión Europea",
+              "text": "Si la matrícula española lleva la banda europea y la E, no necesitas una V-7 separada para circular por otros países de la UE."
+            }
+          ],
+          "sourceIds": [
+            "rgv",
+            "rgc",
+            "v16",
+            "eco"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "servicio",
+      "heading": "2. Función y servicio",
+      "concepts": [
+        {
+          "id": "emergencia",
+          "heading": "Vehículos prioritarios y especiales",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Luces especiales",
+              "image": "assets/illustrations/tema5-balizas.png",
+              "description": "Diferencia azul de emergencia y amarillo de advertencia.",
+              "labels": [
+                {
+                  "label": "V-1 azul",
+                  "explanation": "Vehículo prioritario en servicio urgente."
+                },
+                {
+                  "label": "V-2 amarillo auto",
+                  "explanation": "Vehículo u obstáculo que debe advertir de su presencia según las reglas."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "La señal V-1 identifica policía, bomberos, protección civil y asistencia sanitaria en servicio urgente. La V-2 advierte, por ejemplo, de ciertos vehículos de obras, especiales o cuya presencia puede suponer peligro. No confiere prioridad por sí sola."
+            }
+          ],
+          "sourceIds": [
+            "rgv",
+            "rgc",
+            "v16",
+            "eco"
+          ]
+        },
+        {
+          "id": "otros",
+          "heading": "Otras señales de servicio",
+          "blocks": [
+            {
+              "type": "table",
+              "title": "Reconoce su función",
+              "columns": [
+                "Código",
+                "Significado"
+              ],
+              "rows": [
+                [
+                  "V-3",
+                  "Vehículo policial."
+                ],
+                [
+                  "V-7",
+                  "Identificación de nacionalidad española (E)."
+                ],
+                [
+                  "V-8",
+                  "Identificación de nacionalidad extranjera."
+                ],
+                [
+                  "V-9",
+                  "Servicio público."
+                ],
+                [
+                  "V-10",
+                  "Transporte escolar."
+                ],
+                [
+                  "V-11",
+                  "Transporte de mercancías peligrosas."
+                ],
+                [
+                  "V-12",
+                  "Ensayos o investigación."
+                ],
+                [
+                  "V-14",
+                  "Aprendizaje de conducción."
+                ],
+                [
+                  "V-17 / V-18",
+                  "Taxi libre / alumbrado de taxímetro."
+                ],
+                [
+                  "V-21 / V-22",
+                  "Acompañamiento de transporte especial / ciclistas."
+                ],
+                [
+                  "V-23",
+                  "Marcado reflectante de vehículos largos/pesados de mercancías y sus remolques."
+                ],
+                [
+                  "V-24",
+                  "Vehículo de auxilio en vía pública."
+                ],
+                [
+                  "V-26",
+                  "Vehículo de uso compartido."
+                ],
+                [
+                  "V-27",
+                  "Advertencia de peligro virtual conectada."
+                ]
+              ]
+            }
+          ],
+          "sourceIds": [
+            "rgv",
+            "rgc",
+            "v16",
+            "eco"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caracteristicas",
+      "heading": "3. Características del vehículo",
+      "concepts": [
+        {
+          "id": "limites",
+          "heading": "Velocidad, longitud y conductor",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Distintivos de identificación",
+              "image": "assets/illustrations/tema5-caracteristicas.png",
+              "description": "Esquemas de aspecto reconocible, no plantillas homologadas.",
+              "labels": [
+                {
+                  "label": "V-4",
+                  "explanation": "Velocidad máxima limitada."
+                },
+                {
+                  "label": "V-5",
+                  "explanation": "Vehículo lento."
+                },
+                {
+                  "label": "V-6",
+                  "explanation": "Vehículo largo."
+                },
+                {
+                  "label": "V-13",
+                  "explanation": "Conductor novel."
+                }
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Condiciones",
+              "columns": [
+                "Código",
+                "Cuándo aparece"
+              ],
+              "rows": [
+                [
+                  "V-4",
+                  "Vehículo limitado por sus características a una velocidad máxima."
+                ],
+                [
+                  "V-5",
+                  "Vehículo que por construcción no puede superar 40 km/h."
+                ],
+                [
+                  "V-6",
+                  "Vehículo o conjunto de más de 12 m."
+                ],
+                [
+                  "V-13",
+                  "L verde de conductor novel durante el primer año."
+                ],
+                [
+                  "V-15",
+                  "Persona con movilidad reducida, en condiciones reglamentarias."
+                ],
+                [
+                  "V-19",
+                  "ITV favorable: adhesivo de inspección."
+                ]
+              ]
+            },
+            {
+              "type": "note",
+              "title": "V-6 y V-5",
+              "text": "Rectángulo amarillo con borde rojo para largo; triángulo de peligro para lento."
+            }
+          ],
+          "sourceIds": [
+            "rgv",
+            "rgc",
+            "v16",
+            "eco"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "peligro",
+      "heading": "4. Señalización de un peligro",
+      "concepts": [
+        {
+          "id": "v16",
+          "heading": "V-16 conectada",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Desde el 1 de enero de 2026, en España la señal V-16 conectada y certificada es el dispositivo reglamentario para señalizar la inmovilización de los vehículos sujetos a esa obligación. Los antiguos triángulos y balizas sin conexión ya no sirven como sustituto reglamentario para esos vehículos."
+            },
+            {
+              "type": "points",
+              "title": "Uso",
+              "items": [
+                "Mantén el dispositivo accesible.",
+                "Actívalo y colócalo en el punto más alto que puedas alcanzar sin exponerte al tráfico.",
+                "Su conexión transmite la ubicación a la plataforma DGT 3.0; no equivale a llamar al 112."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Comprueba la certificación",
+              "text": "No cualquier luz amarilla es una V-16 conectada válida."
+            }
+          ],
+          "sourceIds": [
+            "rgv",
+            "rgc",
+            "v16",
+            "eco"
+          ]
+        },
+        {
+          "id": "carga",
+          "heading": "V-20",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Panel reflectante con franjas diagonales rojas y blancas para señalizar una carga que sobresale por detrás. Si ocupa todo el ancho, se utilizan dos paneles formando una V invertida. Se desarrolla en el tema 8."
+            }
+          ],
+          "sourceIds": [
+            "rgv",
+            "rgc",
+            "v16",
+            "eco"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ambiente",
+      "heading": "5. Distintivos ambientales",
+      "concepts": [
+        {
+          "id": "etiquetas",
+          "heading": "Clasificación ambiental",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Cuatro categorías",
+              "image": "assets/illustrations/tema5-ambiental.png",
+              "description": "Esquema de colores de las categorías de la DGT.",
+              "labels": [
+                {
+                  "label": "0",
+                  "explanation": "Azul."
+                },
+                {
+                  "label": "ECO",
+                  "explanation": "Azul y verde."
+                },
+                {
+                  "label": "C",
+                  "explanation": "Verde."
+                },
+                {
+                  "label": "B",
+                  "explanation": "Amarillo."
+                }
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Orientación general",
+              "columns": [
+                "Etiqueta",
+                "Vehículos típicos"
+              ],
+              "rows": [
+                [
+                  "0",
+                  "Eléctricos, pila de combustible y enchufables con autonomía eléctrica reglamentaria."
+                ],
+                [
+                  "ECO",
+                  "Híbridos y ciertos vehículos de gas que cumplen requisitos."
+                ],
+                [
+                  "C",
+                  "Gasolina y diésel de estándares de emisiones más recientes."
+                ],
+                [
+                  "B",
+                  "Vehículos de estándares anteriores que reúnen los requisitos."
+                ],
+                [
+                  "Sin etiqueta",
+                  "No cumplen los umbrales de clasificación."
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "text": "La colocación del distintivo, cuando se utiliza, se recomienda en la esquina inferior derecha del parabrisas (visto desde dentro); en otros vehículos, lugar visible. Las restricciones de acceso dependen de la normativa local y la señalización."
+            },
+            {
+              "type": "note",
+              "title": "No memorices solo años",
+              "text": "La clasificación real depende de categoría, combustible, homologación y emisiones; consulta la matrícula en DGT."
+            }
+          ],
+          "sourceIds": [
+            "rgv",
+            "rgc",
+            "v16",
+            "eco"
+          ]
+        }
+      ]
+    }
+  ]
+}

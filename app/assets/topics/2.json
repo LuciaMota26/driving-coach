@@ -1,0 +1,711 @@
+{
+  "topicId": 2,
+  "overview": {
+    "summary": "Antes de conducir hay que comprobar tres cosas: que estás autorizado para ese vehículo, que tu autorización sigue vigente y que el vehículo puede circular legalmente. Aprenderás las clases de permisos, especialmente el B y los remolques, el permiso por puntos y los documentos que acreditan la situación del vehículo.",
+    "sourceIds": [
+      "conductores",
+      "ley-trafico",
+      "dgt-documentos",
+      "seguro"
+    ],
+    "blocks": [
+      {
+        "type": "diagram",
+        "title": "Tres condiciones para circular",
+        "image": "assets/illustrations/tema2-documentos.png",
+        "description": "La autorización personal y la documentación del vehículo son cosas diferentes; además, debe mantenerse el seguro obligatorio.",
+        "labels": [
+          {
+            "label": "Conductor",
+            "explanation": "Permiso adecuado y vigente."
+          },
+          {
+            "label": "Vehículo",
+            "explanation": "Permiso de circulación e ITV, cuando proceda."
+          },
+          {
+            "label": "Seguro",
+            "explanation": "Responsabilidad civil obligatoria en vigor."
+          }
+        ]
+      },
+      {
+        "type": "points",
+        "title": "Cifras que suelen confundirse",
+        "items": [
+          "18 años: edad ordinaria mínima del B.",
+          "3.500 kg: MMA general del vehículo tractor del B.",
+          "750 kg: límite del remolque ligero.",
+          "8, 12, 14 y 15: saldos habituales de puntos.",
+          "10 o 5 años: vigencia ordinaria del B según edad."
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "conductores",
+      "citation": "BOE · RD 818/2009, Reglamento General de Conductores, arts. 1, 4–7, 10–12 y anexo I.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481",
+      "reviewDate": "2026-12-27"
+    },
+    {
+      "id": "dgt-clases",
+      "citation": "DGT · Clases de permisos de conducir y autorización para conjuntos B.",
+      "url": "https://www.dgt.es/nuestros-servicios/permisos-de-conducir/clases-de-permisos-de-conducir",
+      "reviewDate": "2026-12-27"
+    },
+    {
+      "id": "ley-trafico",
+      "citation": "BOE · RDL 6/2015, Ley de Tráfico, arts. 59–65, 71 y anexo II.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722&p=20260626&tn=1",
+      "reviewDate": "2026-12-27"
+    },
+    {
+      "id": "dgt-puntos",
+      "citation": "DGT · Cómo funciona el permiso por puntos.",
+      "url": "https://www.dgt.es/nuestros-servicios/permisos-de-conducir/tus-puntos-y-tus-permisos/como-funciona-el-permiso-por-puntos",
+      "reviewDate": "2026-12-27"
+    },
+    {
+      "id": "dgt-recupera",
+      "citation": "DGT · Recuperación de permisos y puntos; cursos y plazos.",
+      "url": "https://www.dgt.es/nuestros-servicios/permisos-de-conducir/tus-puntos-y-tus-permisos/recupera-tus-puntos/index.html",
+      "reviewDate": "2026-12-27"
+    },
+    {
+      "id": "vehiculos",
+      "citation": "BOE · RD 2822/1998, Reglamento General de Vehículos, arts. 25–32 y anexo XI, V-13.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826",
+      "reviewDate": "2026-12-27"
+    },
+    {
+      "id": "dgt-documentos",
+      "citation": "DGT · Documentos obligatorios para circular y miDGT.",
+      "url": "https://www.dgt.es/nuestros-servicios/tu-vehiculo/documentacion-de-un-vehiculo/que-documentacion-debes-llevar-en-tu-vehiculo",
+      "reviewDate": "2026-12-27"
+    },
+    {
+      "id": "itv",
+      "citation": "BOE · RD 920/2017, inspección técnica de vehículos, arts. 6, 9–11.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12841",
+      "reviewDate": "2026-12-27"
+    },
+    {
+      "id": "seguro",
+      "citation": "BOE · RDL 8/2004, responsabilidad civil y seguro de vehículos, arts. 1–5, 11.",
+      "url": "https://www.boe.es/eli/es/rdlg/2004/10/29/8/con/20260626",
+      "reviewDate": "2026-12-27"
+    }
+  ],
+  "sections": [
+    {
+      "id": "autorizacion",
+      "heading": "1. Obtener y mantener el permiso",
+      "concepts": [
+        {
+          "id": "permiso-requisitos",
+          "heading": "¿Qué habilita para conducir?",
+          "sourceIds": [
+            "conductores",
+            "ley-trafico"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "El permiso acredita que cumples la edad, aptitudes y conocimientos exigidos para determinados vehículos. Debes tener la clase correspondiente y conservarla en vigor."
+            },
+            {
+              "type": "points",
+              "title": "Para conseguirlo",
+              "items": [
+                "Cumplir la edad mínima y las condiciones de residencia aplicables.",
+                "Ser apto en el reconocimiento psicofísico y en las pruebas exigidas.",
+                "No estar privado del derecho a conducir ni tener una autorización incompatible."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "No basta con haber aprobado",
+              "text": "Conduce solo cuando ya dispongas de una autorización válida, definitiva o provisional dentro de su ámbito territorial."
+            }
+          ]
+        },
+        {
+          "id": "vigencia-permiso",
+          "heading": "Renovación, duplicados y restricciones",
+          "sourceIds": [
+            "conductores"
+          ],
+          "blocks": [
+            {
+              "type": "table",
+              "title": "Vigencia ordinaria",
+              "columns": [
+                "Grupo",
+                "Hasta cumplir 65 años",
+                "Desde los 65 años"
+              ],
+              "rows": [
+                [
+                  "AM, A1, A2, A, B y B+E",
+                  "10 años",
+                  "5 años"
+                ],
+                [
+                  "C1, C, D1, D y derivados con E",
+                  "5 años",
+                  "3 años"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Las aptitudes psicofísicas pueden justificar una vigencia menor o condiciones especiales. Un duplicado por pérdida o deterioro no equivale a una renovación; conserva la vigencia que corresponda a la autorización."
+            },
+            {
+              "type": "note",
+              "title": "Permiso caducado",
+              "text": "No se puede conducir con el permiso caducado. Renovarlo no supone repetir por regla general los exámenes de obtención. Las restricciones anotadas (por ejemplo, corrección óptica) son obligatorias."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clases",
+      "heading": "2. Clases de permisos y licencias",
+      "concepts": [
+        {
+          "id": "permisos-motos",
+          "heading": "Ciclomotores y motocicletas",
+          "sourceIds": [
+            "conductores",
+            "dgt-clases"
+          ],
+          "blocks": [
+            {
+              "type": "table",
+              "title": "De menor a mayor capacidad",
+              "columns": [
+                "Clase",
+                "Edad ordinaria mínima",
+                "Qué autoriza"
+              ],
+              "rows": [
+                [
+                  "AM",
+                  "15",
+                  "Ciclomotores y cuadriciclos ligeros"
+                ],
+                [
+                  "A1",
+                  "16",
+                  "Moto hasta 125 cm³, 11 kW y 0,1 kW/kg; triciclo hasta 15 kW"
+                ],
+                [
+                  "A2",
+                  "18",
+                  "Moto hasta 35 kW, 0,2 kW/kg y no derivada de un modelo con más del doble de su potencia"
+                ],
+                [
+                  "A",
+                  "20",
+                  "Motos y triciclos; exige al menos 2 años de A2; triciclos de más de 15 kW desde los 21"
+                ]
+              ]
+            },
+            {
+              "type": "note",
+              "title": "El B no es el A",
+              "text": "En España, el B en vigor con más de tres años permite conducir las motocicletas autorizadas por A1; no convierte el documento en un permiso A1 internacional."
+            }
+          ]
+        },
+        {
+          "id": "permisos-profesionales",
+          "heading": "Mercancías y viajeros",
+          "sourceIds": [
+            "conductores",
+            "dgt-clases"
+          ],
+          "blocks": [
+            {
+              "type": "table",
+              "title": "Reconoce la familia",
+              "columns": [
+                "Clase",
+                "Vehículo principal",
+                "Edad general"
+              ],
+              "rows": [
+                [
+                  "C1",
+                  "Más de 3.500 hasta 7.500 kg y hasta 8 pasajeros",
+                  "18"
+                ],
+                [
+                  "C",
+                  "Más de 3.500 kg, hasta 8 pasajeros",
+                  "21"
+                ],
+                [
+                  "D1",
+                  "Hasta 16 pasajeros y máximo 8 m de longitud",
+                  "21"
+                ],
+                [
+                  "D",
+                  "Más de 8 pasajeros",
+                  "24"
+                ],
+                [
+                  "E combinada",
+                  "Remolque pesado conforme a la clase base (C1+E, C+E, D1+E, D+E)",
+                  "Depende de la clase"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Permisos con remolque pesado",
+              "columns": [
+                "Clase",
+                "Límite general"
+              ],
+              "rows": [
+                [
+                  "C1+E",
+                  "Tractor C1 y remolque >750 kg, o tractor B y remolque >3.500 kg: conjunto ≤12.000 kg"
+                ],
+                [
+                  "C+E",
+                  "Tractor C y remolque o semirremolque >750 kg"
+                ],
+                [
+                  "D1+E",
+                  "Tractor D1 y remolque >750 kg"
+                ],
+                [
+                  "D+E",
+                  "Tractor D y remolque >750 kg"
+                ]
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Edades profesionales",
+              "text": "Hay excepciones para determinadas clases asociadas a la cualificación inicial CAP y otras condiciones. Las edades de la tabla son generales, no universales."
+            }
+          ]
+        },
+        {
+          "id": "licencias-especificas",
+          "heading": "Licencias específicas",
+          "sourceIds": [
+            "conductores"
+          ],
+          "blocks": [
+            {
+              "type": "table",
+              "title": "No todas las autorizaciones son permisos",
+              "columns": [
+                "Licencia",
+                "Edad mínima",
+                "Alcance"
+              ],
+              "rows": [
+                [
+                  "LCM",
+                  "14 años",
+                  "Vehículos para movilidad reducida; sin pasajeros hasta los 16"
+                ],
+                [
+                  "LVA",
+                  "16 años",
+                  "Especiales agrícolas y conjuntos dentro de los límites reglamentarios"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "text": "El permiso B en vigor evita la necesidad de estas licencias; el A1 también habilita para los vehículos para personas de movilidad reducida."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "permiso-b",
+      "heading": "3. Qué puedes conducir con el B",
+      "concepts": [
+        {
+          "id": "b-general",
+          "heading": "El coche y otros vehículos",
+          "sourceIds": [
+            "conductores",
+            "dgt-clases"
+          ],
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Regla ordinaria del B",
+              "items": [
+                "Desde 18 años.",
+                "Vehículo de hasta 3.500 kg de MMA.",
+                "Hasta ocho plazas para pasajeros, además del conductor.",
+                "Incluye triciclos y cuadriciclos de motor; los triciclos que superen 15 kW requieren haber cumplido 21 años."
+              ]
+            },
+            {
+              "type": "example",
+              "title": "Nueve plazas en total",
+              "text": "Un vehículo de 3.200 kg y nueve plazas en total (incluido el conductor) entra en la regla de B. No confundas plazas totales con pasajeros."
+            },
+            {
+              "type": "note",
+              "title": "Excepción muy concreta",
+              "text": "En España, con más de dos años de B se admiten ciertos vehículos de mercancías sin remolque, propulsados por combustibles alternativos, hasta 4.250 kg si el exceso se debe solo al sistema de propulsión y no aumenta la capacidad de carga."
+            }
+          ]
+        },
+        {
+          "id": "b-remolques",
+          "heading": "B, B96 y B+E",
+          "sourceIds": [
+            "conductores",
+            "dgt-clases"
+          ],
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Elige según la MMA",
+              "image": "assets/illustrations/tema2-remolques.png",
+              "description": "Primero mira la MMA del remolque; si supera 750 kg, calcula la suma de las MMA. Los límites del vehículo y enganche se respetan siempre.",
+              "labels": [
+                {
+                  "label": "B",
+                  "explanation": "Remolque hasta 750 kg; si es pesado, conjunto hasta 3.500 kg."
+                },
+                {
+                  "label": "B96",
+                  "explanation": "Remolque de más de 750 kg y conjunto de más de 3.500 hasta 4.250 kg."
+                },
+                {
+                  "label": "B+E",
+                  "explanation": "Vehículo tractor de clase B y remolque o semirremolque hasta 3.500 kg de MMA."
+                }
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Ejemplos con MMA en kg",
+              "columns": [
+                "Tractor",
+                "Remolque",
+                "Total",
+                "Autorización mínima"
+              ],
+              "rows": [
+                [
+                  "3.500",
+                  "750",
+                  "4.250",
+                  "B"
+                ],
+                [
+                  "2.200",
+                  "1.200",
+                  "3.400",
+                  "B"
+                ],
+                [
+                  "2.700",
+                  "1.400",
+                  "4.100",
+                  "B96"
+                ],
+                [
+                  "3.200",
+                  "2.000",
+                  "5.200",
+                  "B+E"
+                ]
+              ]
+            },
+            {
+              "type": "note",
+              "title": "No uses el peso que marca la báscula",
+              "text": "Para determinar el permiso se usan las MMA, no lo que pesa el conjunto en ese viaje. Comprueba también la masa remolcable y el resto de límites técnicos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noveles",
+      "heading": "4. Conductor novel",
+      "concepts": [
+        {
+          "id": "novel-l",
+          "heading": "La L y el primer año",
+          "sourceIds": [
+            "vehiculos",
+            "conductores"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Cuando obtienes por primera vez un permiso debes portar el distintivo V-13 durante un año de conducción autorizada. En un turismo va en la parte posterior izquierda, donde sea visible."
+            },
+            {
+              "type": "note",
+              "title": "No confundir plazos",
+              "text": "La L dura un año; el aumento inicial de 8 a 12 puntos exige dos años sin sanciones firmes con pérdida de puntos. Un permiso previo con al menos un año de posesión efectiva puede excluir la obligación de la L."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "puntos",
+      "heading": "5. Saldo, pérdida y recuperación de puntos",
+      "concepts": [
+        {
+          "id": "puntos-saldo",
+          "heading": "El saldo pertenece a la persona",
+          "sourceIds": [
+            "ley-trafico",
+            "dgt-puntos"
+          ],
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "De 8 a 15 puntos",
+              "image": "assets/illustrations/tema2-puntos.png",
+              "description": "Ejemplo de un conductor novel que conserva todos sus puntos y no recibe sanciones firmes con pérdida de puntos durante los plazos indicados.",
+              "labels": [
+                {
+                  "label": "8",
+                  "explanation": "Saldo inicial novel o tras recuperar el permiso."
+                },
+                {
+                  "label": "12",
+                  "explanation": "Saldo ordinario; el novel lo alcanza tras dos años."
+                },
+                {
+                  "label": "14",
+                  "explanation": "Bonificación tras tres años con el saldo completo."
+                },
+                {
+                  "label": "15",
+                  "explanation": "Un punto extra tras otros tres años."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Los puntos son comunes a todas tus clases de permiso. Las infracciones que los restan deben estar tipificadas; el descuento se produce tras la resolución firme y su anotación."
+            },
+            {
+              "type": "note",
+              "title": "Límite diario",
+              "text": "Como regla general se pueden perder hasta ocho puntos en un día. Algunas infracciones muy graves permiten superar ese límite."
+            }
+          ]
+        },
+        {
+          "id": "puntos-recuperar",
+          "heading": "Recuperación parcial",
+          "sourceIds": [
+            "ley-trafico",
+            "dgt-recupera"
+          ],
+          "blocks": [
+            {
+              "type": "table",
+              "title": "Dos vías si conservas puntos",
+              "columns": [
+                "Opción",
+                "Resultado"
+              ],
+              "rows": [
+                [
+                  "Dos años sin sanción firme que reste puntos",
+                  "Recuperación del saldo ordinario de 12"
+                ],
+                [
+                  "Curso de sensibilización de 10 horas",
+                  "Hasta 4 puntos, sin superar el saldo inicial aplicable"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "text": "El curso parcial puede realizarse una vez cada dos años; los conductores profesionales, una vez al año. No hay que esperar a quedarse sin puntos para actuar."
+            }
+          ]
+        },
+        {
+          "id": "puntos-cero",
+          "heading": "Pérdida de vigencia",
+          "sourceIds": [
+            "ley-trafico",
+            "dgt-recupera"
+          ],
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Si se declara la pérdida total de puntos",
+              "items": [
+                "No puedes conducir una vez notificada la pérdida de vigencia.",
+                "Supera el curso de recuperación de 20 horas.",
+                "Espera seis meses desde la pérdida de vigencia (tres para profesionales); en segunda o sucesivas pérdidas, doce o seis respectivamente.",
+                "Supera la prueba exigida para obtener un nuevo permiso; el saldo inicial vuelve a ser de ocho puntos."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Cero puntos no es una multa más",
+              "text": "Se pierde la vigencia de la autorización común, no únicamente la de la clase de permiso con la que cometiste la infracción."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "documentacion",
+      "heading": "6. Documentación del vehículo",
+      "concepts": [
+        {
+          "id": "documentos-obligatorios",
+          "heading": "Tres documentos y un seguro",
+          "sourceIds": [
+            "dgt-documentos",
+            "vehiculos",
+            "seguro"
+          ],
+          "blocks": [
+            {
+              "type": "table",
+              "title": "Qué acredita cada uno",
+              "columns": [
+                "Documento",
+                "Para qué sirve"
+              ],
+              "rows": [
+                [
+                  "Permiso de conducir",
+                  "Identifica la autorización personal"
+                ],
+                [
+                  "Permiso de circulación",
+                  "Acredita la matriculación y datos del vehículo"
+                ],
+                [
+                  "Tarjeta ITV",
+                  "Identifica características técnicas y controles de inspección"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Los documentos deben estar vigentes cuando corresponda. En España, miDGT permite acreditar el permiso de conducir y el permiso de circulación; para la ITV, verifica que dispones de la documentación exigida. En el extranjero lleva la documentación física adecuada."
+            },
+            {
+              "type": "note",
+              "title": "Seguro obligatorio",
+              "text": "El contrato debe existir y estar en vigor; no estás obligado a llevar en el coche la póliza ni el recibo del último pago."
+            }
+          ]
+        },
+        {
+          "id": "itv-control",
+          "heading": "ITV: revisión técnica",
+          "sourceIds": [
+            "itv"
+          ],
+          "blocks": [
+            {
+              "type": "table",
+              "title": "Turismo particular ordinario (M1)",
+              "columns": [
+                "Antigüedad",
+                "Frecuencia"
+              ],
+              "rows": [
+                [
+                  "Hasta 4 años",
+                  "Exento"
+                ],
+                [
+                  "Más de 4 hasta 10 años",
+                  "Cada 2 años"
+                ],
+                [
+                  "Más de 10 años",
+                  "Cada año"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Resultado de la inspección",
+              "columns": [
+                "Calificación",
+                "Consecuencia"
+              ],
+              "rows": [
+                [
+                  "Favorable",
+                  "Puede circular; subsana defectos leves si los hay"
+                ],
+                [
+                  "Desfavorable",
+                  "Solo traslados permitidos para reparación, regularización y nueva ITV"
+                ],
+                [
+                  "Negativa",
+                  "No circular por sus propios medios; traslado mediante medios ajenos"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Los resultados desfavorable y negativo requieren subsanar los defectos y nueva inspección dentro del plazo aplicable, como máximo dos meses. Otras categorías tienen frecuencias distintas."
+            }
+          ]
+        },
+        {
+          "id": "seguro-responsabilidad",
+          "heading": "Seguro de responsabilidad civil",
+          "sourceIds": [
+            "seguro",
+            "dgt-documentos"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "El propietario debe mantener la cobertura obligatoria de responsabilidad civil de cada vehículo sujeto al deber de aseguramiento. Otra persona interesada puede contratar el seguro."
+            },
+            {
+              "type": "points",
+              "title": "Qué conviene distinguir",
+              "items": [
+                "La cobertura obligatoria protege frente a daños causados a terceros en los términos legales.",
+                "No cubre por sí sola las lesiones del conductor responsable ni los daños del propio vehículo asegurado.",
+                "Una cobertura voluntaria puede añadir otras garantías.",
+                "La obligación del seguro no se suple con ITV favorable ni permiso de circulación."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Si no hay seguro",
+              "text": "El estacionamiento habitual en España y la obligación legal de aseguramiento no desaparecen simplemente por dejar aparcado el vehículo. No utilices un vehículo cuya cobertura obligatoria no esté vigente."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

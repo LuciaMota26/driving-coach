@@ -22,9 +22,13 @@ void main() {
   late String catalogText;
   late String content;
   late TopicDetail detail;
+  final published = <int, String>{};
   setUpAll(() async {
     catalogText = await readSyllabusCatalogAsset();
-    content = await readTopicDetailAsset();
+    for (final id in availableTopicIds) {
+      published[id] = await readTopicDetailAsset(topicId: id);
+    }
+    content = published[1]!;
     detail = await loadTopicDetail(() async => content, expectedTopicId: 1);
   });
 
@@ -95,7 +99,7 @@ void main() {
       },
     );
     expect(find.byKey(action), findsOneWidget);
-    expect(find.byKey(const ValueKey('lesson-action-2')), findsNothing);
+    expect(find.byKey(const ValueKey('lesson-action-16')), findsNothing);
     await openTopic(tester);
     expect(find.byType(TopicDetailScreen), findsOneWidget);
     expect(find.text(detail.overview), findsOneWidget);
@@ -104,6 +108,27 @@ void main() {
     expect(find.byType(SyllabusCatalogScreen), findsOneWidget);
     expect(reads, 1);
     expect(FocusManager.instance.primaryFocus?.debugLabel, 'Lesson 1 action');
+  });
+
+  testWidgets('each published catalog row opens its own content', (
+    tester,
+  ) async {
+    var selected = 1;
+    await start(tester, readTopic: () async => published[selected]!);
+    for (final id in availableTopicIds) {
+      selected = id;
+      final data = await loadTopicDetail(
+        () async => published[id]!,
+        expectedTopicId: id,
+      );
+      final entry = find.byKey(ValueKey('lesson-action-$id'));
+      await tester.ensureVisible(entry);
+      await tester.tap(entry);
+      await tester.pumpAndSettle();
+      expect(find.text('Tema $id'), findsOneWidget);
+      expect(find.text(data.overview), findsOneWidget);
+      await back(tester);
+    }
   });
 
   testWidgets('keyboard activation and sidebar navigation', (tester) async {
@@ -278,6 +303,19 @@ void main() {
       await tester.tap(find.byKey(section0));
       await tester.pumpAndSettle();
       expect(find.byType(LearningBlockView), findsNWidgets(6));
+      final bullet = find.text('•').first;
+      final item = find.text('Item A');
+      final bulletBox = tester.renderObject<RenderBox>(bullet);
+      final itemBox = tester.renderObject<RenderBox>(item);
+      expect(
+        tester.getTopLeft(bullet).dy +
+            bulletBox.getDistanceToBaseline(TextBaseline.alphabetic)!,
+        closeTo(
+          tester.getTopLeft(item).dy +
+              itemBox.getDistanceToBaseline(TextBaseline.alphabetic)!,
+          0.1,
+        ),
+      );
       expect(find.text('Cell A'), findsOneWidget);
       expect(find.byType(Table), findsNothing);
       expect(find.text('Explanation'), findsNothing);

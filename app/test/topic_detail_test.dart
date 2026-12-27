@@ -35,6 +35,18 @@ void main() {
         expect(result.topicId, id);
         expect(result.sections, isNotEmpty);
         expect(result.sources, isNotEmpty);
+        final diagrams = [
+          ...result.overviewBlocks,
+          ...result.sections.expand((s) => s.concepts).expand((c) => c.blocks),
+        ].where((b) => b.type == LearningBlockType.diagram);
+        expect(diagrams, isNotEmpty);
+        for (final diagram in diagrams) {
+          expect(diagram.image, isNotNull);
+          expect(
+            (await rootBundle.load(diagram.image!)).lengthInBytes,
+            greaterThan(0),
+          );
+        }
       }
       final result = await load(record());
       expect(

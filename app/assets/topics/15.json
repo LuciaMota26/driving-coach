@@ -1,0 +1,396 @@
+{
+  "topicId": 15,
+  "overview": {
+    "summary": "La velocidad influye en el tiempo disponible para reaccionar, la distancia de frenado y la gravedad de un accidente. Aprende los límites por tipo de vehículo y vía y cuándo debes reducirlos.",
+    "sourceIds": [
+      "rgc",
+      "reforma",
+      "senales"
+    ],
+    "blocks": [
+      {
+        "type": "points",
+        "title": "Qué necesitas dominar",
+        "items": [
+          "Límites por vía y vehículo",
+          "Excepciones y mínimos",
+          "Adaptación al riesgo",
+          "Distancias de reacción y frenado"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "rgc",
+      "citation": "BOE — Reglamento General de Circulación, RD 1428/2003, texto consolidado y reforma de 2026.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-27"
+    },
+    {
+      "id": "reforma",
+      "citation": "BOE — RD 518/2026, protección de usuarios vulnerables; vigente desde octubre de 2026.",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-27"
+    },
+    {
+      "id": "senales",
+      "citation": "BOE — RD 465/2025, nuevo catálogo oficial de señales y marcas viales (anexo I), vigente desde julio de 2025.",
+      "url": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-27"
+    }
+  ],
+  "sections": [
+    {
+      "id": "adaptacion",
+      "heading": "1. Velocidad adecuada",
+      "concepts": [
+        {
+          "id": "conceptos",
+          "heading": "Máxima, mínima y adecuada",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "La velocidad máxima es el techo legal, no una velocidad objetivo. La adecuada permite controlar el vehículo y detenerlo dentro de la zona visible ante obstáculos previsibles, teniendo en cuenta conductor, vehículo, carga, vía, tráfico y meteorología."
+            },
+            {
+              "type": "points",
+              "title": "Reduce especialmente",
+              "items": [
+                "Cerca de peatones, ciclistas y usuarios vulnerables.",
+                "Al aproximarte a pasos peatonales, intersecciones, curvas y cambios de rasante sin buena visibilidad.",
+                "En firme deslizante, niebla, lluvia intensa, obras o animales.",
+                "Al cruzarte con otro vehículo si el espacio es escaso."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "No confundir",
+              "text": "La velocidad anormalmente reducida sin justificación puede entorpecer; si las condiciones son inseguras, bajar del mínimo está permitido."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "reforma",
+            "senales"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fuera",
+      "heading": "2. Límites genéricos fuera de poblado",
+      "concepts": [
+        {
+          "id": "vehiculos",
+          "heading": "Turismos, motos y otros vehículos",
+          "blocks": [
+            {
+              "type": "table",
+              "title": "Velocidad máxima en km/h",
+              "columns": [
+                "Vehículo",
+                "Autopista / autovía",
+                "Convencional"
+              ],
+              "rows": [
+                [
+                  "Turismo, moto, autocaravana ≤ 3.500 kg, pick-up",
+                  "120",
+                  "90"
+                ],
+                [
+                  "Autobús, derivado de turismo, mixto adaptable",
+                  "100",
+                  "90"
+                ],
+                [
+                  "Camión, tractocamión, furgoneta, autocaravana > 3.500 kg, articulado, automóvil con remolque",
+                  "90",
+                  "80"
+                ]
+              ]
+            },
+            {
+              "type": "diagram",
+              "title": "Límites genéricos más habituales",
+              "image": "assets/illustrations/tema15-limites.png",
+              "description": "Compara turismo, autobús y automóvil con remolque.",
+              "labels": [
+                {
+                  "label": "Turismo",
+                  "explanation": "120 / 90."
+                },
+                {
+                  "label": "Autobús",
+                  "explanation": "100 / 90."
+                },
+                {
+                  "label": "Con remolque",
+                  "explanation": "90 / 80."
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "title": "Excepciones",
+              "items": [
+                "En convencional con separación física entre sentidos, la autoridad titular puede fijar 100 para turismos, motos y autocaravanas de MMA ≤ 3.500 kg.",
+                "Tres ruedas asimiladas a motocicletas: sus mismos límites.",
+                "Escolar y mercancías peligrosas: 10 km/h menos que el límite genérico del vehículo en la vía fuera de poblado.",
+                "Autobuses con pasajeros de pie autorizados o sin cinturones: máximo 80 en cualquier vía fuera de poblado desde octubre de 2026."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Adelantamiento",
+              "text": "Ya no se permite superar en 20 km/h el límite de la carretera convencional para adelantar."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "reforma",
+            "senales"
+          ]
+        },
+        {
+          "id": "especiales",
+          "heading": "Vehículos especiales y otras vías",
+          "blocks": [
+            {
+              "type": "table",
+              "title": "Otros máximos fuera de poblado",
+              "columns": [
+                "Caso",
+                "km/h"
+              ],
+              "rows": [
+                [
+                  "Especial sin señalización de frenado, con remolque o motocultor",
+                  "25"
+                ],
+                [
+                  "Otros vehículos especiales",
+                  "40"
+                ],
+                [
+                  "Especial que supera 60 en llano y cumple condiciones técnicas",
+                  "70"
+                ],
+                [
+                  "Ciclos, ciclomotores y cuadriciclos ligeros",
+                  "45"
+                ],
+                [
+                  "Vías sin pavimentar",
+                  "30"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Los ciclos pueden superar 45 en tramos que permitan desarrollar una velocidad superior; los vehículos en régimen de transporte especial siguen los límites de su autorización y el anexo III. No olvides las prohibiciones de acceso según tipo de vehículo."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "reforma",
+            "senales"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "urbana",
+      "heading": "3. Poblado y travesías",
+      "concepts": [
+        {
+          "id": "limites-urbanos",
+          "heading": "20, 30 y 50",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Límites urbanos genéricos",
+              "image": "assets/illustrations/tema15-urbana.png",
+              "description": "Cuenta los carriles por sentido, no los totales.",
+              "labels": [
+                {
+                  "label": "20",
+                  "explanation": "Plataforma única de calzada y acera."
+                },
+                {
+                  "label": "30",
+                  "explanation": "Un carril por sentido."
+                },
+                {
+                  "label": "50",
+                  "explanation": "Dos o más carriles por sentido."
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "title": "Detalles",
+              "items": [
+                "Los carriles reservados a determinados usuarios o al transporte público no cuentan.",
+                "El municipio puede reducir el límite y excepcionalmente elevar de 30 a 50 con señalización.",
+                "Travesía: 50, salvo limitación específica. Mercancías peligrosas: 40 en travesías y vías urbanas del caso de 50.",
+                "Autopistas y autovías dentro de poblado: 80 como regla general, con variaciones señalizadas dentro de los límites reglamentarios."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "reforma",
+            "senales"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "minimos",
+      "heading": "4. Velocidad mínima y señales",
+      "concepts": [
+        {
+          "id": "minima",
+          "heading": "Cuándo existe un mínimo",
+          "blocks": [
+            {
+              "type": "table",
+              "title": "Mínimos genéricos",
+              "columns": [
+                "Vía",
+                "Regla"
+              ],
+              "rows": [
+                [
+                  "Autopista / autovía",
+                  "60 km/h para vehículos a motor."
+                ],
+                [
+                  "Resto",
+                  "Mitad de la genérica del tipo de vehículo y vía."
+                ]
+              ]
+            },
+            {
+              "type": "example",
+              "title": "Turismo en una convencional de 90",
+              "text": "La velocidad mínima genérica es 45 km/h, salvo razón justificada."
+            },
+            {
+              "type": "points",
+              "title": "Excepciones al mínimo",
+              "items": [
+                "Circunstancias de tráfico, vehículo o vía que impidan alcanzar el mínimo sin riesgo.",
+                "Vehículos especiales y transportes especiales.",
+                "Protección o acompañamiento ajustado a la velocidad del acompañado."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Carriles especiales",
+              "text": "Los adicionales y de sentido contrario al habitual tienen reglas particulares (tema 4)."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "reforma",
+            "senales"
+          ]
+        },
+        {
+          "id": "especifica",
+          "heading": "Límites específicos",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Respeta la máxima señalizada, las limitaciones de tu vehículo y las órdenes de la autoridad. Cuando no existe limitación específica, aplica la genérica. Una indicación de velocidad aconsejada no es lo mismo que una restricción."
+            },
+            {
+              "type": "note",
+              "title": "Ejemplo",
+              "text": "Si tu automóvil con remolque tiene máximo genérico 80 en una convencional y ves una señal de 90, no presupongas que puedes superar el límite de tu categoría."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "reforma",
+            "senales"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distancias",
+      "heading": "5. Reacción, frenado y detención",
+      "concepts": [
+        {
+          "id": "distancias",
+          "heading": "Tres distancias",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Distancia total de detención",
+              "image": "assets/illustrations/tema15-detencion.png",
+              "description": "La distancia desde que percibes el peligro hasta detenerte es la suma de dos tramos.",
+              "labels": [
+                {
+                  "label": "Reacción",
+                  "explanation": "Avanzas mientras percibes, decides y actúas."
+                },
+                {
+                  "label": "Frenado",
+                  "explanation": "Desde que empiezas a frenar hasta parar."
+                },
+                {
+                  "label": "Detención",
+                  "explanation": "Reacción + frenado."
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "title": "Qué las aumenta",
+              "items": [
+                "Reacción: cansancio, distracciones, alcohol y mayor velocidad.",
+                "Frenado: velocidad, menor adherencia, mal estado de neumáticos o frenos y condiciones del vehículo.",
+                "Al duplicar velocidad, en condiciones comparables la distancia de reacción se duplica y la de frenado puede aproximarse a cuatro veces la anterior."
+              ]
+            },
+            {
+              "type": "example",
+              "title": "Ejemplo de reacción",
+              "text": "A 90 km/h recorres 25 metros en un segundo antes de empezar a frenar. La distancia real de detención será mayor."
+            },
+            {
+              "type": "note",
+              "title": "Cifras orientativas",
+              "text": "La distancia de frenado no es una constante: depende mucho del firme, neumáticos y condiciones."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "reforma",
+            "senales"
+          ]
+        },
+        {
+          "id": "margen",
+          "heading": "Separación y energía",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Mantén un margen que permita detenerte sin colisionar si frena el vehículo de delante. Con velocidad mayor hay más energía que disipar y menos tiempo para anticiparte. La distancia de seguridad debe crecer en lluvia, hielo o visibilidad reducida."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "reforma",
+            "senales"
+          ]
+        }
+      ]
+    }
+  ]
+}

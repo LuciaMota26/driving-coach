@@ -1,0 +1,308 @@
+{
+  "topicId": 7,
+  "overview": {
+    "summary": "Un viaje seguro empieza antes de arrancar: prepara el vehículo y la ruta, prevé descansos y asegúrate de que todos los ocupantes viajan protegidos.",
+    "sourceIds": [
+      "rgc",
+      "rgv",
+      "dgt",
+      "v16"
+    ],
+    "blocks": [
+      {
+        "type": "points",
+        "title": "Viaje en cuatro momentos",
+        "items": [
+          "Preparación del coche y ruta",
+          "Conductor y ocupantes",
+          "Descansos y conducción adaptada",
+          "Actuación ante incidencias"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "rgc",
+      "citation": "BOE — Reglamento General de Circulación, RD 1428/2003, texto consolidado y reforma de 2026.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-27"
+    },
+    {
+      "id": "rgv",
+      "citation": "BOE — Reglamento General de Vehículos, RD 2822/1998, anexos IX, XI, XII y XVIII.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826&p=20260626&tn=1",
+      "reviewDate": "2026-12-27"
+    },
+    {
+      "id": "dgt",
+      "citation": "DGT — Cansancio: señales de alarma y descansos en viaje.",
+      "url": "https://www.dgt.es/comunicacion/noticias/cansancio-estas-son-las-senales-de-alarma/",
+      "reviewDate": "2026-12-27"
+    },
+    {
+      "id": "v16",
+      "citation": "DGT — Dispositivos de preseñalización V16 conectados y certificados.",
+      "url": "https://www.dgt.es/muevete-con-seguridad/tecnologia-e-innovacion-en-carretera/dispositivos-de-presenalizacion-v16/",
+      "reviewDate": "2026-12-27"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparacion",
+      "heading": "1. Antes de salir",
+      "concepts": [
+        {
+          "id": "vehiculo",
+          "heading": "Revisión del vehículo",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Preparar el coche",
+              "image": "assets/illustrations/tema7-lista.png",
+              "description": "Revisa varios sistemas antes de un viaje largo.",
+              "labels": [
+                {
+                  "label": "Neumáticos",
+                  "explanation": "Presión en frío, dibujo y estado."
+                },
+                {
+                  "label": "Luces y cristales",
+                  "explanation": "Ver y ser visto."
+                },
+                {
+                  "label": "Niveles",
+                  "explanation": "Aceite, refrigerante y limpiaparabrisas siguiendo el manual."
+                },
+                {
+                  "label": "Frenos",
+                  "explanation": "Comprueba funcionamiento y posibles avisos."
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "title": "Lista de control",
+              "items": [
+                "Neumáticos sin daños, con al menos 1,6 mm de profundidad legal en turismos.",
+                "Limpiaparabrisas y líquido en buen estado.",
+                "Luces, matrícula y espejos limpios.",
+                "Niveles y testigos; consulta el taller si algo falla."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Motor caliente",
+              "text": "No abras el circuito de refrigeración cuando esté caliente."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "rgv",
+            "dgt",
+            "v16"
+          ]
+        },
+        {
+          "id": "equipo",
+          "heading": "Documentación y equipo obligatorio",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Para un turismo",
+              "items": [
+                "Permiso de conducción, permiso de circulación y documentación de ITV en vigor.",
+                "V-16 conectada certificada y chaleco reflectante.",
+                "Rueda de repuesto o de uso temporal y herramientas, o un sistema alternativo con garantías de movilidad."
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Comprueba también combustible o carga eléctrica suficiente, seguro obligatorio y equipamiento específico de tu vehículo."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "rgv",
+            "dgt",
+            "v16"
+          ]
+        },
+        {
+          "id": "ruta",
+          "heading": "Planificación de la ruta",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Antes de arrancar",
+              "items": [
+                "Consulta incidencias, meteorología y restricciones.",
+                "Elige ruta realista, áreas de descanso y alternativas.",
+                "Programa navegación y prepara recursos necesarios.",
+                "Evita horarios que favorezcan fatiga o prisas."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "rgv",
+            "dgt",
+            "v16"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ocupantes",
+      "heading": "2. Conductor y pasajeros",
+      "concepts": [
+        {
+          "id": "estado-conductor",
+          "heading": "Estar en condiciones de conducir",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Duerme suficientemente, evita alcohol y drogas y comprueba la influencia de los medicamentos con su prospecto y un profesional sanitario. No conduzcas si estás somnoliento, mareado o no puedes mantener la atención."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "rgv",
+            "dgt",
+            "v16"
+          ]
+        },
+        {
+          "id": "proteccion",
+          "heading": "Cinturón y sistemas infantiles",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Todos los ocupantes deben usar el sistema de retención que corresponda. Los menores de edad de estatura igual o inferior a 135 cm deben usar un sistema infantil homologado adaptado y ocupar plazas traseras."
+            },
+            {
+              "type": "points",
+              "title": "Excepciones de asiento delantero",
+              "items": [
+                "No existen plazas traseras.",
+                "Todas están ocupadas por menores que necesitan estos sistemas.",
+                "No es posible instalar todos los sistemas en las plazas traseras."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Airbag",
+              "text": "Si un sistema infantil orientado hacia atrás va delante, el airbag frontal debe estar desactivado."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "rgv",
+            "dgt",
+            "v16"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "marcha",
+      "heading": "3. Durante el viaje",
+      "concepts": [
+        {
+          "id": "pausas",
+          "heading": "Descansar antes de la fatiga",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Plan de descansos",
+              "image": "assets/illustrations/tema7-descansos.png",
+              "description": "Orientación de seguridad para un viaje largo.",
+              "labels": [
+                {
+                  "label": "Cada 2 h",
+                  "explanation": "Haz una pausa aproximadamente cada dos horas."
+                },
+                {
+                  "label": "Cada 200 km",
+                  "explanation": "Otra referencia recomendada por DGT."
+                },
+                {
+                  "label": "Síntomas",
+                  "explanation": "Para antes si aparecen fatiga o sueño."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Son recomendaciones generales de seguridad para conductores particulares, no un permiso para seguir si ya tienes sueño. Estira las piernas en un lugar seguro y retoma la marcha solo cuando estés en condiciones."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "rgv",
+            "dgt",
+            "v16"
+          ]
+        },
+        {
+          "id": "adaptacion",
+          "heading": "Adaptar la conducción",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Durante el viaje",
+              "items": [
+                "Aumenta separación con lluvia, niebla o firme deslizante.",
+                "Reduce velocidad de forma progresiva y atiende las señales.",
+                "Evita manipular GPS o teléfono en movimiento.",
+                "En retenciones, mantén distancia y deja corredor de emergencia cuando proceda."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "rgv",
+            "dgt",
+            "v16"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "incidencias",
+      "heading": "4. Avería o accidente",
+      "concepts": [
+        {
+          "id": "emergencia",
+          "heading": "Detenerse sin aumentar el riesgo",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Si es posible, aparta el vehículo de la circulación, activa las luces de emergencia y señaliza con V-16 conectada cuando corresponda."
+            },
+            {
+              "type": "points",
+              "title": "Protección de ocupantes",
+              "items": [
+                "Si existe un lugar seguro fuera de la plataforma, sal por el lado contrario al tráfico y sin transitar ni permanecer en calzada o arcén.",
+                "Si salir no es seguro, permanece dentro con el cinturón abrochado.",
+                "Llama al 112 si hay una emergencia; aplica la conducta PAS: proteger, avisar, socorrer sin ponerte en peligro."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Chaleco",
+              "text": "Tenlo accesible para usarlo cuando debas salir del vehículo y ocupar calzada o arcén en vías interurbanas."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "rgv",
+            "dgt",
+            "v16"
+          ]
+        }
+      ]
+    }
+  ]
+}

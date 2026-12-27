@@ -1,0 +1,216 @@
+{
+  "topicId": 13,
+  "overview": {
+    "summary": "El conductor comunica sus intenciones con luces, brazos y, excepcionalmente, señales acústicas. Avisar no sustituye la obligación de comprobar que la maniobra es segura.",
+    "sourceIds": [
+      "rgc",
+      "rgv",
+      "reforma"
+    ],
+    "blocks": [
+      {
+        "type": "points",
+        "title": "Tres mensajes",
+        "items": [
+          "Intención de maniobra",
+          "Advertencia de peligro",
+          "Urgencia o presencia justificada"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "rgc",
+      "citation": "BOE — Reglamento General de Circulación, RD 1428/2003, texto consolidado y reforma de 2026.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-27"
+    },
+    {
+      "id": "rgv",
+      "citation": "BOE — Reglamento General de Vehículos, RD 2822/1998, anexos IX, XI, XII y XVIII.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826&p=20260626&tn=1",
+      "reviewDate": "2026-12-27"
+    },
+    {
+      "id": "reforma",
+      "citation": "BOE — RD 518/2026, protección de usuarios vulnerables; vigente desde octubre de 2026.",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-27"
+    }
+  ],
+  "sections": [
+    {
+      "id": "opticas",
+      "heading": "1. Advertencias ópticas",
+      "concepts": [
+        {
+          "id": "lateral",
+          "heading": "Desplazamientos laterales y giros",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Señalización del vehículo",
+              "image": "assets/illustrations/tema13-intermitentes.png",
+              "description": "Usa las indicaciones luminosas con antelación.",
+              "labels": [
+                {
+                  "label": "Intermitente",
+                  "explanation": "Advierte desplazamiento lateral hacia el lado indicado."
+                },
+                {
+                  "label": "Marcha atrás",
+                  "explanation": "Luz blanca posterior."
+                },
+                {
+                  "label": "Frenado",
+                  "explanation": "Luces rojas de frenado."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Señaliza con tiempo y mantén la indicación luminosa hasta terminar la maniobra. Si no puedes utilizar la señalización luminosa, advierte con el brazo de forma visible y reglamentaria. En caso de contradicción, una señal válida con el brazo prevalece sobre la luminosa."
+            },
+            {
+              "type": "note",
+              "title": "No otorga preferencia",
+              "text": "Activar el intermitente no te permite cambiar de carril sin ceder al vehículo que ya circula por él."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "rgv",
+            "reforma"
+          ]
+        },
+        {
+          "id": "brazo",
+          "heading": "Señales manuales",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Señales con el brazo izquierdo",
+              "image": "assets/illustrations/tema13-brazo.png",
+              "description": "Representación de las posiciones reglamentarias.",
+              "labels": [
+                {
+                  "label": "Horizontal, palma abajo",
+                  "explanation": "Desplazamiento hacia donde se extiende."
+                },
+                {
+                  "label": "Doblado hacia arriba, palma frente",
+                  "explanation": "Desplazamiento hacia el lado contrario."
+                },
+                {
+                  "label": "Movimientos cortos arriba y abajo",
+                  "explanation": "Frenado considerable o inmovilización."
+                },
+                {
+                  "label": "Horizontal, palma atrás",
+                  "explanation": "Marcha atrás."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Advierte una reducción considerable de velocidad mediante el uso reiterado de luces de frenado o mediante la señal reglamentaria con el brazo. Los conductores de VMP han de avisar sus maniobras siempre con el brazo, conforme a la reforma de octubre de 2026."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "rgv",
+            "reforma"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "peligro",
+      "heading": "2. Emergencia y advertencias luminosas",
+      "concepts": [
+        {
+          "id": "emergencia",
+          "heading": "Luces de emergencia",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Las luces de emergencia advierten de inmovilización o situación de peligro en los supuestos reglamentarios. Si el vehículo está inmovilizado en autopista, autovía o lugar o circunstancia de visibilidad sensiblemente reducida, señaliza con las luces de emergencia si dispone de ellas y las de posición cuando proceda. Usa también V-16 conectada cuando sea obligatorio."
+            },
+            {
+              "type": "note",
+              "title": "No son un permiso",
+              "text": "No convierten una doble fila en estacionamiento permitido."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "rgv",
+            "reforma"
+          ]
+        },
+        {
+          "id": "destellos",
+          "heading": "Advertencias con luces",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Pueden utilizarse breves destellos de luz de cruce o carretera, sin deslumbrar, para los fines autorizados de advertencia. No los uses para exigir paso o confundir a otros usuarios."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "rgv",
+            "reforma"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acusticas",
+      "heading": "3. Señales acústicas",
+      "concepts": [
+        {
+          "id": "claxon",
+          "heading": "Cuándo se puede usar el claxon",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Supuestos excepcionales para vehículos no prioritarios",
+              "items": [
+                "Evitar un posible accidente, especialmente en vías estrechas con curvas.",
+                "Fuera de poblado, advertir la intención de adelantar.",
+                "Advertir de la presencia en un servicio urgente excepcional conforme al artículo 70."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Prohibido",
+              "text": "Uso inmotivado, exagerado o de sonido estridente. No para impaciencia, saludo ni reclamar prioridad."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "rgv",
+            "reforma"
+          ]
+        },
+        {
+          "id": "prioritarios",
+          "heading": "Vehículos de urgencia",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Los prioritarios en servicio urgente utilizan señal luminosa V-1 y acústica especial, salvo cuando omitir la acústica no entrañe peligro. En emergencia excepcional con vehículo no prioritario, advierte mediante las señales previstas por el artículo 70 y respeta las normas de circulación; no adquiere automáticamente prioridad."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "rgv",
+            "reforma"
+          ]
+        }
+      ]
+    }
+  ]
+}

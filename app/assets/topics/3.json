@@ -1,0 +1,547 @@
+{
+  "topicId": 3,
+  "overview": {
+    "summary": "La vía es un espacio compartido. Aprende a anticipar lo que pueden hacer los demás, mantener un margen de seguridad y reconocer los casos en que debes dejar pasar a peatones, ciclistas y animales. Las normas de protección de usuarios vulnerables se han actualizado en octubre de 2026.",
+    "sourceIds": [
+      "rgc",
+      "reforma-2026",
+      "ley-trafico"
+    ],
+    "blocks": [
+      {
+        "type": "diagram",
+        "title": "Compartir la vía",
+        "image": "assets/illustrations/tema3-mapa.png",
+        "description": "Conducir con seguridad combina atención, anticipación y respeto de las prioridades.",
+        "labels": [
+          {
+            "label": "Observar",
+            "explanation": "Busca señales de riesgo, especialmente cerca de usuarios vulnerables."
+          },
+          {
+            "label": "Prever",
+            "explanation": "Reserva tiempo y espacio por si alguien cambia de trayectoria."
+          },
+          {
+            "label": "Ceder",
+            "explanation": "Reduce la velocidad y detente cuando sea necesario."
+          }
+        ]
+      },
+      {
+        "type": "points",
+        "title": "En qué debes fijarte",
+        "items": [
+          "Quién puede cruzar tu trayectoria.",
+          "Qué zonas no puedes ver.",
+          "Cuándo hay prioridad especial y cuándo rige la regla general.",
+          "Cómo proteger a los usuarios más expuestos."
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "rgc",
+      "citation": "BOE · RD 1428/2003, Reglamento General de Circulación, arts. 2–6, 17–19, 36, 45–46, 64–66, 85, 118, 121–128 y título VI (redacción aplicable desde octubre de 2026).",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-27"
+    },
+    {
+      "id": "reforma-2026",
+      "citation": "BOE · RD 518/2026, protección de usuarios vulnerables; vigente desde el 1 de octubre de 2026.",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-27"
+    },
+    {
+      "id": "ley-trafico",
+      "citation": "BOE · RDL 6/2015, Ley de Tráfico, arts. 10–13, 25, 35, 76–77 y anexos.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722&p=20260626&tn=1",
+      "reviewDate": "2026-12-27"
+    }
+  ],
+  "sections": [
+    {
+      "id": "deberes",
+      "heading": "1. Convivencia y obligaciones",
+      "concepts": [
+        {
+          "id": "control-atencion",
+          "heading": "Conducir con control y atención",
+          "sourceIds": [
+            "rgc",
+            "ley-trafico"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Mantén el control del vehículo, una postura que permita manejarlo bien, un campo visual suficiente y atención continua. Acomoda a los pasajeros y coloca los objetos de forma que no interfieran."
+            },
+            {
+              "type": "points",
+              "title": "Lo que debes evitar",
+              "items": [
+                "Distracciones con el móvil, pantallas y auriculares que aíslen del tráfico.",
+                "Conducción negligente o temeraria.",
+                "Depositar objetos o residuos que obstaculicen la vía, provoquen incendios o dañen la calzada."
+              ]
+            },
+            {
+              "type": "example",
+              "title": "GPS",
+              "text": "Configura la ruta antes de arrancar; no manipules el dispositivo mientras conduces."
+            },
+            {
+              "type": "note",
+              "title": "Manos libres no significa sin riesgo",
+              "text": "Los sistemas permitidos sin manipulación manual no eliminan la distracción cognitiva."
+            }
+          ]
+        },
+        {
+          "id": "colaboracion",
+          "heading": "Ayudar a que los demás te entiendan",
+          "sourceIds": [
+            "rgc",
+            "ley-trafico"
+          ],
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Cuatro hábitos",
+              "items": [
+                "Avisa de tus intenciones con las señales reglamentarias y a tiempo.",
+                "Interpreta las señales y comportamientos ajenos, sin dar por hecho que son correctos.",
+                "Facilita las maniobras seguras sin renunciar a obedecer las normas.",
+                "Evita sorpresas: velocidad y trayectoria previsibles, distancia suficiente."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "incertidumbre",
+      "heading": "2. Espacio de seguridad",
+      "concepts": [
+        {
+          "id": "zona-incertidumbre",
+          "heading": "No todo lo que puede pasar es visible",
+          "sourceIds": [
+            "rgc",
+            "ley-trafico"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "La zona de incertidumbre es una idea didáctica: representa el espacio en el que otra persona o vehículo podría moverse de forma inesperada. No es una distancia fija ni una señal reglamentaria."
+            },
+            {
+              "type": "diagram",
+              "title": "Anticipa movimientos y puntos ciegos",
+              "image": "assets/illustrations/tema3-incertidumbre.png",
+              "description": "Un coche estacionado oculta a una persona. Reduce la velocidad y aumenta la separación antes de pasar; no confíes en que la persona te ha visto.",
+              "labels": [
+                {
+                  "label": "Zona oculta",
+                  "explanation": "Parte de la acera y calzada que el vehículo estacionado impide ver."
+                },
+                {
+                  "label": "Margen lateral",
+                  "explanation": "Espacio extra por apertura de puertas o aparición de una persona."
+                },
+                {
+                  "label": "Anticipación",
+                  "explanation": "Levanta el pie y prepárate para detenerte."
+                }
+              ]
+            },
+            {
+              "type": "example",
+              "title": "Autobús parado",
+              "text": "Puede ocultar peatones que quieren cruzar. Reduce la marcha, observa ambos lados y mantén espacio."
+            }
+          ]
+        },
+        {
+          "id": "vulnerabilidad",
+          "heading": "Qué usuarios necesitan más margen",
+          "sourceIds": [
+            "rgc",
+            "reforma-2026"
+          ],
+          "blocks": [
+            {
+              "type": "table",
+              "title": "Adapta la conducción al riesgo",
+              "columns": [
+                "Usuario",
+                "Riesgo",
+                "Respuesta"
+              ],
+              "rows": [
+                [
+                  "Niños",
+                  "Reacciones rápidas e imprevisibles",
+                  "Aminorar y prever que crucen"
+                ],
+                [
+                  "Mayores o movilidad reducida",
+                  "Cruce lento o dificultad para percibir tráfico",
+                  "Dar tiempo y no presionar"
+                ],
+                [
+                  "Ciclista",
+                  "Desequilibrio por baches, viento o puertas",
+                  "Dejar espacio y adelantar solo con seguridad"
+                ],
+                [
+                  "Vehículo voluminoso",
+                  "Menor campo visual y mayor espacio de maniobra",
+                  "No permanecer en puntos ciegos"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "peatones",
+      "heading": "3. Peatones y cruces",
+      "concepts": [
+        {
+          "id": "peaton-circulacion",
+          "heading": "Por dónde camina un peatón",
+          "sourceIds": [
+            "rgc",
+            "reforma-2026"
+          ],
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Cuando no hay acera practicable",
+              "image": "assets/illustrations/tema3-peaton.png",
+              "description": "En una carretera sin zona peatonal practicable, la regla es caminar por el borde izquierdo respecto al sentido de marcha, viendo el tráfico que se aproxima.",
+              "labels": [
+                {
+                  "label": "Izquierda",
+                  "explanation": "Regla general, manteniéndose lejos del tránsito."
+                },
+                {
+                  "label": "Derecha",
+                  "explanation": "Excepcional por seguridad; obligatoria para grupos dirigidos y personas que empujan ciclos, ciclomotores de dos ruedas o VMP."
+                },
+                {
+                  "label": "Fila",
+                  "explanation": "Por el borde exterior y uno detrás de otro."
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "title": "Otros casos",
+              "items": [
+                "En zonas urbanas, usa el espacio destinado a peatones y las condiciones del título VI.",
+                "No transites por autopistas ni autovías salvo supuestos especiales previstos en el reglamento.",
+                "Con escasa visibilidad en calzada o arcén interurbano, usa elemento luminoso o reflectante visible al menos a 150 m. Los grupos llevan además las luces correspondientes."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Patines y VMP",
+              "text": "Un peatón que empuja un ciclo o VMP no está circulando montado. Desde octubre de 2026 se recogen también normas específicas para movilidad personal en zonas urbanas."
+            }
+          ]
+        },
+        {
+          "id": "peaton-prioridad",
+          "heading": "Cuándo debe ceder el conductor",
+          "sourceIds": [
+            "rgc",
+            "reforma-2026",
+            "ley-trafico"
+          ],
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Un giro también obliga a ceder",
+              "image": "assets/illustrations/tema3-giro.png",
+              "description": "Si al girar para entrar en otra vía encuentras a un peatón cruzándola, déjalo pasar aunque no exista un paso pintado.",
+              "labels": [
+                {
+                  "label": "Vehículo que gira",
+                  "explanation": "Debe reducir la velocidad y, si hace falta, detenerse."
+                },
+                {
+                  "label": "Peatón",
+                  "explanation": "Tiene prioridad en este supuesto de cruce durante el giro."
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "title": "Los peatones tienen prioridad",
+              "items": [
+                "En pasos señalizados, aceras y demás zonas peatonales.",
+                "Si cruzan la vía en la que vas a entrar al girar.",
+                "Si atraviesas el arcén por el que caminan por falta de zona peatonal.",
+                "Al subir o bajar de transporte colectivo en parada señalizada, entre el vehículo y la zona peatonal o refugio más próximo.",
+                "Si forman parte de filas escolares, comitivas organizadas o unidades militares a pie."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Prioridad no es permiso para arriesgar",
+              "text": "El peatón también debe respetar señales, cruzar con precaución y no atravesar plazas o glorietas por la calzada salvo paso habilitado."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vehiculos-voluminosos",
+      "heading": "4. Vehículos lentos y voluminosos",
+      "concepts": [
+        {
+          "id": "visibilidad-grandes",
+          "heading": "Camiones, autobuses y vehículos especiales",
+          "sourceIds": [
+            "rgc",
+            "ley-trafico"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Un vehículo grande puede ocultar señales, peatones u otros vehículos, y necesitar más espacio para frenar o cambiar de dirección. Su conductor no siempre puede verte cerca de los laterales y la parte trasera."
+            },
+            {
+              "type": "points",
+              "title": "Convivencia segura",
+              "items": [
+                "Aumenta la separación para ver más lejos y evitar maniobras bruscas.",
+                "No te coloques junto a un vehículo largo que va a girar.",
+                "No adelantes si no dispones de visibilidad y espacio suficientes.",
+                "Ante un autobús en parada, prevé la salida de viajeros y respeta su prioridad cuando corresponda."
+              ]
+            },
+            {
+              "type": "example",
+              "title": "Giro de un camión",
+              "text": "Puede abrir su trayectoria antes de girar; deja espacio y no intentes pasar por el hueco interior."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dos-ruedas",
+      "heading": "5. Ciclistas, motoristas y VMP",
+      "concepts": [
+        {
+          "id": "ciclistas-prioridad",
+          "heading": "Tres situaciones de prioridad ciclista",
+          "sourceIds": [
+            "rgc",
+            "reforma-2026",
+            "ley-trafico"
+          ],
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "El grupo que ya ha iniciado el cruce",
+              "image": "assets/illustrations/tema3-ciclistas.png",
+              "description": "Si el primero de un grupo de ciclistas ya ha iniciado el cruce o entrado en una glorieta, el grupo tiene prioridad: espera a que pase.",
+              "labels": [
+                {
+                  "label": "Grupo",
+                  "explanation": "La prioridad se aplica cuando el primer ciclista ya ha entrado."
+                },
+                {
+                  "label": "Vehículo",
+                  "explanation": "Espera antes de interceptar al resto del grupo."
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "title": "Memoriza estas tres",
+              "items": [
+                "Carril bici, paso ciclista o arcén señalizado para ellos.",
+                "Cuando un vehículo a motor o ciclomotor gira para entrar en otra vía y hay un ciclista próximo.",
+                "Grupo cuyo primer ciclista ha iniciado el cruce o entrado en la glorieta."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "En los demás casos",
+              "text": "Se aplican las reglas generales de prioridad entre vehículos; una bicicleta no tiene prioridad absoluta."
+            },
+            {
+              "type": "points",
+              "title": "Circulación urbana desde octubre de 2026",
+              "items": [
+                "Preferencia por vía o carril bici, obligatorio si lo dispone la señal. En ausencia de vía específica, circulan por la calzada.",
+                "Preferentemente por el centro del carril; si hay varios carriles en el mismo sentido, por el derecho salvo cambios de dirección o seguridad.",
+                "La acera se reserva a peatones; la ordenanza puede permitir bicicletas de niños de hasta 12 años acompañados por un adulto a pie.",
+                "En otras zonas peatonales solo en las condiciones autorizadas y respetando al peatón."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ciclistas-distancias",
+          "heading": "Separaciones y adelantamiento",
+          "sourceIds": [
+            "rgc",
+            "reforma-2026",
+            "ley-trafico"
+          ],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Si adelantas a ciclistas, deja al menos 1,5 m de separación lateral y cumple las condiciones de adelantamiento. Si hay más de un carril por sentido, el cambio completo de carril es obligatorio."
+            },
+            {
+              "type": "note",
+              "title": "También cuenta la velocidad",
+              "text": "Desde el 1 de octubre de 2026, al adelantar fuera de poblado a los usuarios enumerados en el art. 85.4 (entre ellos ciclistas, VMP, ciclomotores, peatones y animales), reduce la velocidad al menos 20 km/h por debajo del límite de la vía antes y durante toda la maniobra. En una vía limitada a 90 km/h, por ejemplo, no superes 70 km/h durante ese adelantamiento. Si necesitas circular todavía más despacio, hazlo."
+            },
+            {
+              "type": "note",
+              "title": "Cambio de octubre de 2026",
+              "text": "En vía urbana, el vehículo a motor debe dejar un mínimo de 5 m respecto al ciclista que le precede en el mismo carril. No confundas distancia longitudinal con separación lateral durante el adelantamiento."
+            },
+            {
+              "type": "example",
+              "title": "Ciclista delante",
+              "text": "No lo adelantes si la maniobra obliga a poner en peligro a otros ciclistas, incluso si circulan en sentido contrario."
+            }
+          ]
+        },
+        {
+          "id": "proteccion-dos-ruedas",
+          "heading": "Equipamiento de protección",
+          "sourceIds": [
+            "rgc",
+            "reforma-2026"
+          ],
+          "blocks": [
+            {
+              "type": "table",
+              "title": "Reglas desde octubre de 2026",
+              "columns": [
+                "Usuario",
+                "Protección"
+              ],
+              "rows": [
+                [
+                  "Moto, ciclomotor y vehículos incluidos en art. 118.1",
+                  "Casco homologado y abrochado; calzado cerrado en toda vía; guantes en interurbana"
+                ],
+                [
+                  "Bicicleta y otros ciclos",
+                  "Casco en vías interurbanas; menores de 16 también en urbanas; profesionales también en urbanas y travesías"
+                ],
+                [
+                  "VMP",
+                  "Casco homologado o certificado, bien abrochado"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Los ciclistas en vías interurbanas y los usuarios de VMP, cuando es de noche o la visibilidad disminuye sensiblemente, deben usar al menos un elemento luminoso o reflectante conforme a la normativa y visible a 150 m."
+            },
+            {
+              "type": "note",
+              "title": "Excepciones y transición",
+              "text": "Los vehículos del art. 118.1 con estructura de autoprotección y cinturón documentados pueden quedar exentos de casco, guantes y calzado cerrado, pero deben usar cinturón. En ciclomotores se admiten cascos certificados durante el primer año de transición de la reforma."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "animales",
+      "heading": "6. Animales y prioridad general",
+      "concepts": [
+        {
+          "id": "animales-prioridad",
+          "heading": "Cuándo tienen prioridad los animales",
+          "sourceIds": [
+            "rgc",
+            "reforma-2026",
+            "ley-trafico"
+          ],
+          "blocks": [
+            {
+              "type": "table",
+              "title": "Excepciones a la prioridad del vehículo",
+              "columns": [
+                "Situación",
+                "Respuesta"
+              ],
+              "rows": [
+                [
+                  "Cañada debidamente señalizada",
+                  "Deja pasar a los animales"
+                ],
+                [
+                  "Giro para entrar en una vía que atraviesan animales",
+                  "Cede aunque no exista paso específico"
+                ],
+                [
+                  "Cruce de arcén ocupado por animales sin cañada",
+                  "Cede"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Reduce la velocidad cuando te aproximes a animales. Evita bocinazos y aceleraciones que puedan asustarlos. Si una persona los guía, sigue las indicaciones compatibles con las normas de circulación."
+            }
+          ]
+        },
+        {
+          "id": "resumen-prioridad",
+          "heading": "Resumen para el examen",
+          "sourceIds": [
+            "rgc",
+            "reforma-2026",
+            "ley-trafico"
+          ],
+          "blocks": [
+            {
+              "type": "table",
+              "title": "¿Qué usuario está cruzando?",
+              "columns": [
+                "Usuario",
+                "Recuerda"
+              ],
+              "rows": [
+                [
+                  "Peatón",
+                  "Paso, acera, giro, arcén sin zona peatonal, transporte colectivo y grupos organizados"
+                ],
+                [
+                  "Ciclista",
+                  "Espacio señalizado, giro y grupo que ya inicia cruce o glorieta"
+                ],
+                [
+                  "Animal",
+                  "Cañada, giro y arcén sin cañada"
+                ]
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Regla de seguridad",
+              "text": "Que tengas prioridad no te permite causar un siniestro. Si hay riesgo, modera la marcha y detente cuando sea necesario."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

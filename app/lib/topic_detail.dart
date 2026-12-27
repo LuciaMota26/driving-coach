@@ -3,7 +3,23 @@ import 'dart:convert';
 import 'package:flutter/services.dart';
 
 /// Content is published incrementally; expand this set with verified lessons.
-const Set<int> availableTopicIds = {1};
+const Set<int> availableTopicIds = {
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+};
 
 String topicDetailAssetPath(int topicId) => 'assets/topics/$topicId.json';
 

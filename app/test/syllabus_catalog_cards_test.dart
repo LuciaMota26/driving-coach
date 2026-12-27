@@ -4,6 +4,7 @@ import 'dart:math' as math;
 import 'dart:ui' show PointerDeviceKind;
 
 import 'package:driving_coach/app_theme.dart';
+import 'package:driving_coach/topic_detail.dart';
 import 'package:driving_coach/main.dart';
 import 'package:driving_coach/syllabus_catalog.dart';
 import 'package:driving_coach/syllabus_catalog_screen.dart';
@@ -35,9 +36,7 @@ final List<_ThemeCase> _themeCases = <_ThemeCase>[
 
 const List<double> _responsiveWidths = <double>[320, 799, 800, 1400];
 
-const String _catalogNotice =
-    'El tema 1 ya está disponible para estudiar. '
-    'Los demás temas se muestran solo en el índice.';
+const String _catalogNotice = 'Algunos temas aún están en preparación.';
 
 File _findPinnedRequirements() {
   for (final String path in const <String>[
@@ -294,8 +293,12 @@ void _expectSemantics(
       );
     }
 
-    final String lessonOneLabel =
-        '${sections[0].topics[0].id}\n${sections[0].topics[0].title}';
+    final publishedLabels = {
+      for (final section in sections)
+        for (final topic in section.topics)
+          if (availableTopicIds.contains(topic.id))
+            '${topic.id}\n${topic.title}',
+    };
     for (final SemanticsNode node in nodes) {
       final SemanticsData data = node.getSemanticsData();
       final bool isSectionNode =
@@ -305,16 +308,16 @@ void _expectSemantics(
       if (!isSectionNode) {
         continue;
       }
-      if (data.label == lessonOneLabel) {
+      if (publishedLabels.contains(data.label)) {
         expect(
           data.flagsCollection.isButton,
           isTrue,
-          reason: '$reasonPrefix lesson 1 button semantics',
+          reason: '$reasonPrefix published lesson button semantics',
         );
         expect(
           data.hasAction(SemanticsAction.tap),
           isTrue,
-          reason: '$reasonPrefix lesson 1 tap action',
+          reason: '$reasonPrefix published lesson tap action',
         );
         continue;
       }
@@ -344,28 +347,18 @@ void _expectNoActionWidgetsInList(
   required String reasonPrefix,
 }) {
   final Finder list = find.byType(ListView);
-  final Finder lessonOneAction = find.descendant(
-    of: list,
-    matching: find.byKey(const ValueKey('lesson-action-1')),
-  );
+  for (final id in availableTopicIds) {
+    final action = find.descendant(
+      of: list,
+      matching: find.byKey(ValueKey('lesson-action-$id')),
+    );
+    expect(action, findsOneWidget, reason: '$reasonPrefix lesson $id action');
+    expect(tester.widget(action), isA<InkWell>());
+  }
   expect(
-    lessonOneAction,
-    findsOneWidget,
-    reason: '$reasonPrefix lesson 1 action exists',
-  );
-  final Finder inkWells = find.descendant(
-    of: list,
-    matching: find.byType(InkWell),
-  );
-  expect(
-    inkWells,
-    findsOneWidget,
-    reason: '$reasonPrefix only lesson 1 is an InkWell action',
-  );
-  expect(
-    tester.widget(lessonOneAction),
-    isA<InkWell>(),
-    reason: '$reasonPrefix lesson 1 InkWell matches key',
+    find.descendant(of: list, matching: find.byType(InkWell)),
+    findsNWidgets(availableTopicIds.length),
+    reason: '$reasonPrefix only published lessons are actionable',
   );
   for (final Type type in const <Type>[
     InkResponse,
@@ -953,7 +946,22 @@ void main() {
     rootBundle.evict(syllabusCatalogAssetPath);
     assetText = await readSyllabusCatalogAsset();
     rootBundle.evict(syllabusCatalogAssetPath);
-    sections = _readPinnedBaseline();
+    // F004 permits only this editorial correction to the pinned titles.
+    sections = _readPinnedBaseline().map((section) {
+      return _PinnedSection(
+        label: section.label,
+        heading: section.heading,
+        topics: section.topics.map((topic) {
+          return topic.id == 6
+              ? (
+                  id: topic.id,
+                  title:
+                      'Conducción económica y circunstancias del medio ambiente',
+                )
+              : topic;
+        }).toList(),
+      );
+    }).toList();
   });
 
   test('pinned F001 baseline records URL, date and key lessons', () {
@@ -967,8 +975,12 @@ void main() {
       orderedEquals(List<int>.generate(38, (int index) => index + 1)),
     );
     expect(
-      sections[0].topics[5].title,
+      _readPinnedBaseline()[0].topics[5].title,
       'Conducción, económica y circunstancias del medio ambiente',
+    );
+    expect(
+      sections[0].topics[5].title,
+      'Conducción económica y circunstancias del medio ambiente',
     );
     expect(
       sections[1].topics[1].title,

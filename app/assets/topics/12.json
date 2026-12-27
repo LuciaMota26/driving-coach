@@ -1,0 +1,227 @@
+{
+  "topicId": 12,
+  "overview": {
+    "summary": "Interpreta el color, la forma y el destinatario del semáforo. Un semáforo circular regula el paso; uno de carril regula la ocupación de ese carril.",
+    "sourceIds": [
+      "rgc",
+      "senales"
+    ],
+    "blocks": [
+      {
+        "type": "points",
+        "title": "Antes de pasar",
+        "items": [
+          "¿Me regula a mí?",
+          "¿Permite el movimiento o solo ocupar el carril?",
+          "¿Puedo cruzar sin bloquear ni poner en peligro?"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "rgc",
+      "citation": "BOE — Reglamento General de Circulación, RD 1428/2003, texto consolidado y reforma de 2026.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-27"
+    },
+    {
+      "id": "senales",
+      "citation": "BOE — RD 465/2025, nuevo catálogo oficial de señales y marcas viales (anexo I), vigente desde julio de 2025.",
+      "url": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-27"
+    }
+  ],
+  "sections": [
+    {
+      "id": "circulares",
+      "heading": "1. Semáforos circulares",
+      "concepts": [
+        {
+          "id": "colores",
+          "heading": "Rojo, amarillo y verde",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Tres luces fijas",
+              "image": "assets/illustrations/tema12-colores.png",
+              "description": "El color determina cómo actuar.",
+              "labels": [
+                {
+                  "label": "Rojo",
+                  "explanation": "No pasar; detente antes de la línea o semáforo."
+                },
+                {
+                  "label": "Amarillo fijo",
+                  "explanation": "Detenerse, salvo si ya no puedes hacerlo con seguridad."
+                },
+                {
+                  "label": "Verde",
+                  "explanation": "Paso permitido con prioridad salvo excepciones."
+                }
+              ]
+            },
+            {
+              "type": "note",
+              "title": "No aceleres ante amarillo",
+              "text": "No es una invitación a intentar cruzar antes del rojo."
+            },
+            {
+              "type": "example",
+              "title": "Congestión con verde",
+              "text": "No entres si prevés quedar inmovilizado dentro de la intersección."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "senales"
+          ]
+        },
+        {
+          "id": "intermitentes",
+          "heading": "Luces intermitentes y flechas",
+          "blocks": [
+            {
+              "type": "table",
+              "title": "Interpretación",
+              "columns": [
+                "Luz",
+                "Acción"
+              ],
+              "rows": [
+                [
+                  "Roja intermitente o dos rojas alternas",
+                  "Paso temporalmente prohibido (p. ej., paso a nivel)."
+                ],
+                [
+                  "Amarilla intermitente o dos amarillas alternas",
+                  "Extrema precaución, cede cuando proceda y cumple otras señales de detención."
+                ],
+                [
+                  "Flecha negra sobre rojo o amarillo",
+                  "Limita esa señal al movimiento indicado."
+                ],
+                [
+                  "Flecha verde sobre fondo negro",
+                  "Permite avanzar en su dirección incluso con otra luz roja, cediendo a quienes corresponda."
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Si ocupas un carril que debe utilizar quien realiza el giro indicado por flecha verde, debes avanzar en esa dirección cuando se encienda, con precaución."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "senales"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "carril",
+      "heading": "2. Semáforos de carril",
+      "concepts": [
+        {
+          "id": "ocupacion",
+          "heading": "Aspa y flechas",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Ocupación del carril",
+              "image": "assets/illustrations/tema12-carril.png",
+              "description": "Estas luces afectan únicamente al carril señalado.",
+              "labels": [
+                {
+                  "label": "Aspa roja",
+                  "explanation": "No ocupar; sal del carril cuanto antes de forma segura."
+                },
+                {
+                  "label": "Flecha verde hacia abajo",
+                  "explanation": "Puedes circular por ese carril."
+                },
+                {
+                  "label": "Flecha oblicua blanca o amarilla",
+                  "explanation": "Incorpórate al carril indicado: el tuyo se cerrará."
+                }
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Excepción a la jerarquía",
+              "text": "La flecha verde de carril no elimina un STOP, ceda, una luz roja circular ni las reglas de prioridad."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "senales"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "usuarios",
+      "heading": "3. Semáforos específicos",
+      "concepts": [
+        {
+          "id": "peatones",
+          "heading": "Peatones y ciclistas",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "La silueta roja fija de peatón prohíbe comenzar a cruzar; la verde fija permite hacerlo. La verde intermitente anuncia que termina el tiempo de paso: no inicies el cruce si no puedes completarlo con seguridad. Las siluetas de ciclos regulan exclusivamente a estos."
+            },
+            {
+              "type": "note",
+              "title": "Destinatario",
+              "text": "Un semáforo específico de ciclos no autoriza a un turismo a continuar."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "senales"
+          ]
+        },
+        {
+          "id": "transporte",
+          "heading": "Tranvías y transporte público",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Franjas blancas",
+              "image": "assets/illustrations/tema12-blancas.png",
+              "description": "Semáforos reservados a los vehículos a los que se dirigen.",
+              "labels": [
+                {
+                  "label": "Horizontal",
+                  "explanation": "No pasar."
+                },
+                {
+                  "label": "Vertical",
+                  "explanation": "Paso de frente permitido."
+                },
+                {
+                  "label": "Oblicua",
+                  "explanation": "Permite girar hacia el lado indicado."
+                },
+                {
+                  "label": "Intermitente",
+                  "explanation": "Equivale a amarillo fijo si es vertical u oblicua."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Se destinan a tranvías y autobuses de línea regular; si existe carril reservado, a los vehículos que circulen por él."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "senales"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "topicId": 9,
+  "overview": {
+    "summary": "Las señales ordenan la circulación, advierten de peligros y ayudan a orientarte. La clave es saber cuáles prevalecen cuando varias indicaciones parecen contradictorias.",
+    "sourceIds": [
+      "rgc",
+      "senales"
+    ],
+    "blocks": [
+      {
+        "type": "points",
+        "title": "Recuerda",
+        "items": [
+          "Prioridad entre tipos",
+          "Ámbito y destinatarios",
+          "Más restrictiva si son del mismo tipo"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "rgc",
+      "citation": "BOE — Reglamento General de Circulación, RD 1428/2003, texto consolidado y reforma de 2026.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-27"
+    },
+    {
+      "id": "senales",
+      "citation": "BOE — RD 465/2025, nuevo catálogo oficial de señales y marcas viales (anexo I), vigente desde julio de 2025.",
+      "url": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-27"
+    }
+  ],
+  "sections": [
+    {
+      "id": "jerarquia",
+      "heading": "1. Orden de prioridad",
+      "concepts": [
+        {
+          "id": "orden",
+          "heading": "Qué señal obedecer primero",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Jerarquía de señales",
+              "image": "assets/illustrations/tema9-jerarquia.png",
+              "description": "De arriba abajo, mayor a menor prioridad.",
+              "labels": [
+                {
+                  "label": "Agentes",
+                  "explanation": "Sus órdenes prevalecen sobre cualquier otra señal."
+                },
+                {
+                  "label": "Circunstancial",
+                  "explanation": "Incluye balizamiento que modifica la utilización de la vía."
+                },
+                {
+                  "label": "Semáforos",
+                  "explanation": "Regulan el paso."
+                },
+                {
+                  "label": "Verticales",
+                  "explanation": "Peligro, restricciones, obligaciones e información."
+                },
+                {
+                  "label": "Marcas viales",
+                  "explanation": "Señalización sobre el pavimento."
+                }
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Mismo tipo",
+              "text": "Si dos señales de la misma clase son contradictorias, obedece la más restrictiva. Si no se contradicen, cumple ambas."
+            },
+            {
+              "type": "example",
+              "title": "Semáforo verde y STOP",
+              "text": "Si el semáforo circular funciona y te da paso, prevalece sobre el STOP. Si hay un agente que te manda parar, obedece al agente."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "senales"
+          ]
+        },
+        {
+          "id": "obligacion",
+          "heading": "Obediencia y usuarios",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Todos los usuarios deben obedecer las señales dirigidas a ellos, aunque parezcan incompatibles con las reglas generales. Una señal de carril se aplica al carril correspondiente; las reservadas para un usuario determinado no se trasladan a todos."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "senales"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aplicacion",
+      "heading": "2. Dónde se aplica una señal",
+      "concepts": [
+        {
+          "id": "alcance",
+          "heading": "Posición y alcance",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Cómo leerlas",
+              "items": [
+                "Se aplica a la anchura de la calzada autorizada a sus destinatarios; puede limitarse a determinados carriles.",
+                "Las prohibiciones y obligaciones empiezan en la sección donde está colocada la señal, salvo distancia indicada por panel.",
+                "Si hay señal de reglamentación junto a la entrada de poblado, rige en todo él salvo indicación distinta.",
+                "Si hay enseñanzas diferentes sobre distancia al peligro y longitud del tramo, interpreta el panel complementario."
+              ]
+            },
+            {
+              "type": "example",
+              "title": "Peligro a 200 m",
+              "text": "Una placa de distancia indica dónde empieza el peligro, no que dure exactamente 200 metros."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "senales"
+          ]
+        },
+        {
+          "id": "visibilidad",
+          "heading": "Conservación y visibilidad",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "El titular de la vía se encarga de instalar y mantener las señales en condiciones adecuadas. Deben ser visibles, también de noche; no se permite alterarlas, ocultarlas o colocar publicidad que confunda o distraiga."
+            },
+            {
+              "type": "note",
+              "title": "Señal aparentemente antigua",
+              "text": "El cambio al nuevo catálogo es progresivo: pueden coexistir diseños antiguos y nuevos durante la transición."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "senales"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "situaciones",
+      "heading": "3. Aplicar las reglas",
+      "concepts": [
+        {
+          "id": "contradicciones",
+          "heading": "Casos típicos",
+          "blocks": [
+            {
+              "type": "table",
+              "title": "Resuelve el conflicto",
+              "columns": [
+                "Caso",
+                "Qué hacer"
+              ],
+              "rows": [
+                [
+                  "Agente manda detenerse, luz verde",
+                  "Detenerse."
+                ],
+                [
+                  "Obras y señal fija incompatible",
+                  "Seguir la señalización circunstancial."
+                ],
+                [
+                  "Semáforo amarillo intermitente y STOP",
+                  "Detenerse por el STOP."
+                ],
+                [
+                  "Dos límites verticales aplicables y contradictorios",
+                  "Respetar el más bajo."
+                ],
+                [
+                  "Semáforo de carril verde y rojo circular",
+                  "Detenerse: la flecha de carril solo permite ocuparlo."
+                ]
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Vía libre no significa paso seguro",
+              "text": "Nunca entres en una intersección si prevés quedar detenido bloqueándola."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "senales"
+          ]
+        }
+      ]
+    }
+  ]
+}

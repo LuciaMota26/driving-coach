@@ -1,0 +1,226 @@
+{
+  "topicId": 6,
+  "overview": {
+    "summary": "Conducir de forma económica significa reducir energía, emisiones y desgaste sin perder seguridad. Aprende qué aumenta el consumo y cómo anticiparte.",
+    "sourceIds": [
+      "dgt",
+      "rgc"
+    ],
+    "blocks": [
+      {
+        "type": "points",
+        "title": "Tres pilares",
+        "items": [
+          "Anticipación y suavidad",
+          "Mantenimiento correcto",
+          "Uso responsable del vehículo"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "dgt",
+      "citation": "DGT — Conducción eficiente: consejos generales.",
+      "url": "https://www.dgt.es/muevete-con-seguridad/conviertete-en-un-buen-conductor/consejos-generales/conduccion-eficiente/index.html",
+      "reviewDate": "2026-12-27"
+    },
+    {
+      "id": "rgc",
+      "citation": "BOE — Reglamento General de Circulación, RD 1428/2003, texto consolidado y reforma de 2026.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-27"
+    }
+  ],
+  "sections": [
+    {
+      "id": "consumo",
+      "heading": "1. De dónde sale el consumo",
+      "concepts": [
+        {
+          "id": "resistencias",
+          "heading": "Fuerzas que se oponen al avance",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Resistencias al movimiento",
+              "image": "assets/illustrations/tema6-resistencias.png",
+              "description": "El motor debe vencer las resistencias y acelerar la masa.",
+              "labels": [
+                {
+                  "label": "Aire",
+                  "explanation": "Aumenta mucho con la velocidad."
+                },
+                {
+                  "label": "Rodadura",
+                  "explanation": "Depende de neumáticos, firme y masa."
+                },
+                {
+                  "label": "Pendiente",
+                  "explanation": "Subir incrementa la energía necesaria."
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "title": "Factores que elevan el consumo",
+              "items": [
+                "Velocidad elevada y aceleraciones bruscas.",
+                "Baca o accesorios exteriores innecesarios.",
+                "Carga excesiva, presión de neumáticos insuficiente, mantenimiento deficiente.",
+                "Atascos y recorridos cortos con arranques repetidos."
+              ]
+            },
+            {
+              "type": "example",
+              "title": "Consumo medio",
+              "text": "Si recorres 200 km gastando 12 litros, el consumo medio es 6 L/100 km."
+            }
+          ],
+          "sourceIds": [
+            "dgt",
+            "rgc"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tecnica",
+      "heading": "2. Conducción eficiente",
+      "concepts": [
+        {
+          "id": "anticipacion",
+          "heading": "Circular con suavidad",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Hábitos",
+              "items": [
+                "Mira lejos y anticipa semáforos, curvas y retenciones.",
+                "Acelera progresivamente y elige una marcha adecuada sin forzar el motor.",
+                "Mantén velocidad estable cuando las condiciones lo permitan.",
+                "Levanta el acelerador con antelación y utiliza freno motor donde resulte adecuado."
+              ]
+            },
+            {
+              "type": "diagram",
+              "title": "Suavidad frente a brusquedad",
+              "image": "assets/illustrations/tema6-velocidad.png",
+              "description": "Ejemplo conceptual de evolución de velocidad.",
+              "labels": [
+                {
+                  "label": "Trayectoria suave",
+                  "explanation": "Evita aceleraciones y frenazos innecesarios."
+                },
+                {
+                  "label": "Picos",
+                  "explanation": "Suelen aumentar el consumo."
+                }
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Seguridad primero",
+              "text": "No circules en punto muerto en descensos: pierdes retención del motor. No apagues el motor en marcha."
+            }
+          ],
+          "sourceIds": [
+            "dgt",
+            "rgc"
+          ]
+        },
+        {
+          "id": "arranque",
+          "heading": "Arranque, marcha y paradas",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Inicia la marcha con suavidad, sin calentar innecesariamente el motor al ralentí. En motores manuales, usa marchas largas cuando las condiciones y el régimen lo permitan. En paradas prolongadas y seguras, evita mantener el motor encendido innecesariamente; respeta las instrucciones del fabricante."
+            }
+          ],
+          "sourceIds": [
+            "dgt",
+            "rgc"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mantenimiento",
+      "heading": "3. Vehículo y medio ambiente",
+      "concepts": [
+        {
+          "id": "estado",
+          "heading": "Revisiones y equipamiento",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Antes y durante el uso",
+              "items": [
+                "Presión en frío según fabricante y carga.",
+                "Revisión de filtros, lubricantes y sistemas de emisiones.",
+                "Retira portaequipajes cuando no los uses.",
+                "Usa climatización de forma razonable sin sacrificar la visibilidad."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Presión",
+              "text": "No se trata de inflar al máximo: sigue la indicada por el fabricante."
+            }
+          ],
+          "sourceIds": [
+            "dgt",
+            "rgc"
+          ]
+        },
+        {
+          "id": "emisiones",
+          "heading": "Menos emisiones y ruido",
+          "blocks": [
+            {
+              "type": "table",
+              "title": "Impacto",
+              "columns": [
+                "Contaminante / factor",
+                "Consecuencia"
+              ],
+              "rows": [
+                [
+                  "CO₂",
+                  "Relacionado con consumo fósil y cambio climático."
+                ],
+                [
+                  "NOx y partículas",
+                  "Contaminación del aire perjudicial para la salud."
+                ],
+                [
+                  "Ruido",
+                  "Molestias y efectos en la salud."
+                ],
+                [
+                  "Residuos y fugas",
+                  "Contaminación del entorno."
+                ]
+              ]
+            },
+            {
+              "type": "points",
+              "title": "Decisiones útiles",
+              "items": [
+                "Combina desplazamientos cuando sea posible.",
+                "Evita acelerones, bocinazos innecesarios y motores al ralentí.",
+                "Lleva residuos del mantenimiento a puntos autorizados.",
+                "Respeta las restricciones ambientales y zonas señalizadas."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "dgt",
+            "rgc"
+          ]
+        }
+      ]
+    }
+  ]
+}

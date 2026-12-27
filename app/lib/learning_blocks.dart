@@ -23,9 +23,14 @@ class LearningBlockView extends StatelessWidget {
               Padding(
                 padding: const EdgeInsets.only(top: 8),
                 child: Row(
-                  crossAxisAlignment: CrossAxisAlignment.start,
+                  crossAxisAlignment: CrossAxisAlignment.baseline,
+                  textBaseline: TextBaseline.alphabetic,
                   children: [
-                    Icon(Icons.circle, size: 8, color: colors.primary),
+                    Text(
+                      '•',
+                      style: tokens.bodyStyle.copyWith(color: colors.primary),
+                      semanticsLabel: '',
+                    ),
                     const SizedBox(width: 10),
                     Expanded(child: Text(item, style: tokens.bodyStyle)),
                   ],

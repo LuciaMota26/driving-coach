@@ -1,0 +1,258 @@
+{
+  "topicId": 11,
+  "overview": {
+    "summary": "Las marcas viales guían tu posición, separan sentidos o carriles, regulan las maniobras y delimitan espacios para otros usuarios. Lee el tipo de línea, su color y su posición.",
+    "sourceIds": [
+      "rgc",
+      "senales"
+    ],
+    "blocks": [
+      {
+        "type": "points",
+        "title": "Mapa de estudio",
+        "items": [
+          "Líneas longitudinales",
+          "Detención y pasos",
+          "Flechas y zonas",
+          "Colores y estacionamiento"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "rgc",
+      "citation": "BOE — Reglamento General de Circulación, RD 1428/2003, texto consolidado y reforma de 2026.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-27"
+    },
+    {
+      "id": "senales",
+      "citation": "BOE — RD 465/2025, nuevo catálogo oficial de señales y marcas viales (anexo I), vigente desde julio de 2025.",
+      "url": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-27"
+    }
+  ],
+  "sections": [
+    {
+      "id": "longitudinales",
+      "heading": "1. Líneas longitudinales",
+      "concepts": [
+        {
+          "id": "continuas",
+          "heading": "Continua, discontinua y mixta",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Tres tipos básicos",
+              "image": "assets/illustrations/tema11-lineas.png",
+              "description": "Observa la línea más cercana a tu vehículo.",
+              "labels": [
+                {
+                  "label": "Continua",
+                  "explanation": "No atravesarla ni circular sobre ella salvo excepción reglamentaria."
+                },
+                {
+                  "label": "Discontinua",
+                  "explanation": "Puede cruzarse cuando la maniobra sea legal y segura."
+                },
+                {
+                  "label": "Mixta",
+                  "explanation": "Rige la línea situada en tu lado."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Dos líneas continuas paralelas tienen el mismo significado que una sola. Una línea mixta permite regresar a tu carril atravesando la continua tras un adelantamiento iniciado legalmente desde el lado discontinuo."
+            },
+            {
+              "type": "note",
+              "title": "Excepción",
+              "text": "En casos reglamentarios, como adelantar a determinados usuarios vulnerables o sortear un obstáculo, puede ser posible cruzar la continua sin peligro. No es autorización general."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "senales"
+          ]
+        },
+        {
+          "id": "otras-lineas",
+          "heading": "Marcas especiales",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Reconoce su función",
+              "items": [
+                "Discontinuas dobles: delimitan un carril reversible.",
+                "Discontinuas más juntas: avisan de una continua o de un peligro próximo.",
+                "Discontinuas anchas: separan carriles especiales o de cambio de velocidad.",
+                "Líneas de borde: delimitan la calzada sin cambiar las reglas del arcén.",
+                "Marcas de guía: indican una trayectoria dentro de una intersección o acceso."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "senales"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transversales",
+      "heading": "2. Líneas transversales",
+      "concepts": [
+        {
+          "id": "detencion",
+          "heading": "Detención y ceda",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Marcas transversales",
+              "image": "assets/illustrations/tema11-transversales.png",
+              "description": "La línea indica dónde se cumple la obligación.",
+              "labels": [
+                {
+                  "label": "Continua",
+                  "explanation": "Lugar de detención cuando corresponda."
+                },
+                {
+                  "label": "Discontinua",
+                  "explanation": "Lugar de ceder el paso."
+                },
+                {
+                  "label": "Cebra",
+                  "explanation": "Paso para peatones."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Ante STOP, detente en la línea; si no hay visibilidad, vuelve a detenerte de forma segura donde puedas ver. En un paso peatonal debes dejar paso a quienes lo utilizan."
+            },
+            {
+              "type": "note",
+              "title": "Paso ciclista",
+              "text": "Se delimita mediante dos líneas transversales discontinuas y paralelas. El paso peatonal y el ciclista tienen destinatarios diferentes."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "senales"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "flechas",
+      "heading": "3. Flechas, inscripciones y zonas",
+      "concepts": [
+        {
+          "id": "direcciones",
+          "heading": "Flechas sobre el pavimento",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Flechas de carril",
+              "image": "assets/illustrations/tema11-flechas.png",
+              "description": "Colócate con antelación para la maniobra indicada.",
+              "labels": [
+                {
+                  "label": "Selección",
+                  "explanation": "Direcciones permitidas desde ese carril."
+                },
+                {
+                  "label": "Retorno",
+                  "explanation": "Regresa hacia el carril derecho antes de una continua."
+                },
+                {
+                  "label": "Salida",
+                  "explanation": "Indica carril o salida que se aproxima."
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "title": "Inscripciones",
+              "items": [
+                "STOP: obligación de detenerse.",
+                "Triángulo de ceda: obligación de ceder.",
+                "Límite de velocidad inscrito: máxima indicada.",
+                "BUS, TAXI o pictograma: identifica una reserva."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "senales"
+          ]
+        },
+        {
+          "id": "cebreado",
+          "heading": "Zonas rayadas y cuadrículas",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "El cebreado delimitado por una línea continua no es una zona de circulación ordinaria. La cuadrícula amarilla de una intersección recuerda que no debes entrar cuando puedas quedar bloqueándola, aunque tengas prioridad."
+            },
+            {
+              "type": "note",
+              "title": "Flecha no da prioridad",
+              "text": "Cumple también semáforos, señales y obligaciones de ceder."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "senales"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "colores",
+      "heading": "4. Marcas de otros colores",
+      "concepts": [
+        {
+          "id": "colores-borde",
+          "heading": "Amarillo, azul y blanco",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Marcas junto al bordillo",
+              "image": "assets/illustrations/tema11-colores.png",
+              "description": "Color y tipo de línea cambian la regla.",
+              "labels": [
+                {
+                  "label": "Amarilla continua",
+                  "explanation": "Prohibición de parada y estacionamiento."
+                },
+                {
+                  "label": "Amarilla discontinua",
+                  "explanation": "Prohibición de estacionar."
+                },
+                {
+                  "label": "Zigzag amarillo",
+                  "explanation": "Zona reservada en la que no se estaciona."
+                },
+                {
+                  "label": "Azul",
+                  "explanation": "Estacionamiento regulado y limitado según condiciones."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "En obras puede haber señalización horizontal temporal amarilla; se sigue la señalización circunstancial aplicable frente a la permanente contradictoria."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "senales"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,412 @@
+{
+  "topicId": 8,
+  "overview": {
+    "summary": "La carga y los pasajeros alteran el comportamiento del vehículo. Aprende a repartir y sujetar la carga, respetar masas y dimensiones y señalizar los salientes permitidos.",
+    "sourceIds": [
+      "rgc",
+      "rgv",
+      "reforma"
+    ],
+    "blocks": [
+      {
+        "type": "points",
+        "title": "Cuatro preguntas del examen",
+        "items": [
+          "¿Quién puede viajar y dónde?",
+          "¿Cuánto peso puedo llevar?",
+          "¿Cuánto puede sobresalir?",
+          "¿Cómo sujeto y señalizo?"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "rgc",
+      "citation": "BOE — Reglamento General de Circulación, RD 1428/2003, texto consolidado y reforma de 2026.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-27"
+    },
+    {
+      "id": "rgv",
+      "citation": "BOE — Reglamento General de Vehículos, RD 2822/1998, anexos IX, XI, XII y XVIII.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826&p=20260626&tn=1",
+      "reviewDate": "2026-12-27"
+    },
+    {
+      "id": "reforma",
+      "citation": "BOE — RD 518/2026, protección de usuarios vulnerables; vigente desde octubre de 2026.",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-27"
+    }
+  ],
+  "sections": [
+    {
+      "id": "personas",
+      "heading": "1. Transporte de personas",
+      "concepts": [
+        {
+          "id": "plazas",
+          "heading": "Ocupación y seguridad",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "No superes las plazas autorizadas ni la MMA. Los pasajeros deben ocupar posiciones destinadas a ellos y usar sus sistemas de retención. No transportes personas en lugares no habilitados; los vehículos de mercancías tienen condiciones específicas."
+            },
+            {
+              "type": "points",
+              "title": "Motocicletas y ciclomotores",
+              "items": [
+                "Pasajero autorizado, casco, asiento detrás del conductor y pies en reposapiés.",
+                "Como norma general, mayor de 12 años; excepcionalmente mayor de 7 si conduce su progenitor, tutor o adulto autorizado y cumple las condiciones.",
+                "Nunca situado entre el conductor y el manillar."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Bicicletas",
+              "text": "Desde octubre de 2026, un conductor mayor de edad puede llevar en un ciclo de una sola plaza a un menor de hasta 22 kg capaz de sentarse solo, en un asiento adicional que cumpla las especificaciones técnicas. También se permiten remolques adecuados para personas, animales de hasta 15 kg o carga, sujetos a restricciones municipales; fuera de poblado, de día y con buena visibilidad (art. 154)."
+            },
+            {
+              "type": "points",
+              "title": "Remolques de motocicletas, ciclomotores y vehículos de tres ruedas",
+              "items": [
+                "Hasta el 50 % de la masa en vacío del tractor.",
+                "De día, con visibilidad suficiente.",
+                "Velocidad máxima genérica reducida un 10 %; en poblado, ordenanza municipal.",
+                "No pueden transportar personas en el remolque."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "rgv",
+            "reforma"
+          ]
+        },
+        {
+          "id": "animales",
+          "heading": "Animales y equipaje",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "El animal debe quedar sujeto mediante un sistema adecuado para que no interfiera con el conductor ni resulte proyectado ante una frenada. Usa transportín bien fijado, separador o arnés apropiado según el caso. No dejes objetos sueltos en el habitáculo."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "rgv",
+            "reforma"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "masa",
+      "heading": "2. Masa y distribución",
+      "concepts": [
+        {
+          "id": "limites",
+          "heading": "Conceptos de masa",
+          "blocks": [
+            {
+              "type": "table",
+              "title": "Diferencias",
+              "columns": [
+                "Concepto",
+                "Idea"
+              ],
+              "rows": [
+                [
+                  "Tara",
+                  "Masa del vehículo listo para circular, sin pasajeros ni carga, según definición reglamentaria."
+                ],
+                [
+                  "Masa real",
+                  "Masa efectiva del vehículo y su carga/ocupantes."
+                ],
+                [
+                  "MMA",
+                  "Máxima masa permitida para circular."
+                ],
+                [
+                  "Carga útil",
+                  "Diferencia entre MMA y tara, teniendo en cuenta ocupantes y demás carga."
+                ]
+              ]
+            },
+            {
+              "type": "example",
+              "title": "Ejemplo",
+              "text": "Si la MMA es 1.800 kg y la tara 1.300 kg, quedan 500 kg para conductor, pasajeros y carga en conjunto, sin superar límites por eje."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "rgv",
+            "reforma"
+          ]
+        },
+        {
+          "id": "estiba",
+          "heading": "Colocación y sujeción",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Distribución de carga",
+              "image": "assets/illustrations/tema8-carga.png",
+              "description": "La posición de la carga cambia estabilidad y frenado.",
+              "labels": [
+                {
+                  "label": "Pesado abajo",
+                  "explanation": "Reduce altura del centro de gravedad."
+                },
+                {
+                  "label": "Repartido",
+                  "explanation": "Evita cargar desproporcionadamente un lado o eje."
+                },
+                {
+                  "label": "Sujeto",
+                  "explanation": "Evita desplazamientos."
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "title": "La carga no debe",
+              "items": [
+                "Arrastrar, caer o desplazarse peligrosamente.",
+                "Reducir estabilidad o visibilidad.",
+                "Tapar luces, señales, matrícula o distintivos obligatorios.",
+                "Producir ruido, polvo u otras molestias evitables."
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Adecúa presión de neumáticos y reglaje de luces a la carga cuando proceda. Con remolque, respeta también su masa y capacidad de arrastre."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "rgv",
+            "reforma"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dimensiones",
+      "heading": "3. Dimensiones generales",
+      "concepts": [
+        {
+          "id": "maximos",
+          "heading": "Dimensiones ordinarias",
+          "blocks": [
+            {
+              "type": "table",
+              "title": "Límites generales (sin excepciones especiales)",
+              "columns": [
+                "Vehículo / conjunto",
+                "Máximo"
+              ],
+              "rows": [
+                [
+                  "Anchura",
+                  "2,55 m"
+                ],
+                [
+                  "Altura",
+                  "4,00 m"
+                ],
+                [
+                  "Rígido no autobús",
+                  "12 m"
+                ],
+                [
+                  "Remolque",
+                  "12 m"
+                ],
+                [
+                  "Articulado",
+                  "16,50 m"
+                ],
+                [
+                  "Tren de carretera",
+                  "18,75 m"
+                ],
+                [
+                  "Autobús rígido de 2 ejes",
+                  "13,50 m"
+                ],
+                [
+                  "Autobús rígido de más de 2 ejes",
+                  "15 m"
+                ],
+                [
+                  "Autobús articulado",
+                  "18,75 m"
+                ]
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Excepciones",
+              "text": "Vehículos acondicionados, transportes especiales y conjuntos euromodulares, entre otros, pueden tener límites diferentes sujetos a condiciones."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "rgv",
+            "reforma"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "salientes",
+      "heading": "4. Carga que sobresale",
+      "concepts": [
+        {
+          "id": "turismos",
+          "heading": "Turismos y vehículos no exclusivos de mercancías",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Saliente posterior de turismo",
+              "image": "assets/illustrations/tema8-saliente.png",
+              "description": "La longitud del vehículo es la referencia.",
+              "labels": [
+                {
+                  "label": "Divisible",
+                  "explanation": "Hasta 10 % por detrás."
+                },
+                {
+                  "label": "Indivisible",
+                  "explanation": "Hasta 15 % por detrás."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Como regla general, la carga no sobresale. En los vehículos no destinados exclusivamente a mercancías se admite el saliente posterior indicado si se cumplen las condiciones; no por delante ni por los lados."
+            },
+            {
+              "type": "example",
+              "title": "Turismo de 4 m",
+              "text": "Una carga divisible puede sobresalir 40 cm por atrás; si es indivisible, hasta 60 cm."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "rgv",
+            "reforma"
+          ]
+        },
+        {
+          "id": "mercancias",
+          "heading": "Vehículos exclusivos de mercancías",
+          "blocks": [
+            {
+              "type": "table",
+              "title": "Cargas indivisibles",
+              "columns": [
+                "Condición",
+                "Saliente permitido"
+              ],
+              "rows": [
+                [
+                  "Longitud del vehículo > 5 m",
+                  "2 m delante y 3 m detrás."
+                ],
+                [
+                  "Longitud ≤ 5 m",
+                  "Un tercio de su longitud por cada extremo."
+                ],
+                [
+                  "Carga indivisible más ancha que el vehículo",
+                  "0,40 m por cada lateral, con anchura total ≤ 2,55 m."
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "text": "En vehículos de anchura inferior a 1 m, no se permite saliente delantero; hasta 0,25 m por detrás y 0,50 m a cada lado del eje longitudinal. Se aplica su regla específica."
+            },
+            {
+              "type": "note",
+              "title": "No sumar porcentajes",
+              "text": "Las reglas dependen del tipo de vehículo y de la naturaleza de la carga."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "rgv",
+            "reforma"
+          ]
+        },
+        {
+          "id": "senalizacion",
+          "heading": "Cómo señalizar salientes",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Panel V-20",
+              "image": "assets/illustrations/tema8-v20.png",
+              "description": "Señaliza el extremo posterior de la carga.",
+              "labels": [
+                {
+                  "label": "Un panel",
+                  "explanation": "Colocado en el extremo de la carga saliente."
+                },
+                {
+                  "label": "Dos paneles",
+                  "explanation": "Si ocupa toda la anchura, formando una V invertida."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Desde el anochecer hasta el amanecer o con mala visibilidad, el saliente trasero debe señalizarse además con luz roja; el delantero, cuando permitido, con luz blanca. Si sobresale lateralmente más de 0,40 m respecto al borde exterior de luces de posición, señaliza el extremo lateral con las luces y reflectantes reglamentarios."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "rgv",
+            "reforma"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "operaciones",
+      "heading": "5. Carga y descarga",
+      "concepts": [
+        {
+          "id": "lugar",
+          "heading": "Elegir un lugar seguro",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Reglas",
+              "items": [
+                "Realiza las operaciones fuera de la vía siempre que sea posible.",
+                "Si es imprescindible hacerlo en la vía, respeta las normas de parada y estacionamiento y las restricciones locales, sin crear peligro ni perturbaciones graves.",
+                "Usa el lado más próximo al borde de la calzada cuando sea posible y evita depositar mercancías en la calzada, arcén o zona peatonal."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Si cae la carga",
+              "text": "Evita agravar el peligro; señaliza y retira el obstáculo cuando sea posible con seguridad. Solicita ayuda si es necesario."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "rgv",
+            "reforma"
+          ]
+        }
+      ]
+    }
+  ]
+}
