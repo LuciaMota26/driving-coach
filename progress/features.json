@@ -340,6 +340,17 @@
           "evidence": "Independent Reviewer ran flutter analyze (no issues) and focused Flutter tests for topic detail and syllabus catalog (137 passed), verified the Spanish sample against the pinned BOE definitions, and confirmed approved scope, checkbox-only task updates and fast-forward eligibility. Reused the full 176-test run, verified Windows release artifact and human offline smoke PASS recorded in 03cd3a4 on the identical app tree. No blocking findings."
         }
       ]
+    },
+    {
+      "id": "F004",
+      "name": "Visual Learning Content",
+      "description": "Provide reusable visual offline study content for all 38 topics, with subsection navigation and source-backed explanations.",
+      "requiresSDD": true,
+      "specPath": "specs/f004-visual-learning-content",
+      "branch": "feature/f004-visual-learning-content",
+      "status": "spec_ready",
+      "approvals": [],
+      "reviews": []
     }
   ]
 }
