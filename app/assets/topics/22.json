@@ -1,0 +1,291 @@
+{
+  "topicId": 22,
+  "overview": {
+    "summary": "La dotación obligatoria permite señalizar una inmovilización y resolver incidencias básicas. La ITV verifica periódicamente que el vehículo reúne las condiciones de seguridad y emisiones exigidas.",
+    "sourceIds": [
+      "rgv",
+      "rgc",
+      "itv",
+      "v16",
+      "reforma"
+    ],
+    "blocks": [
+      {
+        "type": "points",
+        "title": "Recuerda",
+        "items": [
+          "V16 conectada y chaleco",
+          "Rueda o alternativa",
+          "ITV: periodicidad según categoría y antigüedad",
+          "Diferencia entre desfavorable y negativa"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "rgv",
+      "citation": "BOE — Reglamento General de Vehículos, RD 2822/1998, anexos III, VI, VII, X, XI y XII.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "rgc",
+      "citation": "BOE — Reglamento General de Circulación, arts. 18–19, 98–107, 117–119.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "itv",
+      "citation": "BOE — RD 920/2017 de ITV, arts. 5–6 y 9–12.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12841",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "v16",
+      "citation": "DGT — Dispositivos de preseñalización V16; consulta de modelos certificados.",
+      "url": "https://www.dgt.es/muevete-con-seguridad/tecnologia-e-innovacion-en-carretera/Dispositivos-de-presenalizacion-V16",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "reforma",
+      "citation": "BOE — RD 518/2026, disposición final segunda: dotación de motocicletas desde octubre de 2026.",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-28"
+    }
+  ],
+  "sections": [
+    {
+      "id": "dotacion",
+      "heading": "1. Dotación obligatoria",
+      "concepts": [
+        {
+          "id": "turismo",
+          "heading": "Qué debe llevar un turismo",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Equipo obligatorio básico",
+              "image": "assets/illustrations/tema22-dotacion.png",
+              "description": "Dotación del turismo; otros vehículos pueden tener obligaciones adicionales.",
+              "labels": [
+                {
+                  "label": "V16 conectada",
+                  "explanation": "Dispositivo certificado para preseñalizar una inmovilización."
+                },
+                {
+                  "label": "Chaleco",
+                  "explanation": "Alta visibilidad, homologado, accesible antes de salir."
+                },
+                {
+                  "label": "Rueda o alternativa",
+                  "explanation": "Rueda de repuesto normal o temporal con herramientas, o sistema alternativo que garantice movilidad."
+                }
+              ]
+            },
+            {
+              "type": "note",
+              "title": "No es obligatorio en el turismo particular",
+              "text": "Juego de bombillas de repuesto, botiquín y extintor no forman parte de aquella dotación general; pueden resultar útiles. Un conjunto no especial, autobús o determinados vehículos pesados sí tienen obligación de extintor."
+            },
+            {
+              "type": "text",
+              "text": "Desde octubre de 2026 las motocicletas deben llevar un chaleco reflectante de alta visibilidad, conforme al anexo XII reformado."
+            }
+          ],
+          "sourceIds": [
+            "rgv",
+            "reforma"
+          ]
+        },
+        {
+          "id": "averia",
+          "heading": "La V16 conectada",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Desde el 1 de enero de 2026",
+              "items": [
+                "Para los vehículos españoles obligados, la V16 conectada y certificada sustituye a los triángulos como dispositivo reglamentario.",
+                "Emite luz amarilla intermitente y transmite la ubicación al activarse; no requiere una aplicación del usuario.",
+                "Guárdala accesible, comprueba batería y fecha de conectividad, y consulta el listado de modelos certificados de DGT.",
+                "Colócala en el punto más alto visible que puedas alcanzar sin exponerte innecesariamente al tráfico."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "No todas las balizas sirven",
+              "text": "Una V16 sin conectividad no es la alternativa reglamentaria desde 2026. Si puedes abandonar el vehículo con seguridad, sitúate fuera de la plataforma de circulación; si no, permanece dentro con el cinturón abrochado."
+            }
+          ],
+          "sourceIds": [
+            "v16",
+            "rgv",
+            "rgc"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "repuestos",
+      "heading": "2. Herramientas y soluciones de movilidad",
+      "concepts": [
+        {
+          "id": "rueda",
+          "heading": "Repuesto frente a kit",
+          "blocks": [
+            {
+              "type": "table",
+              "title": "Alternativas",
+              "columns": [
+                "Opción",
+                "Consideraciones"
+              ],
+              "rows": [
+                [
+                  "Rueda normal",
+                  "Herramientas necesarias y características compatibles."
+                ],
+                [
+                  "Rueda temporal",
+                  "Respeta sus límites de velocidad, distancia y uso."
+                ],
+                [
+                  "Kit o sistema alternativo",
+                  "Sigue el procedimiento y las limitaciones del fabricante; no sirve para todos los daños."
+                ]
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Un lugar seguro",
+              "text": "No cambies la rueda en un lugar expuesto al tráfico. Prioriza tu seguridad y solicita asistencia si no puedes intervenir sin riesgo."
+            }
+          ],
+          "sourceIds": [
+            "rgv",
+            "rgc",
+            "itv",
+            "v16",
+            "reforma"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "itv",
+      "heading": "3. Periodicidad de la ITV",
+      "concepts": [
+        {
+          "id": "frecuencias",
+          "heading": "Frecuencia según el vehículo",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Líneas del tiempo por tipo de vehículo",
+              "image": "assets/illustrations/tema22-itv.png",
+              "description": "Regla general desde la primera matriculación o puesta en servicio registrada. Las marcas indican las fechas de inspección y los colores distinguen los intervalos."
+            },
+            {
+              "type": "note",
+              "title": "Uso y categoría importan",
+              "text": "Un taxi, ambulancia, vehículo de autoescuela o mixto tiene reglas propias. Consulta su categoría y destino, no solo su aspecto. Puedes adelantar la revisión hasta 30 días naturales antes del vencimiento sin perder días de validez si resulta favorable."
+            },
+            {
+              "type": "note",
+              "title": "No confundas el umbral",
+              "text": "La separación entre vehículos de mercancías N1 y N2/N3 es 3.500 kg de MMA, no 1.500 kg. Un vehículo mixto se rige por la frecuencia de la categoría N en la que pueda catalogarse."
+            }
+          ],
+          "sourceIds": [
+            "itv"
+          ]
+        },
+        {
+          "id": "revisiones",
+          "heading": "Qué comprueba",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Principales grupos",
+              "items": [
+                "Identificación y documentación.",
+                "Frenos, dirección, suspensión, ruedas y ejes.",
+                "Alumbrado, señalización, visibilidad, carrocería y cinturones.",
+                "Emisiones, ruido y otros requisitos aplicables."
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Además de la periódica, existen inspecciones por reformas, antes de determinadas matriculaciones y otras situaciones. El titular debe tener la ITV vigente cuando resulte exigible."
+            },
+            {
+              "type": "points",
+              "title": "Cuándo puede exigirse una inspección adicional",
+              "items": [
+                "Tras una reforma que altere sistemas de seguridad o medio ambiente.",
+                "Tras un accidente con daños importantes que puedan afectar al bastidor, estructura o sistemas de seguridad: inspección tras la reparación y antes de volver a circular, conforme al procedimiento reglamentario."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Distintivo V-19",
+              "text": "Acredita la ITV favorable e indica mes y año de la siguiente inspección. En vehículos con parabrisas, se coloca por dentro en el ángulo superior derecho; en los demás, en un lugar visible. Conserva el distintivo vigente. Los vehículos históricos están exentos de colocarlo."
+            }
+          ],
+          "sourceIds": [
+            "itv",
+            "rgv"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "resultados",
+      "heading": "4. Resultado de la ITV",
+      "concepts": [
+        {
+          "id": "defectos",
+          "heading": "Favorable, desfavorable o negativa",
+          "blocks": [
+            {
+              "type": "table",
+              "title": "Resultado y consecuencias",
+              "columns": [
+                "Resultado",
+                "Circulación"
+              ],
+              "rows": [
+                [
+                  "Favorable",
+                  "Puede circular; si hay defectos leves, deben subsanarse en un máximo de dos meses, sin nueva inspección por esos defectos."
+                ],
+                [
+                  "Desfavorable",
+                  "Defectos graves: solo traslado a taller o regularización y regreso a ITV, dentro del plazo máximo de dos meses."
+                ],
+                [
+                  "Negativa",
+                  "Defectos muy graves: no circular por sus propios medios; traslado mediante medios ajenos y nueva inspección en un máximo de dos meses desde la negativa."
+                ]
+              ]
+            },
+            {
+              "type": "note",
+              "title": "ITV caducada",
+              "text": "No existe un permiso general para circular por tener cita previa. Evita el vencimiento; la inspección no exime de mantener el vehículo en buen estado."
+            },
+            {
+              "type": "note",
+              "title": "Plazo y circulación restringida",
+              "text": "El máximo estatal para volver a la ITV tras una desfavorable o negativa es de dos meses, no un plazo general de 15 días. Una ITV desfavorable solo permite los desplazamientos autorizados para reparar o regularizar y regresar a la estación."
+            }
+          ],
+          "sourceIds": [
+            "itv"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "topicId": 38,
+  "overview": {
+    "summary": "En caso de accidente protege primero, avisa al 112 y socorre sin crear nuevos riesgos. Actúa según las indicaciones de los servicios de emergencia.",
+    "sourceIds": [
+      "rgc",
+      "ley",
+      "pas",
+      "v16",
+      "victimas",
+      "rcp"
+    ],
+    "blocks": [
+      {
+        "type": "points",
+        "title": "Memoriza PAS",
+        "items": [
+          "Proteger.",
+          "Avisar (112).",
+          "Socorrer."
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "rgc",
+      "citation": "BOE - Reglamento General de Circulación, texto consolidado.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "ley",
+      "citation": "BOE - Ley sobre Tráfico, Circulación de Vehículos a Motor y Seguridad Vial.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "pas",
+      "citation": "DGT - En caso de emergencia: conducta PAS.",
+      "url": "https://www.dgt.es/muevete-con-seguridad/viaja-seguro/consejos-extranjeros/en-caso-de-emergencia/index.html",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "v16",
+      "citation": "DGT - Baliza V16 conectada y obligaciones en caso de inmovilización.",
+      "url": "https://www.dgt.es/muevete-con-seguridad/tecnologia-e-innovacion-en-carretera/Dispositivos-de-presenalizacion-V16/",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "victimas",
+      "citation": "DGT - Guía de atención a los afectados por siniestros de tráfico.",
+      "url": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/nuestros_servicios/victimas/WEB_GUIA_AYUDA_AFECTADOS_SINIESTROS.pdf",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "rcp",
+      "citation": "SUMMA 112 - Reconocimiento precoz del paro cardíaco y reanimación.",
+      "url": "https://www.comunidad.madrid/noticias/2025/10/16/summa-112-comunidad-madrid-recuerda-importancia-reconocimiento-precoz-paro-cardiaco-reanimacion",
+      "reviewDate": "2026-12-28"
+    }
+  ],
+  "sections": [
+    {
+      "id": "pas",
+      "heading": "1. Conducta PAS",
+      "concepts": [
+        {
+          "id": "orden",
+          "heading": "Proteger, avisar y socorrer",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Orden de actuación PAS",
+              "image": "assets/illustrations/tema38-pas.png",
+              "description": "Asegura el entorno, llama al 112 y ayuda a las víctimas sin incrementar el peligro."
+            },
+            {
+              "type": "points",
+              "title": "Proteger",
+              "items": [
+                "Detén tu vehículo en lugar seguro, evita bloquear el acceso de emergencias y evita permanecer en la calzada.",
+                "Apaga el motor si procede y señaliza la inmovilización con los dispositivos correspondientes.",
+                "No te expongas al tráfico ni a fuego, derrames o cables. Utiliza chaleco reflectante cuando corresponda."
+              ]
+            },
+            {
+              "type": "points",
+              "title": "Avisar",
+              "items": [
+                "Llama al 112: carretera, punto kilométrico o localización, sentido, número de vehículos y heridos, estado y peligros presentes.",
+                "Responde al operador, sigue sus instrucciones y no cuelgues hasta que te lo indique."
+              ]
+            },
+            {
+              "type": "points",
+              "title": "Socorrer",
+              "items": [
+                "Tranquiliza a los heridos y evita agravarlos; ayuda de acuerdo con tus capacidades y con la guía del 112.",
+                "No abandones a la víctima salvo para protegerte o pedir ayuda si no hay otra forma."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "ley",
+            "pas",
+            "v16",
+            "victimas",
+            "rcp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seguridad",
+      "heading": "2. Señalización y obligaciones",
+      "concepts": [
+        {
+          "id": "baliza",
+          "heading": "V16 conectada",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Señalizar sin exponerse",
+              "image": "assets/illustrations/tema38-v16.png",
+              "description": "Coloca la V16 en un punto alto visible sin salir al tráfico; elige una zona segura."
+            },
+            {
+              "type": "points",
+              "title": "Desde el 1 de enero de 2026",
+              "items": [
+                "Para los vehículos obligados, la V16 conectada y certificada es el dispositivo reglamentario en España, no los triángulos.",
+                "Actívala y sitúala en la parte más alta posible, sin exponerte. Enciende luces de emergencia y, si procede, posición y gálibo.",
+                "La baliza comunica la ubicación del vehículo, pero no sustituye la llamada al 112 ni al servicio de asistencia.",
+                "Sal por el lado contrario al tráfico solo si existe refugio seguro fuera de la plataforma. Si no es posible salir con seguridad, permanece dentro con el cinturón abrochado."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "ley",
+            "pas",
+            "v16",
+            "victimas",
+            "rcp"
+          ]
+        },
+        {
+          "id": "obligaciones",
+          "heading": "Deberes de los implicados",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Normas",
+              "items": [
+                "Detente de forma que no crees un nuevo peligro y colabora para restablecer la seguridad.",
+                "Si hay heridos o fallecidos, avisa a la autoridad o a emergencias y evita alterar huellas o elementos, salvo para proteger a personas o restablecer la seguridad.",
+                "Facilita identidad y datos del vehículo a los demás implicados y a la autoridad cuando corresponda.",
+                "No ocultes información ni abandones injustificadamente a una víctima que necesita ayuda."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "ley",
+            "pas",
+            "v16",
+            "victimas",
+            "rcp"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "auxilios",
+      "heading": "3. Primeros auxilios",
+      "concepts": [
+        {
+          "id": "valorar",
+          "heading": "Evaluación inicial",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Comprueba respuesta y respiración",
+              "image": "assets/illustrations/tema38-valorar.png",
+              "description": "Si no responde y no respira normalmente, avisa al 112 e inicia RCP siguiendo sus instrucciones."
+            },
+            {
+              "type": "points",
+              "title": "Prioridades",
+              "items": [
+                "Comprueba desde un lugar seguro si responde y si respira normalmente. Los jadeos aislados no son respiración normal.",
+                "Si está inconsciente y no respira normalmente, llama al 112, solicita un desfibrilador disponible e inicia compresiones siguiendo la guía del operador.",
+                "En adulto: centro del pecho, ritmo 100–120 compresiones por minuto; si sabes hacer ventilaciones, sigue las indicaciones del 112. Usa el DEA según sus avisos.",
+                "Si respira pero está inconsciente, vigila la respiración y sigue al operador; ante posible traumatismo, evita moverle salvo necesidad para mantener la vía aérea o evitar un peligro."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "ley",
+            "pas",
+            "v16",
+            "victimas",
+            "rcp"
+          ]
+        },
+        {
+          "id": "heridas",
+          "heading": "Qué evitar y cómo ayudar",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Reglas básicas",
+              "items": [
+                "Ante sangrado externo importante, aplica presión directa con una gasa o paño limpio si es seguro, siguiendo las instrucciones del 112.",
+                "No retires objetos clavados; no manipules fracturas.",
+                "No quites el casco ni muevas a una víctima de tráfico salvo necesidad vital y según indicaciones de emergencias.",
+                "No des comida, bebida ni medicamentos. Abriga sin sobrecalentar, tranquiliza y vigila hasta que llegue ayuda."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Aprender practicando",
+              "text": "Estas pautas son un resumen de estudio; la formación presencial de primeros auxilios y la guía de emergencias son esenciales."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "ley",
+            "pas",
+            "v16",
+            "victimas",
+            "rcp"
+          ]
+        }
+      ]
+    }
+  ]
+}

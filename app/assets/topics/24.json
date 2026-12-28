@@ -1,0 +1,154 @@
+{
+  "topicId": 24,
+  "overview": {
+    "summary": "Cambiar de sentido significa volver por la misma vía en sentido opuesto. La marcha atrás es excepcional.",
+    "sourceIds": [
+      "rgc"
+    ],
+    "blocks": [
+      {
+        "type": "points",
+        "title": "Recuerda",
+        "items": [
+          "Cambio de sentido: giro de 180°.",
+          "Marcha atrás: excepción, nunca una solución habitual."
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "rgc",
+      "citation": "BOE - Reglamento General de Circulación, arts. 56–96 y anexo I.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-28"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sentido",
+      "heading": "1. Cambio de sentido",
+      "concepts": [
+        {
+          "id": "realizacion",
+          "heading": "Elegir el lugar",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Cambio de sentido",
+              "image": "assets/illustrations/tema24-sentido.png",
+              "description": "Invierte el sentido de marcha en un lugar permitido y con visibilidad."
+            },
+            {
+              "type": "points",
+              "title": "Secuencia",
+              "items": [
+                "Escoge un lugar donde la maniobra se pueda realizar en el menor espacio y tiempo posibles.",
+                "Señaliza y comprueba que no vas a poner en peligro ni obstaculizar a otros.",
+                "Si debes esperar y estorbas la marcha, sal de la calzada por la derecha si es posible."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "No es lo mismo",
+              "text": "Cambiar de dirección es girar para tomar otra vía; cambiar de sentido es invertir el sentido de marcha."
+            }
+          ],
+          "sourceIds": [
+            "rgc"
+          ]
+        },
+        {
+          "id": "prohibido",
+          "heading": "Cuándo está prohibido",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "No cambies de sentido",
+              "items": [
+                "En lugares sin visibilidad suficiente.",
+                "En pasos a nivel, túneles, pasos inferiores y tramos señalizados como túnel.",
+                "En autopistas y autovías, salvo lugares habilitados.",
+                "En tramos donde está prohibido adelantar, salvo señal que autorice expresamente el cambio de sentido."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "rgc"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reversa",
+      "heading": "2. Marcha atrás",
+      "concepts": [
+        {
+          "id": "excepciones",
+          "heading": "La regla y sus excepciones",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Marcha atrás: dos supuestos",
+              "image": "assets/illustrations/tema24-atras.png",
+              "description": "La limitación de 15 metros y de no invadir cruces se aplica a la marcha atrás complementaria."
+            },
+            {
+              "type": "table",
+              "title": "Cuándo se admite",
+              "columns": [
+                "Situación",
+                "Condición"
+              ],
+              "rows": [
+                [
+                  "No puedes avanzar ni cambiar de dirección o sentido",
+                  "Retrocede solo lo indispensable."
+                ],
+                [
+                  "Complemento de parada, estacionamiento o incorporación",
+                  "Máximo 15 m, sin invadir un cruce."
+                ],
+                [
+                  "Autopista o autovía",
+                  "Prohibida para el conductor ordinario."
+                ]
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Trampa de examen",
+              "text": "No apliques el máximo de 15 m al caso de imposibilidad de continuar: ahí rige el recorrido mínimo indispensable."
+            }
+          ],
+          "sourceIds": [
+            "rgc"
+          ]
+        },
+        {
+          "id": "precauciones",
+          "heading": "Cómo retroceder",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Seguridad",
+              "items": [
+                "Hazlo lentamente y señaliza mediante la luz de marcha atrás o la señal manual prevista.",
+                "Comprueba hacia dónde vas; pide ayuda si es necesario.",
+                "Detente de inmediato ante una persona, vehículo, animal u obstáculo, o si pierdes la visibilidad."
+              ]
+            },
+            {
+              "type": "example",
+              "title": "Ejemplo",
+              "text": "Si te pasas una salida en autovía, continúa hasta la siguiente. No retrocedas ni cambies de sentido."
+            }
+          ],
+          "sourceIds": [
+            "rgc"
+          ]
+        }
+      ]
+    }
+  ]
+}

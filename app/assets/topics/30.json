@@ -1,0 +1,211 @@
+{
+  "topicId": 30,
+  "overview": {
+    "summary": "Los vehículos especiales realizan trabajos concretos y tienen reglas propias. Los VMP son vehículos eléctricos de una plaza sujetos a requisitos de circulación, inscripción y seguridad.",
+    "sourceIds": [
+      "rgc",
+      "rgv",
+      "reforma",
+      "vmp",
+      "moratoria"
+    ],
+    "blocks": [
+      {
+        "type": "points",
+        "title": "Distingue",
+        "items": [
+          "Especial: función de trabajo.",
+          "VMP: movilidad individual eléctrica.",
+          "Ninguno tiene prioridad por el simple tipo de vehículo."
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "rgc",
+      "citation": "BOE - Reglamento General de Circulación, texto consolidado.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "rgv",
+      "citation": "BOE - Reglamento General de Vehículos, anexos II y XI.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "reforma",
+      "citation": "BOE - RD 518/2026, reforma vigente desde el 1 de octubre de 2026.",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "vmp",
+      "citation": "DGT - Vehículos de movilidad personal: inscripción y certificación.",
+      "url": "https://www.dgt.es/nuestros-servicios/tu-vehiculo/vehiculos-de-movilidad-personal-vmp/",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "moratoria",
+      "citation": "DGT - Fin del periodo transitorio de los VMP sin certificación, 22 de enero de 2027.",
+      "url": "https://www.dgt.es/comunicacion/notas-de-prensa/20261210-finalizacion-moratoria-vmp-sin-certificacion/",
+      "reviewDate": "2026-12-28"
+    }
+  ],
+  "sections": [
+    {
+      "id": "especiales",
+      "heading": "1. Vehículos especiales",
+      "concepts": [
+        {
+          "id": "familias",
+          "heading": "Qué son",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Vehículos especiales",
+              "image": "assets/illustrations/tema30-especiales.png",
+              "description": "Ejemplos de máquinas agrícolas, de obras y de servicios."
+            },
+            {
+              "type": "points",
+              "title": "Características",
+              "items": [
+                "Se construyen para realizar una tarea específica, no principalmente para transportar personas o mercancías.",
+                "Pueden ser autopropulsados o remolcados: tractores agrícolas, maquinaria de obras y equipos de servicios.",
+                "Si superan masas o dimensiones autorizadas, necesitan autorización complementaria de circulación.",
+                "La señal V-2 amarilla identifica, entre otros supuestos reglamentarios, vehículos que realizan ciertos trabajos en la vía o circulan en condiciones especiales; no concede prioridad."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "rgv",
+            "reforma",
+            "vmp",
+            "moratoria"
+          ]
+        },
+        {
+          "id": "limites",
+          "heading": "Velocidad y arcén",
+          "blocks": [
+            {
+              "type": "table",
+              "title": "Límites genéricos fuera de poblado",
+              "columns": [
+                "Tipo",
+                "Máximo"
+              ],
+              "rows": [
+                [
+                  "Sin señal de frenado, con remolque o motocultor",
+                  "25 km/h"
+                ],
+                [
+                  "Resto de especiales",
+                  "40 km/h"
+                ],
+                [
+                  "Capaces de superar 60 km/h en llano y que cumplen requisitos",
+                  "70 km/h"
+                ],
+                [
+                  "Transporte especial",
+                  "Según autorización y anexo III del RGC"
+                ]
+              ]
+            },
+            {
+              "type": "points",
+              "title": "Circulación",
+              "items": [
+                "Especiales de MMA hasta 3.500 kg: arcén derecho transitable y suficiente si no disponen de una vía reservada; si no, parte imprescindible de la calzada.",
+                "No pueden circular en paralelo. Al adelantar otro vehículo de los obligados a usar arcén, no permanezcas en paralelo más de 15 s ni más de 200 m.",
+                "Autopista y autovía: solo en las condiciones especiales del art. 38; si exceden masas o dimensiones, debe autorizarlo expresamente su autorización."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "rgv",
+            "reforma",
+            "vmp",
+            "moratoria"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vmp",
+      "heading": "2. Vehículos de movilidad personal",
+      "concepts": [
+        {
+          "id": "definicion",
+          "heading": "Identificación y documentación",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Qué caracteriza a un VMP",
+              "image": "assets/illustrations/tema30-vmp.png",
+              "description": "Una plaza, motor eléctrico y velocidad de diseño entre 6 y 25 km/h."
+            },
+            {
+              "type": "points",
+              "title": "Requisitos",
+              "items": [
+                "Una o más ruedas y una única plaza, propulsión exclusivamente eléctrica, velocidad máxima de diseño 6–25 km/h. Solo pueden llevar asiento si tienen autoequilibrado.",
+                "Inscripción en el registro correspondiente de la DGT, etiqueta identificativa y seguro obligatorio.",
+                "Desde el 22 de enero de 2024 los VMP comercializados deben estar certificados; la moratoria de los anteriores sin certificación termina el 22 de enero de 2027."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "No confundir",
+              "text": "La inscripción y el seguro no sustituyen la certificación técnica."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "rgv",
+            "reforma",
+            "vmp",
+            "moratoria"
+          ]
+        },
+        {
+          "id": "circulacion",
+          "heading": "Normas vigentes desde octubre de 2026",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Protección personal",
+              "items": [
+                "Edad mínima 15 años. Casco homologado o certificado bien abrochado.",
+                "Alumbrado encendido siempre. De noche o con visibilidad reducida, elemento luminoso o reflectante visible al menos a 150 m.",
+                "Señaliza las maniobras con el brazo. No transportes pasajeros ni uses móvil o auriculares durante la conducción.",
+                "Respeta las restricciones de alcohol y drogas, incluida tasa cero para menores."
+              ]
+            },
+            {
+              "type": "points",
+              "title": "Por dónde",
+              "items": [
+                "No por aceras ni espacios peatonales como regla general; respeta la regulación municipal.",
+                "Prohibidos en autopistas, autovías y travesías. En interurbanas y túneles urbanos solo caben las excepciones de vías ciclistas o vías vedadas a motor previstas en el RGC y si la señalización lo permite."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "rgv",
+            "reforma",
+            "vmp",
+            "moratoria"
+          ]
+        }
+      ]
+    }
+  ]
+}

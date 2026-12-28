@@ -105,7 +105,6 @@ void main() {
 
   List<String> expectedCatalogTexts(List<SyllabusSection> sections) {
     return <String>[
-      _catalogNotice,
       for (final section in sections) ...<String>[
         section.label,
         section.heading,
@@ -489,7 +488,6 @@ void main() {
         .toList();
 
     final expectedTexts = <String>[
-      _catalogNotice,
       for (final section in expectedSections) ...[
         section.label,
         section.heading,
@@ -498,7 +496,7 @@ void main() {
     ];
 
     expect(expectedSections, hasLength(5));
-    expect(expectedTexts, hasLength(87));
+    expect(expectedTexts, hasLength(86));
     expect(renderedTexts, expectedTexts);
   });
 

@@ -1,0 +1,235 @@
+{
+  "topicId": 36,
+  "overview": {
+    "summary": "En autopistas y autovías la circulación rápida exige una incorporación segura, respeto del carril derecho, distancias amplias y actuación correcta en retenciones o averías.",
+    "sourceIds": [
+      "rgc",
+      "reforma",
+      "tunel",
+      "v16"
+    ],
+    "blocks": [
+      {
+        "type": "points",
+        "title": "Tres hábitos",
+        "items": [
+          "Derecha salvo necesidad.",
+          "Espacio y anticipación.",
+          "Retenciones: deja un corredor seguro."
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "rgc",
+      "citation": "BOE - Reglamento General de Circulación, texto consolidado.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "reforma",
+      "citation": "BOE - RD 518/2026, reforma vigente desde el 1 de octubre de 2026.",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "tunel",
+      "citation": "DGT - Consejos para conducir en túneles.",
+      "url": "https://www.dgt.es/muevete-con-seguridad/conviertete-en-un-buen-conductor/consejos-generales/consejos-tuneles",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "v16",
+      "citation": "DGT - Baliza V16 conectada y obligaciones en caso de inmovilización.",
+      "url": "https://www.dgt.es/muevete-con-seguridad/tecnologia-e-innovacion-en-carretera/Dispositivos-de-presenalizacion-V16/",
+      "reviewDate": "2026-12-28"
+    }
+  ],
+  "sections": [
+    {
+      "id": "circulacion",
+      "heading": "1. Vías de alta capacidad",
+      "concepts": [
+        {
+          "id": "diferencias",
+          "heading": "Autopista y autovía",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Qué comparten",
+              "items": [
+                "Calzadas separadas para cada sentido, accesos controlados y ausencia de cruces al mismo nivel.",
+                "Autopista: proyectada para circulación exclusiva de automóviles, sin acceso directo a propiedades colindantes. La autovía puede presentar limitaciones de acceso distintas.",
+                "No confundas autopista de peaje con la definición de autopista: puede ser gratuita."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "reforma",
+            "tunel",
+            "v16"
+          ]
+        },
+        {
+          "id": "carriles",
+          "heading": "Uso y velocidades",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Circula normalmente por la derecha",
+              "image": "assets/illustrations/tema36-carriles.png",
+              "description": "Utiliza otros carriles cuando lo exijan las circunstancias sin entorpecer."
+            },
+            {
+              "type": "points",
+              "title": "Turismos y motocicletas",
+              "items": [
+                "Máxima genérica 120 km/h y mínima genérica 60 km/h, salvo límites específicos, circunstancias de seguridad o excepciones.",
+                "Usa normalmente el carril derecho; los demás para adelantar u otras circunstancias permitidas.",
+                "Está prohibido parar y estacionar fuera de las zonas habilitadas, retroceder o cambiar de sentido salvo excepciones expresas.",
+                "Vehículos de tracción animal, ciclomotores, VMP y vehículos para movilidad reducida no pueden circular por estas vías. Los ciclistas mayores de 14 años solo por el arcén de autovía si no se prohíbe."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "reforma",
+            "tunel",
+            "v16"
+          ]
+        },
+        {
+          "id": "entrada-salida",
+          "heading": "Accesos y salidas",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Entrada",
+              "items": [
+                "Cede el paso a quienes ya circulan; ajusta velocidad en el carril de aceleración.",
+                "Para salir, colócate con antelación a la derecha y utiliza el carril de deceleración.",
+                "Si te pasas la salida, sigue a la siguiente. No retrocedas ni cruces la zona de separación."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "reforma",
+            "tunel",
+            "v16"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "emergencia",
+      "heading": "2. Retenciones y condiciones especiales",
+      "concepts": [
+        {
+          "id": "corredor",
+          "heading": "Carril de emergencia desde octubre de 2026",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Formación del carril de emergencia",
+              "image": "assets/illustrations/tema36-corredor.png",
+              "description": "En dos carriles, entre ambos; en tres o más, entre el izquierdo y el contiguo."
+            },
+            {
+              "type": "points",
+              "title": "Con tráfico detenido o a paso de peatón",
+              "items": [
+                "Dos carriles: los de la izquierda se orillan a la izquierda; los de la derecha a la derecha.",
+                "Tres o más carriles: el carril más izquierdo se aparta a la izquierda y todos los restantes a la derecha.",
+                "Mantén el espacio libre para los vehículos prioritarios; no lo uses para adelantar.",
+                "Con nieve que dificulte la circulación, no adelantes: circula por el carril derecho o también el contiguo si hay tres o más, dejando libres los restantes de la izquierda."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "reforma",
+            "tunel",
+            "v16"
+          ]
+        },
+        {
+          "id": "motos",
+          "heading": "Uso excepcional de arcén por motocicletas",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "No es una autorización general",
+              "items": [
+                "Desde octubre de 2026 se puede habilitar en tramos señalizados y solo si los carriles están detenidos por congestión.",
+                "Máximo 30 km/h, en una sola fila y con especial cuidado de los usuarios obligados a circular por el arcén. Si es necesario, abandona el arcén."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "reforma",
+            "tunel",
+            "v16"
+          ]
+        },
+        {
+          "id": "averia",
+          "heading": "Avería en vía rápida",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Actuación",
+              "items": [
+                "Con emergencia que obligue a velocidad anormalmente reducida, abandona por la primera salida si puedes seguir con seguridad.",
+                "Si quedas inmovilizado, señaliza con V16 conectada certificada y luces de emergencia; busca lugar seguro fuera de la plataforma, o permanece con cinturón si no puedes salir con seguridad.",
+                "Solicita asistencia y no camines por los carriles."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "reforma",
+            "tunel",
+            "v16"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tuneles",
+      "heading": "3. Túneles",
+      "concepts": [
+        {
+          "id": "distancia",
+          "heading": "Separación y señales",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Distancia en túnel sin adelantar",
+              "image": "assets/illustrations/tema36-tunel.png",
+              "description": "100 m o 4 s; si MMA superior a 3.500 kg, 150 m o 6 s."
+            },
+            {
+              "type": "points",
+              "title": "Al entrar",
+              "items": [
+                "Usa luces adecuadas y respeta semáforos y paneles. No adelantes invadiendo el sentido contrario; solo si hay más de un carril para tu sentido.",
+                "Si hay cola por circulación, permanece dentro, detén el motor y mantén luces de posición.",
+                "Ante avería o incendio, sigue las instrucciones de seguridad del túnel, utiliza las salidas señalizadas si procede y avisa a emergencias."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "reforma",
+            "tunel",
+            "v16"
+          ]
+        }
+      ]
+    }
+  ]
+}

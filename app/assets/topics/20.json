@@ -1,0 +1,309 @@
+{
+  "topicId": 20,
+  "overview": {
+    "summary": "Los frenos transforman el movimiento en calor o recuperan parte de su energía. Comprender el freno de servicio, el de estacionamiento y el ABS ayuda a responder con seguridad.",
+    "sourceIds": [
+      "rgv",
+      "manual",
+      "freno",
+      "abs",
+      "mant"
+    ],
+    "blocks": [
+      {
+        "type": "points",
+        "title": "No confundas",
+        "items": [
+          "Servicio / socorro / estacionamiento",
+          "Discos / tambores",
+          "ABS / ESP / AEB",
+          "Freno motor y sobrecalentamiento"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "rgv",
+      "citation": "BOE — Reglamento General de Vehículos, RD 2822/1998, anexos III, VI, VII, X, XI y XII.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "manual",
+      "citation": "DGT — Manual del permiso B en lectura fácil, teoría del vehículo y dispositivos de seguridad.",
+      "url": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/nuestros_servicios/permisos-de-conducir/Accesibilidad/TeoricaAbreviada_LecturaFacil_2023-12_Interactivo.pdf",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "freno",
+      "citation": "DGT — Frenos: cómo usarlos correctamente (2023).",
+      "url": "https://revista.dgt.es/es/formacion-educacion/conducir-mejor/2023/0315-Frenadas.shtml",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "abs",
+      "citation": "DGT — Efectividad de los sistemas de seguridad de vehículos, ficha ABS.",
+      "url": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/conoce_la_dgt/que-hacemos/conocimiento-e-investigacion/Efectividad-Sistemas-de-Seguridad-Vehiculos.pdf",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "mant",
+      "citation": "DGT — El coche a punto: elementos que deben revisarse; los intervalos dependen del fabricante.",
+      "url": "https://revista.dgt.es/es/motor/noticias/2017/1009Mantenimiento-coche.shtml",
+      "reviewDate": "2026-12-28"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tipos",
+      "heading": "1. Sistemas de frenado",
+      "concepts": [
+        {
+          "id": "funciones",
+          "heading": "Servicio, socorro y estacionamiento",
+          "blocks": [
+            {
+              "type": "table",
+              "title": "Cada uno tiene su función",
+              "columns": [
+                "Sistema",
+                "Para qué sirve"
+              ],
+              "rows": [
+                [
+                  "Servicio",
+                  "Controlar y detener el vehículo durante la marcha."
+                ],
+                [
+                  "Socorro",
+                  "Permitir detener el vehículo si falla el freno de servicio."
+                ],
+                [
+                  "Estacionamiento",
+                  "Mantener inmovilizado el vehículo, incluso en pendiente."
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "text": "El freno de estacionamiento puede ser de palanca, pedal o eléctrico. El freno de motor no sustituye al de servicio: aprovecha la resistencia del motor al reducir la demanda de potencia."
+            }
+          ],
+          "sourceIds": [
+            "rgv",
+            "manual",
+            "freno",
+            "abs",
+            "mant"
+          ]
+        },
+        {
+          "id": "mecanismos",
+          "heading": "Discos y tambores",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Cómo frenan las ruedas",
+              "image": "assets/illustrations/tema20-frenos.png",
+              "description": "Corte didáctico simplificado de ambos tipos.",
+              "labels": [
+                {
+                  "label": "Disco",
+                  "explanation": "Las pastillas de la pinza aprietan ambas caras del disco unido a la rueda."
+                },
+                {
+                  "label": "Tambor",
+                  "explanation": "Las zapatas se expanden contra el interior del tambor."
+                },
+                {
+                  "label": "Circuito",
+                  "explanation": "El pedal transmite presión hidráulica a los actuadores en un sistema convencional."
+                }
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Desgaste",
+              "text": "Pastillas y zapatas se consumen; el estado del disco o tambor y del líquido también importa."
+            }
+          ],
+          "sourceIds": [
+            "rgv",
+            "manual",
+            "freno",
+            "abs",
+            "mant"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "abs",
+      "heading": "2. Antibloqueo y ayudas",
+      "concepts": [
+        {
+          "id": "bloqueo",
+          "heading": "ABS: mantener la dirección",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Frenado con y sin ABS",
+              "image": "assets/illustrations/tema20-abs.png",
+              "description": "El esquema compara bloqueo frente a rueda controlada; no garantiza menor distancia.",
+              "labels": [
+                {
+                  "label": "Sin antibloqueo",
+                  "explanation": "Si las ruedas se bloquean, se pierde capacidad para dirigir el vehículo."
+                },
+                {
+                  "label": "ABS",
+                  "explanation": "Sensores y control electrónico regulan la presión para evitar el bloqueo y conservar capacidad de dirección."
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "title": "Emergencia con ABS",
+              "items": [
+                "Pisa el freno a fondo con decisión; en un manual, también el embrague.",
+                "Mantén la presión aunque vibre el pedal.",
+                "Conserva la trayectoria; dirige el vehículo solo si es necesario y seguro."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Sin ABS",
+              "text": "Si las ruedas se bloquean, alivia lo suficiente la presión para recuperar el giro y vuelve a dosificar."
+            }
+          ],
+          "sourceIds": [
+            "freno",
+            "abs",
+            "manual"
+          ]
+        },
+        {
+          "id": "ayudas",
+          "heading": "Sistemas complementarios",
+          "blocks": [
+            {
+              "type": "table",
+              "title": "No son lo mismo",
+              "columns": [
+                "Sistema",
+                "Función"
+              ],
+              "rows": [
+                [
+                  "ABS",
+                  "Evita el bloqueo al frenar."
+                ],
+                [
+                  "BAS / asistencia de frenado",
+                  "Refuerza la frenada ante una emergencia detectada."
+                ],
+                [
+                  "ESP / ESC",
+                  "Ayuda a corregir pérdidas de estabilidad actuando sobre ruedas y motor."
+                ],
+                [
+                  "AEB",
+                  "Puede iniciar o intensificar una frenada ante un riesgo detectado."
+                ]
+              ]
+            },
+            {
+              "type": "note",
+              "title": "No crean adherencia",
+              "text": "Ningún sistema permite frenar o girar por encima de los límites físicos; conserva distancia."
+            }
+          ],
+          "sourceIds": [
+            "rgv",
+            "manual",
+            "freno",
+            "abs",
+            "mant"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uso",
+      "heading": "3. Frenadas normales y pendientes",
+      "concepts": [
+        {
+          "id": "tecnica",
+          "heading": "Dosificación y anticipación",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Frenada habitual",
+              "items": [
+                "Levanta el acelerador con antelación y frena de forma progresiva.",
+                "Adapta la marcha antes de una curva o un descenso largo, sin circular en punto muerto.",
+                "Evita mantener el pedal de freno continuamente en descensos: combina marcha adecuada y frenadas necesarias."
+              ]
+            },
+            {
+              "type": "example",
+              "title": "Descenso prolongado",
+              "text": "Una marcha más corta ayuda a controlar la velocidad mediante el freno motor y reduce el calentamiento de los frenos."
+            },
+            {
+              "type": "note",
+              "title": "Fading",
+              "text": "El calor excesivo puede reducir temporalmente la eficacia de los frenos. Evita sobrecalentarlos y detente en un lugar seguro si pierden eficacia."
+            }
+          ],
+          "sourceIds": [
+            "rgv",
+            "manual",
+            "freno",
+            "abs",
+            "mant"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mantenimiento",
+      "heading": "4. Averías y mantenimiento",
+      "concepts": [
+        {
+          "id": "revision",
+          "heading": "Señales de alerta",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Acude a revisión",
+              "items": [
+                "Pedal esponjoso, recorrido anormal o pérdida de eficacia.",
+                "Vehículo que se desvía al frenar, vibraciones anómalas o ruidos metálicos.",
+                "Testigo de frenos o ABS encendido de forma persistente.",
+                "Líquido por debajo del mínimo: puede indicar desgaste o fuga."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Si fallan durante la marcha",
+              "text": "Mantén la calma, suelta el acelerador, reduce marchas progresivamente si es posible, avisa del peligro y busca una zona segura. Utiliza los procedimientos de emergencia del vehículo; el freno de estacionamiento exige especial cuidado para no bloquear las ruedas."
+            },
+            {
+              "type": "text",
+              "text": "El líquido de frenos se sustituye según el plan del fabricante. No sigas conduciendo si no puedes detenerte de manera fiable."
+            }
+          ],
+          "sourceIds": [
+            "rgv",
+            "manual",
+            "freno",
+            "abs",
+            "mant"
+          ]
+        }
+      ]
+    }
+  ]
+}

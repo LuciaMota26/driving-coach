@@ -1,0 +1,227 @@
+{
+  "topicId": 34,
+  "overview": {
+    "summary": "Los ADAS detectan situaciones de riesgo y ayudan a reaccionar; algunos avisan y otros actúan temporalmente sobre freno, acelerador o dirección. No sustituyen al conductor.",
+    "sourceIds": [
+      "adas"
+    ],
+    "blocks": [
+      {
+        "type": "points",
+        "title": "Memoriza por familias",
+        "items": [
+          "Velocidad y distancia.",
+          "Carril y entorno lateral.",
+          "Estado del conductor y registro."
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "adas",
+      "citation": "DGT - Sistemas avanzados de ayuda a la conducción.",
+      "url": "https://www.dgt.es/muevete-con-seguridad/sistemas-avanzados-ayuda-conduccion/Sistemas-avanzados-de-ayuda-a-la-conduccion-ADAS-/",
+      "reviewDate": "2026-12-28"
+    }
+  ],
+  "sections": [
+    {
+      "id": "funcionamiento",
+      "heading": "1. Cómo funcionan",
+      "concepts": [
+        {
+          "id": "sensores",
+          "heading": "Detectar, interpretar, actuar",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Sensores y zonas de detección",
+              "image": "assets/illustrations/tema34-sensores.png",
+              "description": "Cámara, radar y sensores próximos aportan información al sistema."
+            },
+            {
+              "type": "points",
+              "title": "Cadena de funcionamiento",
+              "items": [
+                "Sensores (cámaras, radar, ultrasonidos u otros) observan el entorno y el vehículo.",
+                "Una unidad procesa la información y estima riesgos.",
+                "El sistema emite una alerta o interviene dentro de sus capacidades.",
+                "Lluvia, nieve, suciedad, obstáculos, marcas borradas y otras limitaciones pueden alterar su funcionamiento."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "adas"
+          ]
+        },
+        {
+          "id": "responsabilidad",
+          "heading": "Asistir no es sustituir",
+          "blocks": [
+            {
+              "type": "note",
+              "title": "Responsabilidad del conductor",
+              "text": "Mantén las manos y atención al volante según el sistema, vigila el entorno y prepárate para intervenir. Respeta las instrucciones del fabricante."
+            }
+          ],
+          "sourceIds": [
+            "adas"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prevencion",
+      "heading": "2. Sistemas de prevención",
+      "concepts": [
+        {
+          "id": "longitudinal",
+          "heading": "Velocidad y espacio frontal",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Control longitudinal",
+              "image": "assets/illustrations/tema34-longitudinal.png",
+              "description": "El ACC adapta velocidad y distancia; AEB puede frenar ante riesgo de colisión."
+            },
+            {
+              "type": "table",
+              "title": "Sistemas",
+              "columns": [
+                "Sigla",
+                "Función"
+              ],
+              "rows": [
+                [
+                  "ISA",
+                  "Asistente inteligente de velocidad: informa del límite o facilita respetarlo."
+                ],
+                [
+                  "ACC",
+                  "Control de crucero adaptativo: regula velocidad y distancia al precedente."
+                ],
+                [
+                  "FCW",
+                  "Aviso de colisión frontal: alerta ante riesgo."
+                ],
+                [
+                  "AEB / AEBS",
+                  "Frenado autónomo o avanzado de emergencia: interviene para evitar o mitigar el choque."
+                ],
+                [
+                  "ESS",
+                  "Señal de frenado de emergencia: alerta a los vehículos que siguen ante una frenada intensa."
+                ]
+              ]
+            },
+            {
+              "type": "note",
+              "title": "No confundir",
+              "text": "ACC no garantiza evitar colisiones. ESS avisa a los que vienen detrás, mientras AEB interviene en la frenada."
+            }
+          ],
+          "sourceIds": [
+            "adas"
+          ]
+        },
+        {
+          "id": "lateral",
+          "heading": "Carril, ángulos muertos y marcha atrás",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Ayudas laterales y traseras",
+              "image": "assets/illustrations/tema34-lateral.png",
+              "description": "Alerta de carril, detección de ángulo muerto y tráfico cruzado trasero."
+            },
+            {
+              "type": "table",
+              "title": "Sistemas",
+              "columns": [
+                "Sigla",
+                "Función"
+              ],
+              "rows": [
+                [
+                  "LDW",
+                  "Aviso de salida involuntaria del carril."
+                ],
+                [
+                  "LKA",
+                  "Ayuda a mantener el carril mediante intervención en la dirección."
+                ],
+                [
+                  "BSD / BSM",
+                  "Detección o vigilancia de ángulo muerto."
+                ],
+                [
+                  "RCTA",
+                  "Alerta de tráfico cruzado al retroceder."
+                ],
+                [
+                  "Sensores / cámara trasera",
+                  "Ayudan a detectar objetos cercanos durante maniobras."
+                ]
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Sigue mirando",
+              "text": "Una cámara o sensor no reemplaza la comprobación directa, espejos ni ángulo muerto."
+            }
+          ],
+          "sourceIds": [
+            "adas"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conductor",
+      "heading": "3. Conductor y registro",
+      "concepts": [
+        {
+          "id": "otros",
+          "heading": "Otros dispositivos",
+          "blocks": [
+            {
+              "type": "table",
+              "title": "Función de cada sistema",
+              "columns": [
+                "Dispositivo",
+                "Qué hace"
+              ],
+              "rows": [
+                [
+                  "DDR / DDAW",
+                  "Detecta signos de somnolencia o falta de atención y alerta."
+                ],
+                [
+                  "SBR",
+                  "Recuerda el uso del cinturón en las plazas correspondientes."
+                ],
+                [
+                  "EDR",
+                  "Registra datos relacionados con un siniestro; no evita por sí mismo el accidente."
+                ],
+                [
+                  "Interfaz de alcoholímetro antiarranque",
+                  "Permite incorporar un dispositivo que impida arrancar si detecta alcohol; la preinstalación no significa que todos los coches lleven alcoholímetro."
+                ]
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Obligatoriedad",
+              "text": "La UE ha incorporado progresivamente requisitos para nuevas homologaciones y nuevas matriculaciones. No todos los vehículos existentes poseen los mismos ADAS ni todas sus funciones."
+            }
+          ],
+          "sourceIds": [
+            "adas"
+          ]
+        }
+      ]
+    }
+  ]
+}

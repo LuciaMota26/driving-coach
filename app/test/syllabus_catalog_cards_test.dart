@@ -143,10 +143,6 @@ List<String> _pinnedSectionLabels(List<_PinnedSection> sections) {
   ];
 }
 
-List<String> _pinnedTextsWithNotice(List<_PinnedSection> sections) {
-  return <String>[_catalogNotice, ..._pinnedTexts(sections)];
-}
-
 Finder _noticeFinder() => find.text(_catalogNotice);
 
 Finder _scrollableFinder() {
@@ -395,21 +391,10 @@ void _expectApprovedCardSpacingAndShape(
       .toList();
   expect(
     texts,
-    hasLength(87),
+    hasLength(86),
     reason: '$reasonPrefix pinned text count under ListView',
   );
-  final Text noticeText = texts[0];
-  expect(noticeText.data, _catalogNotice);
-  expect(
-    noticeText.style,
-    same(tokens.bodyStyle),
-    reason: '$reasonPrefix catalog sample notice style',
-  );
-  expect(noticeText.maxLines, isNull);
-  expect(noticeText.softWrap, isNot(false));
-  expect(noticeText.overflow, isNot(TextOverflow.ellipsis));
-
-  var textIndex = 1;
+  var textIndex = 0;
   for (final _PinnedSection section in sections) {
     final Finder card = _cardFinder(section.label);
     final Rect cardRect = tester.getRect(card);
@@ -575,7 +560,7 @@ void _expectApprovedCardSpacingAndShape(
       );
     }
   }
-  expect(textIndex, 87);
+  expect(textIndex, 86);
 }
 
 void _expectViewportGeometry(
@@ -636,32 +621,10 @@ void _expectViewportGeometry(
 
   final double contentLeft = listRect.left + gutter;
   final double contentWidth = listRect.width - gutter * 2;
-  final Finder noticeFinder = _noticeFinder();
   expect(
-    noticeFinder,
-    findsOneWidget,
-    reason: '$reasonPrefix sample availability notice',
-  );
-  final Rect noticeRect = tester.getRect(noticeFinder);
-  expect(
-    noticeRect.top - listRect.top,
-    closeTo(DrivingCoachSpacing.pageVerticalPadding, 0.01),
-    reason: '$reasonPrefix top page padding',
-  );
-  expect(
-    noticeRect.left,
-    closeTo(contentLeft, 0.01),
-    reason: '$reasonPrefix notice left',
-  );
-  expect(
-    noticeRect.width,
-    closeTo(contentWidth, 0.01),
-    reason: '$reasonPrefix notice width',
-  );
-  expect(
-    noticeRect.right,
-    lessThanOrEqualTo(width + 0.01),
-    reason: '$reasonPrefix notice within viewport',
+    _noticeFinder(),
+    findsNothing,
+    reason: '$reasonPrefix all lessons are available',
   );
   final List<Rect> cards = <Rect>[
     for (final _PinnedSection section in sections)
@@ -669,8 +632,8 @@ void _expectViewportGeometry(
   ];
   expect(
     cards.first.top,
-    closeTo(noticeRect.bottom + DrivingCoachSpacing.cardGap, 0.01),
-    reason: '$reasonPrefix first card follows notice',
+    closeTo(listRect.top + DrivingCoachSpacing.pageVerticalPadding, 0.01),
+    reason: '$reasonPrefix first card follows top padding',
   );
 
   for (final Rect card in cards) {
@@ -705,7 +668,7 @@ void _expectViewportGeometry(
       final Rect first = cards[rowStart];
       final Rect second = cards[rowStart + 1];
       final double expectedTop = rowStart == 0
-          ? noticeRect.bottom + DrivingCoachSpacing.cardGap
+          ? listRect.top + DrivingCoachSpacing.pageVerticalPadding
           : math.max(cards[rowStart - 2].bottom, cards[rowStart - 1].bottom) +
                 DrivingCoachSpacing.cardGap;
       expect(
@@ -788,13 +751,13 @@ void _expectAllRenderedTextIsContained(
   );
   expect(
     richTextFinder,
-    findsNWidgets(87),
-    reason: '$reasonPrefix 87 rendered text paragraphs',
+    findsNWidgets(86),
+    reason: '$reasonPrefix 86 rendered text paragraphs',
   );
   final List<RenderParagraph> paragraphs = tester
       .renderObjectList<RenderParagraph>(richTextFinder)
       .toList();
-  expect(paragraphs, hasLength(87));
+  expect(paragraphs, hasLength(86));
   for (var i = 0; i < paragraphs.length; i++) {
     expect(
       paragraphs[i].didExceedMaxLines,
@@ -1035,7 +998,7 @@ void main() {
               .toList();
           expect(
             renderedTexts.map((Text text) => text.data),
-            orderedEquals(_pinnedTextsWithNotice(sections)),
+            orderedEquals(_pinnedTexts(sections)),
             reason: '$reasonPrefix pinned labels, headings, IDs and titles',
           );
           _expectAllRenderedTextIsContained(
@@ -1134,7 +1097,7 @@ void main() {
               .toList();
           expect(
             renderedTexts.map((Text text) => text.data),
-            orderedEquals(_pinnedTextsWithNotice(sections)),
+            orderedEquals(_pinnedTexts(sections)),
             reason: '$reasonPrefix pinned text',
           );
           _expectAllRenderedTextIsContained(

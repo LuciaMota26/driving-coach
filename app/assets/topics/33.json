@@ -1,0 +1,229 @@
+{
+  "topicId": 33,
+  "overview": {
+    "summary": "La seguridad activa intenta evitar un choque; la pasiva reduce las lesiones cuando ocurre. Cinturón, airbag, reposacabezas y estructura trabajan conjuntamente.",
+    "sourceIds": [
+      "rgc",
+      "reforma",
+      "coche",
+      "ninos"
+    ],
+    "blocks": [
+      {
+        "type": "points",
+        "title": "Recuerda",
+        "items": [
+          "Activa: evitar.",
+          "Pasiva: reducir daños.",
+          "Cinturón bien colocado siempre."
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "rgc",
+      "citation": "BOE - Reglamento General de Circulación, texto consolidado.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "reforma",
+      "citation": "BOE - RD 518/2026, reforma vigente desde el 1 de octubre de 2026.",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "coche",
+      "citation": "DGT - En coche: cinturón, reposacabezas y airbag.",
+      "url": "https://www.dgt.es/muevete-con-seguridad/viaja-seguro/en-coche",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "ninos",
+      "citation": "DGT - Viajar con niños y sistemas de retención infantil.",
+      "url": "https://www.dgt.es/muevete-con-seguridad/viaja-seguro/con-ninos/",
+      "reviewDate": "2026-12-28"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sistemas",
+      "heading": "1. Seguridad activa y pasiva",
+      "concepts": [
+        {
+          "id": "diferencia",
+          "heading": "Prevenir o proteger",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Dos tipos de seguridad",
+              "image": "assets/illustrations/tema33-activa-pasiva.png",
+              "description": "Frenos y estabilidad previenen; cinturón, airbag y estructura protegen durante el impacto."
+            },
+            {
+              "type": "table",
+              "title": "Elementos",
+              "columns": [
+                "Activa",
+                "Pasiva"
+              ],
+              "rows": [
+                [
+                  "Neumáticos, frenos, ABS, ESC",
+                  "Cinturón, pretensor y limitador de esfuerzo"
+                ],
+                [
+                  "Dirección, suspensión, iluminación",
+                  "Airbags, reposacabezas, SRI"
+                ],
+                [
+                  "ADAS de prevención",
+                  "Habitáculo resistente y zonas deformables"
+                ]
+              ]
+            },
+            {
+              "type": "note",
+              "title": "La protección se combina",
+              "text": "Un airbag no sustituye al cinturón; ambos están diseñados para trabajar juntos."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "reforma",
+            "coche",
+            "ninos"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ocupantes",
+      "heading": "2. Protección de ocupantes",
+      "concepts": [
+        {
+          "id": "cinturon",
+          "heading": "Cinturón y efecto submarino",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Cómo colocar el cinturón",
+              "image": "assets/illustrations/tema33-cinturon.png",
+              "description": "Banda diagonal sobre clavícula y hombro; banda inferior sobre pelvis, no abdomen."
+            },
+            {
+              "type": "points",
+              "title": "Colocación",
+              "items": [
+                "Obligatorio en plazas equipadas, delante y detrás, en vías urbanas e interurbanas, salvo exenciones legales.",
+                "No torcer, aflojar ni pasar la banda debajo del brazo. Evita ropa muy voluminosa.",
+                "Respaldo con inclinación moderada y asiento regulado correctamente.",
+                "El pretensor reduce holgura al inicio de una colisión; el limitador de esfuerzo reduce la carga sobre el tórax."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Efecto submarino",
+              "text": "Si el respaldo está muy inclinado o el cinturón mal ajustado, el cuerpo puede deslizarse debajo de la banda inferior y lesionarse gravemente."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "reforma",
+            "coche",
+            "ninos"
+          ]
+        },
+        {
+          "id": "airbag",
+          "heading": "Airbag y reposacabezas",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Reposacabezas bien ajustado",
+              "image": "assets/illustrations/tema33-reposacabezas.png",
+              "description": "La parte superior próxima a la altura de la cabeza y poca distancia entre cabeza y apoyo."
+            },
+            {
+              "type": "points",
+              "title": "Airbag",
+              "items": [
+                "Se infla rápidamente en determinadas colisiones y amortigua el contacto del cuerpo con superficies interiores.",
+                "Mantén una distancia adecuada respecto al volante, no coloques objetos ante el airbag.",
+                "Para instalar delante un SRI a contramarcha, desactiva el airbag frontal correspondiente.",
+                "El reposacabezas reduce el movimiento relativo de cabeza y tronco, especialmente en alcances traseros."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "reforma",
+            "coche",
+            "ninos"
+          ]
+        },
+        {
+          "id": "infantil",
+          "heading": "Sistemas de retención infantil",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Sistema de retención infantil",
+              "image": "assets/illustrations/tema33-sri.png",
+              "description": "La silla a contramarcha ofrece protección a cabeza y cuello; elige el sistema adecuado a la talla."
+            },
+            {
+              "type": "points",
+              "title": "Regla",
+              "items": [
+                "En vehículos de hasta nueve plazas, menores de edad de estatura igual o inferior a 135 cm deben usar SRI homologado adecuado a talla y peso, normalmente detrás.",
+                "Solo pueden viajar delante si no hay asientos traseros, todos están ocupados por otros menores en esas condiciones o no se pueden instalar allí todos los SRI.",
+                "Recomendable continuar con SRI hasta 150 cm y mantener contramarcha el mayor tiempo permitido por el sistema.",
+                "Instala según instrucciones: ISOFIX o cinturón según homologación, sin holguras ni objetos sueltos."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Airbag frontal",
+              "text": "Un asiento a contramarcha delante nunca debe utilizarse con el airbag frontal activo."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "reforma",
+            "coche",
+            "ninos"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "estructura",
+      "heading": "3. Carrocería, casco y equipaje",
+      "concepts": [
+        {
+          "id": "deformacion",
+          "heading": "Absorber energía",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Estructura y protección",
+              "items": [
+                "Las zonas deformables absorben parte de la energía del choque y el habitáculo busca conservar un espacio de supervivencia.",
+                "El casco homologado y abrochado protege la cabeza en vehículos de dos ruedas; sustitúyelo si sufre un impacto significativo.",
+                "Sujeta el equipaje: un objeto suelto puede convertirse en proyectil en una frenada o colisión."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "reforma",
+            "coche",
+            "ninos"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "topicId": 29,
+  "overview": {
+    "summary": "Las indicaciones de los agentes prevalecen sobre cualquier otra señal de circulación. Aprende a interpretar brazos, luces, silbato y señales desde vehículos.",
+    "sourceIds": [
+      "ley",
+      "rgc",
+      "senales"
+    ],
+    "blocks": [
+      {
+        "type": "points",
+        "title": "Recuerda",
+        "items": [
+          "Vertical: detención general.",
+          "Horizontal: detención de quienes cortan los brazos.",
+          "Agente por encima de semáforo y señales."
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "ley",
+      "citation": "BOE - Ley de Tráfico y Seguridad Vial, arts. 20–25, 104–105 y anexo I.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "rgc",
+      "citation": "BOE - Reglamento General de Circulación, arts. 56–96 y anexo I.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "senales",
+      "citation": "BOE - RD 465/2025, catálogo oficial de señales y órdenes de agentes.",
+      "url": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-28"
+    }
+  ],
+  "sections": [
+    {
+      "id": "manuales",
+      "heading": "1. Señales con el brazo y otras",
+      "concepts": [
+        {
+          "id": "detener",
+          "heading": "Órdenes de detención",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Brazo vertical y brazos horizontales",
+              "image": "assets/illustrations/tema29-brazos.png",
+              "description": "Esquema de las direcciones afectadas por cada posición."
+            },
+            {
+              "type": "points",
+              "title": "Brazo levantado verticalmente",
+              "items": [
+                "Detienen todos los usuarios que se aproximan, excepto si no pueden hacerlo con seguridad.",
+                "Si ya has entrado en la intersección, no te obliga a detenerte dentro.",
+                "Detente ante la línea más cercana o antes del agente; en un cruce, antes de entrar."
+              ]
+            },
+            {
+              "type": "points",
+              "title": "Brazo o brazos horizontales",
+              "items": [
+                "Detienen los usuarios que llegan desde direcciones que cortan la dirección indicada por los brazos, en ambos sentidos.",
+                "La orden continúa aunque el agente baje los brazos, mientras no cambie de posición ni haga otra señal."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "ley",
+            "rgc",
+            "senales"
+          ]
+        },
+        {
+          "id": "otras",
+          "heading": "Reducir, detener y reanudar",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Movimiento, luz y silbato",
+              "image": "assets/illustrations/tema29-otras.png",
+              "description": "Cada gesto representa una orden distinta."
+            },
+            {
+              "type": "table",
+              "title": "Señales",
+              "columns": [
+                "Señal",
+                "Significado"
+              ],
+              "rows": [
+                [
+                  "Brazo extendido moviéndose de arriba abajo",
+                  "Reducir la velocidad si te aproximas por el lado del brazo y perpendicularmente a él."
+                ],
+                [
+                  "Luz roja o amarilla balanceada",
+                  "Detención de los usuarios a quienes se dirige."
+                ],
+                [
+                  "Toques de silbato cortos y frecuentes",
+                  "Detenerse."
+                ],
+                [
+                  "Toque largo",
+                  "Reanudar la marcha."
+                ]
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Otras indicaciones",
+              "text": "El agente puede dar otras órdenes claras cuando las circunstancias lo exijan."
+            }
+          ],
+          "sourceIds": [
+            "ley",
+            "rgc",
+            "senales"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vehiculos",
+      "heading": "2. Desde un vehículo de los agentes",
+      "concepts": [
+        {
+          "id": "banderas",
+          "heading": "Banderas de colores",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Roja, verde y amarilla",
+              "image": "assets/illustrations/tema29-banderas.png",
+              "description": "Las banderas anuncian cierre, reapertura o peligro."
+            },
+            {
+              "type": "points",
+              "title": "Interpretación",
+              "items": [
+                "Roja: tras el vehículo que la porta, la calzada queda temporalmente cerrada salvo a los escoltados.",
+                "Verde: tras el vehículo que la porta, la calzada se reabre.",
+                "Amarilla: extrema la atención ante peligro; también pueden utilizarla auxiliares habilitados en determinadas actividades."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "ley",
+            "rgc",
+            "senales"
+          ]
+        },
+        {
+          "id": "orden-parar",
+          "heading": "Orden de detenerse a la derecha",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Orden desde el vehículo policial",
+              "image": "assets/illustrations/tema29-vehiculo.png",
+              "description": "La luz roja destellante dirigida hacia delante indica al conductor precedente que se detenga en el lado derecho."
+            },
+            {
+              "type": "points",
+              "title": "Dos formas",
+              "items": [
+                "Brazo fijo extendido hacia abajo e inclinado: detente a la derecha si la orden se dirige a ti.",
+                "Luz roja intermitente o destellante hacia delante: detente a la derecha, delante del vehículo policial, en lugar seguro y siguiendo sus instrucciones por megafonía."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "ley",
+            "rgc",
+            "senales"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jerarquia",
+      "heading": "3. Prioridad de las señales",
+      "concepts": [
+        {
+          "id": "orden",
+          "heading": "Qué señal obedecer",
+          "blocks": [
+            {
+              "type": "table",
+              "title": "De mayor a menor prioridad",
+              "columns": [
+                "Orden",
+                "Señal"
+              ],
+              "rows": [
+                [
+                  "1",
+                  "Agentes."
+                ],
+                [
+                  "2",
+                  "Señalización circunstancial que modifica el régimen normal y balizamiento fijo."
+                ],
+                [
+                  "3",
+                  "Semáforos."
+                ],
+                [
+                  "4",
+                  "Señales verticales."
+                ],
+                [
+                  "5",
+                  "Marcas viales."
+                ]
+              ]
+            },
+            {
+              "type": "example",
+              "title": "Ejemplo",
+              "text": "El semáforo está verde, pero un agente te ordena parar. Debes detenerte."
+            },
+            {
+              "type": "note",
+              "title": "Mismo tipo",
+              "text": "Si dos señales del mismo tipo se contradicen, prevalece la más restrictiva."
+            }
+          ],
+          "sourceIds": [
+            "ley",
+            "rgc",
+            "senales"
+          ]
+        }
+      ]
+    }
+  ]
+}

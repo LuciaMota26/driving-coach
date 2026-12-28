@@ -1,0 +1,131 @@
+{
+  "topicId": 28,
+  "overview": {
+    "summary": "La inmovilización impide continuar de forma legal hasta que desaparece el motivo. La retirada traslada el vehículo a un depósito u otro lugar designado.",
+    "sourceIds": [
+      "ley"
+    ],
+    "blocks": [
+      {
+        "type": "points",
+        "title": "Diferencia esencial",
+        "items": [
+          "Inmovilizar = impedir la marcha.",
+          "Retirar = trasladar el vehículo."
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "ley",
+      "citation": "BOE - Ley de Tráfico y Seguridad Vial, arts. 20–25, 104–105 y anexo I.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722",
+      "reviewDate": "2026-12-28"
+    }
+  ],
+  "sections": [
+    {
+      "id": "inmovilizar",
+      "heading": "1. Inmovilización",
+      "concepts": [
+        {
+          "id": "causas",
+          "heading": "Cuándo pueden inmovilizar un vehículo",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Motivos de inmovilización",
+              "image": "assets/illustrations/tema28-causas.png",
+              "description": "Agrupa las causas por documentación, seguridad, estado del conductor y otras infracciones."
+            },
+            {
+              "type": "points",
+              "title": "Documentación y seguridad",
+              "items": [
+                "Sin autorización administrativa para circular o incumpliendo sus condiciones; sin seguro obligatorio.",
+                "Deficiencias especialmente graves para la seguridad vial.",
+                "Falta de casco o de sistemas de retención infantil obligatorios (salvo ciclistas).",
+                "Negativa a las pruebas de alcohol o drogas, o resultado positivo."
+              ]
+            },
+            {
+              "type": "points",
+              "title": "Otros casos",
+              "items": [
+                "Ocupación que suponga aumentar en un 50 % las plazas autorizadas, sin contar al conductor.",
+                "Exceso de conducción o reducción del descanso superior al 50 % de lo establecido, salvo sustitución del conductor.",
+                "Exceso de emisiones, humos o ruido; indicios de manipulación de instrumentos de control o sistemas que eludan la vigilancia.",
+                "Conducir vehículos que requieren permiso C o D sin la autorización correspondiente; otros supuestos previstos legalmente."
+              ]
+            },
+            {
+              "type": "example",
+              "title": "Ejemplo",
+              "text": "Un turismo de cinco plazas tiene cuatro plazas de pasajeros. Seis pasajeros suponen un exceso del 50 % respecto a esas cuatro plazas."
+            }
+          ],
+          "sourceIds": [
+            "ley"
+          ]
+        },
+        {
+          "id": "fin",
+          "heading": "Levantamiento y gastos",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Qué ocurre después",
+              "items": [
+                "Se inmoviliza donde indique el agente, que puede ordenar continuar hasta ese lugar.",
+                "La medida se levanta al desaparecer su causa. En caso de emisiones excesivas o manipulación de controles, puede exigirse certificación del taller designado.",
+                "Los gastos corresponden, por regla general, al conductor infractor; en su defecto, al conductor habitual o arrendatario y, a falta de ellos, al titular.",
+                "En vehículo arrendado se sustituye por prohibición de uso por el infractor."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "ley"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "retirar",
+      "heading": "2. Retirada y depósito",
+      "concepts": [
+        {
+          "id": "diferencia",
+          "heading": "No es lo mismo que inmovilizar",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Dos medidas diferentes",
+              "image": "assets/illustrations/tema28-retirada.png",
+              "description": "Inmovilizar: el vehículo no puede seguir circulando. Retirar: se traslada a un lugar designado."
+            },
+            {
+              "type": "points",
+              "title": "Motivos de retirada",
+              "items": [
+                "Constituir peligro, perturbar gravemente la circulación o deteriorar servicios o patrimonio público.",
+                "Accidente que impida seguir circulando.",
+                "No existir lugar adecuado para inmovilizarlo sin obstaculizar, o persistir las causas.",
+                "Estacionar sin distintivo en plazas reservadas para personas con discapacidad, en carriles reservados o zonas de carga y descarga.",
+                "Otros casos de estacionamiento limitado previstos por la ley."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Gastos de retirada",
+              "text": "Salvo excepciones justificadas como sustracción, los asume el titular, arrendatario o conductor habitual según el caso; deben abonarse antes de recuperar el vehículo."
+            }
+          ],
+          "sourceIds": [
+            "ley"
+          ]
+        }
+      ]
+    }
+  ]
+}

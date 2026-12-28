@@ -1,0 +1,250 @@
+{
+  "topicId": 17,
+  "overview": {
+    "summary": "La visibilidad depende de la limpieza de los cristales, del reglaje de los espejos y de comprobar las zonas que estos no cubren.",
+    "sourceIds": [
+      "rgv",
+      "rgc",
+      "espejos",
+      "meteo"
+    ],
+    "blocks": [
+      {
+        "type": "points",
+        "title": "Qué dominar",
+        "items": [
+          "Cristales homologados y limpios",
+          "Reglaje de espejos",
+          "Ángulos muertos"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "rgv",
+      "citation": "BOE — Reglamento General de Vehículos, RD 2822/1998, anexos III, VI, VII, X, XI y XII.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "rgc",
+      "citation": "BOE — Reglamento General de Circulación, arts. 18–19, 98–107, 117–119.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "espejos",
+      "citation": "DGT — Posición correcta en 5 pasos: reglaje de espejos.",
+      "url": "https://revista.dgt.es/es/reportajes/2015/07JULIO/0730posicion-correcta-en-5-pasos.shtml",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "meteo",
+      "citation": "DGT — Guía de conducción en condiciones meteorológicas adversas (2026), neumáticos y visibilidad.",
+      "url": "https://www.dgt.es/microdatos/doc-extra/2026/Guia_fenomenos_atmosfericos_adversos_WEB.pdf",
+      "reviewDate": "2026-12-28"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cristales",
+      "heading": "1. Superficies acristaladas",
+      "concepts": [
+        {
+          "id": "campo",
+          "heading": "Campo de visión",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Elementos transparentes",
+              "items": [
+                "Parabrisas: visión frontal; vidrio de seguridad homologado.",
+                "Luneta trasera: permite ver detrás y puede incorporar resistencias de desempañado.",
+                "Ventanillas laterales: indispensables para cruces, giros y comprobaciones laterales."
+              ]
+            },
+            {
+              "type": "text",
+              "text": "No coloques objetos, pegatinas ni soportes que dificulten el campo visual. Los cristales tintados o coloreados deben estar homologados."
+            },
+            {
+              "type": "note",
+              "title": "Láminas y cortinillas",
+              "text": "En ventanillas posteriores, se admiten siguiendo la normativa y con dos retrovisores exteriores reglamentarios. No es una autorización para oscurecer el parabrisas o las ventanillas delanteras."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "rgv"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "limpieza",
+      "heading": "2. Limpieza y desempañado",
+      "concepts": [
+        {
+          "id": "vaho",
+          "heading": "Distingue vaho, hielo y suciedad",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Mantener la visión",
+              "image": "assets/illustrations/tema17-cristales.png",
+              "description": "Tres problemas que reducen la visibilidad y su solución.",
+              "labels": [
+                {
+                  "label": "Vaho",
+                  "explanation": "Dirige aire hacia el parabrisas, activa el desempañado y utiliza aire acondicionado si lo hay."
+                },
+                {
+                  "label": "Hielo",
+                  "explanation": "Retíralo con un rascador adecuado antes de iniciar la marcha."
+                },
+                {
+                  "label": "Lluvia",
+                  "explanation": "Utiliza limpiaparabrisas a la velocidad apropiada."
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "title": "Mantenimiento",
+              "items": [
+                "Escobillas en buen estado, sin dejar bandas de agua ni saltos.",
+                "Depósito de lavaparabrisas con líquido apropiado.",
+                "Desempañador de luneta y espejos cuando sea necesario."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "No arranques a ciegas",
+              "text": "Limpia toda la superficie necesaria, no solo una pequeña ventana en el cristal."
+            }
+          ],
+          "sourceIds": [
+            "rgv",
+            "rgc",
+            "espejos",
+            "meteo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "retrovisores",
+      "heading": "3. Retrovisores",
+      "concepts": [
+        {
+          "id": "reglaje",
+          "heading": "Visión indirecta",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Ajuste con el vehículo detenido",
+              "items": [
+                "Interior: encuadra la luneta trasera.",
+                "Exteriores: amplía el campo lateral dejando una referencia mínima del propio vehículo.",
+                "Evita que los objetos transportados impidan la visión."
+              ]
+            },
+            {
+              "type": "text",
+              "text": "En turismos la dotación reglamentaria tradicional comprende retrovisor interior y exterior izquierdo; el derecho resulta obligatorio cuando el interior no cubre el campo exigido. La homologación concreta puede exigir más dispositivos; no retires los que equipa."
+            },
+            {
+              "type": "note",
+              "title": "Espejos convexos",
+              "text": "Amplían el campo visual, pero los vehículos pueden parecer más pequeños y lejanos de lo que están."
+            }
+          ],
+          "sourceIds": [
+            "rgv",
+            "espejos"
+          ]
+        },
+        {
+          "id": "angulos",
+          "heading": "Ángulos muertos",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Lo que no ves en los espejos",
+              "image": "assets/illustrations/tema17-angulos.png",
+              "description": "Vista superior esquemática; las zonas dependen del vehículo y reglaje.",
+              "labels": [
+                {
+                  "label": "Interior",
+                  "explanation": "Campo hacia atrás a través de la luneta."
+                },
+                {
+                  "label": "Laterales",
+                  "explanation": "Campos a ambos lados."
+                },
+                {
+                  "label": "Ángulo muerto",
+                  "explanation": "Zona no cubierta de forma suficiente por los espejos."
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "title": "Antes de cambiar de carril",
+              "items": [
+                "Comprueba espejos, señaliza con antelación y verifica la zona lateral con una mirada breve si es seguro.",
+                "Repite la comprobación antes de iniciar el desplazamiento.",
+                "No te mantengas junto a camiones o autobuses en zonas donde su conductor puede no verte."
+              ]
+            },
+            {
+              "type": "example",
+              "title": "Una moto desaparece del espejo",
+              "text": "No significa que haya dejado de estar allí. Puede estar en tu ángulo muerto."
+            }
+          ],
+          "sourceIds": [
+            "rgv",
+            "rgc",
+            "espejos",
+            "meteo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "entorno",
+      "heading": "4. Factores que reducen la visión",
+      "concepts": [
+        {
+          "id": "conduccion",
+          "heading": "Adaptarse a las condiciones",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Medidas",
+              "items": [
+                "Reduce velocidad al acercarte a cambios de rasante, curvas sin visión o cruces ocultos.",
+                "Usa las luces adecuadas ante niebla, lluvia o poca luz.",
+                "Mantén mayor separación y mira a distancia para anticiparte.",
+                "Evita conducir si tu capacidad visual no es suficiente; utiliza las lentes prescritas."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Ver y ser visto",
+              "text": "El alumbrado y los dispositivos reflectantes también permiten que otros usuarios te detecten."
+            }
+          ],
+          "sourceIds": [
+            "rgv",
+            "rgc",
+            "espejos",
+            "meteo"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "topicId": 35,
+  "overview": {
+    "summary": "La noche, lluvia, niebla, nieve, hielo y viento reducen la visibilidad o adherencia y obligan a aumentar los márgenes de seguridad.",
+    "sourceIds": [
+      "rgc",
+      "reforma",
+      "meteo",
+      "tunel"
+    ],
+    "blocks": [
+      {
+        "type": "points",
+        "title": "Estrategia",
+        "items": [
+          "Menor velocidad.",
+          "Mayor distancia.",
+          "Mandos suaves y luces correctas."
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "rgc",
+      "citation": "BOE - Reglamento General de Circulación, texto consolidado.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "reforma",
+      "citation": "BOE - RD 518/2026, reforma vigente desde el 1 de octubre de 2026.",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "meteo",
+      "citation": "DGT - Guía de conducción en condiciones meteorológicas adversas (2026).",
+      "url": "https://www.dgt.es/microdatos/doc-extra/2026/Guia_fenomenos_atmosfericos_adversos_WEB.pdf",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "tunel",
+      "citation": "DGT - Consejos para conducir en túneles.",
+      "url": "https://www.dgt.es/muevete-con-seguridad/conviertete-en-un-buen-conductor/consejos-generales/consejos-tuneles",
+      "reviewDate": "2026-12-28"
+    }
+  ],
+  "sections": [
+    {
+      "id": "noche",
+      "heading": "1. Conducción nocturna",
+      "concepts": [
+        {
+          "id": "luces",
+          "heading": "Ver y ser visto",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Adaptar el alcance de las luces",
+              "image": "assets/illustrations/tema35-noche.png",
+              "description": "Con luz de cruce debes poder detenerte dentro de la zona visible; con carretera evita deslumbrar."
+            },
+            {
+              "type": "points",
+              "title": "Alumbrado",
+              "items": [
+                "Utiliza las luces correspondientes desde la puesta hasta la salida del sol, en túneles y con visibilidad sensiblemente reducida.",
+                "Luz de carretera en las condiciones reglamentarias, fuera de poblado y con iluminación insuficiente; cambia a cruce si puedes deslumbrar, incluso por los espejos del vehículo que precede.",
+                "Reduce velocidad al cruzarte con otro vehículo y evita fijar la vista en sus faros.",
+                "No circules más rápido de lo que permite tu distancia visible de detención."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "reforma",
+            "meteo",
+            "tunel"
+          ]
+        },
+        {
+          "id": "adaptacion",
+          "heading": "Deslumbramiento y fatiga",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Precauciones",
+              "items": [
+                "Cristales y faros limpios, espejos ajustados y salpicadero con brillo moderado.",
+                "No utilices gafas de sol de noche. Si hay deslumbramiento, reduce la velocidad e incluso detente si es necesario.",
+                "Recuerda que la noche favorece el sueño y dificulta identificar usuarios sin iluminación."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "reforma",
+            "meteo",
+            "tunel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "agua",
+      "heading": "2. Lluvia y niebla",
+      "concepts": [
+        {
+          "id": "lluvia",
+          "heading": "Lluvia y aquaplaning",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Agarre en seco y mojado",
+              "image": "assets/illustrations/tema35-lluvia.png",
+              "description": "Con agua baja la adherencia y aumenta la distancia de frenado."
+            },
+            {
+              "type": "points",
+              "title": "Lluvia",
+              "items": [
+                "Los primeros minutos de lluvia pueden formar una mezcla deslizante de agua, polvo y residuos.",
+                "Aumenta la distancia, reduce antes de curvas y evita frenazos. Usa limpiaparabrisas y desempañado.",
+                "Aquaplaning: una película de agua separa el neumático del asfalto. Levanta suavemente el acelerador, evita frenar o girar bruscamente y espera a recuperar adherencia."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "reforma",
+            "meteo",
+            "tunel"
+          ]
+        },
+        {
+          "id": "niebla",
+          "heading": "Luces en visibilidad reducida",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Antiniebla delantera y trasera",
+              "image": "assets/illustrations/tema35-niebla.png",
+              "description": "La trasera es muy intensa y se usa solo en condiciones especialmente desfavorables."
+            },
+            {
+              "type": "points",
+              "title": "Reglas",
+              "items": [
+                "Con niebla, lluvia intensa, nieve, humo o polvo que reduzcan sensiblemente la visibilidad, utiliza cruce o el alumbrado adecuado.",
+                "Antiniebla delantera: opcional en esas condiciones y también en vías estrechas con muchas curvas señalizadas, conforme al RGC.",
+                "Antiniebla trasera: obligatoria solo en condiciones especialmente desfavorables, como niebla espesa, lluvia muy intensa o fuerte nevada. Apágala al mejorar.",
+                "Evita luz de carretera en niebla porque su reflejo puede dificultar la visión."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "reforma",
+            "meteo",
+            "tunel"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "invierno",
+      "heading": "3. Nieve, hielo y viento",
+      "concepts": [
+        {
+          "id": "hielo",
+          "heading": "Conducción invernal",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Riesgo de hielo y nieve",
+              "image": "assets/illustrations/tema35-hielo.png",
+              "description": "Puentes y zonas sombreadas conservan hielo incluso cuando el resto de la vía parece seco."
+            },
+            {
+              "type": "points",
+              "title": "Suavidad",
+              "items": [
+                "Circula despacio, con marcha adecuada, evita aceleraciones y frenazos.",
+                "Aumenta mucho la distancia y anticipa los tramos fríos y sombreados.",
+                "Si son obligatorias las cadenas o dispositivos autorizados, usa los adecuados como mínimo en el eje motriz, o neumáticos autorizados según la señalización.",
+                "No continúes si las autoridades cierran la vía."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "reforma",
+            "meteo",
+            "tunel"
+          ]
+        },
+        {
+          "id": "viento",
+          "heading": "Ráfagas y viento lateral",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Control",
+              "items": [
+                "Sujeta el volante con firmeza sin rigidez y reduce velocidad.",
+                "Anticipa cambios de viento al salir de un túnel, pasar un puente o rebasar un camión.",
+                "Evita cambios de trayectoria bruscos; aumenta la separación lateral."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "reforma",
+            "meteo",
+            "tunel"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,427 @@
+{
+  "topicId": 21,
+  "overview": {
+    "summary": "El automóvil combina sistemas que generan potencia, la transmiten, mantienen el control y permiten circular con seguridad. Entiende el recorrido de la energía y las comprobaciones básicas.",
+    "sourceIds": [
+      "manual",
+      "mant",
+      "rgv",
+      "meteo",
+      "mecanica",
+      "revision"
+    ],
+    "blocks": [
+      {
+        "type": "points",
+        "title": "Mapa de sistemas",
+        "items": [
+          "Motor: genera movimiento",
+          "Transmisión: lleva el giro a las ruedas",
+          "Lubricación y refrigeración: protegen",
+          "Dirección, suspensión y frenos: controlan"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "manual",
+      "citation": "DGT — Manual del permiso B en lectura fácil, teoría del vehículo y dispositivos de seguridad.",
+      "url": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/nuestros_servicios/permisos-de-conducir/Accesibilidad/TeoricaAbreviada_LecturaFacil_2023-12_Interactivo.pdf",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "mant",
+      "citation": "DGT — El coche a punto: elementos que deben revisarse; los intervalos dependen del fabricante.",
+      "url": "https://revista.dgt.es/es/motor/noticias/2017/1009Mantenimiento-coche.shtml",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "rgv",
+      "citation": "BOE — Reglamento General de Vehículos, RD 2822/1998, anexos III, VI, VII, X, XI y XII.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "meteo",
+      "citation": "DGT — Guía de conducción en condiciones meteorológicas adversas (2026), neumáticos y visibilidad.",
+      "url": "https://www.dgt.es/microdatos/doc-extra/2026/Guia_fenomenos_atmosfericos_adversos_WEB.pdf",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "mecanica",
+      "citation": "IES Monelos — Máquinas térmicas, ciclo de cuatro tiempos (material didáctico).",
+      "url": "https://www.edu.xunta.gal/centros/iesmonelos/system/files/mecanismos2011.pdf",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "revision",
+      "citation": "DGT — Puntos a revisar de su coche: suspensión, frenos, presión y desgaste.",
+      "url": "https://revista-org.dgt.es/es/reportajes/2015/07JULIO/0707la-importancia-de-la-puesta-a-punto-antes-de-viajar.shtml",
+      "reviewDate": "2026-12-28"
+    }
+  ],
+  "sections": [
+    {
+      "id": "motor",
+      "heading": "1. Motor y energía",
+      "concepts": [
+        {
+          "id": "ciclo",
+          "heading": "Motor de combustión de cuatro tiempos",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Cuatro tiempos del motor",
+              "image": "assets/illustrations/tema21-ciclo.png",
+              "description": "Esquema de un cilindro de gasolina; en diésel cambia el modo de encendido.",
+              "labels": [
+                {
+                  "label": "Admisión",
+                  "explanation": "Entra aire y, según diseño, combustible; el pistón baja."
+                },
+                {
+                  "label": "Compresión",
+                  "explanation": "El pistón sube y comprime la carga."
+                },
+                {
+                  "label": "Expansión",
+                  "explanation": "La combustión empuja el pistón hacia abajo y produce trabajo."
+                },
+                {
+                  "label": "Escape",
+                  "explanation": "El pistón sube expulsando gases quemados."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "El pistón transmite el movimiento a través de la biela al cigüeñal, que convierte un desplazamiento alternativo en rotación. El motor de gasolina usa chispa; el diésel aprovecha la alta temperatura del aire comprimido para inflamar el combustible inyectado."
+            }
+          ],
+          "sourceIds": [
+            "manual",
+            "mant",
+            "rgv",
+            "meteo",
+            "mecanica",
+            "revision"
+          ]
+        },
+        {
+          "id": "alternativas",
+          "heading": "Gasolina, diésel, híbrido y eléctrico",
+          "blocks": [
+            {
+              "type": "table",
+              "title": "Fuente y transmisión de energía",
+              "columns": [
+                "Vehículo",
+                "Características"
+              ],
+              "rows": [
+                [
+                  "Gasolina / diésel",
+                  "Combustible; motor térmico y transmisión."
+                ],
+                [
+                  "Híbrido",
+                  "Combina motor térmico y eléctrico; puede recuperar energía al frenar."
+                ],
+                [
+                  "Eléctrico de batería",
+                  "Batería de alta tensión y motor eléctrico; sin emisiones del tubo de escape."
+                ]
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Alta tensión",
+              "text": "No manipules cables, conectores o batería de tracción. Las intervenciones corresponden a personal cualificado."
+            }
+          ],
+          "sourceIds": [
+            "manual",
+            "mant",
+            "rgv",
+            "meteo",
+            "mecanica",
+            "revision"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transmision",
+      "heading": "2. Transmisión del movimiento",
+      "concepts": [
+        {
+          "id": "recorrido",
+          "heading": "Del motor a las ruedas",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Cadena de transmisión manual",
+              "image": "assets/illustrations/tema21-transmision.png",
+              "description": "Recorrido simplificado; la disposición depende del tipo de tracción.",
+              "labels": [
+                {
+                  "label": "Embrague",
+                  "explanation": "Conecta o desconecta motor y caja."
+                },
+                {
+                  "label": "Caja de cambios",
+                  "explanation": "Adapta par y velocidad de giro."
+                },
+                {
+                  "label": "Diferencial",
+                  "explanation": "Permite que las ruedas de un eje giren a distinta velocidad en curva."
+                },
+                {
+                  "label": "Palieres",
+                  "explanation": "Llevan el giro desde el diferencial a las ruedas motrices."
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "title": "Relaciones",
+              "items": [
+                "Marchas cortas: más fuerza de tracción a igual par motor, menor velocidad para las mismas revoluciones.",
+                "Marchas largas: menor régimen a igual velocidad; útiles cuando el motor puede funcionar sin esfuerzo excesivo.",
+                "Tracción delantera, trasera o integral: indica qué ruedas reciben fuerza motriz."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "No fuerces el motor",
+              "text": "Una marcha excesivamente larga a baja velocidad puede provocar tirones. Selecciona una relación adecuada sin basarte exclusivamente en ahorrar combustible."
+            }
+          ],
+          "sourceIds": [
+            "manual",
+            "mant",
+            "rgv",
+            "meteo",
+            "mecanica",
+            "revision"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "auxiliares",
+      "heading": "3. Sistemas auxiliares del motor",
+      "concepts": [
+        {
+          "id": "refrigeracion",
+          "heading": "Lubricación y refrigeración",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Dos circuitos que protegen el motor",
+              "image": "assets/illustrations/tema21-circuitos.png",
+              "description": "Vista conceptual de bomba, motor y retorno.",
+              "labels": [
+                {
+                  "label": "Aceite",
+                  "explanation": "Lubrica, reduce rozamiento y ayuda a evacuar calor; el filtro retiene impurezas."
+                },
+                {
+                  "label": "Refrigerante",
+                  "explanation": "Transporta calor hacia el radiador; el termostato regula el circuito."
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "title": "Cuidados",
+              "items": [
+                "Comprueba nivel de aceite con el vehículo horizontal y según el procedimiento del fabricante.",
+                "Usa lubricante y refrigerante de la especificación apropiada.",
+                "Con motor frío, verifica el nivel de refrigerante entre las marcas."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Motor caliente",
+              "text": "No abras el tapón del circuito de refrigeración caliente: el líquido presurizado puede producir quemaduras. Ante sobretemperatura, detente de forma segura."
+            }
+          ],
+          "sourceIds": [
+            "manual",
+            "mant",
+            "rgv",
+            "meteo",
+            "mecanica",
+            "revision"
+          ]
+        },
+        {
+          "id": "otros",
+          "heading": "Alimentación, escape y electricidad",
+          "blocks": [
+            {
+              "type": "table",
+              "title": "Sistemas y piezas",
+              "columns": [
+                "Sistema",
+                "Función"
+              ],
+              "rows": [
+                [
+                  "Alimentación",
+                  "Depósito, bomba, filtros e inyección aportan combustible al motor térmico."
+                ],
+                [
+                  "Admisión",
+                  "El filtro de aire evita la entrada de partículas."
+                ],
+                [
+                  "Escape",
+                  "Conduce gases; catalizador y otros sistemas limitan contaminantes."
+                ],
+                [
+                  "Batería de 12 V",
+                  "Alimenta sistemas eléctricos y, en muchos coches térmicos, el arranque."
+                ],
+                [
+                  "Alternador",
+                  "Genera electricidad y recarga la batería en un coche térmico convencional."
+                ]
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Avisos",
+              "text": "No confundas un testigo de carga de batería con la presión del aceite o la temperatura. Consulta el cuadro y el manual."
+            }
+          ],
+          "sourceIds": [
+            "manual",
+            "mant",
+            "rgv",
+            "meteo",
+            "mecanica",
+            "revision"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chasis",
+      "heading": "4. Dirección y suspensión",
+      "concepts": [
+        {
+          "id": "suspension",
+          "heading": "Mantener el contacto con el suelo",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Muelle y amortiguador",
+              "image": "assets/illustrations/tema21-suspension.png",
+              "description": "Comparación esquemática de una rueda ante una irregularidad.",
+              "labels": [
+                {
+                  "label": "Muelle",
+                  "explanation": "Se comprime y recupera su forma, permitiendo el movimiento de la rueda y sosteniendo el vehículo."
+                },
+                {
+                  "label": "Amortiguador",
+                  "explanation": "Controla las oscilaciones del muelle."
+                },
+                {
+                  "label": "Dirección",
+                  "explanation": "Orienta las ruedas directrices; la suspensión ayuda a mantener su contacto."
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "title": "Síntomas de deterioro",
+              "items": [
+                "Rebotes excesivos, balanceos, inestabilidad o desgaste irregular.",
+                "Dirección con holguras, vibraciones o tendencia a desviarse.",
+                "Mayor dificultad para conservar la trayectoria o frenar sobre firme irregular."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Seguridad activa",
+              "text": "Una suspensión deteriorada afecta a la adherencia y a la frenada, no solo al confort."
+            }
+          ],
+          "sourceIds": [
+            "manual",
+            "mant",
+            "rgv",
+            "meteo",
+            "mecanica",
+            "revision"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mantenimiento",
+      "heading": "5. Revisión preventiva",
+      "concepts": [
+        {
+          "id": "rutina",
+          "heading": "Comprobaciones periódicas",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Antes de viajar",
+              "items": [
+                "Neumáticos: presión, dibujo y daños.",
+                "Luces, limpiaparabrisas, lavaparabrisas y cristales.",
+                "Aceite, refrigerante y posibles fugas; frenos y testigos.",
+                "Documentación, ITV y dotación obligatoria."
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Según el plan del fabricante",
+              "columns": [
+                "Elemento",
+                "Qué revisar"
+              ],
+              "rows": [
+                [
+                  "Aceite y filtros",
+                  "Nivel, especificación e intervalos."
+                ],
+                [
+                  "Distribución",
+                  "Correa o cadena y mantenimiento previsto."
+                ],
+                [
+                  "Batería / sistema de carga",
+                  "Estado y avisos."
+                ],
+                [
+                  "Frenos y suspensión",
+                  "Desgaste y funcionamiento."
+                ]
+              ]
+            },
+            {
+              "type": "note",
+              "title": "El mantenimiento no tiene un único intervalo",
+              "text": "Kilómetros, tiempo, tipo de motor y condiciones de uso determinan el plan. La ITV no sustituye el mantenimiento preventivo."
+            }
+          ],
+          "sourceIds": [
+            "manual",
+            "mant",
+            "rgv",
+            "meteo",
+            "mecanica",
+            "revision"
+          ]
+        }
+      ]
+    }
+  ]
+}

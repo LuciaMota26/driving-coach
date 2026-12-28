@@ -8,6 +8,7 @@ import 'package:driving_coach/topic_detail.dart';
 import 'package:driving_coach/topic_detail_screen.dart';
 import 'package:driving_coach/learning_blocks.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 
@@ -87,7 +88,7 @@ void main() {
     await tester.pumpAndSettle();
   }
 
-  testWidgets('catalog retains unpublished rows and returns to same visit', (
+  testWidgets('catalog opens all lessons and returns to same visit', (
     tester,
   ) async {
     var reads = 0;
@@ -99,7 +100,7 @@ void main() {
       },
     );
     expect(find.byKey(action), findsOneWidget);
-    expect(find.byKey(const ValueKey('lesson-action-16')), findsNothing);
+    expect(availableTopicIds, equals({for (var id = 1; id <= 38; id++) id}));
     await openTopic(tester);
     expect(find.byType(TopicDetailScreen), findsOneWidget);
     expect(find.text(detail.overview), findsOneWidget);
@@ -122,8 +123,19 @@ void main() {
         expectedTopicId: id,
       );
       final entry = find.byKey(ValueKey('lesson-action-$id'));
-      await tester.ensureVisible(entry);
-      await tester.tap(entry);
+      await tester.scrollUntilVisible(
+        entry,
+        350,
+        scrollable: find.descendant(
+          of: find.byType(SyllabusCatalogScreen),
+          matching: find.byType(Scrollable),
+        ),
+      );
+      // The scroll offset can change immediately while layout still has
+      // the previous position (especially when switching columns).
+      await tester.pumpAndSettle();
+      expect(entry.hitTestable(), findsOneWidget, reason: 'Lesson $id');
+      await tester.tap(entry.hitTestable());
       await tester.pumpAndSettle();
       expect(find.text('Tema $id'), findsOneWidget);
       expect(find.text(data.overview), findsOneWidget);
@@ -305,17 +317,31 @@ void main() {
       expect(find.byType(LearningBlockView), findsNWidgets(6));
       final bullet = find.text('•').first;
       final item = find.text('Item A');
-      final bulletBox = tester.renderObject<RenderBox>(bullet);
-      final itemBox = tester.renderObject<RenderBox>(item);
-      expect(
-        tester.getTopLeft(bullet).dy +
-            bulletBox.getDistanceToBaseline(TextBaseline.alphabetic)!,
-        closeTo(
-          tester.getTopLeft(item).dy +
-              itemBox.getDistanceToBaseline(TextBaseline.alphabetic)!,
-          0.1,
-        ),
-      );
+      // Read the first-line baseline through an independent TextPainter.
+      // RenderBox.getDistanceToBaseline is only valid during layout/paint.
+      double globalBaseline(Finder finder) {
+        final richText = find.descendant(
+          of: finder,
+          matching: find.byType(RichText),
+        );
+        expect(richText, findsOneWidget);
+        final paragraph = tester.renderObject<RenderParagraph>(richText);
+        final painter = TextPainter(
+          text: paragraph.text,
+          textDirection: paragraph.textDirection,
+          textAlign: paragraph.textAlign,
+          textScaler: paragraph.textScaler,
+          locale: paragraph.locale,
+          strutStyle: paragraph.strutStyle,
+          textWidthBasis: paragraph.textWidthBasis,
+          textHeightBehavior: paragraph.textHeightBehavior,
+        )..layout(maxWidth: paragraph.size.width);
+        final baseline = painter.computeLineMetrics().first.baseline;
+        painter.dispose();
+        return tester.getTopLeft(richText).dy + baseline;
+      }
+
+      expect(globalBaseline(bullet), closeTo(globalBaseline(item), 0.1));
       expect(find.text('Cell A'), findsOneWidget);
       expect(find.byType(Table), findsNothing);
       expect(find.text('Explanation'), findsNothing);

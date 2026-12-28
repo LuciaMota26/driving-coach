@@ -1,0 +1,204 @@
+{
+  "topicId": 31,
+  "overview": {
+    "summary": "Identifica los peligros de la vía antes de llegar a ellos. Adapta la velocidad y la distancia al riesgo real, aunque no haya una señal.",
+    "sourceIds": [
+      "rgc",
+      "senales",
+      "meteo"
+    ],
+    "blocks": [
+      {
+        "type": "points",
+        "title": "Regla mental",
+        "items": [
+          "Detecta el peligro.",
+          "Reduce antes de llegar.",
+          "Aumenta margen y evita maniobras bruscas."
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "rgc",
+      "citation": "BOE - Reglamento General de Circulación, texto consolidado.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "senales",
+      "citation": "BOE - RD 465/2025, catálogo oficial de señales y órdenes de agentes.",
+      "url": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "meteo",
+      "citation": "DGT - Guía de conducción en condiciones meteorológicas adversas (2026).",
+      "url": "https://www.dgt.es/microdatos/doc-extra/2026/Guia_fenomenos_atmosfericos_adversos_WEB.pdf",
+      "reviewDate": "2026-12-28"
+    }
+  ],
+  "sections": [
+    {
+      "id": "trazado",
+      "heading": "1. Trazado y visibilidad",
+      "concepts": [
+        {
+          "id": "curvas",
+          "heading": "Curvas y rasantes",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Antes de una curva",
+              "image": "assets/illustrations/tema31-curvas.png",
+              "description": "Reduce antes de entrar, sigue tu carril y acelera suavemente solo cuando sea seguro."
+            },
+            {
+              "type": "points",
+              "title": "Curvas",
+              "items": [
+                "Observa señalización, radio, firme y visibilidad. Cuanto más cerrada, menor velocidad.",
+                "No frenes bruscamente dentro ni invadas el sentido contrario.",
+                "Con cambio de rasante sin visibilidad, evita adelantar o girar sin espacio y mantén la derecha.",
+                "En descensos largos utiliza una marcha adecuada para aprovechar el freno motor y evitar sobrecalentar los frenos."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "senales",
+            "meteo"
+          ]
+        },
+        {
+          "id": "visibilidad",
+          "heading": "Peligros ocultos",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Anticipación",
+              "items": [
+                "Cerca de un cruce, salida de garaje, vehículo detenido o autobús, espera la aparición de un usuario oculto.",
+                "En estrechamientos respeta la señalización de prioridad y evita cruzarte si no hay espacio.",
+                "En túnel, entra con luces y distancia suficiente, observa paneles y semáforos."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "senales",
+            "meteo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "superficie",
+      "heading": "2. Estado de la calzada",
+      "concepts": [
+        {
+          "id": "firme",
+          "heading": "Adherencia, obras y obstáculos",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Tres riesgos del pavimento",
+              "image": "assets/illustrations/tema31-firme.png",
+              "description": "Agua, gravilla y firme irregular exigen suavidad y más distancia."
+            },
+            {
+              "type": "points",
+              "title": "Qué hacer",
+              "items": [
+                "Con pavimento deslizante, gravilla, barro u hojas, baja la velocidad antes del tramo.",
+                "Con baches o resaltos, reduce previamente; evita esquivarlos de manera brusca.",
+                "En obras obedece a agentes, personal autorizado y señalización circunstancial, incluso si contradice la habitual.",
+                "Evita pasar sobre marcas pintadas, tapas metálicas y raíles con maniobras bruscas, especialmente en motocicleta."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "senales",
+            "meteo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "usuarios",
+      "heading": "3. Usuarios y entorno",
+      "concepts": [
+        {
+          "id": "peligros",
+          "heading": "Peatones, ciclistas y animales",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Peligros que pueden aparecer",
+              "image": "assets/illustrations/tema31-ocultos.png",
+              "description": "Un vehículo estacionado puede ocultar un peatón; en zonas rurales anticipa animales."
+            },
+            {
+              "type": "points",
+              "title": "Dónde extremar la atención",
+              "items": [
+                "Cerca de colegios, paradas, pasos y zonas residenciales: niños o peatones pueden entrar de repente en la calzada.",
+                "Ciclistas y VMP: respeta su espacio y evita adelantar sin garantías.",
+                "Animales domésticos o salvajes: reduce, no realices volantazos y prepárate para detenerte.",
+                "Viento lateral: atención a puentes, salidas de túneles y adelantamientos de vehículos voluminosos."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "senales",
+            "meteo"
+          ]
+        },
+        {
+          "id": "senales",
+          "heading": "Relacionar señales y acciones",
+          "blocks": [
+            {
+              "type": "table",
+              "title": "Lectura del peligro",
+              "columns": [
+                "Aviso",
+                "Respuesta"
+              ],
+              "rows": [
+                [
+                  "Curvas peligrosas / rasante",
+                  "Velocidad y visibilidad."
+                ],
+                [
+                  "Pavimento deslizante / gravilla",
+                  "Suavidad y separación."
+                ],
+                [
+                  "Obras",
+                  "Señalización temporal y balizamiento."
+                ],
+                [
+                  "Peatones / niños / animales",
+                  "Anticipación y capacidad de detenerte."
+                ],
+                [
+                  "Viento transversal",
+                  "Sujeción firme y correcciones suaves."
+                ]
+              ]
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "senales",
+            "meteo"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,289 @@
+{
+  "topicId": 18,
+  "overview": {
+    "summary": "Distingue luces para ver, para ser visto y para advertir maniobras. Aprende cuándo son obligatorias las de cruce, carretera y antiniebla.",
+    "sourceIds": [
+      "rgc",
+      "rgv"
+    ],
+    "blocks": [
+      {
+        "type": "points",
+        "title": "Aprende por función",
+        "items": [
+          "Posición: ser visto",
+          "Cruce y carretera: ver",
+          "Antiniebla: mala visibilidad",
+          "Freno e intermitentes: advertir"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "rgc",
+      "citation": "BOE — Reglamento General de Circulación, arts. 18–19, 98–107, 117–119.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "rgv",
+      "citation": "BOE — Reglamento General de Vehículos, RD 2822/1998, anexos III, VI, VII, X, XI y XII.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826",
+      "reviewDate": "2026-12-28"
+    }
+  ],
+  "sections": [
+    {
+      "id": "funciones",
+      "heading": "1. Tipos y colores",
+      "concepts": [
+        {
+          "id": "delanteras",
+          "heading": "Luces delanteras",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Ver y ser visto",
+              "image": "assets/illustrations/tema18-haces.png",
+              "description": "Los haces muestran alcance relativo; no son distancias reglamentarias.",
+              "labels": [
+                {
+                  "label": "Posición",
+                  "explanation": "Indica presencia y anchura; no basta para circular de noche."
+                },
+                {
+                  "label": "Cruce",
+                  "explanation": "Ilumina sin deslumbrar si está correctamente regulada."
+                },
+                {
+                  "label": "Carretera",
+                  "explanation": "Ilumina más lejos; sustituye por cruce cuando puedas deslumbrar."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Las luces delanteras de cruce, carretera y posición son blancas. Las luces de circulación diurna mejoran la detección del vehículo de día."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "rgv"
+          ]
+        },
+        {
+          "id": "traseras",
+          "heading": "Señalización luminosa",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Identifica las luces posteriores",
+              "image": "assets/illustrations/tema18-traseras.png",
+              "description": "Distribución orientativa, según modelo.",
+              "labels": [
+                {
+                  "label": "Posición y freno",
+                  "explanation": "Rojas; la de freno aumenta la señal luminosa al frenar."
+                },
+                {
+                  "label": "Intermitentes",
+                  "explanation": "Amarillo auto; anuncian maniobras."
+                },
+                {
+                  "label": "Marcha atrás",
+                  "explanation": "Blanca; indica movimiento hacia atrás o intención de realizarlo."
+                },
+                {
+                  "label": "Antiniebla trasera",
+                  "explanation": "Roja, intensa, solo en condiciones especialmente desfavorables."
+                }
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Catadióptricos",
+              "text": "Reflejan la luz recibida sin necesitar alimentación eléctrica. En turismos los traseros son rojos y no triangulares; los triangulares identifican remolques."
+            },
+            {
+              "type": "text",
+              "text": "La matrícula posterior se ilumina con luz blanca. Las luces de gálibo indican dimensiones exteriores; son obligatorias en vehículos que exceden 2,10 m de anchura."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "rgv"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uso",
+      "heading": "2. Cuándo utilizar el alumbrado",
+      "concepts": [
+        {
+          "id": "noche",
+          "heading": "Posición, cruce y carretera",
+          "blocks": [
+            {
+              "type": "table",
+              "title": "Entre ocaso y salida del sol (y en túneles según iluminación)",
+              "columns": [
+                "Situación",
+                "Alumbrado"
+              ],
+              "rows": [
+                [
+                  "Vía suficientemente iluminada",
+                  "Posición + cruce."
+                ],
+                [
+                  "En poblado, incluso sin iluminación suficiente",
+                  "Posición + cruce."
+                ],
+                [
+                  "Fuera de poblado, insuficientemente iluminada, más de 40 km/h",
+                  "Posición + carretera si el vehículo dispone de ella y no deslumbra."
+                ],
+                [
+                  "Fuera de poblado, hasta 40 km/h o riesgo de deslumbrar",
+                  "Posición + cruce; a baja velocidad puede usarse carretera si no deslumbra."
+                ]
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Vía insuficientemente iluminada",
+              "text": "Con visión normal, no se puede leer una matrícula a 10 m o distinguir un vehículo oscuro a 50 m en algún punto de la calzada."
+            },
+            {
+              "type": "text",
+              "text": "Las luces de posición solas no bastan para circular. La carretera se prohíbe cuando el vehículo está parado o estacionado."
+            }
+          ],
+          "sourceIds": [
+            "rgc"
+          ]
+        },
+        {
+          "id": "deslumbramiento",
+          "heading": "Cruzar o seguir a otro vehículo",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Regla",
+              "items": [
+                "Cambia a cruce tan pronto como exista posibilidad de deslumbrar, incluso a usuarios de otras vías.",
+                "También al alcanzar a otro vehículo que pueda ser deslumbrado por sus retrovisores.",
+                "No restablezcas carretera hasta después de rebasar al vehículo que viene de frente.",
+                "Si te deslumbran, reduce la velocidad lo necesario; detente si es imprescindible."
+              ]
+            },
+            {
+              "type": "example",
+              "title": "Un coche aparece de frente",
+              "text": "No esperes a que te haga ráfagas: cambia a cruce antes de deslumbrarlo."
+            }
+          ],
+          "sourceIds": [
+            "rgc"
+          ]
+        },
+        {
+          "id": "dia",
+          "heading": "Uso durante el día",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Cruce obligatorio",
+              "items": [
+                "Motocicletas en cualquier vía.",
+                "Todos los vehículos en carriles reversibles, adicionales circunstanciales y habilitados en sentido contrario, conforme a sus reglas."
+              ]
+            },
+            {
+              "type": "text",
+              "text": "También debe utilizarse el alumbrado que corresponda dentro de túneles, pasos inferiores y tramos señalizados como túnel, aunque sea de día. Las luces diurnas no sustituyen al cruce cuando este es obligatorio."
+            }
+          ],
+          "sourceIds": [
+            "rgc"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "niebla",
+      "heading": "3. Antiniebla y visibilidad reducida",
+      "concepts": [
+        {
+          "id": "reglas",
+          "heading": "Delantera frente a trasera",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "No todas las condiciones son iguales",
+              "image": "assets/illustrations/tema18-niebla.png",
+              "description": "La trasera es mucho más restrictiva que la delantera.",
+              "labels": [
+                {
+                  "label": "Delantera",
+                  "explanation": "Puede usarse en niebla, lluvia intensa, nieve, humo o polvo que reduzcan sensiblemente la visión."
+                },
+                {
+                  "label": "Trasera",
+                  "explanation": "Se debe encender únicamente con condiciones especialmente desfavorables, como niebla espesa o lluvia muy intensa."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Cuando la visibilidad disminuye sensiblemente se debe usar posición y antiniebla delantera o cruce/carretera según proceda. La antiniebla delantera puede combinarse con cruce o carretera."
+            },
+            {
+              "type": "note",
+              "title": "Excepción para las delanteras",
+              "text": "También pueden utilizarse en vías de calzada de hasta 6,50 m de anchura con sucesión de curvas debidamente señalizada."
+            },
+            {
+              "type": "example",
+              "title": "Niebla ligera",
+              "text": "Cruce o antiniebla delantera según proceda; no enciendas la trasera si no hay condiciones especialmente desfavorables."
+            }
+          ],
+          "sourceIds": [
+            "rgc"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inmovilizacion",
+      "heading": "4. Inmovilización y averías",
+      "concepts": [
+        {
+          "id": "posicion",
+          "heading": "Vehículo detenido",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Posición y estacionamiento",
+              "items": [
+                "Inmovilizado en calzada o arcén de noche o con visibilidad reducida: posición y, si procede, gálibo.",
+                "En travesía insuficientemente iluminada, parado o estacionado de noche: posición; admite las alternativas reglamentarias de estacionamiento o luces del lado de la calzada en línea.",
+                "En vías urbanas que no son travesías, estacionado: no es obligatorio si se distingue con suficiente iluminación."
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Si una avería irreparable en ruta obliga a circular con alumbrado de menor intensidad, reduce la velocidad para poder detenerte en la zona iluminada. Si no puedes continuar con seguridad, inmoviliza el vehículo."
+            }
+          ],
+          "sourceIds": [
+            "rgc"
+          ]
+        }
+      ]
+    }
+  ]
+}

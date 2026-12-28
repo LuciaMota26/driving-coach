@@ -1,0 +1,166 @@
+{
+  "topicId": 26,
+  "overview": {
+    "summary": "Incorporarse, salir de una vía, cambiar de carril y girar son maniobras que requieren observación, señalización y respeto de la prioridad.",
+    "sourceIds": [
+      "rgc",
+      "reforma"
+    ],
+    "blocks": [
+      {
+        "type": "points",
+        "title": "Método",
+        "items": [
+          "Observación.",
+          "Señalización.",
+          "Ejecución segura."
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "rgc",
+      "citation": "BOE - Reglamento General de Circulación, arts. 56–96 y anexo I.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "reforma",
+      "citation": "BOE - RD 518/2026, reforma vigente desde el 1 de octubre de 2026.",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-28"
+    }
+  ],
+  "sections": [
+    {
+      "id": "incorporacion",
+      "heading": "1. Incorporarse a la circulación",
+      "concepts": [
+        {
+          "id": "inicio",
+          "heading": "Desde parado o desde otra zona",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Antes de incorporarte",
+              "items": [
+                "Cede el paso a quienes circulan por la vía.",
+                "Comprueba posición, trayectoria y velocidad de los demás; señaliza la intención.",
+                "Si sales de un acceso privado, respeta también a los peatones y ciclistas cuyo camino atraviesas."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Facilitar no es ceder la prioridad",
+              "text": "Los demás deben facilitar la incorporación si es posible, especialmente al transporte colectivo que sale de una parada señalizada en poblado. Quien se incorpora sigue obligado a hacerlo sin peligro."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "reforma"
+          ]
+        },
+        {
+          "id": "carriles",
+          "heading": "Carriles de aceleración y deceleración",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Entrar y salir de una vía rápida",
+              "image": "assets/illustrations/tema26-carriles.png",
+              "description": "Acelera para igualar la velocidad al incorporarte; reduce en el carril de salida."
+            },
+            {
+              "type": "points",
+              "title": "Entrada",
+              "items": [
+                "Al principio del carril de aceleración comprueba si puedes incorporarte; detente si es necesario.",
+                "Ajusta la velocidad para entrar sin obligar a frenar a los que ya circulan."
+              ]
+            },
+            {
+              "type": "points",
+              "title": "Salida",
+              "items": [
+                "Sitúate con suficiente antelación en el carril más próximo a la salida.",
+                "Entra cuanto antes en el carril de deceleración y reduce la velocidad progresivamente."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "reforma"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lateral",
+      "heading": "2. Desplazamientos laterales y giros",
+      "concepts": [
+        {
+          "id": "cambio-carril",
+          "heading": "Cambiar de carril",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Cambiar de carril",
+              "image": "assets/illustrations/tema26-lateral.png",
+              "description": "El vehículo que quiere cambiar debe respetar al que ya circula por el carril de destino."
+            },
+            {
+              "type": "points",
+              "title": "Tres comprobaciones",
+              "items": [
+                "Espejos y ángulo muerto: comprueba que existe hueco.",
+                "Señaliza con antelación y mantén la señal durante el desplazamiento.",
+                "Adapta velocidad y desplázate suavemente sin cortar la trayectoria de otros."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Intermitente",
+              "text": "Indica tu intención, pero no te da preferencia."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "reforma"
+          ]
+        },
+        {
+          "id": "giro",
+          "heading": "Cambios de dirección",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Posición antes de girar",
+              "image": "assets/illustrations/tema26-giros.png",
+              "description": "Giro a la derecha cerca del borde derecho; giro a la izquierda según los sentidos de la vía."
+            },
+            {
+              "type": "points",
+              "title": "Antes del giro",
+              "items": [
+                "Avisa con antelación, reduce la velocidad y comprueba la circulación de frente.",
+                "A la derecha, aproxima el vehículo al borde derecho; a la izquierda, al borde izquierdo en sentido único o cerca del eje en doble sentido sin invadir el contrario.",
+                "En vía interurbana, si un ciclo o ciclomotor de dos ruedas va a girar a la izquierda y no hay carril acondicionado, debe situarse a la derecha, fuera de la calzada si es posible, e iniciar allí el giro.",
+                "Cede a peatones y ciclistas cuando corresponda; no cortes el paso a quienes tienen prioridad."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Giro a la izquierda",
+              "text": "Si no existe visibilidad suficiente, abstente de realizar la maniobra."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "reforma"
+          ]
+        }
+      ]
+    }
+  ]
+}

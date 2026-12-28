@@ -1,0 +1,231 @@
+{
+  "topicId": 23,
+  "overview": {
+    "summary": "Adelantar exige espacio, visibilidad, diferencia de velocidad y una vuelta segura al carril. Distingue prohibiciones y excepciones.",
+    "sourceIds": [
+      "rgc",
+      "reforma"
+    ],
+    "blocks": [
+      {
+        "type": "points",
+        "title": "Idea clave",
+        "items": [
+          "Comprueba antes de salir.",
+          "Deja margen lateral y longitudinal.",
+          "Regresa sin cortar el paso."
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "rgc",
+      "citation": "BOE - Reglamento General de Circulación, arts. 56–96 y anexo I.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "reforma",
+      "citation": "BOE - RD 518/2026, reforma vigente desde el 1 de octubre de 2026.",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-28"
+    }
+  ],
+  "sections": [
+    {
+      "id": "maniobra",
+      "heading": "1. Cómo adelantar",
+      "concepts": [
+        {
+          "id": "principios",
+          "heading": "Por dónde",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Regla general",
+              "items": [
+                "Adelanta por la izquierda.",
+                "Por la derecha si el vehículo precedente indica claramente que va a girar a la izquierda o detenerse en ese lado, siempre que haya espacio; también a tranvías que circulen por el centro de una vía de doble sentido.",
+                "En poblado, en calzadas con dos o más carriles delimitados para el mismo sentido, se permite adelantar por la derecha sin peligro."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "No es adelantamiento",
+              "text": "Con tráfico denso, que un carril avance más rápido que otro no se considera adelantamiento. Tampoco el avance relativo en carriles de aceleración o deceleración."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "reforma"
+          ]
+        },
+        {
+          "id": "fases",
+          "heading": "Observar, señalizar, ejecutar",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Las tres fases",
+              "image": "assets/illustrations/tema23-fases.png",
+              "description": "Comprobar y salir, pasar con separación y regresar sin cortar el paso."
+            },
+            {
+              "type": "points",
+              "title": "Antes",
+              "items": [
+                "Comprueba el espacio disponible, la visibilidad y que nadie detrás ha iniciado un adelantamiento.",
+                "Si el precedente ha indicado que adelantará, respeta su preferencia; si no actúa tras un tiempo prudencial, adviértele y adelanta solo si es seguro."
+              ]
+            },
+            {
+              "type": "points",
+              "title": "Durante y después",
+              "items": [
+                "Señaliza el desplazamiento y circula a velocidad claramente superior sin superar el límite.",
+                "Si no puedes finalizar con seguridad, reduce la marcha y regresa al carril.",
+                "Vuelve progresivamente al carril derecho, sin obligar al adelantado a frenar ni desviarse."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "reforma"
+          ]
+        },
+        {
+          "id": "adelantado",
+          "heading": "Obligaciones del adelantado",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Facilitar el paso",
+              "items": [
+                "Mantente próximo al borde derecho, salvo si vas a girar a la izquierda.",
+                "No aceleres ni realices maniobras que dificulten el adelantamiento.",
+                "Si surge peligro, reduce la velocidad, salvo si el adelantador desiste y la reducción dificulta su regreso.",
+                "Los vehículos pesados o lentos deben facilitar el adelantamiento cuando resulte difícil."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "reforma"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vulnerables",
+      "heading": "2. Usuarios vulnerables",
+      "concepts": [
+        {
+          "id": "separacion",
+          "heading": "Distancia y velocidad desde octubre de 2026",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Adelantar a usuarios vulnerables",
+              "image": "assets/illustrations/tema23-ciclistas.png",
+              "description": "Un carril por sentido: distancia lateral mínima de 1,5 m. Varios carriles por sentido: cambio completo de carril."
+            },
+            {
+              "type": "points",
+              "title": "A quién se protege",
+              "items": [
+                "Peatones, animales, vehículos de tracción animal, ciclomotores, VMP y ciclistas, incluidos los grupos.",
+                "Ocupa parte o todo el carril contiguo o contrario, con al menos 1,5 m; si hay más de un carril por sentido, cambia de carril por completo.",
+                "Fuera de poblado, reduce al menos 20 km/h respecto al límite antes y durante toda la maniobra.",
+                "No pongas en peligro a quienes vienen de frente, aunque estén en el arcén."
+              ]
+            },
+            {
+              "type": "example",
+              "title": "Ejemplo",
+              "text": "En carretera fuera de poblado limitada a 90 km/h, al adelantar a un ciclista debes circular como máximo a 70 km/h, y más despacio si es preciso."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "reforma"
+          ]
+        },
+        {
+          "id": "inmovilizados",
+          "heading": "Rebasar un vehículo inmovilizado",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Distancia de seguridad",
+              "items": [
+                "Ante un vehículo inmovilizado por avería, accidente, urgencia, auxilio, mantenimiento o gestión del tráfico que ocupe tu carril, deja al menos 1,5 m y reduce al menos 20 km/h respecto al límite.",
+                "Puedes invadir el sentido contrario si es necesario y no hay peligro.",
+                "Una cola de tráfico no es un obstáculo que puedas rebasar de esta manera."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "reforma"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prohibiciones",
+      "heading": "3. Dónde no adelantar",
+      "concepts": [
+        {
+          "id": "lugares",
+          "heading": "Prohibiciones y excepciones",
+          "blocks": [
+            {
+              "type": "table",
+              "title": "Sitios delicados",
+              "columns": [
+                "Lugar",
+                "Regla / excepción"
+              ],
+              "rows": [
+                [
+                  "Curvas y rasantes sin visibilidad",
+                  "No, salvo sentidos delimitados y sin invadir el contrario."
+                ],
+                [
+                  "Pasos a nivel y proximidades",
+                  "No en el paso ni cerca de él."
+                ],
+                [
+                  "Pasos de peatones",
+                  "No en el paso ni cerca de él."
+                ],
+                [
+                  "Cruces con vías ciclistas",
+                  "No en el cruce ni cerca de él."
+                ],
+                [
+                  "Intersecciones",
+                  "Excepciones: glorieta, adelantamiento permitido por la derecha, prioridad expresamente señalizada o vehículo de dos ruedas."
+                ],
+                [
+                  "Túneles y pasos inferiores",
+                  "No si solo hay un carril para tu sentido."
+                ]
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Línea continua",
+              "text": "En tramos prohibidos se permite rebasar obstáculos y determinados usuarios lentos cuando sea seguro, con las precauciones y requisitos legales. No es una autorización general para saltarse una línea continua."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "reforma"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "topicId": 25,
+  "overview": {
+    "summary": "Distingue detención, parada y estacionamiento y dónde puedes dejar el vehículo sin obstaculizar o poner en riesgo a otros.",
+    "sourceIds": [
+      "ley",
+      "rgc",
+      "reforma"
+    ],
+    "blocks": [
+      {
+        "type": "points",
+        "title": "Pregunta favorita",
+        "items": [
+          "¿Quién decide la inmovilización?",
+          "¿Se abandona el vehículo?",
+          "¿Dura menos de dos minutos?"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "ley",
+      "citation": "BOE - Ley de Tráfico y Seguridad Vial, arts. 20–25, 104–105 y anexo I.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "rgc",
+      "citation": "BOE - Reglamento General de Circulación, arts. 56–96 y anexo I.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "reforma",
+      "citation": "BOE - RD 518/2026, reforma vigente desde el 1 de octubre de 2026.",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-28"
+    }
+  ],
+  "sections": [
+    {
+      "id": "definiciones",
+      "heading": "1. Tres conceptos distintos",
+      "concepts": [
+        {
+          "id": "diferencias",
+          "heading": "El motivo y el tiempo",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Detención, parada y estacionamiento",
+              "image": "assets/illustrations/tema25-tipos.png",
+              "description": "La detención es impuesta por las circunstancias; la parada requiere menos de dos minutos sin abandonar el vehículo."
+            },
+            {
+              "type": "table",
+              "title": "Clasificación",
+              "columns": [
+                "Concepto",
+                "Qué lo define"
+              ],
+              "rows": [
+                [
+                  "Detención",
+                  "Emergencia, circulación o mandato de la norma."
+                ],
+                [
+                  "Parada",
+                  "Inmovilización voluntaria inferior a 2 minutos sin abandonar el vehículo."
+                ],
+                [
+                  "Estacionamiento",
+                  "Inmovilización que no es detención ni parada."
+                ]
+              ]
+            },
+            {
+              "type": "example",
+              "title": "Ejemplo",
+              "text": "Esperar un semáforo rojo es una detención, aunque dure más de dos minutos. Bajar del coche para hacer un recado no es una parada."
+            }
+          ],
+          "sourceIds": [
+            "ley",
+            "rgc",
+            "reforma"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ubicacion",
+      "heading": "2. Dónde y cómo",
+      "concepts": [
+        {
+          "id": "colocar",
+          "heading": "Colocación según la vía",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Dónde dejar el vehículo",
+              "image": "assets/illustrations/tema25-lugar.png",
+              "description": "Fuera de poblado, fuera de la calzada con arcén transitable libre; en vía urbana, según sentido y señalización."
+            },
+            {
+              "type": "points",
+              "title": "Normas generales",
+              "items": [
+                "Fuera de poblado, fuera de la calzada, por la derecha y dejando libre la parte transitable del arcén.",
+                "En vías urbanas, junto al borde derecho; en vías de sentido único también se permite el izquierdo, salvo prohibición.",
+                "Deja espacio para que los demás puedan entrar y salir.",
+                "Respeta señalización y restricciones locales."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Los intermitentes",
+              "text": "Las luces de emergencia no autorizan la parada o el estacionamiento en un lugar prohibido."
+            }
+          ],
+          "sourceIds": [
+            "ley",
+            "rgc",
+            "reforma"
+          ]
+        },
+        {
+          "id": "seguridad",
+          "heading": "Asegurar el vehículo",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Al estacionar",
+              "items": [
+                "Para el motor y desconecta el sistema de arranque cuando abandones el puesto.",
+                "Acciona el freno de estacionamiento.",
+                "En pendiente, en cambio manual deja primera en subida o marcha atrás en bajada; en automático, posición P.",
+                "Evita que el vehículo pueda desplazarse o ser utilizado sin autorización."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "ley",
+            "rgc",
+            "reforma"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prohibiciones",
+      "heading": "3. Prohibiciones",
+      "concepts": [
+        {
+          "id": "parar",
+          "heading": "Dónde no se permite parar",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Tampoco puedes estacionar",
+              "items": [
+                "Curvas y rasantes con visibilidad reducida, sus proximidades, túneles y pasos inferiores.",
+                "Pasos de peatones, ciclistas y a nivel; raíles de tranvía si se entorpece.",
+                "Carriles reservados y paradas exclusivas de transporte público; plazas reservadas para personas con movilidad reducida.",
+                "Cruces donde se dificulte el giro o, fuera de poblado, haya peligro por escasa visibilidad.",
+                "Lugares que oculten señales, obliguen a maniobrar o sean peligrosos.",
+                "Autopistas y autovías, salvo zonas habilitadas."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "ley",
+            "rgc",
+            "reforma"
+          ]
+        },
+        {
+          "id": "estacionar",
+          "heading": "Dónde está prohibido solo estacionar",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Parada y estacionamiento",
+              "image": "assets/illustrations/tema25-prohibiciones.png",
+              "description": "Las dos señales se distinguen por una diagonal o dos."
+            },
+            {
+              "type": "points",
+              "title": "Además de los lugares anteriores",
+              "items": [
+                "Doble fila.",
+                "Vados correctamente señalizados.",
+                "Zonas de carga y descarga en el horario reservado.",
+                "Estacionamiento limitado sin autorización o superando el tiempo permitido.",
+                "Aceras, paseos y espacios destinados a peatones."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Detención obligada",
+              "text": "Aunque se prohíba parar, puedes tener que detenerte por tráfico o por una orden. No es una parada voluntaria."
+            }
+          ],
+          "sourceIds": [
+            "ley",
+            "rgc",
+            "reforma"
+          ]
+        }
+      ]
+    }
+  ]
+}

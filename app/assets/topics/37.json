@@ -1,0 +1,194 @@
+{
+  "topicId": 37,
+  "overview": {
+    "summary": "Un siniestro suele ser el resultado de varios factores que interactúan. La prevención se centra en reducir la probabilidad de choque y la gravedad de sus consecuencias.",
+    "sourceIds": [
+      "siniestro",
+      "rgc",
+      "efectos",
+      "sueno"
+    ],
+    "blocks": [
+      {
+        "type": "points",
+        "title": "Dos objetivos",
+        "items": [
+          "Evitar el siniestro (prevención).",
+          "Reducir lesiones si ocurre (protección)."
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "siniestro",
+      "citation": "DGT - La presencia del factor vehículo en la siniestralidad vial.",
+      "url": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/dgt-en-cifras/publicaciones/informes_siniestralidad/INF_TEMA_3_El-factor-vehiculo-en-la-siniestralidad.pdf",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "rgc",
+      "citation": "BOE - Reglamento General de Circulación, texto consolidado.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "efectos",
+      "citation": "DGT - Consumo de alcohol y sus efectos en la conducción.",
+      "url": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/consumo-de-alcohol/",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "sueno",
+      "citation": "DGT - Conducir con sueño o cansancio.",
+      "url": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/Conducir-con-sueno-o-cansancio",
+      "reviewDate": "2026-12-28"
+    }
+  ],
+  "sections": [
+    {
+      "id": "factores",
+      "heading": "1. Factores de riesgo",
+      "concepts": [
+        {
+          "id": "triada",
+          "heading": "Persona, vehículo y vía",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Tres factores que interactúan",
+              "image": "assets/illustrations/tema37-triada.png",
+              "description": "La conducción segura depende del estado humano, del vehículo y de la vía y entorno."
+            },
+            {
+              "type": "table",
+              "title": "Ejemplos",
+              "columns": [
+                "Factor",
+                "Riesgo",
+                "Prevención"
+              ],
+              "rows": [
+                [
+                  "Humano",
+                  "Velocidad inadecuada, distracción, sueño, alcohol",
+                  "Conducción atenta y descansada."
+                ],
+                [
+                  "Vehículo",
+                  "Neumáticos, frenos o luces deficientes",
+                  "Mantenimiento y revisiones."
+                ],
+                [
+                  "Vía y ambiente",
+                  "Firme deslizante, visibilidad, obras, clima",
+                  "Adaptación a condiciones reales."
+                ]
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Evitable",
+              "text": "No atribuyas un siniestro únicamente a la mala suerte: identificar los factores permite prevenirlo."
+            }
+          ],
+          "sourceIds": [
+            "siniestro",
+            "rgc",
+            "efectos",
+            "sueno"
+          ]
+        },
+        {
+          "id": "tipos",
+          "heading": "Tipos de siniestro",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Tipos de colisión",
+              "image": "assets/illustrations/tema37-impactos.png",
+              "description": "Frontal, alcance, lateral y salida de vía."
+            },
+            {
+              "type": "points",
+              "title": "Situaciones",
+              "items": [
+                "Frontal: vehículos en trayectorias opuestas.",
+                "Alcance: vehículo golpea la parte trasera del precedente.",
+                "Lateral: trayectorias que se cruzan o desplazamiento lateral.",
+                "Salida de vía, vuelco y atropello son otros tipos de siniestro; los usuarios vulnerables tienen menor protección."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "siniestro",
+            "rgc",
+            "efectos",
+            "sueno"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "velocidad",
+      "heading": "2. Velocidad, reacción y gravedad",
+      "concepts": [
+        {
+          "id": "detencion",
+          "heading": "Distancia de detención",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Reaccionar y frenar",
+              "image": "assets/illustrations/tema37-detencion.png",
+              "description": "La distancia total es la suma de lo recorrido antes de actuar y durante la frenada."
+            },
+            {
+              "type": "points",
+              "title": "Dos distancias",
+              "items": [
+                "Reacción: espacio desde que detectas el peligro hasta que actúas; aumenta con velocidad, sueño, alcohol y distracción.",
+                "Frenado: espacio desde que actúas sobre los frenos hasta detenerte; depende de velocidad, firme, pendiente, adherencia y vehículo.",
+                "Distancia de detención = reacción + frenado.",
+                "A igualdad de condiciones, duplicar la velocidad duplica la distancia de reacción y aproximadamente cuadruplica la de frenado."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Energía",
+              "text": "La energía cinética crece con el cuadrado de la velocidad: reducirla antes del impacto disminuye la energía que deben absorber las protecciones."
+            }
+          ],
+          "sourceIds": [
+            "siniestro",
+            "rgc",
+            "efectos",
+            "sueno"
+          ]
+        },
+        {
+          "id": "prevencion",
+          "heading": "Conducción defensiva",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Anticipar",
+              "items": [
+                "Mira lejos y comprueba los laterales y espejos. Mantén una separación que permita detenerte sin colisionar.",
+                "Adapta la velocidad incluso por debajo del límite legal; no presupongas que los demás actuarán correctamente.",
+                "Revisa neumáticos, luces y frenos, y utiliza los sistemas de retención.",
+                "Evita competir, distraerte o conducir si estás afectado por fatiga, alcohol o sustancias."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "siniestro",
+            "rgc",
+            "efectos",
+            "sueno"
+          ]
+        }
+      ]
+    }
+  ]
+}

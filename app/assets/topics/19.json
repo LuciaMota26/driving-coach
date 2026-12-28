@@ -1,0 +1,331 @@
+{
+  "topicId": 19,
+  "overview": {
+    "summary": "El neumático es el contacto entre vehículo y carretera. Su presión, dibujo y estado condicionan la estabilidad, la dirección, la distancia de frenado y el riesgo de aquaplaning.",
+    "sourceIds": [
+      "rgv",
+      "meteo",
+      "mant",
+      "neumaticos",
+      "revision"
+    ],
+    "blocks": [
+      {
+        "type": "points",
+        "title": "Cuatro claves",
+        "items": [
+          "Presión en frío",
+          "Dibujo mínimo 1,6 mm en turismos",
+          "Estado del flanco",
+          "Adherencia en mojado"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "rgv",
+      "citation": "BOE — Reglamento General de Vehículos, RD 2822/1998, anexos III, VI, VII, X, XI y XII.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "meteo",
+      "citation": "DGT — Guía de conducción en condiciones meteorológicas adversas (2026), neumáticos y visibilidad.",
+      "url": "https://www.dgt.es/microdatos/doc-extra/2026/Guia_fenomenos_atmosfericos_adversos_WEB.pdf",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "mant",
+      "citation": "DGT — El coche a punto: elementos que deben revisarse; los intervalos dependen del fabricante.",
+      "url": "https://revista.dgt.es/es/motor/noticias/2017/1009Mantenimiento-coche.shtml",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "neumaticos",
+      "citation": "DGT — Manual INCOVIA para formadores, interpretación de datos del flanco (p. 302 del PDF).",
+      "url": "https://www-pro.dgt.es/export/sites/web-DGT/.galleries/downloads/nuestros_servicios/permisos-de-conducir/recupera-puntos/2014-0841_INCOVIA_manual_formador.pdf",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "revision",
+      "citation": "DGT — Puntos a revisar de su coche: suspensión, frenos, presión y desgaste.",
+      "url": "https://revista-org.dgt.es/es/reportajes/2015/07JULIO/0707la-importancia-de-la-puesta-a-punto-antes-de-viajar.shtml",
+      "reviewDate": "2026-12-28"
+    }
+  ],
+  "sections": [
+    {
+      "id": "estructura",
+      "heading": "1. Estructura y medidas",
+      "concepts": [
+        {
+          "id": "partes",
+          "heading": "Anatomía del neumático",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Partes y marcaje",
+              "image": "assets/illustrations/tema19-rueda.png",
+              "description": "Ejemplo de neumático de turismo y código de dimensiones.",
+              "labels": [
+                {
+                  "label": "Banda de rodadura",
+                  "explanation": "Zona con dibujo que contacta con la calzada."
+                },
+                {
+                  "label": "Flanco",
+                  "explanation": "Lateral flexible; protege la carcasa y contiene marcajes."
+                },
+                {
+                  "label": "Llanta",
+                  "explanation": "Elemento rígido sobre el que se monta el neumático."
+                },
+                {
+                  "label": "Talón",
+                  "explanation": "Zona de unión segura del neumático con la llanta."
+                }
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Ejemplo: 205/55 R16 91V",
+              "columns": [
+                "Elemento",
+                "Significado"
+              ],
+              "rows": [
+                [
+                  "205",
+                  "Anchura nominal en mm."
+                ],
+                [
+                  "55",
+                  "Altura del flanco como porcentaje de la anchura."
+                ],
+                [
+                  "R",
+                  "Estructura radial."
+                ],
+                [
+                  "16",
+                  "Diámetro de la llanta en pulgadas."
+                ],
+                [
+                  "91",
+                  "Índice de carga."
+                ],
+                [
+                  "V",
+                  "Código de velocidad."
+                ]
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Homologación",
+              "text": "Usa dimensiones homologadas o equivalentes, con índices y características compatibles con el vehículo. No elijas solo por el diámetro."
+            }
+          ],
+          "sourceIds": [
+            "rgv",
+            "meteo",
+            "mant",
+            "neumaticos",
+            "revision"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "estado",
+      "heading": "2. Presión, dibujo y desgaste",
+      "concepts": [
+        {
+          "id": "presion",
+          "heading": "Presión en frío",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Huella de contacto",
+              "image": "assets/illustrations/tema19-presion.png",
+              "description": "Esquema de tendencias de desgaste, no una medición real.",
+              "labels": [
+                {
+                  "label": "Baja",
+                  "explanation": "Mayor flexión, calor, resistencia a la rodadura y tendencia a desgastar hombros."
+                },
+                {
+                  "label": "Correcta",
+                  "explanation": "La indicada por el fabricante según carga y utilización."
+                },
+                {
+                  "label": "Alta",
+                  "explanation": "Menor adaptación a irregularidades y tendencia al desgaste central."
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "title": "Comprueba",
+              "items": [
+                "En frío, una o dos veces al mes y antes de viajes largos.",
+                "No desinfles un neumático caliente para ajustarlo al valor de presión en frío.",
+                "Comprueba también la rueda de repuesto si existe, según sus indicaciones."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "TPMS",
+              "text": "El sistema de vigilancia de presión avisa de posibles pérdidas; no sustituye la revisión."
+            }
+          ],
+          "sourceIds": [
+            "rgv",
+            "meteo",
+            "mant",
+            "neumaticos",
+            "revision"
+          ]
+        },
+        {
+          "id": "desgaste",
+          "heading": "Dibujo y defectos",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "En los turismos, el mínimo legal en las ranuras principales es de 1,6 mm. Los indicadores de desgaste ayudan a identificar cuándo se aproxima al límite."
+            },
+            {
+              "type": "points",
+              "title": "Revisa",
+              "items": [
+                "Cortes, grietas, bultos, deformaciones o lonas visibles.",
+                "Desgaste desigual: puede revelar presión inadecuada, alineación incorrecta o problemas de suspensión.",
+                "Estado y antigüedad según fabricante, aunque aún quede dibujo."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "No apures hasta el límite",
+              "text": "Un dibujo más profundo ayuda a evacuar agua. El mínimo legal no garantiza la misma adherencia que un neumático en buen estado."
+            }
+          ],
+          "sourceIds": [
+            "rgv",
+            "meteo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adherencia",
+      "heading": "3. Adherencia y aquaplaning",
+      "concepts": [
+        {
+          "id": "agarre",
+          "heading": "Qué reduce el agarre",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Factores",
+              "items": [
+                "Agua, hielo, nieve, gravilla, barro o manchas de aceite.",
+                "Exceso de velocidad, maniobras bruscas o neumáticos en mal estado.",
+                "Presión inadecuada o suspensión deteriorada."
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Al frenar, acelerar o girar, el neumático debe transmitir fuerzas al suelo. Combinar maniobras intensas consume la adherencia disponible. Anticipa y actúa con suavidad."
+            }
+          ],
+          "sourceIds": [
+            "rgv",
+            "meteo",
+            "mant",
+            "neumaticos",
+            "revision"
+          ]
+        },
+        {
+          "id": "agua",
+          "heading": "Aquaplaning",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Evacuación de agua y pérdida de contacto",
+              "image": "assets/illustrations/tema19-aqua.png",
+              "description": "Vista lateral esquemática del neumático rodando sobre agua.",
+              "labels": [
+                {
+                  "label": "Contacto",
+                  "explanation": "El dibujo evacúa agua y mantiene contacto con el firme."
+                },
+                {
+                  "label": "Aquaplaning",
+                  "explanation": "El agua forma una cuña y reduce o anula la adherencia."
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "title": "Prevención y reacción",
+              "items": [
+                "Reduce velocidad antes de balsas y aumenta distancia.",
+                "Conserva el dibujo y presión adecuados.",
+                "Si pierdes contacto, levanta suavemente el acelerador, evita giros y frenazos bruscos y mantén la trayectoria hasta recuperar agarre."
+              ]
+            },
+            {
+              "type": "example",
+              "title": "Llueve y la dirección parece flotar",
+              "text": "No corrijas bruscamente el volante. Reduce la demanda de potencia con suavidad."
+            }
+          ],
+          "sourceIds": [
+            "rgv",
+            "meteo",
+            "mant",
+            "neumaticos",
+            "revision"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "equipos",
+      "heading": "4. Tipos y sustitución",
+      "concepts": [
+        {
+          "id": "neumaticos",
+          "heading": "Tipos y alternativas",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Reconoce",
+              "items": [
+                "Radiales: estructura habitual en turismos.",
+                "De invierno o todo tiempo: características apropiadas para determinadas condiciones; respeta homologación y señalización.",
+                "Rueda temporal de repuesto: tiene límites específicos de uso y velocidad.",
+                "No combines neumáticos incompatibles; mantén las características exigidas en cada eje."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Pinchazo o reventón",
+              "text": "Sujeta el volante, evita frenar o girar bruscamente, reduce la velocidad progresivamente y busca un lugar seguro para detenerte."
+            }
+          ],
+          "sourceIds": [
+            "rgv",
+            "meteo",
+            "mant",
+            "neumaticos",
+            "revision"
+          ]
+        }
+      ]
+    }
+  ]
+}

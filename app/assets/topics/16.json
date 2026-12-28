@@ -1,0 +1,307 @@
+{
+  "topicId": 16,
+  "overview": {
+    "summary": "Ajusta el puesto para alcanzar los mandos sin perder visibilidad ni eficacia de los sistemas de seguridad. Aprende los pedales, el cambio, la dirección y los avisos del cuadro.",
+    "sourceIds": [
+      "manual",
+      "postura",
+      "espejos",
+      "rgc"
+    ],
+    "blocks": [
+      {
+        "type": "points",
+        "title": "Antes de salir",
+        "items": [
+          "Regula el puesto",
+          "Identifica pedales y mandos",
+          "Comprueba los testigos"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "manual",
+      "citation": "DGT — Manual del permiso B en lectura fácil, teoría del vehículo y dispositivos de seguridad.",
+      "url": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/nuestros_servicios/permisos-de-conducir/Accesibilidad/TeoricaAbreviada_LecturaFacil_2023-12_Interactivo.pdf",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "postura",
+      "citation": "DGT — Conductor, un puesto a medida (2019): asiento, volante, reposacabezas y cinturón.",
+      "url": "https://revista.dgt.es/es/educacion-formacion-old/conducir-mejor/2019/1001CM-Posicion-conductor.shtml",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "espejos",
+      "citation": "DGT — Posición correcta en 5 pasos: reglaje de espejos.",
+      "url": "https://revista.dgt.es/es/reportajes/2015/07JULIO/0730posicion-correcta-en-5-pasos.shtml",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "rgc",
+      "citation": "BOE — Reglamento General de Circulación, arts. 18–19, 98–107, 117–119.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-28"
+    }
+  ],
+  "sections": [
+    {
+      "id": "puesto",
+      "heading": "1. Puesto del conductor",
+      "concepts": [
+        {
+          "id": "asiento",
+          "heading": "Orden de reglaje",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Una postura segura",
+              "image": "assets/illustrations/tema16-postura.png",
+              "description": "Esquema lateral del puesto de conducción.",
+              "labels": [
+                {
+                  "label": "Asiento",
+                  "explanation": "Ajusta altura y distancia para accionar los pedales hasta el fondo con la pierna ligeramente flexionada."
+                },
+                {
+                  "label": "Respaldo",
+                  "explanation": "Espalda y hombros apoyados, brazos semiflexionados."
+                },
+                {
+                  "label": "Reposacabezas",
+                  "explanation": "Parte superior próxima a la altura de la cabeza y cerca de ella, sin apoyarse."
+                },
+                {
+                  "label": "Volante",
+                  "explanation": "Alcanzable sin despegar los hombros del respaldo."
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "title": "Antes de arrancar",
+              "items": [
+                "Regula primero asiento, respaldo y reposacabezas; después volante, espejos y cinturón.",
+                "Sujeta el volante con las dos manos cerca de las nueve y las tres.",
+                "Ajusta el cinturón sobre la clavícula y la pelvis, sin holguras ni torsiones."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "No conducir tumbado",
+              "text": "Un respaldo muy inclinado reduce la protección del cinturón y puede favorecer el efecto submarino."
+            }
+          ],
+          "sourceIds": [
+            "postura",
+            "espejos",
+            "rgc"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pedales",
+      "heading": "2. Pedales y cambio",
+      "concepts": [
+        {
+          "id": "manual",
+          "heading": "Cambio manual",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Los tres pedales",
+              "image": "assets/illustrations/tema16-pedales.png",
+              "description": "Vista desde la posición del conductor, de izquierda a derecha.",
+              "labels": [
+                {
+                  "label": "Embrague",
+                  "explanation": "Desacopla el motor de la transmisión cuando se pisa."
+                },
+                {
+                  "label": "Freno",
+                  "explanation": "Reduce la velocidad o detiene el vehículo."
+                },
+                {
+                  "label": "Acelerador",
+                  "explanation": "Regula la demanda de potencia."
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "title": "Uso correcto",
+              "items": [
+                "Pie izquierdo para el embrague; derecho para freno y acelerador.",
+                "Suelta progresivamente el embrague al iniciar la marcha; no mantengas el pie apoyado durante la conducción.",
+                "Selecciona una marcha apropiada a velocidad, pendiente y condiciones."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Punto muerto",
+              "text": "El motor queda desacoplado de las ruedas por la caja de cambios. No es una técnica segura para bajar pendientes."
+            }
+          ],
+          "sourceIds": [
+            "manual",
+            "postura",
+            "espejos",
+            "rgc"
+          ]
+        },
+        {
+          "id": "automatico",
+          "heading": "Cambio automático",
+          "blocks": [
+            {
+              "type": "table",
+              "title": "Posiciones habituales",
+              "columns": [
+                "Letra",
+                "Función"
+              ],
+              "rows": [
+                [
+                  "P",
+                  "Estacionamiento; bloquea la transmisión."
+                ],
+                [
+                  "R",
+                  "Marcha atrás."
+                ],
+                [
+                  "N",
+                  "Punto muerto."
+                ],
+                [
+                  "D",
+                  "Marcha hacia delante."
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Se utiliza el pie derecho para frenar y acelerar. Selecciona P o R solo con el vehículo detenido y según las instrucciones del fabricante."
+            },
+            {
+              "type": "note",
+              "title": "Estacionamiento",
+              "text": "Acciona también el freno de estacionamiento. No confíes exclusivamente en la posición P."
+            }
+          ],
+          "sourceIds": [
+            "manual",
+            "postura",
+            "espejos",
+            "rgc"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "direccion",
+      "heading": "3. Dirección y mandos auxiliares",
+      "concepts": [
+        {
+          "id": "volante",
+          "heading": "Volante y ayudas",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "La dirección transforma el giro del volante en un cambio de orientación de las ruedas directrices. La asistencia hidráulica o eléctrica reduce el esfuerzo necesario; no sustituye al conductor."
+            },
+            {
+              "type": "points",
+              "title": "Mandos a reconocer",
+              "items": [
+                "Intermitentes y alumbrado.",
+                "Limpiaparabrisas y lavaparabrisas.",
+                "Claxon, desempañado y luces de emergencia.",
+                "Freno de estacionamiento, manual o eléctrico."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Reconoce tu coche",
+              "text": "La ubicación depende del modelo. Aprende a manejarlos sin apartar la vista de la vía."
+            }
+          ],
+          "sourceIds": [
+            "manual",
+            "postura",
+            "espejos",
+            "rgc"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cuadro",
+      "heading": "4. Cuadro de instrumentos",
+      "concepts": [
+        {
+          "id": "instrumentos",
+          "heading": "Indicadores y testigos",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Lectura del cuadro",
+              "image": "assets/illustrations/tema16-cuadro.png",
+              "description": "Ejemplo esquemático de indicadores y colores.",
+              "labels": [
+                {
+                  "label": "Velocímetro",
+                  "explanation": "Velocidad instantánea."
+                },
+                {
+                  "label": "Cuentarrevoluciones",
+                  "explanation": "Régimen del motor en revoluciones por minuto."
+                },
+                {
+                  "label": "Testigos",
+                  "explanation": "Alertan de averías, sistemas activos o condiciones de funcionamiento."
+                }
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Colores habituales",
+              "columns": [
+                "Color",
+                "Qué suele indicar"
+              ],
+              "rows": [
+                [
+                  "Rojo",
+                  "Aviso que requiere atención inmediata: freno, presión de aceite, temperatura, etc."
+                ],
+                [
+                  "Ámbar",
+                  "Anomalía o precaución: ABS, motor, presión de neumáticos, etc."
+                ],
+                [
+                  "Verde / azul",
+                  "Funcionamiento de determinados sistemas, como luces."
+                ]
+              ]
+            },
+            {
+              "type": "note",
+              "title": "No ignores los avisos",
+              "text": "Un testigo rojo persistente puede exigir detenerse en un lugar seguro y consultar el manual. Algunos se encienden al dar contacto como comprobación inicial."
+            }
+          ],
+          "sourceIds": [
+            "manual",
+            "postura",
+            "espejos",
+            "rgc"
+          ]
+        }
+      ]
+    }
+  ]
+}

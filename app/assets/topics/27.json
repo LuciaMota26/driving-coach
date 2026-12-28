@@ -1,0 +1,298 @@
+{
+  "topicId": 27,
+  "overview": {
+    "summary": "La prioridad se determina por señales y reglas de circulación, no por el tamaño del vehículo ni por quién tiene más prisa.",
+    "sourceIds": [
+      "ley",
+      "rgc",
+      "reforma"
+    ],
+    "blocks": [
+      {
+        "type": "points",
+        "title": "Regla mental",
+        "items": [
+          "Señalización primero.",
+          "Sin señal, derecha y excepciones.",
+          "Nunca bloquees un cruce."
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "ley",
+      "citation": "BOE - Ley de Tráfico y Seguridad Vial, arts. 20–25, 104–105 y anexo I.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "rgc",
+      "citation": "BOE - Reglamento General de Circulación, arts. 56–96 y anexo I.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "reforma",
+      "citation": "BOE - RD 518/2026, reforma vigente desde el 1 de octubre de 2026.",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-28"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cruces",
+      "heading": "1. Intersecciones y glorietas",
+      "concepts": [
+        {
+          "id": "regla",
+          "heading": "Cruce sin señalizar",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Prioridad a la derecha",
+              "image": "assets/illustrations/tema27-cruce.png",
+              "description": "El coche que llega desde la derecha del vehículo que se aproxima debe pasar primero."
+            },
+            {
+              "type": "points",
+              "title": "Orden de decisión",
+              "items": [
+                "Primero obedece al agente y a la señalización aplicable.",
+                "Sin señal, cede a los vehículos que llegan por tu derecha.",
+                "Excepciones: vía pavimentada sobre no pavimentada, vehículos sobre raíles, circulación dentro de una glorieta y vehículos que ya circulan por autopista o autovía."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Aunque tengas prioridad",
+              "text": "No entres si previsiblemente quedarás bloqueando la intersección o un paso de peatones o ciclistas."
+            }
+          ],
+          "sourceIds": [
+            "ley",
+            "rgc",
+            "reforma"
+          ]
+        },
+        {
+          "id": "glorieta",
+          "heading": "Entrar y salir de una glorieta",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Prioridad en una glorieta",
+              "image": "assets/illustrations/tema27-glorieta.png",
+              "description": "Quien circula por la vía circular tiene preferencia respecto de quien pretende entrar."
+            },
+            {
+              "type": "points",
+              "title": "Recorrido",
+              "items": [
+                "Cede antes de entrar.",
+                "Respeta a quien ya ocupa el carril si cambias de carril.",
+                "Prepara la salida desde el carril exterior si la señalización no indica otra cosa; señaliza a la derecha.",
+                "Si no puedes salir con seguridad, da otra vuelta."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "ley",
+            "rgc",
+            "reforma"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "estrechos",
+      "heading": "2. Estrechamientos",
+      "concepts": [
+        {
+          "id": "preferencia",
+          "heading": "Quién retrocede",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Tramo estrecho y pendiente",
+              "image": "assets/illustrations/tema27-pendiente.png",
+              "description": "La señal manda. Sin señal, en gran pendiente tiene preferencia quien sube, salvo que llegue antes a un apartadero."
+            },
+            {
+              "type": "points",
+              "title": "Sin señal",
+              "items": [
+                "En tramo estrecho pasa quien entró primero; si no está claro, quien tiene más dificultad para maniobrar.",
+                "En pendiente del 7 % o más, tiene prioridad quien sube salvo que pueda llegar antes a un apartadero.",
+                "Para vehículos del mismo tipo o no enumerados, pasa quien tendría que retroceder más; si igual, el de mayor anchura, longitud o MMA."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "ley",
+            "rgc",
+            "reforma"
+          ]
+        },
+        {
+          "id": "orden",
+          "heading": "Orden de preferencia cuando uno debe retroceder",
+          "blocks": [
+            {
+              "type": "table",
+              "title": "De mayor a menor preferencia",
+              "columns": [
+                "Orden",
+                "Tipo de vehículo"
+              ],
+              "rows": [
+                [
+                  "1",
+                  "Especiales y transporte especial que exceden masas o dimensiones."
+                ],
+                [
+                  "2",
+                  "Conjuntos de vehículos, salvo los del punto 4."
+                ],
+                [
+                  "3",
+                  "Tracción animal."
+                ],
+                [
+                  "4",
+                  "Turismos con remolque de hasta 750 kg de MMA y autocaravanas."
+                ],
+                [
+                  "5",
+                  "Transporte colectivo de viajeros."
+                ],
+                [
+                  "6",
+                  "Camiones, tractocamiones y furgones."
+                ],
+                [
+                  "7",
+                  "Turismos y derivados."
+                ],
+                [
+                  "8",
+                  "Especiales dentro de límites, cuadriciclos y cuadriciclos ligeros."
+                ],
+                [
+                  "9",
+                  "Tres ruedas, motocicletas con sidecar y ciclomotores de tres ruedas."
+                ],
+                [
+                  "10",
+                  "Motocicletas, ciclomotores de dos ruedas y bicicletas."
+                ]
+              ]
+            }
+          ],
+          "sourceIds": [
+            "ley",
+            "rgc",
+            "reforma"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "usuarios",
+      "heading": "3. Otros usuarios y urgencias",
+      "concepts": [
+        {
+          "id": "usuarios-vulnerables",
+          "heading": "Peatones, ciclistas y animales",
+          "blocks": [
+            {
+              "type": "table",
+              "title": "Cuándo tienen prioridad",
+              "columns": [
+                "Usuario",
+                "Situación"
+              ],
+              "rows": [
+                [
+                  "Peatones",
+                  "Pasos, aceras y zonas peatonales; al girar y cruzarlos, aunque no haya paso; al cruzar el arcén que usan sin zona peatonal; acceso al transporte colectivo en parada señalizada; filas escolares, militares y comitivas."
+                ],
+                [
+                  "Ciclistas",
+                  "Carril bici, paso o arcén señalizados; si giras con un vehículo a motor o ciclomotor y hay un ciclista próximo; grupo cuyo primero ya entró en el cruce o glorieta."
+                ],
+                [
+                  "Animales",
+                  "Cañada señalizada, al girar y cruzarlos, o al atravesar un arcén por el que circulen sin cañada."
+                ]
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Grupo ciclista",
+              "text": "Si el primero ya ha entrado en la glorieta o el cruce, deja pasar al grupo completo."
+            }
+          ],
+          "sourceIds": [
+            "ley",
+            "rgc",
+            "reforma"
+          ]
+        },
+        {
+          "id": "prioritarios",
+          "heading": "Vehículos de urgencia",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Con servicio urgente",
+              "items": [
+                "Policía, bomberos, protección civil y asistencia sanitaria pueden tener preferencia cuando anuncian su servicio urgente.",
+                "Facilita el paso, normalmente apartándote a la derecha o deteniéndote si es preciso, sin crear otro peligro.",
+                "Los agentes siguen teniendo autoridad sobre ellos."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "ley",
+            "rgc",
+            "reforma"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ferrocarril",
+      "heading": "4. Pasos a nivel y puentes móviles",
+      "concepts": [
+        {
+          "id": "barrera",
+          "heading": "Cruzar sin quedar atrapado",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Paso a nivel",
+              "image": "assets/illustrations/tema27-barrera.png",
+              "description": "Detente antes de la barrera o línea cuando esté cerrada, moviéndose o haya señal de detención."
+            },
+            {
+              "type": "points",
+              "title": "Precauciones",
+              "items": [
+                "Reduce la velocidad y extrema la atención.",
+                "No entres si la barrera está cerrada o en movimiento, el semáforo lo prohíbe o no puedes despejar el paso.",
+                "Cruza sin demora cuando esté permitido.",
+                "Si quedas inmovilizado, evacúa a los ocupantes y avisa cuanto antes al servicio de emergencia y a los usuarios en riesgo, desde un lugar seguro."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "ley",
+            "rgc",
+            "reforma"
+          ]
+        }
+      ]
+    }
+  ]
+}

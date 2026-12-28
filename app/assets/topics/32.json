@@ -1,0 +1,275 @@
+{
+  "topicId": 32,
+  "overview": {
+    "summary": "La conducción depende de percibir, decidir y actuar. Alcohol, drogas, medicamentos, sueño, fatiga, estrés y distracciones deterioran esas capacidades.",
+    "sourceIds": [
+      "rgc",
+      "ley",
+      "alcohol",
+      "efectos",
+      "sueno"
+    ],
+    "blocks": [
+      {
+        "type": "points",
+        "title": "Antes de conducir",
+        "items": [
+          "Descanso suficiente.",
+          "Alcohol y drogas: cero.",
+          "Atención y estado físico adecuados."
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "rgc",
+      "citation": "BOE - Reglamento General de Circulación, texto consolidado.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "ley",
+      "citation": "BOE - Ley sobre Tráfico, Circulación de Vehículos a Motor y Seguridad Vial.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "alcohol",
+      "citation": "DGT - Tasas máximas y controles de alcohol y drogas, julio de 2026.",
+      "url": "https://www.dgt.es/comunicacion/notas-de-prensa/20260713-intensificacion-controles-alcohol-drogas/",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "efectos",
+      "citation": "DGT - Consumo de alcohol y sus efectos en la conducción.",
+      "url": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/consumo-de-alcohol/",
+      "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "sueno",
+      "citation": "DGT - Conducir con sueño o cansancio.",
+      "url": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/Conducir-con-sueno-o-cansancio",
+      "reviewDate": "2026-12-28"
+    }
+  ],
+  "sections": [
+    {
+      "id": "alcohol",
+      "heading": "1. Alcohol y drogas",
+      "concepts": [
+        {
+          "id": "efectos",
+          "heading": "Cómo afecta el alcohol",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "El alcohol altera la conducción",
+              "image": "assets/illustrations/tema32-alcohol.png",
+              "description": "Empeora la visión, la reacción y la valoración del riesgo."
+            },
+            {
+              "type": "points",
+              "title": "Efectos",
+              "items": [
+                "Disminuye atención, coordinación, precisión de las maniobras y campo visual.",
+                "Aumenta tiempo de reacción, falsas sensaciones de confianza y errores al estimar distancias.",
+                "El riesgo existe incluso por debajo del límite legal; la opción segura es 0,0.",
+                "El café, la ducha, el ejercicio o dormir un rato no aceleran de forma fiable la eliminación del alcohol."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "ley",
+            "alcohol",
+            "efectos",
+            "sueno"
+          ]
+        },
+        {
+          "id": "tasas",
+          "heading": "Límites legales",
+          "blocks": [
+            {
+              "type": "table",
+              "title": "Tasas máximas (diciembre de 2026)",
+              "columns": [
+                "Conductor",
+                "Sangre (g/L)",
+                "Aire espirado (mg/L)"
+              ],
+              "rows": [
+                [
+                  "General",
+                  "0,5",
+                  "0,25"
+                ],
+                [
+                  "Novel: 2 primeros años",
+                  "0,3",
+                  "0,15"
+                ],
+                [
+                  "Determinados profesionales y servicios",
+                  "0,3",
+                  "0,15"
+                ],
+                [
+                  "Menores de edad",
+                  "0,0",
+                  "0,0"
+                ]
+              ]
+            },
+            {
+              "type": "points",
+              "title": "Tasa reducida",
+              "items": [
+                "Incluye transporte de mercancías de MMA superior a 3.500 kg, viajeros de más de nueve plazas, servicio público, escolar y menores, mercancías peligrosas, urgencias y transportes especiales.",
+                "No confundas las unidades: gramos por litro de sangre y miligramos por litro de aire."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "No son cantidades recomendadas",
+              "text": "No hay una dosis de alcohol segura para conducir. La tasa depende de cada persona y circunstancias."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "ley",
+            "alcohol",
+            "efectos",
+            "sueno"
+          ]
+        },
+        {
+          "id": "pruebas",
+          "heading": "Drogas, medicamentos y controles",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Normas",
+              "items": [
+                "Se prohíbe conducir con presencia de drogas en el organismo, salvo las prescritas con finalidad terapéutica si se está en condiciones de conducir.",
+                "Están obligados a someterse a las pruebas los conductores y los demás usuarios implicados en un accidente o que hayan cometido una infracción, según la ley.",
+                "La prueba de alcohol suele realizarse mediante aire espirado; cuando procede, hay segunda prueba con intervalo mínimo de 10 minutos y derecho a contraste en los términos legales.",
+                "Detección de drogas: prueba salival y posterior análisis conforme al procedimiento. Negarse a las pruebas puede constituir delito."
+              ]
+            },
+            {
+              "type": "note",
+              "title": "Medicamentos",
+              "text": "Consulta prospecto y consejo sanitario; el pictograma del coche advierte sobre posibles efectos en la conducción. No suspendas medicación por tu cuenta."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "ley",
+            "alcohol",
+            "efectos",
+            "sueno"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cansancio",
+      "heading": "2. Sueño, fatiga y enfermedad",
+      "concepts": [
+        {
+          "id": "alertas",
+          "heading": "Reconocer las señales",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "De la fatiga a la somnolencia",
+              "image": "assets/illustrations/tema32-sueno.png",
+              "description": "Ojos pesados, bostezos, errores de trayectoria: detente a descansar."
+            },
+            {
+              "type": "points",
+              "title": "Factores",
+              "items": [
+                "Falta de descanso, conducción larga o monótona, horarios nocturnos, calor, enfermedades y ciertos medicamentos.",
+                "Aumenta el tiempo de reacción y disminuye la concentración. Los microsueños son pérdidas breves de consciencia que impiden reaccionar.",
+                "Planifica pausas aproximadamente cada 2 horas o 200 km, antes si lo necesitas. Si aparece sueño, detente en lugar seguro y duerme.",
+                "No confíes en la música, ventanillas abiertas ni estimulantes para sustituir el descanso."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "ley",
+            "alcohol",
+            "efectos",
+            "sueno"
+          ]
+        },
+        {
+          "id": "estado",
+          "heading": "Estrés y emociones",
+          "blocks": [
+            {
+              "type": "points",
+              "title": "Conducir con calma",
+              "items": [
+                "Prisas, ira y ansiedad pueden provocar decisiones impulsivas, agresividad o distracciones.",
+                "Planifica tiempo suficiente, evita discusiones y descansa si no puedes concentrarte.",
+                "Si una enfermedad o malestar altera visión, consciencia o capacidad de reacción, no conduzcas."
+              ]
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "ley",
+            "alcohol",
+            "efectos",
+            "sueno"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distraccion",
+      "heading": "3. Distracciones",
+      "concepts": [
+        {
+          "id": "distancia",
+          "heading": "El coste de dejar de mirar",
+          "blocks": [
+            {
+              "type": "diagram",
+              "title": "Distancia recorrida sin mirar",
+              "image": "assets/illustrations/tema32-distancia.png",
+              "description": "A 90 km/h recorres 25 metros cada segundo."
+            },
+            {
+              "type": "points",
+              "title": "Tres tipos",
+              "items": [
+                "Visual: mirar el teléfono o un objeto fuera de la vía.",
+                "Manual: soltar el volante para manipular objetos.",
+                "Cognitiva: dejar de atender a la conducción, incluso con manos libres.",
+                "Prepara navegador y música antes de salir. No sujetes ni manipules el móvil mientras conduces."
+              ]
+            },
+            {
+              "type": "example",
+              "title": "Ejemplo",
+              "text": "A 90 km/h, mirar fuera de la vía 2 segundos implica unos 50 metros recorridos sin atender a la carretera."
+            }
+          ],
+          "sourceIds": [
+            "rgc",
+            "ley",
+            "alcohol",
+            "efectos",
+            "sueno"
+          ]
+        }
+      ]
+    }
+  ]
+}
