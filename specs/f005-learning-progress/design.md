@@ -1,0 +1,19 @@
+# F005 - Learning Progress: Design
+
+## Domain and persistence
+
+- Use a simple enum (`unseen`, `learning`, `mastered`) with Spanish UI labels. Identify a concept by `(topicId, conceptId)`; the existing topic loader validates IDs within a topic. Do not alter the knowledge base or derive keys from display text/order.
+- Store a versioned UTF-8 JSON file at `%LOCALAPPDATA%/DrivingCoach/progress.json`, separate from `theme-mode.txt`. Store only non-unseen entries with topic ID, concept ID, state and UTC `assessedAt` for later review features. Reset removes the entry. No extra package or database engine.
+- Keep one app-owned progress controller, with pure summary logic and an injectable file store for testing. Load the saved data once; validate schema, IDs, states, dates and duplicate keys before exposing it. Unknown but structurally valid saved IDs are retained and excluded from current totals, so a content revision does not erase unrelated records.
+- Save a complete candidate snapshot via a flushed temporary sibling and replace the destination without deleting it first, following the existing theme preference approach. Serialize writes; disable assessment controls while saving and publish the new state only after success. On normal exit await any pending write. Report save errors, keep the last confirmed state and permit retry. If the original file is malformed or unreadable, keep it untouched and disable progress editing for that run; reading and theme controls remain available. No recovery UI beyond the short error message.
+- Derive the concept inventory from the existing 38 local topic assets and validated loader once per app run; keep only the keys/counts for summaries. Load it asynchronously without blocking existing navigation; reuse the current topic detail loading path. Never count an unknown inventory as zero. If any topic is unavailable, omit its summary and the global aggregate until a later valid load; detail progress works for successfully loaded topics if the saved progress is valid. Inject inventory and progress store independently in widget tests so no test touches actual user data.
+
+## Presentation
+
+- At each concept heading, use a small labelled state selector with the three choices. Default to Sin estudiar; use text plus a restrained semantic visual cue, not colour alone. Let controls wrap beneath long headings on narrow windows. Show local pending/save failure feedback without replacing study content.
+- Reuse the current palette, typography, spacing and cards. In the existing Temario home card, keep `38 temas`, append a mastered/total summary and thin progress bar. At each catalog row use a small text count without disrupting wrapping or equal card heights. In topic detail show total mastery and all three counts in a compact summary. Do not add a page, route or home card; no extra per-section dashboard.
+- Count each currently available concept once: mastered / all concepts is the bar fraction, learning and unseen remain distinct. Loading and unavailable summaries must not look like real zero values. All progress views respond to the same controller, without resetting selection, scroll, or theme.
+
+## Verification
+
+Focused tests cover state transitions, key isolation, aggregate counts from the real catalog (currently 253 concepts), local JSON round-trip, missing/invalid files, unknown saved keys, failed replacement, serialized writes and close during save. Widget tests cover editing, reset, navigation, live summaries, keyboard/theme/narrow layout and failure behaviour. Run one final Flutter analysis, full regression suite and Windows release build. Human performs a short offline smoke test (rate concepts in distinct topics, check summaries, restart, reset and read in both themes) and independently reviews changes. No subagents or screenshot matrix.

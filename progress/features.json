@@ -390,6 +390,17 @@
           "evidence": "Human developer reviewed the visual pilot and representative content during the batches, requested visual corrections and confirmed the final offline Windows release smoke test passed on 2026-12-28. Human reported successful final Flutter analysis, full regression suite and Windows release build, after both failing widget tests were corrected and rerun. Agent checked all 38 topic files, 253 concepts, unique IDs, source IDs/URLs/review dates and 120 referenced PNG assets; git diff --check and fast-forward ancestry passed. Official source references were recorded during each content batch. Human review was used per the approved F004 design; no separate agent review, exhaustive independent legal audit, or repeat of the reported runtime checks was performed. No reported blocking findings."
         }
       ]
+    },
+    {
+      "id": "F005",
+      "name": "Learning Progress",
+      "description": "Track self-assessed mastery per concept, persist it locally and show progress summaries.",
+      "requiresSDD": true,
+      "specPath": "specs/f005-learning-progress",
+      "branch": "feature/f005-learning-progress",
+      "status": "specifying",
+      "approvals": [],
+      "reviews": []
     }
   ]
 }
