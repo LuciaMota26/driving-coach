@@ -348,7 +348,7 @@
       "requiresSDD": true,
       "specPath": "specs/f004-visual-learning-content",
       "branch": "feature/f004-visual-learning-content",
-      "status": "awaiting_approval",
+      "status": "done",
       "approvals": [
         {
           "gate": "specification",
@@ -369,6 +369,14 @@
                 "commit": "1133bd4a3ca73a4c8869daa16a5edf120e1fe87f"
               }
             ]
+          }
+        },
+        {
+          "gate": "final_acceptance",
+          "approvedBy": "Human developer",
+          "date": "2026-12-28",
+          "target": {
+            "commit": "a68b6db21d6b5b0664b05d986ce52143856a613a"
           }
         }
       ],
