@@ -438,7 +438,7 @@ void main() {
     expect(readCount, 1);
   }
 
-  testWidgets('home appears first with only the syllabus feature action', (
+  testWidgets('home offers guided study and the independent syllabus', (
     tester,
   ) async {
     await tester.pumpWidget(const DrivingCoachApp());
@@ -446,11 +446,14 @@ void main() {
     expect(find.byType(HomeScreen), findsOneWidget);
     expect(find.text('DrivingCoach'), findsOneWidget);
     expect(find.text('Temario'), findsOneWidget);
-    expect(find.text('Comenzar lección'), findsOneWidget);
+    expect(find.text('Comenzar sesión'), findsOneWidget);
     expect(find.text('Planificación'), findsOneWidget);
-    expect(find.byType(FilledButton), findsOneWidget);
+    expect(find.byType(FilledButton), findsNWidgets(2));
     expect(find.widgetWithText(FilledButton, 'Temario'), findsOneWidget);
-    await tester.tap(find.text('Comenzar lección'));
+    await tester.tap(find.text('Comenzar sesión'));
+    await tester.pumpAndSettle();
+    expect(find.byKey(const ValueKey('session-duration')), findsOneWidget);
+    await tester.tap(find.byTooltip('Back'));
     await tester.pumpAndSettle();
     expect(find.byType(HomeScreen), findsOneWidget);
     await tester.tap(find.text('Planificación'));

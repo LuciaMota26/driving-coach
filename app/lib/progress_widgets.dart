@@ -6,7 +6,7 @@ import 'progress_controller.dart';
 import 'topic_detail.dart';
 
 String masteryLabel(MasterySummary summary) =>
-    '${summary.mastered} de ${summary.total} dominados';
+    '${summary.mastered} de ${summary.total} dominados (manual)';
 
 String _stateLabel(ConceptState state) => switch (state) {
   ConceptState.unseen => 'Sin estudiar',
@@ -40,7 +40,7 @@ class _MasteryBar extends StatelessWidget {
           borderRadius: BorderRadius.circular(8),
           color: scheme.primary,
           backgroundColor: scheme.secondaryContainer,
-          semanticsLabel: 'Conceptos dominados',
+          semanticsLabel: 'Conceptos dominados según valoración manual',
           semanticsValue: (summary.fraction * 100).round().toString(),
         ),
       ],
@@ -246,7 +246,7 @@ class ConceptAssessmentControl extends StatelessWidget {
         key: ValueKey(
           'assessment-${conceptKey.topicId}-${conceptKey.conceptId}',
         ),
-        tooltip: 'Valorar $heading: $label',
+        tooltip: 'Valoración manual de $heading: $label',
         enabled: progress.canAssess,
         initialValue: state,
         onSelected: (choice) async {

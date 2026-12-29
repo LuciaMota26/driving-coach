@@ -7,9 +7,11 @@ import 'app_theme.dart';
 import 'assessment_controller.dart';
 import 'assessment_history_store.dart';
 import 'focus_ring.dart';
+import 'guided_study_screen.dart';
 import 'progress_controller.dart';
 import 'progress_store.dart';
 import 'progress_widgets.dart';
+import 'study_resources.dart';
 import 'syllabus_catalog_screen.dart';
 import 'theme_menu.dart';
 import 'theme_preference.dart';
@@ -45,6 +47,7 @@ class DrivingCoachApp extends StatefulWidget {
     this.writeThemeMode,
     this.progressController,
     this.assessmentController,
+    this.readStudyResources,
   });
 
   final Future<String> Function()? readAsset;
@@ -55,6 +58,7 @@ class DrivingCoachApp extends StatefulWidget {
   // Tests may omit it or inject isolated readers and writers.
   final ProgressController? progressController;
   final AssessmentController? assessmentController;
+  final Future<StudyResources> Function()? readStudyResources;
 
   @override
   State<DrivingCoachApp> createState() => _DrivingCoachAppState();
@@ -125,6 +129,8 @@ class _DrivingCoachAppState extends State<DrivingCoachApp> {
             readAsset: widget.readAsset,
             readTopicAsset: widget.readTopicAsset,
             progressController: widget.progressController,
+            assessmentController: widget.assessmentController,
+            readStudyResources: widget.readStudyResources,
             themeMode: _themeMode,
             onThemeModeSelected: _selectThemeMode,
           ),
@@ -140,6 +146,8 @@ class HomeScreen extends StatefulWidget {
     this.readAsset,
     this.readTopicAsset,
     this.progressController,
+    this.assessmentController,
+    this.readStudyResources,
     required this.themeMode,
     required this.onThemeModeSelected,
   });
@@ -147,6 +155,8 @@ class HomeScreen extends StatefulWidget {
   final Future<String> Function()? readAsset;
   final Future<String> Function()? readTopicAsset;
   final ProgressController? progressController;
+  final AssessmentController? assessmentController;
+  final Future<StudyResources> Function()? readStudyResources;
   final ValueListenable<ThemeMode> themeMode;
   final ValueChanged<ThemeMode> onThemeModeSelected;
 
@@ -156,11 +166,26 @@ class HomeScreen extends StatefulWidget {
 
 class _HomeScreenState extends State<HomeScreen> {
   final FocusNode _temarioFocusNode = FocusNode(debugLabel: 'Temario');
+  final FocusNode _sessionFocusNode = FocusNode(debugLabel: 'Comenzar sesión');
 
   @override
   void dispose() {
     _temarioFocusNode.dispose();
+    _sessionFocusNode.dispose();
     super.dispose();
+  }
+
+  void _openSession() {
+    Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (_) => GuidedStudyScreen(
+          assessment: widget.assessmentController,
+          readResources: widget.readStudyResources,
+          themeMode: widget.themeMode,
+          onThemeModeSelected: widget.onThemeModeSelected,
+        ),
+      ),
+    );
   }
 
   void _openCatalog() {
@@ -268,42 +293,64 @@ class _HomeScreenState extends State<HomeScreen> {
                       ),
                     ),
                     const SizedBox(height: 20),
-                    Card(
-                      color: scheme.primary,
-                      child: Padding(
-                        padding: const EdgeInsets.all(20),
-                        child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: [
-                            Icon(
-                              Icons.auto_stories_outlined,
-                              color: scheme.onPrimary,
-                              size: 32,
-                            ),
-                            const SizedBox(height: 12),
-                            Text(
-                              'Comenzar lección',
-                              style: tokens.sectionHeadingStyle.copyWith(
+                    FocusRing(
+                      focusNode: _sessionFocusNode,
+                      outside: true,
+                      borderRadius: radius,
+                      child: Card(
+                        color: scheme.primary,
+                        child: FilledButton(
+                          key: const ValueKey('start-session-card'),
+                          focusNode: _sessionFocusNode,
+                          onPressed: _openSession,
+                          style: FilledButton.styleFrom(
+                            alignment: Alignment.centerLeft,
+                            shape: RoundedRectangleBorder(borderRadius: radius),
+                            padding: const EdgeInsets.all(20),
+                          ),
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              Icon(
+                                Icons.auto_stories_outlined,
                                 color: scheme.onPrimary,
-                                fontSize: 28,
-                                height: 1.2,
+                                size: 32,
                               ),
-                            ),
-                            const SizedBox(height: 8),
-                            Text(
-                              'Tu próxima sesión · 30 min',
-                              style: tokens.bodyStyle.copyWith(
-                                color: scheme.onPrimary,
+                              const SizedBox(height: 12),
+                              Text(
+                                'Comenzar sesión',
+                                style: tokens.sectionHeadingStyle.copyWith(
+                                  color: scheme.onPrimary,
+                                  fontSize: 28,
+                                  height: 1.2,
+                                ),
                               ),
-                            ),
-                            const SizedBox(height: 8),
-                            Text(
-                              'Próximamente',
-                              style: tokens.actionLabelStyle.copyWith(
-                                color: scheme.onPrimary,
+                              const SizedBox(height: 8),
+                              Text(
+                                'Una sesión a tu medida · 15–30 min',
+                                style: tokens.bodyStyle.copyWith(
+                                  color: scheme.onPrimary,
+                                ),
                               ),
-                            ),
-                          ],
+                              const SizedBox(height: 8),
+                              Row(
+                                children: [
+                                  Expanded(
+                                    child: Text(
+                                      'Empezar',
+                                      style: tokens.actionLabelStyle.copyWith(
+                                        color: scheme.onPrimary,
+                                      ),
+                                    ),
+                                  ),
+                                  Icon(
+                                    Icons.arrow_forward,
+                                    color: scheme.onPrimary,
+                                  ),
+                                ],
+                              ),
+                            ],
+                          ),
                         ),
                       ),
                     ),

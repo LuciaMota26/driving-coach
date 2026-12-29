@@ -227,9 +227,9 @@ void main() {
           ?.resolve(<WidgetState>{}),
       isA<RoundedRectangleBorder>(),
     );
-    expect(find.text('Comenzar lección'), findsOneWidget);
+    expect(find.text('Comenzar sesión'), findsOneWidget);
     expect(find.text('Planificación'), findsOneWidget);
-    expect(find.byType(FilledButton), findsOneWidget);
+    expect(find.byType(FilledButton), findsNWidgets(2));
     final module = find.byKey(const ValueKey('home-module'));
     expect(tester.getCenter(module).dx, 500);
     expect(
@@ -300,8 +300,8 @@ void main() {
         color: scheme.onSurface,
       );
       expectRoleStyle(
-        tester.widget<Text>(find.text('Comenzar lección')).style,
-        reason: '$prefix lesson preview title',
+        tester.widget<Text>(find.text('Comenzar sesión')).style,
+        reason: '$prefix session card title',
         fontFamily: 'Bodoni Moda',
         fontSize: 28,
         lineHeight: 33.6,
@@ -353,8 +353,10 @@ void main() {
         color: scheme.onSurface,
       );
       expectRoleStyle(
-        tester.widget<Text>(find.text('Tu próxima sesión · 30 min')).style,
-        reason: '$prefix lesson preview subtitle',
+        tester
+            .widget<Text>(find.text('Una sesión a tu medida · 15–30 min'))
+            .style,
+        reason: '$prefix session card subtitle',
         fontFamily: 'Inter',
         fontSize: 16,
         lineHeight: 24,
@@ -362,8 +364,8 @@ void main() {
         color: scheme.onPrimary,
       );
       expectRoleStyle(
-        tester.widget<Text>(find.text('Próximamente')).style,
-        reason: '$prefix lesson preview status',
+        tester.widget<Text>(find.text('Empezar')).style,
+        reason: '$prefix session card status',
         fontFamily: 'Inter',
         fontSize: 14,
         lineHeight: 20,
@@ -421,9 +423,9 @@ void main() {
       for (final String copy in const <String>[
         'DrivingCoach',
         '¡Hola, Lucía!',
-        'Comenzar lección',
-        'Tu próxima sesión · 30 min',
-        'Próximamente',
+        'Comenzar sesión',
+        'Una sesión a tu medida · 15–30 min',
+        'Empezar',
         'Temario',
         '38 temas',
         'Planificación',
@@ -435,7 +437,7 @@ void main() {
           reason: '$prefix fixed home copy "$copy"',
         );
       }
-      expect(find.byType(FilledButton), findsOneWidget);
+      expect(find.byType(FilledButton), findsNWidgets(2));
       expect(find.byType(ElevatedButton), findsNothing);
       expect(find.byType(OutlinedButton), findsNothing);
       expect(find.byType(TextButton), findsNothing);
@@ -457,10 +459,12 @@ void main() {
           isTrue,
           reason: '$prefix Temario tap action',
         );
+        final sessionData = tester
+            .getSemantics(find.byKey(const ValueKey('start-session-card')))
+            .getSemanticsData();
+        expect(sessionData.flagsCollection.isButton, isTrue);
+        expect(sessionData.hasAction(SemanticsAction.tap), isTrue);
         for (final String preview in const <String>[
-          'Comenzar lección',
-          'Tu próxima sesión · 30 min',
-          'Próximamente',
           'Planificación',
           'Calendario de estudio · Próximamente',
         ]) {
@@ -482,7 +486,10 @@ void main() {
         semantics.dispose();
       }
 
-      await tester.tap(find.text('Comenzar lección'));
+      await tester.tap(find.text('Comenzar sesión'));
+      await tester.pumpAndSettle();
+      expect(find.byKey(const ValueKey('session-duration')), findsOneWidget);
+      await tester.tap(find.byTooltip('Back'));
       await tester.pumpAndSettle();
       expect(find.byType(HomeScreen), findsOneWidget);
       await tester.tap(find.text('Planificación'));
@@ -507,7 +514,12 @@ void main() {
         reason: '$prefix Temario reachable by keyboard',
       );
       expect(
-        focusLabels.difference(<String?>{'Theme menu', 'Temario', null}),
+        focusLabels.difference(<String?>{
+          'Theme menu',
+          'Temario',
+          'Comenzar sesión',
+          null,
+        }),
         isEmpty,
         reason: '$prefix only actionable controls receive focus: $focusLabels',
       );

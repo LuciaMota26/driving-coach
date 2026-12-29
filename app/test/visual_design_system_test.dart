@@ -1132,7 +1132,7 @@ void main() {
         );
 
         final Finder lessonCard = find.ancestor(
-          of: find.text('Comenzar lección'),
+          of: find.text('Comenzar sesión'),
           matching: find.byType(Card),
         );
         final Material lessonMaterial = tester.widget<Material>(
@@ -1142,9 +1142,9 @@ void main() {
         );
         expect(lessonMaterial.color, scheme.primary);
         for (final String copy in const <String>[
-          'Comenzar lección',
-          'Tu próxima sesión · 30 min',
-          'Próximamente',
+          'Comenzar sesión',
+          'Una sesión a tu medida · 15–30 min',
+          'Empezar',
         ]) {
           expect(
             tester.widget<Text>(find.text(copy)).style!.color,
@@ -1152,7 +1152,7 @@ void main() {
           );
         }
         _expectContrast(
-          'Lesson preview copy / primary',
+          'Session card copy / primary',
           foreground: scheme.onPrimary,
           background: scheme.primary,
           threshold: 4.5,

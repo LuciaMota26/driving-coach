@@ -79,6 +79,7 @@ void main() {
     selectedTopic = id;
     await tapVisible(tester, find.byKey(ValueKey('lesson-action-$id')));
   }
+
   Future<void> openFirstSection(WidgetTester tester) =>
       tapVisible(tester, find.byKey(const ValueKey('topic-section-0')));
 
@@ -105,17 +106,20 @@ void main() {
         readInventory: () async => inventory,
       );
       await start(tester, controller);
-      expect(summary('home-mastery', '0 de 253 dominados'), findsOneWidget);
+      expect(
+        summary('home-mastery', '0 de 253 dominados (manual)'),
+        findsOneWidget,
+      );
       await openCatalog(tester);
       final total1 = conceptKeys(detail).length;
       final total2 = conceptKeys(detail2).length;
       expect(
-        summary('catalog-mastery-1', '0 de $total1 dominados'),
+        summary('catalog-mastery-1', '0 de $total1 dominados (manual)'),
         findsOneWidget,
       );
       await openTopic(tester, 1);
       expect(
-        summary('topic-mastery', '0 de $total1 dominados'),
+        summary('topic-mastery', '0 de $total1 dominados (manual)'),
         findsOneWidget,
       );
       await openFirstSection(tester);
@@ -123,7 +127,7 @@ void main() {
       await choose(tester, first, 'Dominado');
       expect(saved[first]?.state, ConceptState.mastered);
       expect(
-        summary('topic-mastery', '1 de $total1 dominados'),
+        summary('topic-mastery', '1 de $total1 dominados (manual)'),
         findsOneWidget,
       );
       expect(
@@ -132,7 +136,7 @@ void main() {
       );
       await back(tester);
       expect(
-        summary('catalog-mastery-1', '1 de $total1 dominados'),
+        summary('catalog-mastery-1', '1 de $total1 dominados (manual)'),
         findsOneWidget,
       );
       await openTopic(tester, 2);
@@ -140,13 +144,16 @@ void main() {
       await choose(tester, second, 'En aprendizaje');
       expect(saved[second]?.state, ConceptState.learning);
       expect(
-        summary('topic-mastery', '0 de $total2 dominados'),
+        summary('topic-mastery', '0 de $total2 dominados (manual)'),
         findsOneWidget,
       );
       expect(summary('topic-mastery', '1 en aprendizaje'), findsOneWidget);
       await back(tester);
       await back(tester);
-      expect(summary('home-mastery', '1 de 253 dominados'), findsOneWidget);
+      expect(
+        summary('home-mastery', '1 de 253 dominados (manual)'),
+        findsOneWidget,
+      );
       await openCatalog(tester);
       await openTopic(tester, 1);
       await openFirstSection(tester);
@@ -154,7 +161,10 @@ void main() {
       expect(saved.keys, [second]);
       await back(tester);
       await back(tester);
-      expect(summary('home-mastery', '0 de 253 dominados'), findsOneWidget);
+      expect(
+        summary('home-mastery', '0 de 253 dominados (manual)'),
+        findsOneWidget,
+      );
     },
   );
 
@@ -224,7 +234,7 @@ void main() {
         isFalse,
       );
       expect(
-        find.text('0 de ${conceptKeys(detail).length} dominados'),
+        find.text('0 de ${conceptKeys(detail).length} dominados (manual)'),
         findsNothing,
       );
     },

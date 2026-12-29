@@ -242,11 +242,16 @@ void main() {
     session.record(record);
     expect(() => session.record(record), throwsStateError);
     session.advance();
+    session.markQuestionPresented();
     session.finish();
     final recap = session.recap();
     expect(recap.results[StudyPhase.recall]!.incorrect, 1);
     expect(recap.results[StudyPhase.recall]!.correct, 0);
-    expect(recap.results[StudyPhase.recall]!.unanswered, greaterThan(0));
+    expect(recap.results[StudyPhase.recall]!.unanswered, 1);
+    expect(
+      recap.results[StudyPhase.recall]!.notPresented,
+      greaterThanOrEqualTo(0),
+    );
     expect(recap.results.containsKey(StudyPhase.reinforcement), isFalse);
     expect(recap.results.containsKey(StudyPhase.simulation), isFalse);
     expect(recap.weakConcepts, {missed});
@@ -270,7 +275,29 @@ void main() {
     ]);
     expect(recap.results[StudyPhase.simulation]!.correct, 1);
     expect(recap.results[StudyPhase.simulation]!.incorrect, 1);
-    expect(recap.results[StudyPhase.simulation]!.unanswered, total - 2);
+    expect(recap.results[StudyPhase.simulation]!.unanswered, 0);
+    expect(recap.results[StudyPhase.simulation]!.notPresented, total - 2);
     expect(recap.results[StudyPhase.reinforcement]!.answered, 0);
+  });
+
+  test('phase time cutoff does not count unseen questions as skipped', () {
+    var clock = Duration.zero;
+    final session = StudySession(
+      id: 's1',
+      plan: plan(20),
+      monotonicNow: () => clock,
+    );
+    final total = session.currentPhase.questions.length;
+    final shown = session.currentQuestion!.id;
+    session.record(current(session, true));
+    clock = session.currentPhase.budget.duration;
+    session.advance();
+    expect(session.wasPresented(shown), isTrue);
+    expect(session.wasSkipped(shown), isFalse);
+    session.finish();
+    final result = session.recap().results[StudyPhase.recall]!;
+    expect(result.correct, 1);
+    expect(result.unanswered, 0);
+    expect(result.notPresented, total - 1);
   });
 }

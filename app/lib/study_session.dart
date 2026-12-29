@@ -243,11 +243,14 @@ class PhaseResult {
     required this.correct,
     required this.incorrect,
     required this.unanswered,
+    required this.notPresented,
   });
   final int correct;
   final int incorrect;
   final int unanswered;
+  final int notPresented;
   int get answered => correct + incorrect;
+  int get presented => answered + unanswered;
 }
 
 class SessionRecap {
@@ -289,6 +292,7 @@ class StudySession {
   final List<PlannedPhase> _phases;
   final _answers = <String, AssessmentAttempt>{};
   final _exposed = <String>{};
+  final _skipped = <String>{};
   final _completed = <StudyPhase>[];
   late final Duration _started;
   Duration _pauseTotal = Duration.zero;
@@ -311,6 +315,15 @@ class StudySession {
   int get phasePosition => _phaseIndex + 1;
   AssessmentAttempt? get currentOutcome => _answers[currentQuestion?.id];
   bool get phaseTargetReached => phaseElapsed >= currentPhase.budget.duration;
+
+  bool wasPresented(String questionId) => _exposed.contains(questionId);
+  bool wasSkipped(String questionId) => _skipped.contains(questionId);
+
+  /// A prepared question is not necessarily shown: a time boundary or a
+  /// transition may leave it outside the actual study session.
+  void markQuestionPresented() {
+    if (!finished && !paused) _exposed.add(currentQuestion!.id);
+  }
 
   void pause() {
     if (!finished && !paused) _pauseStarted = _now();
@@ -336,12 +349,14 @@ class StudySession {
       );
     }
     _answers[q.id] = attempt;
+    markQuestionPresented();
   }
 
   /// Call after feedback or an explicit skip; skipped questions are not evidence.
   void advance() {
     if (finished || paused) return;
-    _exposed.add(currentQuestion!.id);
+    markQuestionPresented();
+    if (currentOutcome == null) _skipped.add(currentQuestion!.id);
     final targetReached = elapsed >= plan.target;
     final phaseEnd =
         phaseTargetReached ||
@@ -409,10 +424,12 @@ class StudySession {
       final answers = _answers.values.where((a) => a.phase == phase.phase);
       final correct = answers.where((a) => a.correct).length;
       final incorrect = answers.length - correct;
+      final presented = phase.questions.where((q) => wasPresented(q.id)).length;
       results[phase.phase] = PhaseResult(
         correct: correct,
         incorrect: incorrect,
-        unanswered: phase.questions.length - correct - incorrect,
+        unanswered: presented - correct - incorrect,
+        notPresented: phase.questions.length - presented,
       );
     }
     return SessionRecap(
