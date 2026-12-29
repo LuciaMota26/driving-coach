@@ -6,6 +6,7 @@
       "topicId": 1,
       "conceptId": "usuarios-conductor",
       "format": "singleChoice",
+      "difficulty": "intermediate",
       "prompt": "En una clase práctica, el coche tiene dobles mandos. ¿Quién se considera conductor a efectos legales?",
       "items": [
         {
@@ -35,6 +36,7 @@
       "topicId": 1,
       "conceptId": "usuarios-conductor",
       "format": "multipleSelect",
+      "difficulty": "basic",
       "prompt": "¿En qué situaciones se tiene la condición de conductor? Selecciona todas las correctas.",
       "items": [
         {
@@ -69,6 +71,7 @@
       "topicId": 2,
       "conceptId": "permiso-requisitos",
       "format": "singleChoice",
+      "difficulty": "basic",
       "prompt": "Tu permiso está caducado. ¿Puedes conducir un turismo por tenerlo físicamente en la cartera?",
       "items": [
         {
@@ -98,6 +101,7 @@
       "topicId": 2,
       "conceptId": "permiso-requisitos",
       "format": "multipleSelect",
+      "difficulty": "basic",
       "prompt": "Antes de conducir un vehículo por primera vez, ¿qué debes comprobar respecto de tu permiso?",
       "items": [
         {
@@ -132,6 +136,7 @@
       "topicId": 3,
       "conceptId": "control-atencion",
       "format": "singleChoice",
+      "difficulty": "basic",
       "prompt": "El navegador solicita introducir una nueva dirección mientras circulas. ¿Qué debes hacer?",
       "items": [
         {
@@ -161,6 +166,7 @@
       "topicId": 3,
       "conceptId": "control-atencion",
       "format": "multipleSelect",
+      "difficulty": "basic",
       "prompt": "¿Qué condiciones ayudan a conservar el control y la atención al conducir?",
       "items": [
         {
@@ -196,6 +202,7 @@
       "topicId": 4,
       "conceptId": "derecha",
       "format": "singleChoice",
+      "difficulty": "basic",
       "prompt": "En una carretera convencional de doble sentido y un carril por sentido, sin obstáculos, ¿por dónde circulas normalmente?",
       "items": [
         {
@@ -225,6 +232,7 @@
       "topicId": 4,
       "conceptId": "derecha",
       "format": "multipleSelect",
+      "difficulty": "intermediate",
       "prompt": "En una calzada de doble sentido, tres carriles delimitados por líneas discontinuas y sin señal que disponga otra cosa, ¿para qué puede usarse el carril central?",
       "items": [
         {
@@ -259,6 +267,7 @@
       "topicId": 5,
       "conceptId": "placas",
       "format": "singleChoice",
+      "difficulty": "basic",
       "prompt": "¿Dónde debe llevar sus placas de matrícula un turismo ordinario?",
       "items": [
         {
@@ -288,6 +297,7 @@
       "topicId": 5,
       "conceptId": "placas",
       "format": "matching",
+      "difficulty": "basic",
       "prompt": "Relaciona cada vehículo con su configuración normal de matrícula.",
       "items": [
         {
@@ -333,6 +343,7 @@
       "topicId": 6,
       "conceptId": "resistencias",
       "format": "singleChoice",
+      "difficulty": "basic",
       "prompt": "Tras volver de vacaciones, dejas instalada una baca vacía que no vas a utilizar. ¿Qué conviene hacer?",
       "items": [
         {
@@ -362,6 +373,7 @@
       "topicId": 6,
       "conceptId": "resistencias",
       "format": "multipleSelect",
+      "difficulty": "basic",
       "prompt": "¿Qué factores suelen aumentar innecesariamente el consumo?",
       "items": [
         {
@@ -397,6 +409,7 @@
       "topicId": 7,
       "conceptId": "vehiculo",
       "format": "singleChoice",
+      "difficulty": "basic",
       "prompt": "Vas a iniciar un viaje largo y observas que una luz obligatoria no funciona. ¿Qué es lo adecuado?",
       "items": [
         {
@@ -426,6 +439,7 @@
       "topicId": 7,
       "conceptId": "vehiculo",
       "format": "multipleSelect",
+      "difficulty": "basic",
       "prompt": "¿Qué elementos revisarías antes de un viaje para conservar una buena visibilidad?",
       "items": [
         {
@@ -461,6 +475,7 @@
       "topicId": 8,
       "conceptId": "plazas",
       "format": "singleChoice",
+      "difficulty": "basic",
       "prompt": "Un turismo tiene cinco plazas autorizadas, conductor incluido. ¿Puede transportar cinco pasajeros además del conductor?",
       "items": [
         {
@@ -490,6 +505,7 @@
       "topicId": 8,
       "conceptId": "plazas",
       "format": "multipleSelect",
+      "difficulty": "basic",
       "prompt": "¿Qué debes respetar al transportar personas?",
       "items": [
         {
@@ -525,6 +541,7 @@
       "topicId": 9,
       "conceptId": "orden",
       "format": "singleChoice",
+      "difficulty": "intermediate",
       "prompt": "En el acceso de la imagen, el semáforo funciona con luz verde y hay una señal vertical de STOP. Si el cruce está libre y no hay un agente, ¿qué señal prevalece?",
       "items": [
         {
@@ -556,6 +573,7 @@
       "topicId": 9,
       "conceptId": "orden",
       "format": "ordering",
+      "difficulty": "basic",
       "prompt": "Ordena estas señales de mayor a menor prioridad.",
       "items": [
         {
@@ -597,6 +615,7 @@
       "topicId": 10,
       "conceptId": "formas",
       "format": "singleChoice",
+      "difficulty": "basic",
       "prompt": "¿Qué tipo de indicación transmite normalmente la señal circular azul de la imagen?",
       "items": [
         {
@@ -628,6 +647,7 @@
       "topicId": 10,
       "conceptId": "formas",
       "format": "matching",
+      "difficulty": "basic",
       "prompt": "Relaciona estas formas características con su significado.",
       "items": [
         {
@@ -673,6 +693,7 @@
       "topicId": 11,
       "conceptId": "continuas",
       "format": "singleChoice",
+      "difficulty": "intermediate",
       "prompt": "Circulas junto a la línea continua del conjunto de marcas de la imagen. ¿Puedes cruzarla para un adelantamiento ordinario a un turismo en marcha?",
       "items": [
         {
@@ -704,6 +725,7 @@
       "topicId": 11,
       "conceptId": "continuas",
       "format": "multipleSelect",
+      "difficulty": "basic",
       "prompt": "En condiciones normales y sin excepciones reglamentarias, ¿qué significa una marca longitudinal continua entre carriles?",
       "items": [
         {
@@ -739,6 +761,7 @@
       "topicId": 12,
       "conceptId": "colores",
       "format": "singleChoice",
+      "difficulty": "intermediate",
       "prompt": "El semáforo cambia a amarillo fijo y puedes detenerte con seguridad. ¿Qué debes hacer?",
       "items": [
         {
@@ -768,6 +791,7 @@
       "topicId": 12,
       "conceptId": "colores",
       "format": "matching",
+      "difficulty": "basic",
       "prompt": "Relaciona cada luz circular fija con la actuación que corresponde.",
       "items": [
         {
@@ -813,6 +837,7 @@
       "topicId": 13,
       "conceptId": "lateral",
       "format": "singleChoice",
+      "difficulty": "basic",
       "prompt": "Señalizas con el intermitente para cambiar al carril izquierdo. ¿Tienes prioridad por haberlo activado?",
       "items": [
         {
@@ -842,6 +867,7 @@
       "topicId": 13,
       "conceptId": "lateral",
       "format": "multipleSelect",
+      "difficulty": "basic",
       "prompt": "¿Qué actuaciones forman parte de una señalización lateral correcta?",
       "items": [
         {
@@ -877,6 +903,7 @@
       "topicId": 14,
       "conceptId": "obras",
       "format": "singleChoice",
+      "difficulty": "intermediate",
       "prompt": "En una obra, las marcas temporales contradicen las marcas blancas habituales. No hay un agente que indique otra cosa. ¿Qué debes seguir?",
       "items": [
         {
@@ -906,6 +933,7 @@
       "topicId": 14,
       "conceptId": "obras",
       "format": "multipleSelect",
+      "difficulty": "basic",
       "prompt": "En un tramo señalizado por obras, ¿qué actuaciones son correctas?",
       "items": [
         {
@@ -940,6 +968,7 @@
       "topicId": 15,
       "conceptId": "conceptos",
       "format": "singleChoice",
+      "difficulty": "basic",
       "prompt": "La velocidad máxima señalizada es 90 km/h, pero hay niebla intensa. ¿Es suficiente no superar 90?",
       "items": [
         {
@@ -969,6 +998,7 @@
       "topicId": 15,
       "conceptId": "conceptos",
       "format": "multipleSelect",
+      "difficulty": "basic",
       "prompt": "¿Qué circunstancias pueden obligar a circular por debajo del límite máximo?",
       "items": [
         {
@@ -1004,6 +1034,7 @@
       "topicId": 16,
       "conceptId": "asiento",
       "format": "singleChoice",
+      "difficulty": "basic",
       "prompt": "Después de cambiar mucho la posición del asiento, ¿qué deberías hacer con los retrovisores?",
       "items": [
         {
@@ -1033,6 +1064,7 @@
       "topicId": 16,
       "conceptId": "asiento",
       "format": "multipleSelect",
+      "difficulty": "basic",
       "prompt": "¿Qué características corresponden a una postura segura al volante?",
       "items": [
         {
@@ -1068,6 +1100,7 @@
       "topicId": 17,
       "conceptId": "campo",
       "format": "singleChoice",
+      "difficulty": "basic",
       "prompt": "Un soporte de teléfono tapa parte de la zona del parabrisas por la que ves a los peatones. ¿Qué debes hacer?",
       "items": [
         {
@@ -1097,6 +1130,7 @@
       "topicId": 17,
       "conceptId": "campo",
       "format": "multipleSelect",
+      "difficulty": "basic",
       "prompt": "¿Qué prácticas mantienen libre el campo de visión?",
       "items": [
         {
@@ -1132,6 +1166,7 @@
       "topicId": 18,
       "conceptId": "delanteras",
       "format": "singleChoice",
+      "difficulty": "basic",
       "prompt": "¿De qué color son las luces delanteras de posición de un turismo ordinario?",
       "items": [
         {
@@ -1161,6 +1196,7 @@
       "topicId": 18,
       "conceptId": "delanteras",
       "format": "matching",
+      "difficulty": "basic",
       "prompt": "Relaciona cada alumbrado delantero con su función.",
       "items": [
         {
@@ -1206,6 +1242,7 @@
       "topicId": 19,
       "conceptId": "partes",
       "format": "singleChoice",
+      "difficulty": "basic",
       "prompt": "En un neumático marcado 205/55 R16, ¿qué representa 205?",
       "items": [
         {
@@ -1235,6 +1272,7 @@
       "topicId": 19,
       "conceptId": "partes",
       "format": "matching",
+      "difficulty": "intermediate",
       "prompt": "Interpreta las partes de la inscripción 205/55 R16.",
       "items": [
         {
@@ -1280,6 +1318,7 @@
       "topicId": 20,
       "conceptId": "funciones",
       "format": "singleChoice",
+      "difficulty": "basic",
       "prompt": "¿Qué sistema está destinado a mantener inmóvil un vehículo estacionado?",
       "items": [
         {
@@ -1309,6 +1348,7 @@
       "topicId": 20,
       "conceptId": "funciones",
       "format": "matching",
+      "difficulty": "basic",
       "prompt": "Relaciona cada función de frenado con su finalidad.",
       "items": [
         {
@@ -1354,6 +1394,7 @@
       "topicId": 21,
       "conceptId": "ciclo",
       "format": "singleChoice",
+      "difficulty": "basic",
       "prompt": "En un motor de cuatro tiempos, ¿qué fase sigue a la admisión?",
       "items": [
         {
@@ -1383,6 +1424,7 @@
       "topicId": 21,
       "conceptId": "ciclo",
       "format": "ordering",
+      "difficulty": "basic",
       "prompt": "Ordena las etapas del ciclo de cuatro tiempos a partir de la entrada de la carga.",
       "items": [
         {
@@ -1419,6 +1461,7 @@
       "topicId": 22,
       "conceptId": "turismo",
       "format": "singleChoice",
+      "difficulty": "intermediate",
       "prompt": "¿Debe llevar necesariamente una rueda de repuesto un turismo particular si dispone de un sistema alternativo reglamentario que garantiza su movilidad?",
       "items": [
         {
@@ -1448,6 +1491,7 @@
       "topicId": 22,
       "conceptId": "turismo",
       "format": "multipleSelect",
+      "difficulty": "intermediate",
       "prompt": "¿Qué elementos son parte de la dotación general obligatoria de un turismo particular en España (diciembre de 2026)?",
       "items": [
         {
@@ -1483,6 +1527,7 @@
       "topicId": 23,
       "conceptId": "principios",
       "format": "singleChoice",
+      "difficulty": "basic",
       "prompt": "Fuera de poblado, en circulación normal, ¿por qué lado se adelanta generalmente a otro vehículo?",
       "items": [
         {
@@ -1512,6 +1557,7 @@
       "topicId": 23,
       "conceptId": "principios",
       "format": "multipleSelect",
+      "difficulty": "intermediate",
       "prompt": "¿En qué situaciones puede contemplarse adelantar por la derecha, si se cumplen todas las condiciones de seguridad y demás requisitos?",
       "items": [
         {
@@ -1546,6 +1592,7 @@
       "topicId": 24,
       "conceptId": "realizacion",
       "format": "singleChoice",
+      "difficulty": "basic",
       "prompt": "Quieres cambiar el sentido de marcha, pero la visibilidad no permite comprobar que la maniobra será segura. ¿Qué haces?",
       "items": [
         {
@@ -1575,6 +1622,7 @@
       "topicId": 24,
       "conceptId": "realizacion",
       "format": "multipleSelect",
+      "difficulty": "basic",
       "prompt": "Antes de efectuar un cambio de sentido, ¿qué debes comprobar?",
       "items": [
         {
@@ -1610,6 +1658,7 @@
       "topicId": 25,
       "conceptId": "diferencias",
       "format": "singleChoice",
+      "difficulty": "basic",
       "prompt": "Te detienes ante una luz roja. ¿Cómo se clasifica esa inmovilización?",
       "items": [
         {
@@ -1639,6 +1688,7 @@
       "topicId": 25,
       "conceptId": "diferencias",
       "format": "matching",
+      "difficulty": "intermediate",
       "prompt": "Clasifica cada inmovilización del turismo.",
       "items": [
         {
@@ -1684,6 +1734,7 @@
       "topicId": 26,
       "conceptId": "inicio",
       "format": "singleChoice",
+      "difficulty": "intermediate",
       "prompt": "Sales de un aparcamiento privado para incorporarte a una vía pública. ¿Quién tiene preferencia?",
       "items": [
         {
@@ -1713,6 +1764,7 @@
       "topicId": 26,
       "conceptId": "inicio",
       "format": "multipleSelect",
+      "difficulty": "basic",
       "prompt": "Al incorporarte desde una posición de estacionamiento, ¿qué debes hacer?",
       "items": [
         {
@@ -1748,6 +1800,7 @@
       "topicId": 27,
       "conceptId": "regla",
       "format": "singleChoice",
+      "difficulty": "intermediate",
       "prompt": "En el cruce de la imagen, ambas vías son pavimentadas y de igual prioridad, sin señalización. ¿A quién debe ceder el vehículo A?",
       "items": [
         {
@@ -1779,6 +1832,7 @@
       "topicId": 27,
       "conceptId": "regla",
       "format": "multipleSelect",
+      "difficulty": "intermediate",
       "prompt": "¿Qué casos son excepciones a la regla general de ceder a quien llega por la derecha en intersecciones sin señalización?",
       "items": [
         {
@@ -1814,6 +1868,7 @@
       "topicId": 28,
       "conceptId": "causas",
       "format": "singleChoice",
+      "difficulty": "intermediate",
       "prompt": "Un agente comprueba que un coche presenta deficiencias que constituyen un riesgo especialmente grave para la seguridad vial. ¿Puede inmovilizarlo?",
       "items": [
         {
@@ -1843,6 +1898,7 @@
       "topicId": 28,
       "conceptId": "causas",
       "format": "multipleSelect",
+      "difficulty": "intermediate",
       "prompt": "¿Qué circunstancias pueden dar lugar a inmovilización por un agente?",
       "items": [
         {
@@ -1878,6 +1934,7 @@
       "topicId": 29,
       "conceptId": "detener",
       "format": "singleChoice",
+      "difficulty": "intermediate",
       "prompt": "Un agente levanta verticalmente un brazo. Te aproximas hacia él y puedes detenerte con seguridad. ¿Qué debes hacer?",
       "items": [
         {
@@ -1907,6 +1964,7 @@
       "topicId": 29,
       "conceptId": "detener",
       "format": "multipleSelect",
+      "difficulty": "basic",
       "prompt": "Ante la orden de detenerse de un agente, ¿qué actuaciones son correctas?",
       "items": [
         {
@@ -1942,6 +2000,7 @@
       "topicId": 30,
       "conceptId": "familias",
       "format": "singleChoice",
+      "difficulty": "basic",
       "prompt": "Un vehículo construido específicamente para ejecutar trabajos agrícolas puede pertenecer a la categoría de…",
       "items": [
         {
@@ -1971,6 +2030,7 @@
       "topicId": 30,
       "conceptId": "familias",
       "format": "multipleSelect",
+      "difficulty": "basic",
       "prompt": "¿Qué características pueden corresponder a vehículos especiales?",
       "items": [
         {
@@ -2006,6 +2066,7 @@
       "topicId": 31,
       "conceptId": "curvas",
       "format": "singleChoice",
+      "difficulty": "basic",
       "prompt": "Te acercas a una curva cerrada. ¿Cuándo conviene adaptar la velocidad?",
       "items": [
         {
@@ -2035,6 +2096,7 @@
       "topicId": 31,
       "conceptId": "curvas",
       "format": "multipleSelect",
+      "difficulty": "basic",
       "prompt": "¿Qué hábitos son adecuados al atravesar una curva con visibilidad limitada?",
       "items": [
         {
@@ -2070,6 +2132,7 @@
       "topicId": 32,
       "conceptId": "efectos",
       "format": "singleChoice",
+      "difficulty": "basic",
       "prompt": "Tras consumir alcohol, una persona cree que conduce igual de bien porque se siente segura. ¿Es una prueba fiable?",
       "items": [
         {
@@ -2099,6 +2162,7 @@
       "topicId": 32,
       "conceptId": "efectos",
       "format": "multipleSelect",
+      "difficulty": "basic",
       "prompt": "¿Qué efectos puede provocar el alcohol en la conducción?",
       "items": [
         {
@@ -2134,6 +2198,7 @@
       "topicId": 33,
       "conceptId": "diferencia",
       "format": "singleChoice",
+      "difficulty": "basic",
       "prompt": "¿Cuál de estos elementos pertenece a la seguridad pasiva?",
       "items": [
         {
@@ -2163,6 +2228,7 @@
       "topicId": 33,
       "conceptId": "diferencia",
       "format": "matching",
+      "difficulty": "basic",
       "prompt": "Clasifica estos ejemplos según su función principal.",
       "items": [
         {
@@ -2199,6 +2265,7 @@
       "topicId": 34,
       "conceptId": "sensores",
       "format": "singleChoice",
+      "difficulty": "basic",
       "prompt": "La cámara del sistema de asistencia está cubierta de suciedad. ¿Puedes confiar en que detectará todos los obstáculos?",
       "items": [
         {
@@ -2228,6 +2295,7 @@
       "topicId": 34,
       "conceptId": "sensores",
       "format": "ordering",
+      "difficulty": "basic",
       "prompt": "Ordena el funcionamiento simplificado de una ayuda a la conducción que detecta un peligro y advierte o actúa.",
       "items": [
         {
@@ -2259,6 +2327,7 @@
       "topicId": 35,
       "conceptId": "luces",
       "format": "singleChoice",
+      "difficulty": "intermediate",
       "prompt": "De noche alcanzas a un vehículo al que sigues de cerca con las luces de carretera encendidas. ¿Qué procede?",
       "items": [
         {
@@ -2288,6 +2357,7 @@
       "topicId": 35,
       "conceptId": "luces",
       "format": "multipleSelect",
+      "difficulty": "basic",
       "prompt": "¿Qué precauciones son adecuadas al conducir de noche?",
       "items": [
         {
@@ -2323,6 +2393,7 @@
       "topicId": 36,
       "conceptId": "diferencias",
       "format": "singleChoice",
+      "difficulty": "basic",
       "prompt": "En una autopista, ¿puedes encontrar una intersección ordinaria al mismo nivel que cruce las calzadas?",
       "items": [
         {
@@ -2352,6 +2423,7 @@
       "topicId": 36,
       "conceptId": "diferencias",
       "format": "multipleSelect",
+      "difficulty": "basic",
       "prompt": "¿Qué características comparten generalmente autopistas y autovías?",
       "items": [
         {
@@ -2387,6 +2459,7 @@
       "topicId": 37,
       "conceptId": "triada",
       "format": "singleChoice",
+      "difficulty": "basic",
       "prompt": "Un neumático deteriorado contribuye a un siniestro. ¿A qué factor corresponde principalmente esa deficiencia?",
       "items": [
         {
@@ -2416,6 +2489,7 @@
       "topicId": 37,
       "conceptId": "triada",
       "format": "matching",
+      "difficulty": "basic",
       "prompt": "Clasifica estos factores de riesgo por su origen inmediato.",
       "items": [
         {
@@ -2461,6 +2535,7 @@
       "topicId": 38,
       "conceptId": "orden",
       "format": "singleChoice",
+      "difficulty": "basic",
       "prompt": "Presencias un siniestro y puedes intervenir sin ponerte en peligro. ¿Cuál es la pauta general PAS?",
       "items": [
         {
@@ -2490,6 +2565,7 @@
       "topicId": 38,
       "conceptId": "orden",
       "format": "ordering",
+      "difficulty": "basic",
       "prompt": "Ordena las fases generales de actuación ante un siniestro.",
       "items": [
         {

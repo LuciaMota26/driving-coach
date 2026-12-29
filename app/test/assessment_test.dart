@@ -36,12 +36,14 @@ void main() {
     String format,
     Object answer, {
     bool exam = false,
+    String difficulty = 'basic',
   }) => {
     'id': id,
     'topicId': topic.topicId,
     'conceptId': concept.id,
     'format': format,
-    'prompt': 'Pregunta de prueba',
+    'prompt': 'Pregunta de prueba $id',
+    'difficulty': difficulty,
     'items': items,
     if (format == 'matching') 'targets': targets,
     'answer': answer,
@@ -71,9 +73,9 @@ void main() {
     source = topic.sources.firstWhere((s) => concept.sourceIds.contains(s.id));
     bank = decode([
       row('single', 'singleChoice', ['b'], exam: true),
-      row('multiple', 'multipleSelect', ['a', 'c']),
+      row('multiple', 'multipleSelect', ['a', 'c'], difficulty: 'intermediate'),
       row('matching', 'matching', {'a': 'z', 'b': 'x', 'c': 'y'}),
-      row('ordering', 'ordering', ['c', 'a', 'b']),
+      row('ordering', 'ordering', ['c', 'a', 'b'], difficulty: 'advanced'),
     ]);
   });
 
@@ -178,6 +180,14 @@ void main() {
         {...valid, 'topicId': 99},
         {...valid, 'conceptId': 'missing'},
         {...valid, 'prompt': ' '},
+        {...valid, 'difficulty': 'impossible'},
+        {...valid}..remove('difficulty'),
+        {
+          ...valid,
+          'id': 'first-copy',
+          'prompt': '  Pregunta de prueba FIRST  ',
+        },
+        {...valid, 'examStyle': true, 'items': items.take(2).toList()},
         {
           ...valid,
           'items': [items.first, items.first],
@@ -258,7 +268,8 @@ void main() {
     expect(state([]), EvidenceState.notAssessed);
     expect(state([a, b]), EvidenceState.consolidating);
     expect(state([a, c]), EvidenceState.consolidating);
-    expect(state([a, b, c]), EvidenceState.strongEvidence);
+    expect(state([a, b, c]), EvidenceState.consolidating);
+    expect(state([a, e]), EvidenceState.strongEvidence);
     expect(state([a, b, c, wrong, practice]), EvidenceState.needsReinforcement);
     expect(state([a, b, c, wrong, practice, d]), EvidenceState.consolidating);
     final finalEvidence = evidenceFor(key, bank, [
@@ -274,6 +285,47 @@ void main() {
     expect(finalEvidence.lastIncorrectAt, wrong.answeredAt);
     expect(finalEvidence.lastUnaidedAt, e.answeredAt);
     expect(finalEvidence.unaidedCorrect, 5);
+  });
+
+  test('difficulty advances on unaided success, regresses on repeated error and ignores aided practice', () {
+    ConceptEvidence evidence(AssessmentHistory h) => evidenceFor(key, bank, h);
+    final basic = attempt('s1', 'single', true);
+    final intermediate = attempt('s2', 'multiple', true);
+    final advanced = attempt('s3', 'ordering', true);
+    final failed = attempt('s4', 'ordering', false);
+    final failedAgain = attempt('s5', 'ordering', false);
+    final easy = attempt('s6', 'single', true);
+    final assisted = attempt(
+      's7',
+      'ordering',
+      true,
+      phase: StudyPhase.reinforcement,
+    );
+    expect(evidence([]).targetDifficulty, QuestionDifficulty.basic);
+    expect(evidence([basic]).targetDifficulty, QuestionDifficulty.intermediate);
+    expect(
+      evidence([basic, intermediate]).targetDifficulty,
+      QuestionDifficulty.advanced,
+    );
+    expect(
+      evidence([basic, intermediate, advanced]).state,
+      EvidenceState.strongEvidence,
+    );
+    expect(
+      evidence([basic, intermediate, advanced, failed]).targetDifficulty,
+      QuestionDifficulty.advanced,
+    );
+    expect(
+      evidence([failed, failedAgain]).targetDifficulty,
+      QuestionDifficulty.intermediate,
+    );
+    final afterEasy = evidence([failed, failedAgain, easy, assisted]);
+    expect(afterEasy.state, EvidenceState.needsReinforcement);
+    expect(afterEasy.targetDifficulty, QuestionDifficulty.intermediate);
+    expect(
+      evidence([failed, easy, assisted, attempt('s8', 'ordering', true)]).state,
+      EvidenceState.strongEvidence,
+    );
   });
 
   test('history codec preserves order, UTC, unknown keys and aided context; rejects duplicates', () {

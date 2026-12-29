@@ -107,6 +107,14 @@ List<StudyQuestion> _rankedQuestions(
   final queues = [
     for (final key in keys)
       bank.forConcept(key).toList()..sort((a, b) {
+        final target = evidence[key]!.targetDifficulty.index;
+        final distance = (a.difficulty.index - target).abs().compareTo(
+          (b.difficulty.index - target).abs(),
+        );
+        if (distance != 0) return distance;
+        // When equally near, prefer the easier practice question.
+        final level = a.difficulty.index.compareTo(b.difficulty.index);
+        if (level != 0) return level;
         final lastA = lastQuestionUse[a.id];
         final lastB = lastQuestionUse[b.id];
         if ((lastA == null) != (lastB == null)) return lastA == null ? -1 : 1;
@@ -119,8 +127,9 @@ List<StudyQuestion> _rankedQuestions(
       }),
   ];
   // Prefer one variant per concept before revisiting another variant.
+  final longest = queues.fold<int>(0, (max, q) => math.max(max, q.length));
   return [
-    for (var index = 0; index < bank.questions.length; index++)
+    for (var index = 0; index < longest; index++)
       for (final queue in queues)
         if (index < queue.length) queue[index],
   ];
@@ -152,6 +161,24 @@ List<StudyQuestion> _pick(
     remaining -= cost;
   }
   return selected;
+}
+
+/// Interleave the eligible levels, preserving ranking within each level.
+/// Intermediate and advanced go first when only a few questions fit.
+List<StudyQuestion> _mixSimulation(List<StudyQuestion> candidates) {
+  final queues = [
+    for (final difficulty in [
+      QuestionDifficulty.intermediate,
+      QuestionDifficulty.advanced,
+      QuestionDifficulty.basic,
+    ])
+      candidates.where((q) => q.difficulty == difficulty).toList(),
+  ];
+  return [
+    for (var i = 0; i < candidates.length; i++)
+      for (final queue in queues)
+        if (i < queue.length) queue[i],
+  ];
 }
 
 class PlannedPhase {
@@ -208,7 +235,7 @@ SessionPlan prepareStudySession({
     ...examCandidates.where((q) => recallConcepts.contains(q.concept)),
   ];
   final simulation = budgets.length == 3
-      ? _pick(simulationOrder, budgets[2], ranked.length - 2)
+      ? _pick(_mixSimulation(simulationOrder), budgets[2], ranked.length - 2)
       : <StudyQuestion>[];
   if (budgets.length == 3 && simulation.isEmpty) {
     throw const FormatException('No valid simulation questions.');

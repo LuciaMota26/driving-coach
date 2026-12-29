@@ -31,13 +31,18 @@ void main() {
         (s) => concept.sourceIds.contains(s.id),
       );
       // Synthetic variants for planning tests, not study content.
-      for (final variant in ['a', 'b', 'exam']) {
+      for (final variant in ['a', 'b', 'mid', 'exam']) {
         rows.add({
           'id': 'test-$id-$variant',
           'topicId': id,
           'conceptId': concept.id,
           'format': 'singleChoice',
-          'prompt': 'Fixture $variant',
+          'prompt': 'Fixture $id $variant',
+          'difficulty': switch (variant) {
+            'mid' => 'intermediate',
+            'exam' => 'advanced',
+            _ => 'basic',
+          },
           'items': [
             {'id': 'a', 'text': 'A'},
             {'id': 'b', 'text': 'B'},
@@ -167,7 +172,7 @@ void main() {
     () {
       final history = [
         old('s1', 'test-1-a', true),
-        old('s2', 'test-1-b', true),
+        old('s2', 'test-1-exam', true),
       ];
       final recall = plan(15, history: history).phases.first.questions;
       expect(
@@ -177,6 +182,55 @@ void main() {
       expect(recall.first.concept.topicId, isNot(1));
     },
   );
+
+  test('planner selects target difficulty, prioritizes unresolved advanced errors and falls back', () {
+    final key = bank.byId['test-16-a']!.concept;
+    StudyQuestion firstFor(
+      AssessmentHistory history, {
+      QuestionBank? questionBank,
+    }) => plan(
+      15,
+      history: history,
+      questionBank: questionBank,
+    ).phases.first.questions.firstWhere((q) => q.concept == key);
+    expect(firstFor([]).difficulty, QuestionDifficulty.basic);
+    final basic = old('s1', 'test-16-a', true, daysAgo: 4);
+    expect(firstFor([basic]).difficulty, QuestionDifficulty.intermediate);
+    final mid = old('s2', 'test-16-mid', true, daysAgo: 4);
+    expect(firstFor([basic, mid]).difficulty, QuestionDifficulty.advanced);
+    final wrong = old('s3', 'test-16-exam', false);
+    final wrongAgain = old('s4', 'test-16-exam', false);
+    expect(
+      firstFor([basic, mid, wrong, wrongAgain]).difficulty,
+      QuestionDifficulty.intermediate,
+    );
+    final limited = decode(
+      rows.where((r) => r['id'] != 'test-16-mid').toList(),
+    );
+    expect(
+      firstFor([basic], questionBank: limited).difficulty,
+      QuestionDifficulty.basic,
+    );
+  });
+
+  test('simulation mixes available levels and reserves distinct variants', () {
+    final mixed = decode([
+      for (final row in rows) {...row, 'examStyle': true},
+    ]);
+    for (var minutes = 20; minutes <= 30; minutes++) {
+      final session = plan(minutes, questionBank: mixed);
+      final simulation = session.phases.last.questions;
+      expect(
+        simulation.take(3).map((q) => q.difficulty).toSet(),
+        QuestionDifficulty.values.toSet(),
+      );
+      final ids = session.phases
+          .expand((p) => p.questions)
+          .map((q) => q.id)
+          .toList();
+      expect(ids.toSet().length, ids.length);
+    }
+  });
 
   test('recall errors replan reinforcement with unused variants and leave simulation reserved', () {
     final session = StudySession(id: 's1', plan: plan(20));

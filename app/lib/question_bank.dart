@@ -5,6 +5,9 @@ import 'topic_detail.dart';
 
 enum QuestionFormat { singleChoice, multipleSelect, matching, ordering }
 
+/// Internal cognitive demand. Never displayed as a question label.
+enum QuestionDifficulty { basic, intermediate, advanced }
+
 bool validStudyId(String id) => RegExp(r'^[a-z0-9][a-z0-9-]*$').hasMatch(id);
 
 class QuestionItem {
@@ -38,6 +41,7 @@ class StudyQuestion {
     required this.id,
     required this.concept,
     required this.format,
+    required this.difficulty,
     required this.prompt,
     required List<QuestionItem> items,
     required List<QuestionItem> targets,
@@ -55,6 +59,7 @@ class StudyQuestion {
   final String id;
   final ConceptKey concept;
   final QuestionFormat format;
+  final QuestionDifficulty difficulty;
   final String prompt;
   final List<QuestionItem> items;
   final List<QuestionItem> targets;
@@ -199,6 +204,7 @@ QuestionBank decodeQuestionBank(
   }
   final questions = <StudyQuestion>[];
   final seen = <String>{};
+  final prompts = <String>{};
   for (final entry in root['questions'] as List) {
     final q = _object(entry, 'question');
     final id = _id(q['id'], 'question ID');
@@ -225,7 +231,24 @@ QuestionBank decodeQuestionBank(
         'Invalid question format or simulation eligibility.',
       );
     }
+    final difficulty = QuestionDifficulty.values
+        .where((d) => d.name == q['difficulty'])
+        .firstOrNull;
+    if (difficulty == null) {
+      throw const FormatException('Invalid question difficulty.');
+    }
+    final prompt = _text(q['prompt'], 'prompt');
+    if (!prompts.add(
+      prompt.trim().toLowerCase().replaceAll(RegExp(r'\s+'), ' '),
+    )) {
+      throw const FormatException('Duplicate question prompt.');
+    }
     final items = _items(q['items'], 'items');
+    if (q['examStyle'] == true && items.length != 3) {
+      throw const FormatException(
+        'Exam-style question requires three choices.',
+      );
+    }
     final targets = format == QuestionFormat.matching
         ? _items(q['targets'], 'targets')
         : <QuestionItem>[];
@@ -279,7 +302,8 @@ QuestionBank decodeQuestionBank(
         id: id,
         concept: (topicId: topicId, conceptId: conceptId),
         format: format,
-        prompt: _text(q['prompt'], 'prompt'),
+        difficulty: difficulty,
+        prompt: prompt,
         items: items,
         targets: targets,
         answer: answer,

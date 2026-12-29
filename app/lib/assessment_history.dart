@@ -40,6 +40,7 @@ typedef AssessmentHistory = List<AssessmentAttempt>;
 class ConceptEvidence {
   const ConceptEvidence({
     required this.state,
+    required this.targetDifficulty,
     this.lastReviewedAt,
     this.lastUnaidedAt,
     this.lastIncorrectAt,
@@ -50,6 +51,7 @@ class ConceptEvidence {
   });
 
   final EvidenceState state;
+  final QuestionDifficulty targetDifficulty;
   final DateTime? lastReviewedAt;
   final DateTime? lastUnaidedAt;
   final DateTime? lastIncorrectAt;
@@ -76,6 +78,10 @@ ConceptEvidence evidenceFor(
   var unaidedIncorrect = 0;
   var aidedCorrect = 0;
   var aidedIncorrect = 0;
+  var advancedCorrect = false;
+  var consecutiveErrors = 0;
+  QuestionDifficulty? unresolvedError;
+  var targetDifficulty = QuestionDifficulty.basic;
   for (final attempt in history) {
     if (attempt.concept != key ||
         bank.byId[attempt.questionId]?.concept != key ||
@@ -92,12 +98,30 @@ ConceptEvidence evidenceFor(
       continue;
     }
     latestUnaided = attempt;
+    final difficulty = bank.byId[attempt.questionId]!.difficulty;
     if (attempt.correct) {
+      consecutiveErrors = 0;
+      if (difficulty == QuestionDifficulty.advanced) advancedCorrect = true;
+      if (unresolvedError != null &&
+          difficulty.index >= unresolvedError.index) {
+        unresolvedError = null;
+      }
+      targetDifficulty = difficulty == QuestionDifficulty.basic
+          ? QuestionDifficulty.intermediate
+          : QuestionDifficulty.advanced;
       unaidedCorrect++;
       correctQuestions.add(attempt.questionId);
       correctSessions.add(attempt.sessionId);
     } else {
       unaidedIncorrect++;
+      consecutiveErrors++;
+      advancedCorrect = false;
+      if (unresolvedError == null || difficulty.index > unresolvedError.index) {
+        unresolvedError = difficulty;
+      }
+      targetDifficulty = consecutiveErrors > 1 && difficulty.index > 0
+          ? QuestionDifficulty.values[difficulty.index - 1]
+          : difficulty;
       lastIncorrectAt = attempt.answeredAt;
       correctQuestions.clear();
       correctSessions.clear();
@@ -105,13 +129,16 @@ ConceptEvidence evidenceFor(
   }
   final state = latestUnaided == null
       ? EvidenceState.notAssessed
-      : !latestUnaided.correct
+      : !latestUnaided.correct || unresolvedError != null
       ? EvidenceState.needsReinforcement
-      : correctQuestions.length >= 2 && correctSessions.length >= 2
+      : advancedCorrect &&
+            correctQuestions.length >= 2 &&
+            correctSessions.length >= 2
       ? EvidenceState.strongEvidence
       : EvidenceState.consolidating;
   return ConceptEvidence(
     state: state,
+    targetDifficulty: targetDifficulty,
     lastReviewedAt: lastReviewedAt,
     lastUnaidedAt: latestUnaided?.answeredAt,
     lastIncorrectAt: lastIncorrectAt,

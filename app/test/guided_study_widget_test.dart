@@ -109,7 +109,16 @@ void main() {
     await tester.pumpAndSettle();
     expect(prompt, findsOneWidget);
     expect(find.textContaining('Minisimulacro ·'), findsOneWidget);
-    expect(find.textContaining('38 evaluables de 253'), findsOneWidget);
+    expect(
+      find.textContaining(
+        '${resources.bank.coveredConcepts.length} evaluables de ${resources.conceptCount}',
+      ),
+      findsOneWidget,
+    );
+    for (final label in ['Básico', 'Intermedio', 'Avanzado', 'Dificultad']) {
+      expect(find.text(label), findsNothing);
+    }
+    expect(find.textContaining('Dificultad:'), findsNothing);
     await disposeScreen(tester, controller, theme);
   });
 
@@ -149,10 +158,17 @@ void main() {
     final first = tester
         .widget<QuestionResponseView>(find.byType(QuestionResponseView))
         .question;
-    expect(first.format, QuestionFormat.multipleSelect);
+    expect(first.difficulty, QuestionDifficulty.basic);
     expect(find.textContaining('Minisimulacro ·'), findsNothing);
-    expect(tester.widget<FilledButton>(submit).onPressed, isNull);
-    await tap(tester, find.byKey(ValueKey('answer-${first.items.first.id}')));
+    if (first.format != QuestionFormat.ordering) {
+      expect(tester.widget<FilledButton>(submit).onPressed, isNull);
+    }
+    // The bank can start with any format. Dedicated widgets test the controls;
+    // this case exercises saving, retry, pause and recap.
+    tester
+        .widget<QuestionResponseView>(find.byType(QuestionResponseView))
+        .onChanged(first.answer);
+    await tester.pumpAndSettle();
     await tap(tester, submit);
     expect(
       find.textContaining('No se pudo guardar la respuesta'),
