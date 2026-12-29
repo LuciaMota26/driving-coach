@@ -49,3 +49,11 @@ completed features and verification results.
   offline Windows acceptance. Agent verified the data and image references.
 - Fast-forwarded `main` to the human-approved
   `a68b6db21d6b5b0664b05d986ce52143856a613a`.
+
+## 2026-12-29 - F005: Learning Progress
+
+- Added manual concept-level mastery ratings, offline local JSON persistence,
+  and live mastery summaries on home, syllabus and topic detail.
+- Human developer reported clean analysis, all 172 regression tests passed,
+  a successful Windows release build, and the offline progress smoke test passed.
+- Fast-forwarded `main` to the human-approved `4704d078d6ae006e1e5c6751b3dabc664be466bf`.
