@@ -490,6 +490,17 @@
           "evidence": "Human developer independently reviewed the Windows interface during development and exercised three real sessions, including a mini simulation, and observed subsequent recall using previous session material. Human reported clean Flutter analysis, successful Windows release build and all 206 regression tests passed after updating the keyboard traversal test for the newly active session card. Automated tests verify historical error and overdue prioritization, different question variants, recall-driven reinforcement, persistence across store instances, pending-save exit, duration threshold and delayed simulation feedback. Human accepted this combined evidence instead of further manual sessions deliberately inducing errors; offline status and a separate restart/adaptation sequence were not independently confirmed in the final report. Agent verified scope, diff cleanliness and fast-forward ancestry. Human review was used as specified in the design; no separate subagent review or redundant run. No reported blocking findings. Review target identifies the unchanged application revision; the candidate additionally includes the passing keyboard test correction and verification metadata."
         }
       ]
+    },
+    {
+      "id": "F007",
+      "name": "Question Bank and Progressive Difficulty",
+      "description": "Expand original offline assessment to every syllabus concept, with hidden difficulty metadata and progressive objective challenge.",
+      "requiresSDD": true,
+      "specPath": "specs/f007-question-bank",
+      "branch": "feature/f007-question-bank",
+      "status": "specifying",
+      "approvals": [],
+      "reviews": []
     }
   ]
 }
