@@ -57,3 +57,16 @@ completed features and verification results.
 - Human developer reported clean analysis, all 172 regression tests passed,
   a successful Windows release build, and the offline progress smoke test passed.
 - Fast-forwarded `main` to the human-approved `4704d078d6ae006e1e5c6751b3dabc664be466bf`.
+
+## 2026-12-29 - F006: Guided Study Session
+
+- Added automatic offline sessions of 15-30 minutes with objective assessment,
+  adaptive recall, reinforcement and optional mini simulation, plus 76 seed
+  questions covering 38 of the 253 syllabus concepts.
+- Added local assessment history, phase transitions, visual feedback, outcome
+  charts and expandable review of mistakes and unanswered questions.
+- Human reported clean analysis, 206 passing regression tests, successful
+  Windows release build and three real sessions. Automated history and planning
+  tests supported acceptance without another manual error/restart session;
+  final offline status and separate restart sequence were not explicitly confirmed.
+- Fast-forwarded `main` to the human-approved `0cc6edb75f18c0976cb36a25f2ccc75d25dab34b`.

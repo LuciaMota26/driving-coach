@@ -448,7 +448,7 @@
       "requiresSDD": true,
       "specPath": "specs/f006-guided-study-session",
       "branch": "feature/f006-guided-study-session",
-      "status": "awaiting_approval",
+      "status": "done",
       "approvals": [
         {
           "gate": "specification",
@@ -469,6 +469,14 @@
                 "commit": "a354a297cf7e88d74b696664a28ef028439838fb"
               }
             ]
+          }
+        },
+        {
+          "gate": "final_acceptance",
+          "approvedBy": "Human developer",
+          "date": "2026-12-29",
+          "target": {
+            "commit": "0cc6edb75f18c0976cb36a25f2ccc75d25dab34b"
           }
         }
       ],
