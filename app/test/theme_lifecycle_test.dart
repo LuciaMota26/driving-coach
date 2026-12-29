@@ -824,6 +824,9 @@ void main() {
 
     await tester.sendKeyEvent(LogicalKeyboardKey.tab);
     await tester.pump();
+    expect(FocusManager.instance.primaryFocus?.debugLabel, 'Comenzar sesión');
+    await tester.sendKeyEvent(LogicalKeyboardKey.tab);
+    await tester.pump();
     expect(FocusManager.instance.primaryFocus?.debugLabel, 'Temario');
     final temarioRing = tester.widget<FocusRing>(
       find.ancestor(
