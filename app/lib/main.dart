@@ -4,6 +4,8 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 
 import 'app_theme.dart';
+import 'assessment_controller.dart';
+import 'assessment_history_store.dart';
 import 'focus_ring.dart';
 import 'progress_controller.dart';
 import 'progress_store.dart';
@@ -17,6 +19,7 @@ Future<void> main() async {
   final ThemePreference preference = ThemePreference();
   final ThemeMode initialThemeMode = await preference.read();
   final progressStore = ProgressStore();
+  final assessmentStore = AssessmentHistoryStore();
   runApp(
     DrivingCoachApp(
       initialThemeMode: initialThemeMode,
@@ -24,6 +27,10 @@ Future<void> main() async {
       progressController: ProgressController(
         readProgress: progressStore.read,
         writeProgress: progressStore.write,
+      ),
+      assessmentController: AssessmentController(
+        readHistory: assessmentStore.read,
+        writeHistory: assessmentStore.write,
       ),
     ),
   );
@@ -37,6 +44,7 @@ class DrivingCoachApp extends StatefulWidget {
     this.initialThemeMode = ThemeMode.system,
     this.writeThemeMode,
     this.progressController,
+    this.assessmentController,
   });
 
   final Future<String> Function()? readAsset;
@@ -46,6 +54,7 @@ class DrivingCoachApp extends StatefulWidget {
   // The app owns this controller, including initialization and disposal.
   // Tests may omit it or inject isolated readers and writers.
   final ProgressController? progressController;
+  final AssessmentController? assessmentController;
 
   @override
   State<DrivingCoachApp> createState() => _DrivingCoachAppState();
@@ -63,6 +72,7 @@ class _DrivingCoachAppState extends State<DrivingCoachApp> {
     _themeMode = ValueNotifier<ThemeMode>(widget.initialThemeMode);
     _writeThemeMode = widget.writeThemeMode ?? ThemePreference().write;
     widget.progressController?.initialize();
+    widget.assessmentController?.initialize();
     _lifecycleListener = AppLifecycleListener(
       onExitRequested: _handleExitRequested,
     );
@@ -73,6 +83,7 @@ class _DrivingCoachAppState extends State<DrivingCoachApp> {
     _lifecycleListener.dispose();
     _themeMode.dispose();
     widget.progressController?.dispose();
+    widget.assessmentController?.dispose();
     super.dispose();
   }
 
@@ -92,6 +103,8 @@ class _DrivingCoachAppState extends State<DrivingCoachApp> {
       _saveQueue,
       if (widget.progressController case final progress?)
         progress.waitForPendingSave(),
+      if (widget.assessmentController case final assessment?)
+        assessment.waitForPendingSave(),
     ]);
     return AppExitResponse.exit;
   }
