@@ -398,8 +398,30 @@
       "requiresSDD": true,
       "specPath": "specs/f005-learning-progress",
       "branch": "feature/f005-learning-progress",
-      "status": "specifying",
-      "approvals": [],
+      "status": "in_progress",
+      "approvals": [
+        {
+          "gate": "specification",
+          "approvedBy": "Human developer",
+          "date": "2026-12-28",
+          "target": {
+            "artifacts": [
+              {
+                "path": "specs/f005-learning-progress/requirements.md",
+                "commit": "f6329c671921cef6b6755ef7efcb8e95edd61bb8"
+              },
+              {
+                "path": "specs/f005-learning-progress/design.md",
+                "commit": "f6329c671921cef6b6755ef7efcb8e95edd61bb8"
+              },
+              {
+                "path": "specs/f005-learning-progress/tasks.md",
+                "commit": "f6329c671921cef6b6755ef7efcb8e95edd61bb8"
+              }
+            ]
+          }
+        }
+      ],
       "reviews": []
     }
   ]

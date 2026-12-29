@@ -5,6 +5,8 @@ import 'package:flutter/material.dart';
 
 import 'app_theme.dart';
 import 'focus_ring.dart';
+import 'progress_controller.dart';
+import 'progress_store.dart';
 import 'syllabus_catalog_screen.dart';
 import 'theme_menu.dart';
 import 'theme_preference.dart';
@@ -13,10 +15,15 @@ Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   final ThemePreference preference = ThemePreference();
   final ThemeMode initialThemeMode = await preference.read();
+  final progressStore = ProgressStore();
   runApp(
     DrivingCoachApp(
       initialThemeMode: initialThemeMode,
       writeThemeMode: preference.write,
+      progressController: ProgressController(
+        readProgress: progressStore.read,
+        writeProgress: progressStore.write,
+      ),
     ),
   );
 }
@@ -28,12 +35,16 @@ class DrivingCoachApp extends StatefulWidget {
     this.readTopicAsset,
     this.initialThemeMode = ThemeMode.system,
     this.writeThemeMode,
+    this.progressController,
   });
 
   final Future<String> Function()? readAsset;
   final Future<String> Function()? readTopicAsset;
   final ThemeMode initialThemeMode;
   final Future<void> Function(ThemeMode mode)? writeThemeMode;
+  // The app owns this controller, including initialization and disposal.
+  // Tests may omit it or inject isolated readers and writers.
+  final ProgressController? progressController;
 
   @override
   State<DrivingCoachApp> createState() => _DrivingCoachAppState();
@@ -50,6 +61,7 @@ class _DrivingCoachAppState extends State<DrivingCoachApp> {
     super.initState();
     _themeMode = ValueNotifier<ThemeMode>(widget.initialThemeMode);
     _writeThemeMode = widget.writeThemeMode ?? ThemePreference().write;
+    widget.progressController?.initialize();
     _lifecycleListener = AppLifecycleListener(
       onExitRequested: _handleExitRequested,
     );
@@ -59,6 +71,7 @@ class _DrivingCoachAppState extends State<DrivingCoachApp> {
   void dispose() {
     _lifecycleListener.dispose();
     _themeMode.dispose();
+    widget.progressController?.dispose();
     super.dispose();
   }
 
@@ -74,7 +87,11 @@ class _DrivingCoachAppState extends State<DrivingCoachApp> {
   }
 
   Future<AppExitResponse> _handleExitRequested() async {
-    await _saveQueue;
+    await Future.wait<void>([
+      _saveQueue,
+      if (widget.progressController case final progress?)
+        progress.waitForPendingSave(),
+    ]);
     return AppExitResponse.exit;
   }
 
