@@ -440,6 +440,17 @@
           "evidence": "Human developer independently exercised the interface during development and reported that it worked. Human reported all 15 focused domain/persistence tests and all four focused widget tests passed; final Flutter analysis clean, all 172 regression tests passed, and Windows release built successfully. Human confirmed the requested offline Windows release check of rating concepts, closing/reopening and changing progress passed on 2026-12-29. Agent checked scope, diff cleanliness and fast-forward ancestry. Human review was used per the approved design; no separate agent review or repetition of the reported runtime checks was performed. No reported blocking findings."
         }
       ]
+    },
+    {
+      "id": "F006",
+      "name": "Guided Study Session",
+      "description": "Prepare automatic time-budgeted offline study sessions with objective questions, reinforcement and optional mini simulation based on assessment history.",
+      "requiresSDD": true,
+      "specPath": "specs/f006-guided-study-session",
+      "branch": "feature/f006-guided-study-session",
+      "status": "specifying",
+      "approvals": [],
+      "reviews": []
     }
   ]
 }
