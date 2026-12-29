@@ -2591,6 +2591,3037 @@
       "sourceId": "pas",
       "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/viaja-seguro/consejos-extranjeros/en-caso-de-emergencia/index.html",
       "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-usuarios-conductor-01",
+      "topicId": 1,
+      "conceptId": "usuarios-conductor",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Una persona es titular de un coche, otra lo utiliza normalmente con su consentimiento y una tercera maneja los mandos adicionales durante una práctica. ¿Quién se considera conductor en esa clase?",
+      "items": [
+        {
+          "id": "a",
+          "text": "La persona a cargo de los mandos adicionales."
+        },
+        {
+          "id": "b",
+          "text": "La persona que figura como titular."
+        },
+        {
+          "id": "c",
+          "text": "La persona inscrita como conductora habitual."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La condición de conductor en un vehículo de enseñanza con dobles mandos recae en quien controla los adicionales, no en el titular ni en quien usa el vehículo normalmente.",
+      "sourceId": "boe-anexo-i",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722&p=20260626&tn=1#ani",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-usuarios-peatones-01",
+      "topicId": 1,
+      "conceptId": "usuarios-peatones",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Cómo se clasifica a quien camina empujando una bicicleta?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Conductor de un ciclomotor."
+        },
+        {
+          "id": "b",
+          "text": "Peatón."
+        },
+        {
+          "id": "c",
+          "text": "Conductor de un ciclo."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "Al llevar la bicicleta a pie se considera peatón, no conductor del ciclo.",
+      "sourceId": "boe-anexo-i",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722&p=20260626&tn=1#ani",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-usuarios-peatones-02",
+      "topicId": 1,
+      "conceptId": "usuarios-peatones",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Una persona con discapacidad circula a velocidad de paso en una silla de ruedas eléctrica. ¿Qué consideración tiene?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Conductor de VMP."
+        },
+        {
+          "id": "b",
+          "text": "Peatón."
+        },
+        {
+          "id": "c",
+          "text": "Conductor de vehículo a motor."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La silla de ruedas, incluso motorizada, no hace que deje de ser peatón si circula al paso.",
+      "sourceId": "boe-anexo-i",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722&p=20260626&tn=1#ani",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-usuarios-peatones-03",
+      "topicId": 1,
+      "conceptId": "usuarios-peatones",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un ciclista baja de la bicicleta para atravesar caminando un paso de peatones. Otro ciclista lo atraviesa sin desmontar. ¿Tienen ambos la consideración de peatones?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, por tratarse de un paso de peatones."
+        },
+        {
+          "id": "b",
+          "text": "No, ninguno, porque ambos llevan bicicletas."
+        },
+        {
+          "id": "c",
+          "text": "No, únicamente el primero."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La consideración depende de cómo se desplazan, no solo del lugar: a pie se es peatón; montado se es conductor de un ciclo.",
+      "sourceId": "boe-anexo-i",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722&p=20260626&tn=1#ani",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-usuarios-titular-seguro-01",
+      "topicId": 1,
+      "conceptId": "usuarios-titular-seguro",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona cada papel con su función principal.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Titular"
+        },
+        {
+          "id": "c",
+          "text": "Conductor"
+        },
+        {
+          "id": "b",
+          "text": "Tomador"
+        }
+      ],
+      "targets": [
+        {
+          "id": "t1",
+          "text": "Figura en el registro del vehículo"
+        },
+        {
+          "id": "t2",
+          "text": "Contrata la póliza"
+        },
+        {
+          "id": "t3",
+          "text": "Gobierna el vehículo."
+        }
+      ],
+      "answer": {
+        "a": "t1",
+        "b": "t2",
+        "c": "t3"
+      },
+      "examStyle": false,
+      "explanation": "Los papeles son distintos y pueden corresponder a personas diferentes.",
+      "sourceId": "contrato-seguro",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1980-22501#a7",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-usuarios-titular-seguro-02",
+      "topicId": 1,
+      "conceptId": "usuarios-titular-seguro",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Una madre contrata el seguro del coche inscrito a nombre de su hija. ¿Qué papel tiene la madre por el hecho de contratarlo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Titular registral."
+        },
+        {
+          "id": "b",
+          "text": "Tomadora del seguro."
+        },
+        {
+          "id": "c",
+          "text": "Conductora habitual."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Contratar la póliza identifica a la tomadora; el vehículo puede seguir inscrito a nombre de otra persona.",
+      "sourceId": "contrato-seguro",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1980-22501#a7",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-usuarios-titular-seguro-03",
+      "topicId": 1,
+      "conceptId": "usuarios-titular-seguro",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un coche se encuentra inscrito a nombre de Ana, la póliza la contrata Pablo y Lucía lo conduce. ¿El hecho de pagar la póliza convierte a Pablo en titular del coche?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, la titularidad depende del registro."
+        },
+        {
+          "id": "b",
+          "text": "Sí, mientras sea el tomador de la póliza."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si Ana no conduce en ese momento."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Contratar el seguro no cambia la inscripción registral ni determina quién está conduciendo.",
+      "sourceId": "boe-anexo-i",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722&p=20260626&tn=1#ani",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-vehiculos-familias-01",
+      "topicId": 1,
+      "conceptId": "vehiculos-familias",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Cuál de estos grupos se incluye normalmente entre los automóviles?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Remolques."
+        },
+        {
+          "id": "b",
+          "text": "Turismos."
+        },
+        {
+          "id": "c",
+          "text": "Vehículos especiales."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "Los turismos son automóviles; los vehículos especiales y los remolques se clasifican aparte.",
+      "sourceId": "rgv-anexo-ii",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826&p=20260626&tn=1#iia",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-vehiculos-familias-02",
+      "topicId": 1,
+      "conceptId": "vehiculos-familias",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Una máquina de obras autopropulsada circula por una carretera para realizar su trabajo. ¿Es necesariamente un automóvil por tener motor?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, puede ser un vehículo especial."
+        },
+        {
+          "id": "b",
+          "text": "Sí, si tiene cuatro ruedas."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si se matricula."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "El motor y la circulación por carretera no bastan para ser automóvil: los especiales constituyen otra categoría.",
+      "sourceId": "rgv-anexo-ii",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826&p=20260626&tn=1#iia",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-vehiculos-familias-03",
+      "topicId": 1,
+      "conceptId": "vehiculos-familias",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Según la clasificación del Reglamento General de Vehículos, ¿cuál de estos pares está formado por vehículos excluidos de la categoría de vehículos a motor aunque puedan llevar motor?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Motocicleta y camión."
+        },
+        {
+          "id": "b",
+          "text": "Tractor agrícola autopropulsado y turismo."
+        },
+        {
+          "id": "c",
+          "text": "Ciclomotor y ciclo de pedaleo asistido."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El RGV excluye expresamente ciclomotores y ciclos de pedaleo asistido; una motocicleta, un turismo y un tractor autopropulsado no pertenecen a esas exclusiones.",
+      "sourceId": "rgv-anexo-ii",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826&p=20260626&tn=1#iia",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-vehiculos-ligeros-01",
+      "topicId": 1,
+      "conceptId": "vehiculos-ligeros",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Cuántas ruedas tiene una bicicleta según la clasificación de los ciclos?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Al menos tres."
+        },
+        {
+          "id": "b",
+          "text": "Dos o tres indistintamente."
+        },
+        {
+          "id": "c",
+          "text": "Dos."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "Una bicicleta es el ciclo de dos ruedas; ciclo es una categoría más amplia.",
+      "sourceId": "rgv-anexo-ii",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826&p=20260626&tn=1#iia",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-vehiculos-ligeros-02",
+      "topicId": 1,
+      "conceptId": "vehiculos-ligeros",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un patinete eléctrico tiene dos plazas y una velocidad de diseño de 25 km/h. ¿Cumple la definición general de VMP del RGV?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, el VMP dispone de una sola plaza."
+        },
+        {
+          "id": "b",
+          "text": "Sí, si ambas personas pesan poco."
+        },
+        {
+          "id": "c",
+          "text": "Sí, porque no supera 25 km/h."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La velocidad no es el único requisito: la definición general exige una única plaza.",
+      "sourceId": "rgv-anexo-ii",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826&p=20260626&tn=1#iia",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-vehiculos-ligeros-03",
+      "topicId": 1,
+      "conceptId": "vehiculos-ligeros",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Una bicicleta dispone de motor auxiliar de 250 W que sigue impulsándola al dejar de pedalear. ¿Basta la potencia para clasificarla como ciclo de pedaleo asistido ordinario?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, si no supera 25 km/h."
+        },
+        {
+          "id": "b",
+          "text": "Sí, siempre que tenga pedales."
+        },
+        {
+          "id": "c",
+          "text": "No, la asistencia también debe cesar al dejar de pedalear."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La potencia, el límite de asistencia por velocidad y el vínculo con el pedaleo son requisitos distintos; cumplir solo la potencia no basta.",
+      "sourceId": "rgv-anexo-ii",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826&p=20260626&tn=1#iia",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-automoviles-tipos-01",
+      "topicId": 1,
+      "conceptId": "automoviles-tipos",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Asocia cada vehículo con su característica de construcción.",
+      "items": [
+        {
+          "id": "c",
+          "text": "Mixto adaptable"
+        },
+        {
+          "id": "a",
+          "text": "Camión"
+        },
+        {
+          "id": "b",
+          "text": "Furgón"
+        }
+      ],
+      "targets": [
+        {
+          "id": "t3",
+          "text": "Puede sustituir carga por asientos."
+        },
+        {
+          "id": "t2",
+          "text": "Cabina integrada en la carrocería"
+        },
+        {
+          "id": "t1",
+          "text": "Cabina separada de la carrocería"
+        }
+      ],
+      "answer": {
+        "a": "t1",
+        "b": "t2",
+        "c": "t3"
+      },
+      "examStyle": false,
+      "explanation": "El uso y la configuración distinguen estas categorías, no únicamente las dimensiones.",
+      "sourceId": "rgv-anexo-ii",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826&p=20260626&tn=1#iia",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-automoviles-tipos-02",
+      "topicId": 1,
+      "conceptId": "automoviles-tipos",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un vehículo diseñado para transportar viajeros tiene diez plazas contando la del conductor. ¿Puede clasificarse como turismo por el número de plazas?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, porque solo nueve son pasajeros."
+        },
+        {
+          "id": "b",
+          "text": "No, excede el máximo de nueve plazas."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si pesa menos de 3.500 kg."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "En el límite de plazas del turismo se cuenta también al conductor.",
+      "sourceId": "rgv-anexo-ii",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826&p=20260626&tn=1#iia",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-automoviles-tipos-03",
+      "topicId": 1,
+      "conceptId": "automoviles-tipos",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Dos vehículos de mercancías tienen cuatro ruedas y ocho plazas. Uno tiene la cabina separada de la carrocería y el otro integrada. ¿Qué distingue sus categorías?",
+      "items": [
+        {
+          "id": "a",
+          "text": "El primero es camión y el segundo furgón, por la configuración de su cabina."
+        },
+        {
+          "id": "b",
+          "text": "El primero es furgón y el segundo camión, por el número de plazas."
+        },
+        {
+          "id": "c",
+          "text": "Ambos son turismos porque tienen menos de nueve plazas."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La separación o integración de la cabina distingue camión y furgón; las plazas no convierten un vehículo de mercancías en turismo.",
+      "sourceId": "rgv-anexo-ii",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826&p=20260626&tn=1#iia",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-automoviles-remolques-01",
+      "topicId": 1,
+      "conceptId": "automoviles-remolques",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué caracteriza a un semirremolque?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Se apoya íntegramente en sus propios ejes."
+        },
+        {
+          "id": "b",
+          "text": "Transmite una parte importante de su peso al vehículo que lo arrastra."
+        },
+        {
+          "id": "c",
+          "text": "Tiene siempre motor propio."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "El semirremolque utiliza el vehículo tractor como apoyo de una parte de su masa.",
+      "sourceId": "rgv-anexo-ii",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826&p=20260626&tn=1#iia",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-automoviles-remolques-02",
+      "topicId": 1,
+      "conceptId": "automoviles-remolques",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un camión arrastra un remolque que soporta su propia carga sobre sus ruedas. ¿Cómo se denomina el conjunto?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Semirremolque."
+        },
+        {
+          "id": "b",
+          "text": "Vehículo articulado."
+        },
+        {
+          "id": "c",
+          "text": "Tren de carretera."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El tren de carretera combina vehículo motor y remolque; el articulado combina vehículo motor y semirremolque.",
+      "sourceId": "rgv-anexo-ii",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826&p=20260626&tn=1#iia",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-automoviles-remolques-03",
+      "topicId": 1,
+      "conceptId": "automoviles-remolques",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un remolque convencional de MMA 900 kg circula vacío y la báscula indica 500 kg. ¿Pasa a ser remolque ligero durante ese viaje?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, sigue teniendo una MMA superior a 750 kg."
+        },
+        {
+          "id": "b",
+          "text": "Sí, porque pesa menos de 750 kg en ese momento."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si el tractor tiene menos de 3.500 kg de MMA."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La clasificación de remolque ligero depende de la MMA, no de su masa instantánea.",
+      "sourceId": "rgv-anexo-ii",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826&p=20260626&tn=1#iia",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-especiales-funciones-01",
+      "topicId": 1,
+      "conceptId": "especiales-funciones",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona cada vehículo especial con la tarea que lo caracteriza.",
+      "items": [
+        {
+          "id": "c",
+          "text": "Tractor de obras"
+        },
+        {
+          "id": "a",
+          "text": "Motocultor"
+        },
+        {
+          "id": "b",
+          "text": "Tractocarro"
+        }
+      ],
+      "targets": [
+        {
+          "id": "t1",
+          "text": "Trabajo agrícola con máquina de un eje"
+        },
+        {
+          "id": "t2",
+          "text": "Transporte agrícola dentro del campo"
+        },
+        {
+          "id": "t3",
+          "text": "Arrastre o empuje de equipos de obra."
+        }
+      ],
+      "answer": {
+        "a": "t1",
+        "b": "t2",
+        "c": "t3"
+      },
+      "examStyle": false,
+      "explanation": "La clasificación responde a su diseño y finalidad de trabajo.",
+      "sourceId": "rgv-anexo-ii",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826&p=20260626&tn=1#iia",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-especiales-funciones-02",
+      "topicId": 1,
+      "conceptId": "especiales-funciones",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Una máquina especial dispone de propulsión propia para desplazarse y realizar sus trabajos de construcción. ¿Qué tipo de máquina es?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Tractocamión."
+        },
+        {
+          "id": "b",
+          "text": "Remolcada de obras."
+        },
+        {
+          "id": "c",
+          "text": "Automotriz de obras."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "Una máquina automotriz puede realizar el trabajo por sí misma; una remolcada necesita otro vehículo para desplazarse.",
+      "sourceId": "rgv-anexo-ii",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826&p=20260626&tn=1#iia",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-especiales-funciones-03",
+      "topicId": 1,
+      "conceptId": "especiales-funciones",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un tractor agrícola lleva enganchado un útil sin motor destinado exclusivamente a preparar el suelo. ¿El útil se convierte necesariamente en un remolque agrícola por ir enganchado?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, si el tractor está matriculado."
+        },
+        {
+          "id": "b",
+          "text": "No, puede estar excluido de la definición reglamentaria de vehículo."
+        },
+        {
+          "id": "c",
+          "text": "Sí, cualquier equipo enganchado se considera remolque."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Los aperos agrícolas sin motor destinados a trabajar el terreno están excluidos de la definición de vehículo; no todo implemento arrastrado es un remolque.",
+      "sourceId": "rgv-anexo-ii",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826&p=20260626&tn=1#iia",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-masas-definiciones-01",
+      "topicId": 1,
+      "conceptId": "masas-definiciones",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué representa la MMA de un vehículo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "El máximo de masa autorizado cuando está cargado."
+        },
+        {
+          "id": "b",
+          "text": "La masa sin ocupantes ni mercancías."
+        },
+        {
+          "id": "c",
+          "text": "La masa que tiene ahora mismo."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "La MMA es un límite autorizado; tara y masa real representan situaciones físicas distintas.",
+      "sourceId": "boe-anexo-i",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722&p=20260626&tn=1#ani",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-masas-definiciones-02",
+      "topicId": 1,
+      "conceptId": "masas-definiciones",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un turismo tiene tara de 1.300 kg, lleva 225 kg de personas y 75 kg de equipaje. ¿Cuál es su masa en carga?",
+      "items": [
+        {
+          "id": "a",
+          "text": "1.375 kg."
+        },
+        {
+          "id": "b",
+          "text": "1.525 kg."
+        },
+        {
+          "id": "c",
+          "text": "1.600 kg."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La masa en carga incluye el vehículo, las personas y el equipaje: 1.300 + 225 + 75 = 1.600 kg.",
+      "sourceId": "boe-anexo-i",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722&p=20260626&tn=1#ani",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-masas-definiciones-03",
+      "topicId": 1,
+      "conceptId": "masas-definiciones",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Una furgoneta tiene MMA de 2.900 kg, tara de 1.750 kg, personas y carga de 900 kg. ¿Puede añadirse sin más un bulto de 250 kg?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, y sobrarían 250 kg de capacidad."
+        },
+        {
+          "id": "b",
+          "text": "La masa total quedaría justo en la MMA, pero también deben respetarse los límites por eje."
+        },
+        {
+          "id": "c",
+          "text": "No, porque la tara ya incluye toda la carga."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La masa actual es 2.650 kg y el bulto eleva el total a 2.900 kg. Alcanzar la MMA no garantiza respetar el máximo de cada eje.",
+      "sourceId": "boe-anexo-i",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722&p=20260626&tn=1#ani",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-calzada-y-carriles-definiciones-01",
+      "topicId": 1,
+      "conceptId": "calzada-y-carriles-definiciones",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Asocia cada elemento de carretera con su función, según la terminología de tráfico.",
+      "items": [
+        {
+          "id": "c",
+          "text": "Arcén"
+        },
+        {
+          "id": "b",
+          "text": "Carril"
+        },
+        {
+          "id": "a",
+          "text": "Calzada"
+        }
+      ],
+      "targets": [
+        {
+          "id": "t3",
+          "text": "Franja contigua a la calzada."
+        },
+        {
+          "id": "t2",
+          "text": "Banda longitudinal de la calzada"
+        },
+        {
+          "id": "t1",
+          "text": "Parte destinada a la circulación de vehículos"
+        }
+      ],
+      "answer": {
+        "a": "t1",
+        "b": "t2",
+        "c": "t3"
+      },
+      "examStyle": false,
+      "explanation": "El carril forma parte de la calzada y el arcén es una franja distinta, aunque ambos se integren en la plataforma de tráfico.",
+      "sourceId": "boe-anexo-i",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722&p=20260626&tn=1#ani",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-calzada-y-carriles-definiciones-02",
+      "topicId": 1,
+      "conceptId": "calzada-y-carriles-definiciones",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En una calzada suficientemente ancha para dos filas de automóviles no hay líneas pintadas. ¿Puede tener dos carriles?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, pero únicamente si las dos filas son de motocicletas."
+        },
+        {
+          "id": "b",
+          "text": "Sí, los carriles no tienen por qué estar delimitados por marcas."
+        },
+        {
+          "id": "c",
+          "text": "No, sin marcas solo existe un carril."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Se considera carril por su anchura y función longitudinal, no por la presencia obligatoria de pintura.",
+      "sourceId": "boe-anexo-i",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722&p=20260626&tn=1#ani",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-calzada-y-carriles-definiciones-03",
+      "topicId": 1,
+      "conceptId": "calzada-y-carriles-definiciones",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un técnico habla de plataforma según la Ley de Carreteras y un conductor usa la definición de tráfico. ¿Puede el técnico incluir la mediana y las bermas afirmadas?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, la definición técnica incluye elementos adicionales."
+        },
+        {
+          "id": "b",
+          "text": "No, ambas definiciones comprenden exclusivamente carriles."
+        },
+        {
+          "id": "c",
+          "text": "No, la mediana es un carril reservado a emergencias."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La Ley de Carreteras emplea una definición más amplia que la de plataforma de tráfico.",
+      "sourceId": "ley-carreteras",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10439#ani",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-calzada-carriles-especiales-01",
+      "topicId": 1,
+      "conceptId": "calzada-carriles-especiales",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona cada carril con la función que desempeña.",
+      "items": [
+        {
+          "id": "c",
+          "text": "VAO"
+        },
+        {
+          "id": "a",
+          "text": "Aceleración"
+        },
+        {
+          "id": "b",
+          "text": "Deceleración"
+        }
+      ],
+      "targets": [
+        {
+          "id": "t2",
+          "text": "Abandonar la calzada principal"
+        },
+        {
+          "id": "t3",
+          "text": "Circulación según ocupación y autorización."
+        },
+        {
+          "id": "t1",
+          "text": "Incorporarse a la calzada principal"
+        }
+      ],
+      "answer": {
+        "a": "t1",
+        "b": "t2",
+        "c": "t3"
+      },
+      "examStyle": false,
+      "explanation": "Cada carril tiene una finalidad específica; las condiciones de uso dependen de la señalización y las normas correspondientes.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-calzada-carriles-especiales-02",
+      "topicId": 1,
+      "conceptId": "calzada-carriles-especiales",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Al entrar en una autovía mediante un carril de aceleración, ¿quién debe ceder el paso si hay un vehículo en el carril principal?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Quien circula por la autovía, en todo caso."
+        },
+        {
+          "id": "b",
+          "text": "Quien se incorpora."
+        },
+        {
+          "id": "c",
+          "text": "Quien circule a menor velocidad."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "El carril de aceleración facilita ajustar la velocidad; no concede prioridad sobre quienes ya circulan.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-calzada-carriles-especiales-03",
+      "topicId": 1,
+      "conceptId": "calzada-carriles-especiales",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un turismo con remolque lleva cuatro ocupantes. Hay un carril VAO que exige dos personas y no existe autorización excepcional para otros conjuntos. ¿Puede usarlo por cumplir la ocupación?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, si el remolque es ligero."
+        },
+        {
+          "id": "b",
+          "text": "No, el turismo con remolque está excluido en el régimen ordinario."
+        },
+        {
+          "id": "c",
+          "text": "Sí, porque supera el mínimo de ocupantes."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "El carril VAO no depende solo del número de personas. Los turismos con remolque quedan excluidos salvo la autorización excepcional correspondiente.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-acera-y-arcen-definiciones-01",
+      "topicId": 1,
+      "conceptId": "acera-y-arcen-definiciones",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Distingue los tipos de vías y espacios para peatones y ciclos.",
+      "items": [
+        {
+          "id": "b",
+          "text": "Pista-bici"
+        },
+        {
+          "id": "c",
+          "text": "Refugio"
+        },
+        {
+          "id": "a",
+          "text": "Acera-bici"
+        }
+      ],
+      "targets": [
+        {
+          "id": "t2",
+          "text": "Independiente de la carretera y segregada del tráfico motorizado"
+        },
+        {
+          "id": "t3",
+          "text": "Zona protegida del peatón dentro de la calzada."
+        },
+        {
+          "id": "t1",
+          "text": "Trazada sobre una acera y señalizada"
+        }
+      ],
+      "answer": {
+        "a": "t1",
+        "b": "t2",
+        "c": "t3"
+      },
+      "examStyle": false,
+      "explanation": "No todas las vías ciclistas se ubican en la calzada ni todos los espacios de peatones son aceras.",
+      "sourceId": "boe-anexo-i",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722&p=20260626&tn=1#ani",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-acera-y-arcen-definiciones-02",
+      "topicId": 1,
+      "conceptId": "acera-y-arcen-definiciones",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un ciclomotor circula por una carretera sin vía reservada y con arcén derecho suficiente. ¿Dónde debe hacerlo normalmente?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Por el arcén izquierdo para ver el tráfico de frente."
+        },
+        {
+          "id": "b",
+          "text": "Por el centro del carril derecho."
+        },
+        {
+          "id": "c",
+          "text": "Por el arcén derecho."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El ciclomotor debe utilizar el arcén derecho cuando sea suficiente y transitable y carezca de vía específica.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-acera-y-arcen-definiciones-03",
+      "topicId": 1,
+      "conceptId": "acera-y-arcen-definiciones",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un ciclista encuentra gravilla que hace intransitable el arcén derecho y no dispone de vía propia. ¿Qué parte puede ocupar?",
+      "items": [
+        {
+          "id": "a",
+          "text": "El arcén izquierdo en sentido contrario."
+        },
+        {
+          "id": "b",
+          "text": "La parte imprescindible de la calzada."
+        },
+        {
+          "id": "c",
+          "text": "Cualquier carril de la calzada, sin limitación."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Cuando el arcén no es transitable o suficiente, estos usuarios pueden ocupar la parte estrictamente necesaria de la calzada.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-via-cruces-01",
+      "topicId": 1,
+      "conceptId": "via-cruces",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona cada espacio con lo que lo caracteriza.",
+      "items": [
+        {
+          "id": "b",
+          "text": "Intersección"
+        },
+        {
+          "id": "a",
+          "text": "Paso a nivel"
+        },
+        {
+          "id": "c",
+          "text": "Glorieta"
+        }
+      ],
+      "targets": [
+        {
+          "id": "t2",
+          "text": "Trayectorias de vehículos que coinciden al mismo nivel"
+        },
+        {
+          "id": "t1",
+          "text": "Carretera y ferrocarril a la misma altura"
+        },
+        {
+          "id": "t3",
+          "text": "Circulación alrededor de una isleta central."
+        }
+      ],
+      "answer": {
+        "a": "t1",
+        "b": "t2",
+        "c": "t3"
+      },
+      "examStyle": false,
+      "explanation": "Son clases diferentes de cruce; la presencia de vías férreas o circulación giratoria cambia su identificación.",
+      "sourceId": "boe-anexo-i",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722&p=20260626&tn=1#ani",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-via-cruces-02",
+      "topicId": 1,
+      "conceptId": "via-cruces",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Una persona se queda al volante durante 90 segundos para recoger a un pasajero, en un lugar donde está permitido. ¿Qué clase de inmovilización es?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Detención impuesta por el tráfico."
+        },
+        {
+          "id": "b",
+          "text": "Parada."
+        },
+        {
+          "id": "c",
+          "text": "Estacionamiento."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Es voluntaria, dura menos de dos minutos y el conductor permanece en el vehículo.",
+      "sourceId": "boe-anexo-i",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722&p=20260626&tn=1#ani",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-via-cruces-03",
+      "topicId": 1,
+      "conceptId": "via-cruces",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un conductor se inmoviliza voluntariamente veinte segundos en un sitio permitido y baja del vehículo para recoger un paquete. ¿Es una parada en sentido legal?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, si mantiene encendido el motor."
+        },
+        {
+          "id": "b",
+          "text": "Sí, porque no llega a dos minutos."
+        },
+        {
+          "id": "c",
+          "text": "No, es estacionamiento porque abandona el vehículo."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "Para ser parada deben cumplirse las dos condiciones: duración inferior a dos minutos y que el conductor no abandone el vehículo.",
+      "sourceId": "boe-anexo-i",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722&p=20260626&tn=1#ani",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-via-perfil-01",
+      "topicId": 1,
+      "conceptId": "via-perfil",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué representa la rasante de una carretera?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Su perfil longitudinal."
+        },
+        {
+          "id": "b",
+          "text": "La anchura total de la calzada."
+        },
+        {
+          "id": "c",
+          "text": "La línea que separa carriles."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "Rasante se refiere al perfil en alzado, no a la anchura ni a las marcas de carril.",
+      "sourceId": "norma-perfil",
+      "sourceUrl": "https://www.boe.es/boe/dias/2014/04/05/pdfs/BOE-A-2014-3654.pdf#page=209",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-via-perfil-02",
+      "topicId": 1,
+      "conceptId": "via-perfil",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Una carretera sigue recta en planta, pero la pendiente pasa de subir a bajar. ¿Qué elemento se aprecia?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Un cambio de rasante."
+        },
+        {
+          "id": "b",
+          "text": "Un cambio de anchura de carril."
+        },
+        {
+          "id": "c",
+          "text": "Una curva exclusivamente en planta."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Una carretera puede conservar su dirección en planta y cambiar de pendiente en el perfil longitudinal.",
+      "sourceId": "norma-perfil",
+      "sourceUrl": "https://www.boe.es/boe/dias/2014/04/05/pdfs/BOE-A-2014-3654.pdf#page=209",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-via-perfil-03",
+      "topicId": 1,
+      "conceptId": "via-perfil",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Los dos trazados son rectos vistos desde arriba. Según los perfiles del dibujo, ¿en cuál puede ocultarse el tráfico situado más allá del punto elevado?",
+      "image": "assets/questions/f007-perfil-rasante.png",
+      "imageDescription": "Perfil A: la carretera asciende, alcanza una cresta y desciende. Perfil B: carretera horizontal.",
+      "items": [
+        {
+          "id": "a",
+          "text": "En A, porque cambia la rasante y puede faltar visibilidad."
+        },
+        {
+          "id": "b",
+          "text": "En B, porque mantiene la misma pendiente."
+        },
+        {
+          "id": "c",
+          "text": "En ambos, necesariamente, por ser rectas."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La visibilidad también depende del perfil vertical. Una recta en planta no garantiza que se vea el tramo situado al otro lado de una cresta.",
+      "sourceId": "norma-perfil",
+      "sourceUrl": "https://www.boe.es/boe/dias/2014/04/05/pdfs/BOE-A-2014-3654.pdf#page=209",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-vias-poblado-01",
+      "topicId": 1,
+      "conceptId": "vias-poblado",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Asocia cada tipo de vía con su clasificación ordinaria.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Vía urbana"
+        },
+        {
+          "id": "c",
+          "text": "Travesía"
+        },
+        {
+          "id": "b",
+          "text": "Vía interurbana"
+        }
+      ],
+      "targets": [
+        {
+          "id": "t3",
+          "text": "Tramo de carretera por poblado sin variante accesible que lo excluya."
+        },
+        {
+          "id": "t2",
+          "text": "Vía pública fuera de poblado"
+        },
+        {
+          "id": "t1",
+          "text": "Dentro de poblado y no travesía"
+        }
+      ],
+      "answer": {
+        "a": "t1",
+        "b": "t2",
+        "c": "t3"
+      },
+      "examStyle": false,
+      "explanation": "Las señales que delimitan poblado y la naturaleza de la carretera permiten distinguir los tres casos.",
+      "sourceId": "boe-anexo-i",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722&p=20260626&tn=1#ani",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-vias-poblado-02",
+      "topicId": 1,
+      "conceptId": "vias-poblado",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Una carretera atraviesa un núcleo señalizado como poblado y no tiene variante accesible. ¿Qué es ese tramo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Travesía."
+        },
+        {
+          "id": "b",
+          "text": "Vía interurbana por ser una carretera."
+        },
+        {
+          "id": "c",
+          "text": "Autovía urbana por definición."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Una carretera que atraviesa poblado es travesía si no concurre la excepción relativa a una variante accesible.",
+      "sourceId": "boe-anexo-i",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722&p=20260626&tn=1#ani",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-vias-poblado-03",
+      "topicId": 1,
+      "conceptId": "vias-poblado",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un tramo de carretera pasa por un poblado, pero dispone de una variante a la que tiene acceso. ¿Debe clasificarse necesariamente como travesía?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, siempre que haya edificaciones a ambos lados."
+        },
+        {
+          "id": "b",
+          "text": "Sí, mientras conserve el nombre de la carretera."
+        },
+        {
+          "id": "c",
+          "text": "No, esa circunstancia lo excluye de la definición legal de travesía."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La existencia de una alternativa viaria con acceso es la excepción expresa de la definición de travesía.",
+      "sourceId": "boe-anexo-i",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722&p=20260626&tn=1#ani",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-vias-carreteras-01",
+      "topicId": 1,
+      "conceptId": "vias-carreteras",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona cada clase de carretera con su rasgo característico.",
+      "items": [
+        {
+          "id": "c",
+          "text": "Vía para automóviles"
+        },
+        {
+          "id": "b",
+          "text": "Autovía"
+        },
+        {
+          "id": "a",
+          "text": "Autopista"
+        }
+      ],
+      "targets": [
+        {
+          "id": "t2",
+          "text": "Acceso a propiedades limitado"
+        },
+        {
+          "id": "t1",
+          "text": "Sin acceso directo de propiedades colindantes"
+        },
+        {
+          "id": "t3",
+          "text": "Una sola calzada y señalización específica."
+        }
+      ],
+      "answer": {
+        "a": "t1",
+        "b": "t2",
+        "c": "t3"
+      },
+      "examStyle": false,
+      "explanation": "El acceso, la estructura y la señalización determinan la clasificación; no el pago de peaje.",
+      "sourceId": "boe-anexo-i",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722&p=20260626&tn=1#ani",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-vias-carreteras-02",
+      "topicId": 1,
+      "conceptId": "vias-carreteras",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Una vía señalizada para automóviles tiene una sola calzada y acceso a propiedades totalmente limitado. ¿Necesita dos calzadas para pertenecer a esa categoría?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, la categoría se caracteriza por una sola calzada."
+        },
+        {
+          "id": "b",
+          "text": "Sí, una vía exclusiva de automóviles debe ser autovía."
+        },
+        {
+          "id": "c",
+          "text": "Sí, salvo que tenga peaje."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La vía para automóviles tiene una sola calzada; no debe confundirse con autopista o autovía.",
+      "sourceId": "boe-anexo-i",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722&p=20260626&tn=1#ani",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-vias-carreteras-03",
+      "topicId": 1,
+      "conceptId": "vias-carreteras",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Dos carreteras tienen calzadas separadas y carecen de cruces a nivel. Una es gratuita y la otra de peaje. ¿Qué dato permite diferenciar una autopista de una autovía en sus definiciones?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Si el usuario paga por entrar."
+        },
+        {
+          "id": "b",
+          "text": "Si las propiedades colindantes carecen de acceso o lo tienen limitado."
+        },
+        {
+          "id": "c",
+          "text": "Si ambas tienen exactamente dos carriles por sentido."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "El régimen de acceso a las propiedades colindantes diferencia las definiciones. El peaje no es una condición necesaria de autopista.",
+      "sourceId": "boe-anexo-i",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722&p=20260626&tn=1#ani",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-vias-servicios-01",
+      "topicId": 1,
+      "conceptId": "vias-servicios",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Para qué se destina un área de descanso de carretera?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Para hacer una parada temporal de descanso fuera de la circulación."
+        },
+        {
+          "id": "b",
+          "text": "Para unir dos carreteras por un ramal."
+        },
+        {
+          "id": "c",
+          "text": "Para permitir accesos independientes a fincas."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "Su finalidad es permitir el descanso de los usuarios fuera de la zona ordinaria de circulación.",
+      "sourceId": "ley-carreteras",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10439#ani",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-vias-servicios-02",
+      "topicId": 1,
+      "conceptId": "vias-servicios",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Una carretera secundaria discurre paralela a otra principal y da acceso a varias propiedades, conectando con la principal solo en algunos puntos. ¿Qué elemento es?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Vía de servicio."
+        },
+        {
+          "id": "b",
+          "text": "Circunvalación."
+        },
+        {
+          "id": "c",
+          "text": "Carril de aceleración."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La vía de servicio organiza los accesos locales sin convertir cada entrada a una finca en un acceso directo a la carretera principal.",
+      "sourceId": "ley-carreteras",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10439#ani",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t01-vias-servicios-03",
+      "topicId": 1,
+      "conceptId": "vias-servicios",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Una instalación está diseñada para reponer combustible y facilitar restauración y reparación junto a la carretera. Otra zona solo permite detenerse a descansar. ¿Qué clasificación corresponde a sus finalidades?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Ambas son vías de servicio."
+        },
+        {
+          "id": "b",
+          "text": "La primera es área de servicio y la segunda área de descanso."
+        },
+        {
+          "id": "c",
+          "text": "La primera es un área de descanso y la segunda un apartadero obligatorio."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Se distinguen los servicios destinados a necesidades del viaje de la finalidad específica de descanso temporal.",
+      "sourceId": "ley-carreteras",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10439#ani",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t02-permiso-requisitos-01",
+      "topicId": 2,
+      "conceptId": "permiso-requisitos",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Acabas de aprobar el examen práctico, pero todavía no dispones de autorización provisional ni definitiva para circular. ¿Puedes conducir porque ya has aprobado?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, basta con ir acompañada de alguien con B."
+        },
+        {
+          "id": "b",
+          "text": "No, debe existir una autorización válida."
+        },
+        {
+          "id": "c",
+          "text": "Sí, el aprobado sustituye temporalmente al permiso."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Haber superado las pruebas no sustituye la autorización que habilita para conducir.",
+      "sourceId": "conductores",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t02-permiso-requisitos-02",
+      "topicId": 2,
+      "conceptId": "permiso-requisitos",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Una persona conserva su permiso B con fecha de caducidad futura, pero está privada judicialmente del derecho a conducir durante un período vigente. ¿Puede usarlo por no estar caducado?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, la privación impide conducir aunque el documento no esté caducado."
+        },
+        {
+          "id": "b",
+          "text": "Sí, si no le han restado todos los puntos."
+        },
+        {
+          "id": "c",
+          "text": "Sí, mientras el vehículo sea de su propiedad."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La vigencia documental no permite conducir durante una privación del derecho a hacerlo.",
+      "sourceId": "conductores",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t02-vigencia-permiso-01",
+      "topicId": 2,
+      "conceptId": "vigencia-permiso",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona la edad y la clase de permiso con su vigencia ordinaria, sin reducciones médicas.",
+      "items": [
+        {
+          "id": "a",
+          "text": "B a los 40 años"
+        },
+        {
+          "id": "c",
+          "text": "C a los 68 años"
+        },
+        {
+          "id": "b",
+          "text": "C a los 40 años"
+        }
+      ],
+      "targets": [
+        {
+          "id": "t3",
+          "text": "3 años."
+        },
+        {
+          "id": "t2",
+          "text": "5 años"
+        },
+        {
+          "id": "t1",
+          "text": "10 años"
+        }
+      ],
+      "answer": {
+        "a": "t1",
+        "b": "t2",
+        "c": "t3"
+      },
+      "examStyle": false,
+      "explanation": "La vigencia ordinaria depende de la clase y la edad; las circunstancias psicofísicas pueden acortarla.",
+      "sourceId": "conductores",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t02-vigencia-permiso-02",
+      "topicId": 2,
+      "conceptId": "vigencia-permiso",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Una persona de 68 años renueva un permiso B, sin ninguna reducción especial de vigencia. ¿Cuál es la vigencia ordinaria?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Cinco años."
+        },
+        {
+          "id": "b",
+          "text": "Tres años."
+        },
+        {
+          "id": "c",
+          "text": "Diez años."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Desde los 65 años, el B se renueva ordinariamente cada cinco años. Los tres años corresponden al grupo profesional.",
+      "sourceId": "conductores",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t02-vigencia-permiso-03",
+      "topicId": 2,
+      "conceptId": "vigencia-permiso",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Una conductora pierde un permiso B cuya fecha de vencimiento es dentro de seis meses. Solicita únicamente un duplicado. ¿Qué ocurre con la vigencia?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Su plazo pasa automáticamente a diez años."
+        },
+        {
+          "id": "b",
+          "text": "Su vigencia se amplía hasta la siguiente revisión de la ITV."
+        },
+        {
+          "id": "c",
+          "text": "El duplicado no inicia un nuevo período de vigencia."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El duplicado sustituye el documento perdido pero no equivale a renovar la autorización.",
+      "sourceId": "conductores",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t02-permisos-motos-01",
+      "topicId": 2,
+      "conceptId": "permisos-motos",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona cada permiso con la capacidad que lo caracteriza.",
+      "items": [
+        {
+          "id": "a",
+          "text": "AM"
+        },
+        {
+          "id": "b",
+          "text": "A1"
+        },
+        {
+          "id": "c",
+          "text": "A2"
+        }
+      ],
+      "targets": [
+        {
+          "id": "t3",
+          "text": "Motocicletas de hasta 35 kW con los demás límites exigidos."
+        },
+        {
+          "id": "t1",
+          "text": "Ciclomotores"
+        },
+        {
+          "id": "t2",
+          "text": "Motocicletas de hasta 125 cm³ y 11 kW con ratio exigida"
+        }
+      ],
+      "answer": {
+        "a": "t1",
+        "b": "t2",
+        "c": "t3"
+      },
+      "examStyle": false,
+      "explanation": "La progresión de clases distingue diferentes clases de vehículos y límites técnicos.",
+      "sourceId": "conductores",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t02-permisos-motos-02",
+      "topicId": 2,
+      "conceptId": "permisos-motos",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Una persona tiene B en vigor sin restricciones desde hace cuatro años. Quiere conducir en España una motocicleta incluida en A1. ¿Necesita obtener además A1 para conducirla aquí?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, el B nunca habilita para motocicletas."
+        },
+        {
+          "id": "b",
+          "text": "No, y queda autorizada a cualquier motocicleta de A2."
+        },
+        {
+          "id": "c",
+          "text": "No, el B con más de tres años permite conducir esas motos en España."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El reconocimiento nacional del B con suficiente antigüedad se limita a las motocicletas que autoriza A1; no equivale al permiso A2.",
+      "sourceId": "conductores",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t02-permisos-motos-03",
+      "topicId": 2,
+      "conceptId": "permisos-motos",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Una moto de 35 kW cumple la relación potencia/peso de A2, pero procede de una versión de 80 kW limitada posteriormente. ¿Puede conducirla quien solo tiene A2?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, si la cilindrada no supera 125 cm³."
+        },
+        {
+          "id": "b",
+          "text": "No, el modelo de origen supera el doble de la potencia limitada."
+        },
+        {
+          "id": "c",
+          "text": "Sí, únicamente cuenta la potencia actual de 35 kW."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La versión de origen no debe superar el doble de la potencia resultante, aunque se cumpla la potencia y la relación potencia/peso actuales.",
+      "sourceId": "conductores",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t02-permisos-profesionales-01",
+      "topicId": 2,
+      "conceptId": "permisos-profesionales",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Asocia cada permiso a su familia de vehículos.",
+      "items": [
+        {
+          "id": "a",
+          "text": "C1"
+        },
+        {
+          "id": "c",
+          "text": "D"
+        },
+        {
+          "id": "b",
+          "text": "D1"
+        }
+      ],
+      "targets": [
+        {
+          "id": "t2",
+          "text": "Hasta 16 pasajeros y como máximo 8 metros"
+        },
+        {
+          "id": "t3",
+          "text": "Más de ocho pasajeros además del conductor."
+        },
+        {
+          "id": "t1",
+          "text": "Mercancías con MMA superior a 3.500 y hasta 7.500 kg"
+        }
+      ],
+      "answer": {
+        "a": "t1",
+        "b": "t2",
+        "c": "t3"
+      },
+      "examStyle": false,
+      "explanation": "Las clases C se determinan principalmente por masa y plazas, mientras las D se centran en el transporte de personas.",
+      "sourceId": "conductores",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t02-permisos-profesionales-02",
+      "topicId": 2,
+      "conceptId": "permisos-profesionales",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un vehículo de viajeros tiene 16 plazas para pasajeros y mide 8,5 metros. ¿Basta D1 por su número de plazas?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, si su MMA no supera 7.500 kg."
+        },
+        {
+          "id": "b",
+          "text": "Sí, porque tiene como máximo 16 pasajeros."
+        },
+        {
+          "id": "c",
+          "text": "No, supera también el límite de longitud de D1."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El D1 exige cumplir a la vez el límite de pasajeros y el de ocho metros de longitud.",
+      "sourceId": "conductores",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t02-permisos-profesionales-03",
+      "topicId": 2,
+      "conceptId": "permisos-profesionales",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un camión de MMA 6.500 kg arrastra un remolque de MMA 1.600 kg. Sin considerar otros requisitos profesionales, ¿qué permiso mínimo de estas opciones autoriza el conjunto si cumple sus límites técnicos?",
+      "items": [
+        {
+          "id": "a",
+          "text": "B+E."
+        },
+        {
+          "id": "b",
+          "text": "C1."
+        },
+        {
+          "id": "c",
+          "text": "C1+E."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El tractor entra en C1, el remolque supera 750 kg y el conjunto suma 8.100 kg, dentro del límite conjunto de C1+E de 12.000 kg.",
+      "sourceId": "conductores",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t02-licencias-especificas-01",
+      "topicId": 2,
+      "conceptId": "licencias-especificas",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿A qué se destina la licencia LCM?",
+      "items": [
+        {
+          "id": "a",
+          "text": "A vehículos agrícolas especiales."
+        },
+        {
+          "id": "b",
+          "text": "A vehículos para personas de movilidad reducida."
+        },
+        {
+          "id": "c",
+          "text": "A motocicletas ligeras."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "La LCM es una autorización específica para los vehículos de movilidad reducida, distinta de AM y LVA.",
+      "sourceId": "conductores",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t02-licencias-especificas-02",
+      "topicId": 2,
+      "conceptId": "licencias-especificas",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Una persona de 15 años dispone de LCM en vigor. ¿Puede transportar a un pasajero en ese vehículo solo por haber obtenido la licencia?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, si tiene más de 14 años."
+        },
+        {
+          "id": "b",
+          "text": "Sí, siempre que el pasajero viaje atrás."
+        },
+        {
+          "id": "c",
+          "text": "No, la autorización para transportar pasajeros requiere haber cumplido 16 años."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La edad de acceso a la LCM y la edad a partir de la cual permite transportar pasajeros son distintas.",
+      "sourceId": "conductores",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t02-licencias-especificas-03",
+      "topicId": 2,
+      "conceptId": "licencias-especificas",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Una persona tiene A1 en vigor y quiere conducir un vehículo específicamente diseñado para movilidad reducida. ¿Necesita también LCM?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, la exención se aplica únicamente al permiso B."
+        },
+        {
+          "id": "b",
+          "text": "No, A1 en vigor exime de esa licencia."
+        },
+        {
+          "id": "c",
+          "text": "Sí, salvo que haya cumplido 65 años."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Los permisos A1 y B en vigor habilitan para estos vehículos sin necesidad de una LCM separada.",
+      "sourceId": "conductores",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t02-b-general-01",
+      "topicId": 2,
+      "conceptId": "b-general",
+      "format": "multipleSelect",
+      "difficulty": "basic",
+      "prompt": "Selecciona los límites de la regla ordinaria del permiso B para un turismo, sin excepciones.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Hasta ocho pasajeros además del conductor"
+        },
+        {
+          "id": "b",
+          "text": "Edad mínima de 18 años"
+        },
+        {
+          "id": "c",
+          "text": "MMA de hasta 3.500 kg"
+        },
+        {
+          "id": "d",
+          "text": "Hasta doce pasajeros además del conductor."
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "La regla ordinaria combina edad, masa autorizada y número máximo de pasajeros.",
+      "sourceId": "conductores",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t02-b-general-02",
+      "topicId": 2,
+      "conceptId": "b-general",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un vehículo de viajeros de 3.300 kg de MMA tiene nueve plazas además de la del conductor. ¿Basta el B ordinario para conducirlo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, no supera 3.500 kg."
+        },
+        {
+          "id": "b",
+          "text": "No, el B admite como máximo ocho pasajeros además del conductor."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si solo viajan ocho pasajeros en ese trayecto."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "El número de plazas para las que está diseñado el vehículo importa, aunque algunas queden vacías.",
+      "sourceId": "conductores",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t02-b-general-03",
+      "topicId": 2,
+      "conceptId": "b-general",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "En España, una persona tiene B desde hace tres años y conduce sin remolque un vehículo de mercancías de combustibles alternativos de MMA 4.100 kg. El exceso sobre 3.500 kg se debe exclusivamente al sistema de propulsión y la capacidad de carga no aumenta. ¿Puede acogerse a la excepción del B?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, reúne los requisitos descritos de la excepción."
+        },
+        {
+          "id": "b",
+          "text": "Sí, pero solo si el vehículo es de transporte de viajeros."
+        },
+        {
+          "id": "c",
+          "text": "No, el límite de 3.500 kg nunca admite excepciones."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La excepción nacional para determinados vehículos alternativos de mercancías sin remolque permite hasta 4.250 kg con más de dos años de B si el exceso de masa obedece solo a la propulsión y no aumenta la capacidad de carga.",
+      "sourceId": "conductores",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t02-b-remolques-01",
+      "topicId": 2,
+      "conceptId": "b-remolques",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "Al calcular qué permiso necesita un conjunto de coche y remolque, ¿qué masas se utilizan?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Las taras sin carga de ambos vehículos."
+        },
+        {
+          "id": "b",
+          "text": "Las masas reales del día del viaje."
+        },
+        {
+          "id": "c",
+          "text": "Las MMA que figuran en su documentación."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "Los límites de permiso se establecen con las masas máximas autorizadas, aunque el conjunto viaje vacío.",
+      "sourceId": "conductores",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t02-b-remolques-02",
+      "topicId": 2,
+      "conceptId": "b-remolques",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un turismo de MMA 2.350 kg arrastra un remolque de MMA 1.100 kg. Suponiendo que respeta la masa remolcable y el resto de límites, ¿qué autorización mínima basta?",
+      "items": [
+        {
+          "id": "a",
+          "text": "B+E."
+        },
+        {
+          "id": "b",
+          "text": "B ordinario."
+        },
+        {
+          "id": "c",
+          "text": "B con código 96."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "El remolque es pesado, pero la suma de MMA es 3.450 kg y no supera 3.500 kg.",
+      "sourceId": "conductores",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t02-b-remolques-03",
+      "topicId": 2,
+      "conceptId": "b-remolques",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un vehículo de clase B tiene MMA 3.500 kg y arrastra un remolque ligero de MMA exactamente 750 kg. ¿Qué autorización mínima necesita, si se cumplen los restantes límites técnicos?",
+      "items": [
+        {
+          "id": "a",
+          "text": "B con código 96, porque la suma supera 3.500 kg."
+        },
+        {
+          "id": "b",
+          "text": "B+E, por alcanzar 4.250 kg de masa conjunta."
+        },
+        {
+          "id": "c",
+          "text": "B ordinario, aunque el conjunto sume 4.250 kg."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La rama de remolque ligero admite hasta 750 kg con un tractor de clase B. El código 96 se aplica a la rama del remolque de más de 750 kg.",
+      "sourceId": "conductores",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t02-b-remolques-04",
+      "topicId": 2,
+      "conceptId": "b-remolques",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En el conjunto de la imagen, ¿cuál es la autorización mínima de las indicadas para circular si se cumplen todos los límites técnicos?",
+      "image": "assets/questions/f007-conjunto-mma.png",
+      "imageDescription": "Turismo con MMA de 2.800 kg enganchado a un remolque con MMA de 1.250 kg.",
+      "items": [
+        {
+          "id": "a",
+          "text": "B ordinario."
+        },
+        {
+          "id": "b",
+          "text": "B+E obligatoriamente."
+        },
+        {
+          "id": "c",
+          "text": "B con código 96."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "Suman 4.050 kg; con remolque de más de 750 kg y total entre 3.500 y 4.250 kg hace falta B96 como mínimo.",
+      "sourceId": "conductores",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t02-b-remolques-05",
+      "topicId": 2,
+      "conceptId": "b-remolques",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un turismo de MMA 2.900 kg arrastra un remolque de MMA 2.000 kg, aunque ambos viajen casi vacíos. ¿Qué permiso mínimo de estas opciones necesitas si el conjunto es técnicamente admisible?",
+      "items": [
+        {
+          "id": "a",
+          "text": "B ordinario porque el tractor no supera 3.500 kg."
+        },
+        {
+          "id": "b",
+          "text": "B+E."
+        },
+        {
+          "id": "c",
+          "text": "B96 porque la masa real podría ser menor de 4.250 kg."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La suma de las MMA es 4.900 kg, fuera del límite B96. El remolque no supera 3.500 kg de MMA, por lo que entra en B+E con tractor de clase B.",
+      "sourceId": "conductores",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t02-novel-l-01",
+      "topicId": 2,
+      "conceptId": "novel-l",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Dónde se coloca la señal V-13 en un turismo conducido por una persona novel obligada a llevarla?",
+      "items": [
+        {
+          "id": "a",
+          "text": "En la parte posterior derecha."
+        },
+        {
+          "id": "b",
+          "text": "En la parte posterior izquierda, visible."
+        },
+        {
+          "id": "c",
+          "text": "En el parabrisas delantero a la izquierda."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "En el turismo la señal de novel se sitúa atrás a la izquierda, visible para los demás usuarios.",
+      "sourceId": "vehiculos",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t02-novel-l-02",
+      "topicId": 2,
+      "conceptId": "novel-l",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Una persona obtuvo su primer permiso B hace diez meses y ha conservado la autorización desde entonces. ¿Debe llevar la L aunque conduzca un coche prestado?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, si la persona titular tiene más de un año de experiencia."
+        },
+        {
+          "id": "b",
+          "text": "Sí, la obligación se refiere a quien conduce, no al propietario."
+        },
+        {
+          "id": "c",
+          "text": "No, solo en su vehículo habitual."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La obligación corresponde al conductor novel aunque el automóvil pertenezca a otra persona.",
+      "sourceId": "vehiculos",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t02-novel-l-03",
+      "topicId": 2,
+      "conceptId": "novel-l",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Una persona obtiene el B tras haber poseído efectivamente A1 durante dos años, sin suspensión de la autorización. ¿Debe llevar V-13 otro año solo por estrenar el B?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, porque A1 es un permiso de motocicleta."
+        },
+        {
+          "id": "b",
+          "text": "Sí, cada nueva clase reinicia siempre el año de la L."
+        },
+        {
+          "id": "c",
+          "text": "No, la posesión efectiva del permiso anterior durante al menos un año excluye esa obligación."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La excepción atiende a haber poseído anteriormente un permiso durante el período requerido, no a repetir un año por cada clase.",
+      "sourceId": "vehiculos",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t02-puntos-saldo-01",
+      "topicId": 2,
+      "conceptId": "puntos-saldo",
+      "format": "ordering",
+      "difficulty": "basic",
+      "prompt": "Ordena los saldos sucesivos de una persona novel que conserva todos sus puntos durante los plazos de bonificación.",
+      "answer": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "items": [
+        {
+          "id": "d",
+          "text": "15 puntos"
+        },
+        {
+          "id": "a",
+          "text": "8 puntos"
+        },
+        {
+          "id": "c",
+          "text": "14 puntos"
+        },
+        {
+          "id": "b",
+          "text": "12 puntos"
+        }
+      ],
+      "examStyle": false,
+      "explanation": "El saldo novel empieza en ocho; tras dos años pasa a doce y las bonificaciones posteriores lo elevan a catorce y quince.",
+      "sourceId": "ley-trafico",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t02-puntos-saldo-02",
+      "topicId": 2,
+      "conceptId": "puntos-saldo",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Una conductora tiene B y A2. Se hace firme una sanción que resta cuatro puntos por una infracción cometida en motocicleta. ¿De qué saldo se descuentan?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Del saldo común de la persona."
+        },
+        {
+          "id": "b",
+          "text": "Solo del saldo de A2."
+        },
+        {
+          "id": "c",
+          "text": "Del saldo del vehículo utilizado."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Los puntos están asociados a la persona titular y son comunes a sus distintas clases de autorización.",
+      "sourceId": "ley-trafico",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t02-puntos-saldo-03",
+      "topicId": 2,
+      "conceptId": "puntos-saldo",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Se cometen varias infracciones en un mismo día. ¿Es correcto afirmar que nunca pueden descontarse más de ocho puntos en total?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, la suma diaria nunca puede superar ocho puntos."
+        },
+        {
+          "id": "b",
+          "text": "No, existen determinadas infracciones muy graves que exceptúan ese límite."
+        },
+        {
+          "id": "c",
+          "text": "No, el límite es siempre de doce puntos."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Ocho puntos es el límite diario general; la ley prevé excepciones específicas para ciertas infracciones de especial gravedad.",
+      "sourceId": "ley-trafico",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t02-puntos-recuperar-01",
+      "topicId": 2,
+      "conceptId": "puntos-recuperar",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Debe haberse agotado todo el saldo para acudir a un curso de recuperación parcial de puntos?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, debe haberse declarado la pérdida de vigencia."
+        },
+        {
+          "id": "b",
+          "text": "No, está destinado a quien ha perdido parte de su saldo."
+        },
+        {
+          "id": "c",
+          "text": "Sí, solo puede realizarse con saldo cero."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "La recuperación parcial se dirige a personas que conservan puntos; recuperar la autorización perdida es un procedimiento diferente.",
+      "sourceId": "dgt-recupera",
+      "sourceUrl": "https://www.dgt.es/nuestros-servicios/permisos-de-conducir/tus-puntos-y-tus-permisos/recupera-tus-puntos/index.html",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t02-puntos-recuperar-02",
+      "topicId": 2,
+      "conceptId": "puntos-recuperar",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Una persona no profesional hizo un curso de recuperación parcial hace un año. ¿Puede repetirlo ahora exclusivamente por haber perdido más puntos, conforme al régimen ordinario?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, puede hacerlo una vez al año como regla general."
+        },
+        {
+          "id": "b",
+          "text": "Sí, no existe límite de frecuencia."
+        },
+        {
+          "id": "c",
+          "text": "No, normalmente solo se permite uno cada dos años."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La frecuencia ordinaria es bienal; los conductores profesionales tienen la excepción anual.",
+      "sourceId": "dgt-recupera",
+      "sourceUrl": "https://www.dgt.es/nuestros-servicios/permisos-de-conducir/tus-puntos-y-tus-permisos/recupera-tus-puntos/index.html",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t02-puntos-recuperar-03",
+      "topicId": 2,
+      "conceptId": "puntos-recuperar",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Una persona no profesional que tenía saldo ordinario de 12 conserva 10 puntos y cumple las condiciones para un curso parcial de diez horas. ¿Cuántos puntos puede recuperar como máximo en su caso?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Seis, hasta llegar a 16."
+        },
+        {
+          "id": "b",
+          "text": "Cuatro, hasta llegar automáticamente a 14."
+        },
+        {
+          "id": "c",
+          "text": "Dos, porque no puede superar el saldo inicial aplicable."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El curso permite recuperar hasta cuatro puntos, pero no rebasar el saldo inicial aplicable; en este caso faltan dos hasta doce.",
+      "sourceId": "dgt-recupera",
+      "sourceUrl": "https://www.dgt.es/nuestros-servicios/permisos-de-conducir/tus-puntos-y-tus-permisos/recupera-tus-puntos/index.html",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t02-puntos-cero-01",
+      "topicId": 2,
+      "conceptId": "puntos-cero",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "Tras la notificación de pérdida de vigencia por agotar los puntos, ¿qué debe hacer el titular?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Renovar el documento y conducir sin esperar."
+        },
+        {
+          "id": "b",
+          "text": "Dejar de conducir."
+        },
+        {
+          "id": "c",
+          "text": "Seguir conduciendo solo hasta que caduque la tarjeta."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "La declaración de pérdida de vigencia deja sin eficacia la autorización, independientemente de la fecha impresa.",
+      "sourceId": "dgt-recupera",
+      "sourceUrl": "https://www.dgt.es/nuestros-servicios/permisos-de-conducir/tus-puntos-y-tus-permisos/recupera-tus-puntos/index.html",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t02-puntos-cero-02",
+      "topicId": 2,
+      "conceptId": "puntos-cero",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Una persona ha perdido por completo los puntos y se le ha notificado la pérdida de vigencia. ¿Basta hacer el curso parcial ordinario para recuperar su autorización?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, necesita el procedimiento de recuperación del permiso, incluida la prueba exigida."
+        },
+        {
+          "id": "b",
+          "text": "Sí, un curso parcial de diez horas devuelve el permiso."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si no tiene multas pendientes de pago."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Con el saldo agotado y pérdida de vigencia se exige el procedimiento de recuperación de autorización, no un curso parcial.",
+      "sourceId": "dgt-recupera",
+      "sourceUrl": "https://www.dgt.es/nuestros-servicios/permisos-de-conducir/tus-puntos-y-tus-permisos/recupera-tus-puntos/index.html",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t02-puntos-cero-03",
+      "topicId": 2,
+      "conceptId": "puntos-cero",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "A un conductor que no es profesional se le declara de nuevo la pérdida de vigencia por agotar los puntos, dos años después de haber recuperado el permiso. ¿Qué período debe esperar desde la notificación para obtener un nuevo permiso?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Doce meses."
+        },
+        {
+          "id": "b",
+          "text": "Seis meses."
+        },
+        {
+          "id": "c",
+          "text": "Tres meses."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La nueva pérdida dentro de los tres años posteriores a recuperar la autorización amplía el plazo a doce meses; para profesionales es de seis.",
+      "sourceId": "ley-trafico",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t02-documentos-obligatorios-01",
+      "topicId": 2,
+      "conceptId": "documentos-obligatorios",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona los documentos con lo que acreditan.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Permiso de conducir"
+        },
+        {
+          "id": "b",
+          "text": "Permiso de circulación"
+        },
+        {
+          "id": "c",
+          "text": "Tarjeta ITV"
+        }
+      ],
+      "targets": [
+        {
+          "id": "t1",
+          "text": "Autorización personal para conducir"
+        },
+        {
+          "id": "t3",
+          "text": "Características técnicas e inspecciones."
+        },
+        {
+          "id": "t2",
+          "text": "Identificación y matriculación del vehículo"
+        }
+      ],
+      "answer": {
+        "a": "t1",
+        "b": "t2",
+        "c": "t3"
+      },
+      "examStyle": false,
+      "explanation": "Cada documento acredita una información distinta y no puede sustituirse por otro de función diferente.",
+      "sourceId": "dgt-documentos",
+      "sourceUrl": "https://www.dgt.es/nuestros-servicios/tu-vehiculo/documentacion-de-un-vehiculo/que-documentacion-debes-llevar-en-tu-vehiculo",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t02-documentos-obligatorios-02",
+      "topicId": 2,
+      "conceptId": "documentos-obligatorios",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Puedes acreditar los permisos exigidos y llevas la tarjeta ITV, pero has olvidado el recibo del seguro, que está en vigor. ¿Es obligatorio llevar físicamente el recibo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, aunque el agente pueda consultar la cobertura."
+        },
+        {
+          "id": "b",
+          "text": "No, aunque la cobertura debe existir y estar vigente."
+        },
+        {
+          "id": "c",
+          "text": "Sí, el recibo sustituye al permiso de circulación."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "No es obligatorio portar el recibo de pago ni la póliza; la obligación de aseguramiento sigue existiendo.",
+      "sourceId": "dgt-documentos",
+      "sourceUrl": "https://www.dgt.es/nuestros-servicios/tu-vehiculo/documentacion-de-un-vehiculo/que-documentacion-debes-llevar-en-tu-vehiculo",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t02-documentos-obligatorios-03",
+      "topicId": 2,
+      "conceptId": "documentos-obligatorios",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Una conductora viaja desde España al extranjero y solo dispone de los permisos de conducir y circulación en la aplicación miDGT. ¿Puede asumir que tienen allí la misma validez que los físicos?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, por tratarse de una aplicación de una autoridad europea."
+        },
+        {
+          "id": "b",
+          "text": "No, la equivalencia de miDGT indicada por la DGT es para conducir dentro de España."
+        },
+        {
+          "id": "c",
+          "text": "Sí, siempre que su móvil tenga conexión a internet."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La equivalencia legal nacional no garantiza el reconocimiento de la aplicación en el extranjero; debe llevar la documentación física adecuada.",
+      "sourceId": "dgt-documentos",
+      "sourceUrl": "https://www.dgt.es/nuestros-servicios/tu-vehiculo/documentacion-de-un-vehiculo/que-documentacion-debes-llevar-en-tu-vehiculo",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t02-itv-control-01",
+      "topicId": 2,
+      "conceptId": "itv-control",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Asocia cada calificación de la ITV con su consecuencia general.",
+      "items": [
+        {
+          "id": "b",
+          "text": "Desfavorable"
+        },
+        {
+          "id": "c",
+          "text": "Negativa"
+        },
+        {
+          "id": "a",
+          "text": "Favorable"
+        }
+      ],
+      "targets": [
+        {
+          "id": "t3",
+          "text": "Traslado por medios ajenos al vehículo."
+        },
+        {
+          "id": "t2",
+          "text": "Solo desplazamientos autorizados para subsanar y volver a inspección"
+        },
+        {
+          "id": "t1",
+          "text": "Puede circular"
+        }
+      ],
+      "answer": {
+        "a": "t1",
+        "b": "t2",
+        "c": "t3"
+      },
+      "examStyle": false,
+      "explanation": "Los defectos leves, graves y muy graves no implican las mismas restricciones de circulación.",
+      "sourceId": "itv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12841",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t02-itv-control-02",
+      "topicId": 2,
+      "conceptId": "itv-control",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un turismo particular ordinario fue matriculado hace ocho años y pasó la ITV al cumplir ocho. Si no cambia su clasificación ni circunstancias, ¿cuándo le corresponde la siguiente periódica?",
+      "items": [
+        {
+          "id": "a",
+          "text": "A los diez años."
+        },
+        {
+          "id": "b",
+          "text": "A los doce años."
+        },
+        {
+          "id": "c",
+          "text": "A los nueve años."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "En el tramo de más de cuatro y hasta diez años la inspección es bienal; después de diez años pasa a anual.",
+      "sourceId": "itv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12841",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t02-itv-control-03",
+      "topicId": 2,
+      "conceptId": "itv-control",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Tras una ITV negativa, el taller está a 500 metros. El propietario dispone de un plazo para reparar. ¿Puede ir conduciendo directamente al taller por estar cerca y dentro del plazo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, debe trasladarse por medios ajenos al vehículo."
+        },
+        {
+          "id": "b",
+          "text": "Sí, únicamente para ese traslado, igual que con una desfavorable."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si el vehículo mantiene una velocidad reducida."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "El resultado negativo impide circular por sus propios medios. El plazo de reparación no autoriza ese traslado; la desfavorable sí contempla desplazamientos específicos.",
+      "sourceId": "itv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12841",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t02-itv-control-04",
+      "topicId": 2,
+      "conceptId": "itv-control",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un turismo particular ordinario acaba de cumplir diez años y supera la periódica de esa edad. ¿Cada cuánto pasa la siguiente inspección ordinaria?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Cada año."
+        },
+        {
+          "id": "b",
+          "text": "Cada seis meses, como los vehículos de mercancías ligeros de más de diez años."
+        },
+        {
+          "id": "c",
+          "text": "Cada dos años durante otros cuatro años."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Tras los diez años, el turismo M1 ordinario tiene periodicidad anual, distinta de otras categorías de vehículo.",
+      "sourceId": "itv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12841",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t02-seguro-responsabilidad-01",
+      "topicId": 2,
+      "conceptId": "seguro-responsabilidad",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Cuál es la finalidad principal del seguro obligatorio de responsabilidad civil del automóvil?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Garantizar el valor íntegro del turismo asegurado tras cualquier siniestro."
+        },
+        {
+          "id": "b",
+          "text": "Cubrir la responsabilidad por daños causados a terceros en los términos legales."
+        },
+        {
+          "id": "c",
+          "text": "Cubrir necesariamente todas las averías propias."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "La cobertura obligatoria se dirige a la responsabilidad civil frente a terceros, no a cualquier daño o avería del vehículo propio.",
+      "sourceId": "seguro",
+      "sourceUrl": "https://www.boe.es/eli/es/rdlg/2004/10/29/8/con/20260626",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t02-seguro-responsabilidad-02",
+      "topicId": 2,
+      "conceptId": "seguro-responsabilidad",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "El coche está inscrito a nombre de Carmen y su pareja quiere contratar el seguro obligatorio para ese vehículo. ¿Debe coincidir necesariamente el tomador con el propietario?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, puede contratarlo otra persona interesada."
+        },
+        {
+          "id": "b",
+          "text": "Sí, solo puede contratarlo quien figura en el registro."
+        },
+        {
+          "id": "c",
+          "text": "Sí, salvo que se destine exclusivamente a uso profesional."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La obligación de mantener el aseguramiento puede cumplirse mediante contratación por otra persona interesada.",
+      "sourceId": "seguro",
+      "sourceUrl": "https://www.boe.es/eli/es/rdlg/2004/10/29/8/con/20260626",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t02-seguro-responsabilidad-03",
+      "topicId": 2,
+      "conceptId": "seguro-responsabilidad",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "En un siniestro imputable al conductor del vehículo asegurado, se dañan el coche de un tercero y el vehículo propio y resulta lesionado el conductor responsable. ¿Qué cubre por sí solo el seguro obligatorio descrito?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Todos los daños y lesiones, por el mero hecho de existir seguro obligatorio."
+        },
+        {
+          "id": "b",
+          "text": "Los daños al tercero en los términos legales, no los daños del propio vehículo ni las lesiones de ese conductor."
+        },
+        {
+          "id": "c",
+          "text": "Solo los daños del vehículo asegurado, por ser el que figura en la póliza."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "El seguro obligatorio de responsabilidad civil no incluye por sí mismo los daños del vehículo asegurado ni las lesiones del conductor causante; otras garantías voluntarias pueden ampliar la protección.",
+      "sourceId": "seguro",
+      "sourceUrl": "https://www.boe.es/eli/es/rdlg/2004/10/29/8/con/20260626",
+      "reviewDate": "2026-12-29"
     }
   ]
 }

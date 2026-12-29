@@ -34,6 +34,30 @@ void main() {
     }
   });
 
+  test('completed content batches cover every concept and difficulty', () {
+    const completedTopics = [1, 2];
+    for (final topicId in completedTopics) {
+      for (final section in resources.topics[topicId]!.sections) {
+        for (final concept in section.concepts) {
+          final variants = resources.bank.forConcept((
+            topicId: topicId,
+            conceptId: concept.id,
+          ));
+          expect(
+            variants.map((q) => q.difficulty).toSet(),
+            QuestionDifficulty.values.toSet(),
+            reason: '$topicId/${concept.id}',
+          );
+          expect(
+            variants.any((q) => q.examStyle && q.difficulty != QuestionDifficulty.basic),
+            isTrue,
+            reason: '$topicId/${concept.id}',
+          );
+        }
+      }
+    }
+  });
+
   test('every question has a valid answer and topic source', () {
     final bank = resources.bank;
     expect(
