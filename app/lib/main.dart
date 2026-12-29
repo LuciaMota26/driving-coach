@@ -7,6 +7,7 @@ import 'app_theme.dart';
 import 'focus_ring.dart';
 import 'progress_controller.dart';
 import 'progress_store.dart';
+import 'progress_widgets.dart';
 import 'syllabus_catalog_screen.dart';
 import 'theme_menu.dart';
 import 'theme_preference.dart';
@@ -110,6 +111,7 @@ class _DrivingCoachAppState extends State<DrivingCoachApp> {
           home: HomeScreen(
             readAsset: widget.readAsset,
             readTopicAsset: widget.readTopicAsset,
+            progressController: widget.progressController,
             themeMode: _themeMode,
             onThemeModeSelected: _selectThemeMode,
           ),
@@ -124,12 +126,14 @@ class HomeScreen extends StatefulWidget {
     super.key,
     this.readAsset,
     this.readTopicAsset,
+    this.progressController,
     required this.themeMode,
     required this.onThemeModeSelected,
   });
 
   final Future<String> Function()? readAsset;
   final Future<String> Function()? readTopicAsset;
+  final ProgressController? progressController;
   final ValueListenable<ThemeMode> themeMode;
   final ValueChanged<ThemeMode> onThemeModeSelected;
 
@@ -152,6 +156,7 @@ class _HomeScreenState extends State<HomeScreen> {
         builder: (BuildContext context) => SyllabusCatalogScreen(
           readAsset: widget.readAsset,
           readTopicAsset: widget.readTopicAsset,
+          progressController: widget.progressController,
           themeMode: widget.themeMode,
           onThemeModeSelected: widget.onThemeModeSelected,
         ),
@@ -195,6 +200,12 @@ class _HomeScreenState extends State<HomeScreen> {
           title: 'Temario',
           subtitle: '38 temas',
           trailing: Icons.arrow_forward,
+          progress: widget.progressController == null
+              ? null
+              : HomeMastery(
+                  key: const ValueKey('home-mastery'),
+                  progress: widget.progressController!,
+                ),
         ),
       ),
     );
@@ -317,12 +328,14 @@ class _HomeTile extends StatelessWidget {
     required this.title,
     required this.subtitle,
     this.trailing,
+    this.progress,
   });
 
   final IconData icon;
   final String title;
   final String subtitle;
   final IconData? trailing;
+  final Widget? progress;
 
   @override
   Widget build(BuildContext context) {
@@ -352,6 +365,7 @@ class _HomeTile extends StatelessWidget {
         ),
         const SizedBox(height: 4),
         Text(subtitle, style: tokens.bodyStyle),
+        if (progress != null) ...[const SizedBox(height: 12), progress!],
       ],
     );
   }

@@ -3,6 +3,8 @@ import 'package:flutter/material.dart';
 
 import 'app_theme.dart';
 import 'focus_ring.dart';
+import 'progress_controller.dart';
+import 'progress_widgets.dart';
 import 'syllabus_catalog.dart';
 import 'theme_menu.dart';
 import 'topic_detail.dart';
@@ -13,12 +15,14 @@ class TopicDetailScreen extends StatefulWidget {
     super.key,
     required this.topic,
     this.readAsset,
+    this.progressController,
     required this.themeMode,
     required this.onThemeModeSelected,
   });
 
   final SyllabusTopic topic;
   final Future<String> Function()? readAsset;
+  final ProgressController? progressController;
   final ValueListenable<ThemeMode> themeMode;
   final ValueChanged<ThemeMode> onThemeModeSelected;
 
@@ -95,6 +99,7 @@ class _TopicDetailScreenState extends State<TopicDetailScreen> {
                 topic: widget.topic,
                 detail: snapshot.data!,
                 controller: _scrollController,
+                progressController: widget.progressController,
               ),
             );
           },
@@ -172,11 +177,13 @@ class _TopicDetailContent extends StatefulWidget {
     required this.topic,
     required this.detail,
     required this.controller,
+    this.progressController,
   });
 
   final SyllabusTopic topic;
   final TopicDetail detail;
   final ScrollController controller;
+  final ProgressController? progressController;
 
   @override
   State<_TopicDetailContent> createState() => _TopicDetailContentState();
@@ -364,6 +371,14 @@ class _TopicDetailContentState extends State<_TopicDetailContent> {
                 child: Text(widget.topic.title, style: tokens.pageTitleStyle),
               ),
               const SizedBox(height: 12),
+              if (widget.progressController != null) ...[
+                TopicMastery(
+                  key: const ValueKey('topic-mastery'),
+                  progress: widget.progressController!,
+                  detail: widget.detail,
+                ),
+                const SizedBox(height: 16),
+              ],
               if (!wide) ...[
                 OutlinedButton(
                   key: const ValueKey('topic-section-selector'),
@@ -422,12 +437,49 @@ class _TopicDetailContentState extends State<_TopicDetailContent> {
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.stretch,
                         children: [
-                          Semantics(
-                            header: true,
-                            child: Text(
-                              concept.heading,
-                              style: tokens.sectionHeadingStyle,
-                            ),
+                          LayoutBuilder(
+                            builder: (context, constraints) {
+                              final heading = Semantics(
+                                header: true,
+                                child: Text(
+                                  concept.heading,
+                                  style: tokens.sectionHeadingStyle,
+                                ),
+                              );
+                              final progress = widget.progressController;
+                              if (progress == null) return heading;
+                              final control = ConceptAssessmentControl(
+                                progress: progress,
+                                conceptKey: (
+                                  topicId: widget.topic.id,
+                                  conceptId: concept.id,
+                                ),
+                                heading: concept.heading,
+                              );
+                              if (constraints.maxWidth >= 500) {
+                                return Row(
+                                  crossAxisAlignment: CrossAxisAlignment.center,
+                                  children: [
+                                    Expanded(child: heading),
+                                    const SizedBox(width: 12),
+                                    ConstrainedBox(
+                                      constraints: const BoxConstraints(
+                                        maxWidth: 240,
+                                      ),
+                                      child: control,
+                                    ),
+                                  ],
+                                );
+                              }
+                              return Column(
+                                crossAxisAlignment: CrossAxisAlignment.start,
+                                children: [
+                                  heading,
+                                  const SizedBox(height: 8),
+                                  control,
+                                ],
+                              );
+                            },
                           ),
                           for (
                             var index = 0;

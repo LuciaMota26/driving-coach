@@ -4,6 +4,8 @@ import 'package:flutter/semantics.dart';
 
 import 'app_theme.dart';
 import 'focus_ring.dart';
+import 'progress_controller.dart';
+import 'progress_widgets.dart';
 import 'syllabus_catalog.dart';
 import 'theme_menu.dart';
 import 'topic_detail.dart';
@@ -14,12 +16,14 @@ class SyllabusCatalogScreen extends StatefulWidget {
     super.key,
     this.readAsset,
     this.readTopicAsset,
+    this.progressController,
     required this.themeMode,
     required this.onThemeModeSelected,
   });
 
   final Future<String> Function()? readAsset;
   final Future<String> Function()? readTopicAsset;
+  final ProgressController? progressController;
   final ValueListenable<ThemeMode> themeMode;
   final ValueChanged<ThemeMode> onThemeModeSelected;
 
@@ -66,6 +70,7 @@ class _SyllabusCatalogScreenState extends State<SyllabusCatalogScreen> {
         builder: (BuildContext context) => TopicDetailScreen(
           topic: topic,
           readAsset: widget.readTopicAsset,
+          progressController: widget.progressController,
           themeMode: widget.themeMode,
           onThemeModeSelected: widget.onThemeModeSelected,
         ),
@@ -119,6 +124,7 @@ class _SyllabusCatalogScreenState extends State<SyllabusCatalogScreen> {
                 controller: _scrollController,
                 topicFocusNodes: _topicFocusNodes,
                 onOpenTopic: _openTopic,
+                progressController: widget.progressController,
               ),
             );
           },
@@ -216,12 +222,14 @@ class _CatalogContent extends StatelessWidget {
     required this.controller,
     required this.topicFocusNodes,
     required this.onOpenTopic,
+    this.progressController,
   });
 
   final List<SyllabusSection> sections;
   final ScrollController controller;
   final Map<int, FocusNode> topicFocusNodes;
   final ValueChanged<SyllabusTopic> onOpenTopic;
+  final ProgressController? progressController;
 
   Widget _sectionCard(int index) {
     return _SectionCard(
@@ -229,6 +237,7 @@ class _CatalogContent extends StatelessWidget {
       index: index,
       topicFocusNodes: topicFocusNodes,
       onOpenTopic: onOpenTopic,
+      progressController: progressController,
     );
   }
 
@@ -261,6 +270,8 @@ class _CatalogContent extends StatelessWidget {
                 ],
               ];
         final List<Widget> children = <Widget>[
+          if (progressController != null)
+            CatalogMasteryNotice(progress: progressController!),
           if (availableTopicIds.length < 38) ...[
             const _CatalogAvailabilityNotice(),
             const SizedBox(height: DrivingCoachSpacing.cardGap),
@@ -317,12 +328,14 @@ class _SectionCard extends StatelessWidget {
     required this.index,
     required this.topicFocusNodes,
     required this.onOpenTopic,
+    this.progressController,
   });
 
   final SyllabusSection section;
   final int index;
   final Map<int, FocusNode> topicFocusNodes;
   final ValueChanged<SyllabusTopic> onOpenTopic;
+  final ProgressController? progressController;
 
   @override
   Widget build(BuildContext context) {
@@ -396,6 +409,7 @@ class _SectionCard extends StatelessWidget {
                   topic: section.topics[i],
                   focusNode: topicFocusNodes[section.topics[i].id],
                   onOpenTopic: onOpenTopic,
+                  progressController: progressController,
                 ),
               ],
             ],
@@ -411,11 +425,13 @@ class _TopicRow extends StatelessWidget {
     required this.topic,
     required this.focusNode,
     required this.onOpenTopic,
+    this.progressController,
   });
 
   final SyllabusTopic topic;
   final FocusNode? focusNode;
   final ValueChanged<SyllabusTopic> onOpenTopic;
+  final ProgressController? progressController;
 
   @override
   Widget build(BuildContext context) {
@@ -448,7 +464,20 @@ class _TopicRow extends StatelessWidget {
             ),
           ),
           const SizedBox(width: DrivingCoachSpacing.lessonNumberGap),
-          Expanded(child: Text(topic.title, style: tokens.bodyStyle)),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(topic.title, style: tokens.bodyStyle),
+                if (progressController != null)
+                  CatalogTopicMastery(
+                    key: ValueKey('catalog-mastery-${topic.id}'),
+                    progress: progressController!,
+                    topicId: topic.id,
+                  ),
+              ],
+            ),
+          ),
           if (actionable) ...<Widget>[
             const SizedBox(width: 8),
             ExcludeSemantics(
