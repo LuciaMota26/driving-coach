@@ -1,0 +1,427 @@
+import 'dart:math' as math;
+
+import 'assessment_history.dart';
+import 'learning_progress.dart';
+import 'question_bank.dart';
+
+class PhaseBudget {
+  const PhaseBudget(this.phase, this.minutes);
+  final StudyPhase phase;
+  final int minutes;
+  Duration get duration => Duration(minutes: minutes);
+}
+
+List<PhaseBudget> allocateStudyTime(int minutes, {int? dueConcepts}) {
+  if (minutes < 15 || minutes > 30) throw RangeError.range(minutes, 15, 30);
+  final simulated = minutes >= 20;
+  final simulation = simulated ? (minutes / 3).round() : 0;
+  final baseline = (minutes / (simulated ? 6 : 3)).round();
+  var recall = baseline;
+  // Null indicates a first diagnostic, not zero weaknesses.
+  if (dueConcepts != null) {
+    if (dueConcepts > baseline) {
+      recall += math.min(2, dueConcepts - baseline);
+    } else if (dueConcepts == 0) {
+      recall--;
+    }
+  }
+  recall = recall.clamp(2, minutes - simulation - 5);
+  return List.unmodifiable([
+    PhaseBudget(StudyPhase.recall, recall),
+    PhaseBudget(StudyPhase.reinforcement, minutes - recall - simulation),
+    if (simulated) PhaseBudget(StudyPhase.simulation, simulation),
+  ]);
+}
+
+bool _isDue(ConceptEvidence evidence, DateTime now) {
+  if (evidence.state == EvidenceState.needsReinforcement) return true;
+  final last = evidence.lastUnaidedAt;
+  if (last == null) return false;
+  final days = evidence.state == EvidenceState.strongEvidence ? 7 : 3;
+  return now.difference(last) >= Duration(days: days);
+}
+
+int _priority(ConceptEvidence evidence, DateTime now) {
+  if (evidence.state == EvidenceState.needsReinforcement) return 0;
+  if (_isDue(evidence, now)) return 1;
+  return switch (evidence.state) {
+    EvidenceState.notAssessed => 2,
+    EvidenceState.consolidating => 3,
+    EvidenceState.strongEvidence => 4,
+    EvidenceState.needsReinforcement => 0,
+  };
+}
+
+/// Interleave contiguous topic bands for a broad initial diagnostic, without
+/// inventing weaknesses or depending on catalog row positions.
+Map<int, int> _spreadTopicOrder(Set<ConceptKey> keys) {
+  final topics = keys.map((k) => k.topicId).toSet().toList()..sort();
+  final groups = List.generate(
+    5,
+    (i) => topics.sublist(i * topics.length ~/ 5, (i + 1) * topics.length ~/ 5),
+  );
+  final order = [
+    for (var index = 0; index < topics.length; index++)
+      for (final group in groups)
+        if (index < group.length) group[index],
+  ];
+  return {for (var i = 0; i < order.length; i++) order[i]: i};
+}
+
+List<StudyQuestion> _rankedQuestions(
+  QuestionBank bank,
+  AssessmentHistory history,
+  DateTime now, {
+  Set<ConceptKey> preferred = const {},
+}) {
+  final evidence = summarizeEvidence(bank, history);
+  final spread = _spreadTopicOrder(bank.coveredConcepts);
+  final keys = evidence.keys.toList()
+    ..sort((a, b) {
+      if (preferred.contains(a) != preferred.contains(b)) {
+        return preferred.contains(a) ? -1 : 1;
+      }
+      final ea = evidence[a]!;
+      final eb = evidence[b]!;
+      final priority = _priority(ea, now).compareTo(_priority(eb, now));
+      if (priority != 0) return priority;
+      final dateA = ea.lastUnaidedAt;
+      final dateB = eb.lastUnaidedAt;
+      if (dateA != null && dateB != null) {
+        final dateOrder = dateA.compareTo(dateB);
+        if (dateOrder != 0) return dateOrder;
+      }
+      final topic =
+          ea.state == EvidenceState.notAssessed &&
+              eb.state == EvidenceState.notAssessed
+          ? spread[a.topicId]!.compareTo(spread[b.topicId]!)
+          : a.topicId.compareTo(b.topicId);
+      return topic != 0 ? topic : a.conceptId.compareTo(b.conceptId);
+    });
+  final lastQuestionUse = <String, DateTime>{};
+  for (final attempt in history) {
+    if (bank.byId[attempt.questionId]?.concept == attempt.concept) {
+      lastQuestionUse[attempt.questionId] = attempt.answeredAt;
+    }
+  }
+  final queues = [
+    for (final key in keys)
+      bank.forConcept(key).toList()..sort((a, b) {
+        final lastA = lastQuestionUse[a.id];
+        final lastB = lastQuestionUse[b.id];
+        if ((lastA == null) != (lastB == null)) return lastA == null ? -1 : 1;
+        if (lastA != null && lastB != null) {
+          final date = lastA.compareTo(lastB);
+          if (date != 0) return date;
+        }
+        if (a.examStyle != b.examStyle) return a.examStyle ? 1 : -1;
+        return a.id.compareTo(b.id);
+      }),
+  ];
+  // Prefer one variant per concept before revisiting another variant.
+  return [
+    for (var index = 0; index < bank.questions.length; index++)
+      for (final queue in queues)
+        if (index < queue.length) queue[index],
+  ];
+}
+
+/// Approximate effort, including time to read feedback (and the learning block
+/// during reinforcement), not a per-question deadline.
+int estimatedQuestionSeconds(StudyQuestion question, StudyPhase phase) {
+  final answer = switch (question.format) {
+    QuestionFormat.singleChoice => 45,
+    QuestionFormat.multipleSelect => 60,
+    QuestionFormat.matching || QuestionFormat.ordering => 75,
+  };
+  return phase == StudyPhase.reinforcement ? answer + 60 : answer;
+}
+
+List<StudyQuestion> _pick(
+  Iterable<StudyQuestion> candidates,
+  PhaseBudget budget,
+  int limit,
+) {
+  var remaining = budget.duration.inSeconds;
+  final selected = <StudyQuestion>[];
+  for (final q in candidates) {
+    if (selected.length >= limit) break;
+    final cost = estimatedQuestionSeconds(q, budget.phase);
+    if (cost > remaining) continue;
+    selected.add(q);
+    remaining -= cost;
+  }
+  return selected;
+}
+
+class PlannedPhase {
+  PlannedPhase(this.budget, Iterable<StudyQuestion> questions)
+    : questions = List.unmodifiable(questions);
+  final PhaseBudget budget;
+  final List<StudyQuestion> questions;
+  StudyPhase get phase => budget.phase;
+}
+
+class SessionPlan {
+  SessionPlan._(
+    this.minutes,
+    List<PlannedPhase> phases,
+    this.bank,
+    AssessmentHistory history,
+    this.preparedAt,
+  ) : phases = List.unmodifiable(phases),
+      history = List.unmodifiable(history);
+  final int minutes;
+  final List<PlannedPhase> phases;
+  final QuestionBank bank;
+  final AssessmentHistory history;
+  final DateTime preparedAt;
+  Duration get target => Duration(minutes: minutes);
+  int get assessableConcepts => bank.coveredConcepts.length;
+}
+
+/// Reserve simulation variants before finalizing recall, and keep a nonempty
+/// reinforcement pool. A required phase is never silently omitted.
+SessionPlan prepareStudySession({
+  required int minutes,
+  required QuestionBank bank,
+  required AssessmentHistory history,
+  required DateTime now,
+}) {
+  final evidence = summarizeEvidence(bank, history);
+  final hasUnaided = evidence.values.any((e) => e.lastUnaidedAt != null);
+  final due = hasUnaided
+      ? evidence.values.where((e) => _isDue(e, now)).length
+      : null;
+  final budgets = allocateStudyTime(minutes, dueConcepts: due);
+  final ranked = _rankedQuestions(bank, history, now);
+  if (ranked.length < budgets.length) {
+    throw const FormatException('Insufficient questions for requested phases.');
+  }
+  final recallPreview = _pick(ranked, budgets[0], ranked.length - 1);
+  final recallConcepts = recallPreview.map((q) => q.concept).toSet();
+  final examCandidates = ranked.where((q) => q.examStyle).toList();
+  // Leave alternative variants for recall errors to be reinforced. Prefer
+  // other concepts for simulation, but never invent questions if pool is small.
+  final simulationOrder = [
+    ...examCandidates.where((q) => !recallConcepts.contains(q.concept)),
+    ...examCandidates.where((q) => recallConcepts.contains(q.concept)),
+  ];
+  final simulation = budgets.length == 3
+      ? _pick(simulationOrder, budgets[2], ranked.length - 2)
+      : <StudyQuestion>[];
+  if (budgets.length == 3 && simulation.isEmpty) {
+    throw const FormatException('No valid simulation questions.');
+  }
+  final reserved = simulation.map((q) => q.id).toSet();
+  final recallPool = ranked.where((q) => !reserved.contains(q.id)).toList();
+  final recall = _pick(recallPool, budgets[0], recallPool.length - 1);
+  reserved.addAll(recall.map((q) => q.id));
+  final reinforcement = _pick(
+    ranked.where((q) => !reserved.contains(q.id)),
+    budgets[1],
+    ranked.length,
+  );
+  if (recall.isEmpty || reinforcement.isEmpty) {
+    throw const FormatException('Insufficient practice questions.');
+  }
+  return SessionPlan._(
+    minutes,
+    [
+      PlannedPhase(budgets[0], recall),
+      PlannedPhase(budgets[1], reinforcement),
+      if (simulation.isNotEmpty) PlannedPhase(budgets[2], simulation),
+    ],
+    bank,
+    history,
+    now,
+  );
+}
+
+class PhaseResult {
+  const PhaseResult({
+    required this.correct,
+    required this.incorrect,
+    required this.unanswered,
+  });
+  final int correct;
+  final int incorrect;
+  final int unanswered;
+  int get answered => correct + incorrect;
+}
+
+class SessionRecap {
+  SessionRecap({
+    required this.elapsed,
+    required Iterable<StudyPhase> completedPhases,
+    required Map<StudyPhase, PhaseResult> results,
+    required Iterable<ConceptKey> weakConcepts,
+  }) : completedPhases = List.unmodifiable(completedPhases),
+       results = Map.unmodifiable(results),
+       weakConcepts = Set.unmodifiable(weakConcepts);
+  final Duration elapsed;
+  final List<StudyPhase> completedPhases;
+  final Map<StudyPhase, PhaseResult> results;
+  final Set<ConceptKey> weakConcepts;
+}
+
+/// In-memory run state. The answer is recorded only after the history controller
+/// confirms it was saved. UI may show feedback before calling advance().
+class StudySession {
+  StudySession({
+    required this.id,
+    required this.plan,
+    Duration Function()? monotonicNow,
+  }) : _now = monotonicNow ?? _stopwatchClock(),
+       _phases = List.of(plan.phases) {
+    if (!validStudyId(id)) throw const FormatException('Invalid session ID.');
+    _started = _now();
+  }
+
+  static Duration Function() _stopwatchClock() {
+    final watch = Stopwatch()..start();
+    return () => watch.elapsed;
+  }
+
+  final String id;
+  final SessionPlan plan;
+  final Duration Function() _now;
+  final List<PlannedPhase> _phases;
+  final _answers = <String, AssessmentAttempt>{};
+  final _exposed = <String>{};
+  final _completed = <StudyPhase>[];
+  late final Duration _started;
+  Duration _pauseTotal = Duration.zero;
+  Duration? _pauseStarted;
+  Duration? _finishedElapsed;
+  Duration _phaseStarted = Duration.zero;
+  int _phaseIndex = 0;
+  int _questionIndex = 0;
+
+  bool get paused => _pauseStarted != null && !finished;
+  bool get finished => _finishedElapsed != null;
+  Duration get elapsed =>
+      _finishedElapsed ?? (_pauseStarted ?? _now()) - _started - _pauseTotal;
+  Duration get phaseElapsed => elapsed - _phaseStarted;
+  List<PlannedPhase> get phases => List.unmodifiable(_phases);
+  PlannedPhase get currentPhase => _phases[_phaseIndex];
+  StudyQuestion? get currentQuestion =>
+      finished ? null : currentPhase.questions[_questionIndex];
+  int get questionPosition => _questionIndex + 1;
+  int get phasePosition => _phaseIndex + 1;
+  AssessmentAttempt? get currentOutcome => _answers[currentQuestion?.id];
+  bool get phaseTargetReached => phaseElapsed >= currentPhase.budget.duration;
+
+  void pause() {
+    if (!finished && !paused) _pauseStarted = _now();
+  }
+
+  void resume() {
+    if (!paused) return;
+    _pauseTotal += _now() - _pauseStarted!;
+    _pauseStarted = null;
+  }
+
+  void record(AssessmentAttempt attempt) {
+    final q = currentQuestion;
+    if (paused ||
+        q == null ||
+        currentOutcome != null ||
+        attempt.sessionId != id ||
+        attempt.questionId != q.id ||
+        attempt.concept != q.concept ||
+        attempt.phase != currentPhase.phase) {
+      throw StateError(
+        'Attempt does not match the current unanswered question.',
+      );
+    }
+    _answers[q.id] = attempt;
+  }
+
+  /// Call after feedback or an explicit skip; skipped questions are not evidence.
+  void advance() {
+    if (finished || paused) return;
+    _exposed.add(currentQuestion!.id);
+    final targetReached = elapsed >= plan.target;
+    final phaseEnd =
+        phaseTargetReached ||
+        _questionIndex + 1 >= currentPhase.questions.length;
+    if (phaseEnd) _completed.add(currentPhase.phase);
+    if (targetReached || (phaseEnd && _phaseIndex + 1 >= _phases.length)) {
+      finish();
+      return;
+    }
+    if (!phaseEnd) {
+      _questionIndex++;
+      return;
+    }
+    _phaseIndex++;
+    _questionIndex = 0;
+    _phaseStarted = elapsed;
+    if (currentPhase.phase == StudyPhase.reinforcement) _prepareReinforcement();
+  }
+
+  void _prepareReinforcement() {
+    final mistakes = _answers.values
+        .where((a) => a.phase == StudyPhase.recall && !a.correct)
+        .map((a) => a.concept)
+        .toSet();
+    final reserved = {
+      ..._exposed,
+      ..._answers.keys,
+      for (final phase in _phases.where(
+        (p) => p.phase == StudyPhase.simulation,
+      ))
+        for (final q in phase.questions) q.id,
+    };
+    final ranked = _rankedQuestions(
+      plan.bank,
+      [...plan.history, ..._answers.values],
+      plan.preparedAt,
+      preferred: mistakes,
+    );
+    final questions = _pick(
+      ranked.where((q) => !reserved.contains(q.id)),
+      currentPhase.budget,
+      ranked.length,
+    );
+    // The preflight plan guaranteed a nonempty reserved reinforcement pool.
+    if (questions.isEmpty) {
+      throw StateError('No remaining reinforcement questions.');
+    }
+    _phases[_phaseIndex] = PlannedPhase(currentPhase.budget, questions);
+  }
+
+  void finish() {
+    if (finished) return;
+    _finishedElapsed = elapsed;
+    _pauseStarted = null;
+  }
+
+  SessionRecap recap() {
+    if (!finished) {
+      throw StateError('Finish the session before requesting its recap.');
+    }
+    // Do not count unstarted phases as unanswered; they were not reached.
+    final started = _phases.take(_phaseIndex + 1);
+    final results = <StudyPhase, PhaseResult>{};
+    for (final phase in started) {
+      final answers = _answers.values.where((a) => a.phase == phase.phase);
+      final correct = answers.where((a) => a.correct).length;
+      final incorrect = answers.length - correct;
+      results[phase.phase] = PhaseResult(
+        correct: correct,
+        incorrect: incorrect,
+        unanswered: phase.questions.length - correct - incorrect,
+      );
+    }
+    return SessionRecap(
+      elapsed: elapsed,
+      completedPhases: _completed,
+      results: results,
+      weakConcepts: _answers.values
+          .where((a) => !a.correct)
+          .map((a) => a.concept),
+    );
+  }
+}

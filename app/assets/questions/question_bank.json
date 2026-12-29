@@ -1,0 +1,2520 @@
+{
+  "version": 1,
+  "questions": [
+    {
+      "id": "t01-exam",
+      "topicId": 1,
+      "conceptId": "usuarios-conductor",
+      "format": "singleChoice",
+      "prompt": "En una clase práctica, el coche tiene dobles mandos. ¿Quién se considera conductor a efectos legales?",
+      "items": [
+        {
+          "id": "a",
+          "text": "El alumno siempre"
+        },
+        {
+          "id": "b",
+          "text": "Quien está a cargo de los mandos adicionales"
+        },
+        {
+          "id": "c",
+          "text": "El titular del coche"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "En vehículos de enseñanza con dobles mandos, la condición de conductor corresponde a quien tiene a su cargo los mandos adicionales.",
+      "sourceId": "boe-anexo-i",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722&p=20260626&tn=1#ani",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t01-practice",
+      "topicId": 1,
+      "conceptId": "usuarios-conductor",
+      "format": "multipleSelect",
+      "prompt": "¿En qué situaciones se tiene la condición de conductor? Selecciona todas las correctas.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Gobernar una bicicleta en marcha"
+        },
+        {
+          "id": "b",
+          "text": "Tener a cargo animales que circulan por la vía"
+        },
+        {
+          "id": "c",
+          "text": "Viajar como pasajero"
+        },
+        {
+          "id": "d",
+          "text": "Ser propietario de un coche aparcado"
+        }
+      ],
+      "answer": [
+        "a",
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "La condición depende de gobernar un vehículo o tener a cargo animales, no de la propiedad ni de viajar dentro.",
+      "sourceId": "boe-anexo-i",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722&p=20260626&tn=1#ani",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t02-exam",
+      "topicId": 2,
+      "conceptId": "permiso-requisitos",
+      "format": "singleChoice",
+      "prompt": "Tu permiso está caducado. ¿Puedes conducir un turismo por tenerlo físicamente en la cartera?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, dentro de tu localidad"
+        },
+        {
+          "id": "b",
+          "text": "Sí, si el coche está asegurado"
+        },
+        {
+          "id": "c",
+          "text": "No, necesitas un permiso en vigor"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "Para conducir se exige la autorización válida correspondiente; llevar un documento caducado no basta.",
+      "sourceId": "conductores",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t02-practice",
+      "topicId": 2,
+      "conceptId": "permiso-requisitos",
+      "format": "multipleSelect",
+      "prompt": "Antes de conducir un vehículo por primera vez, ¿qué debes comprobar respecto de tu permiso?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Que autoriza esa clase de vehículo"
+        },
+        {
+          "id": "b",
+          "text": "Que está en vigor"
+        },
+        {
+          "id": "c",
+          "text": "Que tiene el mismo domicilio que el coche"
+        },
+        {
+          "id": "d",
+          "text": "Que lo has obtenido en la provincia donde conduces"
+        }
+      ],
+      "answer": [
+        "a",
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "La clase autorizada y la vigencia determinan si el permiso habilita para conducir.",
+      "sourceId": "conductores",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t03-exam",
+      "topicId": 3,
+      "conceptId": "control-atencion",
+      "format": "singleChoice",
+      "prompt": "El navegador solicita introducir una nueva dirección mientras circulas. ¿Qué debes hacer?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Introducirla con una mano"
+        },
+        {
+          "id": "b",
+          "text": "Detenerte en un lugar permitido y seguro antes de manipularlo"
+        },
+        {
+          "id": "c",
+          "text": "Mirarlo solo en rectas"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Manipular el navegador durante la marcha distrae y compromete el control; configura la ruta antes de salir o tras detenerte con seguridad.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t03-practice",
+      "topicId": 3,
+      "conceptId": "control-atencion",
+      "format": "multipleSelect",
+      "prompt": "¿Qué condiciones ayudan a conservar el control y la atención al conducir?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Colocar objetos sin que limiten la visión"
+        },
+        {
+          "id": "b",
+          "text": "Mantener una postura que permita manejar los mandos"
+        },
+        {
+          "id": "c",
+          "text": "Leer mensajes cuando el tráfico es escaso"
+        },
+        {
+          "id": "d",
+          "text": "Conservar la atención en la circulación"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "d"
+      ],
+      "examStyle": false,
+      "explanation": "La libertad de movimientos, la visión y la atención permanente son obligaciones básicas.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t04-exam",
+      "topicId": 4,
+      "conceptId": "derecha",
+      "format": "singleChoice",
+      "prompt": "En una carretera convencional de doble sentido y un carril por sentido, sin obstáculos, ¿por dónde circulas normalmente?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Por el carril derecho"
+        },
+        {
+          "id": "b",
+          "text": "Por el centro de ambos carriles"
+        },
+        {
+          "id": "c",
+          "text": "Por el izquierdo cuando no ves coches"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La circulación normal se hace por la derecha y dentro del carril correspondiente.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t04-practice",
+      "topicId": 4,
+      "conceptId": "derecha",
+      "format": "multipleSelect",
+      "prompt": "En una calzada de doble sentido, tres carriles delimitados por líneas discontinuas y sin señal que disponga otra cosa, ¿para qué puede usarse el carril central?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Adelantar"
+        },
+        {
+          "id": "b",
+          "text": "Circular permanentemente"
+        },
+        {
+          "id": "c",
+          "text": "Realizar un cambio de dirección a la izquierda"
+        },
+        {
+          "id": "d",
+          "text": "Estacionar"
+        }
+      ],
+      "answer": [
+        "a",
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "El carril central se reserva para adelantar y cambiar de dirección a la izquierda; no es un carril de circulación habitual.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t05-exam",
+      "topicId": 5,
+      "conceptId": "placas",
+      "format": "singleChoice",
+      "prompt": "¿Dónde debe llevar sus placas de matrícula un turismo ordinario?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Solo detrás"
+        },
+        {
+          "id": "b",
+          "text": "Solo delante"
+        },
+        {
+          "id": "c",
+          "text": "Delante y detrás"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El turismo ordinario lleva una matrícula delantera y otra trasera; deben ser legibles.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t05-practice",
+      "topicId": 5,
+      "conceptId": "placas",
+      "format": "matching",
+      "prompt": "Relaciona cada vehículo con su configuración normal de matrícula.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Turismo"
+        },
+        {
+          "id": "b",
+          "text": "Motocicleta"
+        },
+        {
+          "id": "c",
+          "text": "Ciclomotor"
+        }
+      ],
+      "answer": {
+        "a": "c",
+        "b": "b",
+        "c": "a"
+      },
+      "examStyle": false,
+      "explanation": "Turismo: dos placas blancas; motocicleta: trasera blanca; ciclomotor: trasera amarilla.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826&p=20260626&tn=1",
+      "reviewDate": "2026-12-29",
+      "targets": [
+        {
+          "id": "a",
+          "text": "Una placa trasera amarilla"
+        },
+        {
+          "id": "b",
+          "text": "Una placa trasera blanca"
+        },
+        {
+          "id": "c",
+          "text": "Dos placas blancas"
+        }
+      ]
+    },
+    {
+      "id": "t06-exam",
+      "topicId": 6,
+      "conceptId": "resistencias",
+      "format": "singleChoice",
+      "prompt": "Tras volver de vacaciones, dejas instalada una baca vacía que no vas a utilizar. ¿Qué conviene hacer?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Retirarla para reducir resistencia aerodinámica"
+        },
+        {
+          "id": "b",
+          "text": "Mantenerla para evitar gastar combustible"
+        },
+        {
+          "id": "c",
+          "text": "Aumentar la velocidad para compensar su peso"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Una baca innecesaria aumenta la resistencia al aire y, por tanto, el consumo.",
+      "sourceId": "dgt",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/conviertete-en-un-buen-conductor/consejos-generales/conduccion-eficiente/index.html",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t06-practice",
+      "topicId": 6,
+      "conceptId": "resistencias",
+      "format": "multipleSelect",
+      "prompt": "¿Qué factores suelen aumentar innecesariamente el consumo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Neumáticos con presión inferior a la recomendada"
+        },
+        {
+          "id": "b",
+          "text": "Aceleraciones bruscas repetidas"
+        },
+        {
+          "id": "c",
+          "text": "Equipaje pesado que no necesitas"
+        },
+        {
+          "id": "d",
+          "text": "Retirar accesorios exteriores innecesarios"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "La resistencia a la rodadura, la carga y los cambios bruscos de velocidad aumentan el gasto energético.",
+      "sourceId": "dgt",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/conviertete-en-un-buen-conductor/consejos-generales/conduccion-eficiente/index.html",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t07-exam",
+      "topicId": 7,
+      "conceptId": "vehiculo",
+      "format": "singleChoice",
+      "prompt": "Vas a iniciar un viaje largo y observas que una luz obligatoria no funciona. ¿Qué es lo adecuado?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Salir y arreglarla al llegar"
+        },
+        {
+          "id": "b",
+          "text": "Repararla antes de iniciar el viaje"
+        },
+        {
+          "id": "c",
+          "text": "Viajar solo por carreteras conocidas"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La comprobación previa del alumbrado y demás elementos de seguridad evita iniciar el viaje con deficiencias.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t07-practice",
+      "topicId": 7,
+      "conceptId": "vehiculo",
+      "format": "multipleSelect",
+      "prompt": "¿Qué elementos revisarías antes de un viaje para conservar una buena visibilidad?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Estado de los limpiaparabrisas"
+        },
+        {
+          "id": "b",
+          "text": "Funcionamiento de las luces"
+        },
+        {
+          "id": "c",
+          "text": "Limpieza de los cristales"
+        },
+        {
+          "id": "d",
+          "text": "Color de las fundas de los asientos"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "Cristales, limpiaparabrisas y alumbrado influyen directamente en la visibilidad.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t08-exam",
+      "topicId": 8,
+      "conceptId": "plazas",
+      "format": "singleChoice",
+      "prompt": "Un turismo tiene cinco plazas autorizadas, conductor incluido. ¿Puede transportar cinco pasajeros además del conductor?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, si el trayecto es corto"
+        },
+        {
+          "id": "b",
+          "text": "Sí, si uno es menor"
+        },
+        {
+          "id": "c",
+          "text": "No, superaría las plazas autorizadas"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "Las plazas autorizadas incluyen al conductor; no se pueden añadir pasajeros por compartir asiento.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t08-practice",
+      "topicId": 8,
+      "conceptId": "plazas",
+      "format": "multipleSelect",
+      "prompt": "¿Qué debes respetar al transportar personas?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Número de plazas autorizadas"
+        },
+        {
+          "id": "b",
+          "text": "Masa máxima autorizada"
+        },
+        {
+          "id": "c",
+          "text": "Uso de los sistemas de retención exigidos"
+        },
+        {
+          "id": "d",
+          "text": "Permitir que alguien viaje en el maletero si queda espacio"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "Las personas deben ocupar plazas autorizadas, cumplir las reglas de retención y no provocar que se supere la masa autorizada.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t09-exam",
+      "topicId": 9,
+      "conceptId": "orden",
+      "format": "singleChoice",
+      "prompt": "En el acceso de la imagen, el semáforo funciona con luz verde y hay una señal vertical de STOP. Si el cruce está libre y no hay un agente, ¿qué señal prevalece?",
+      "items": [
+        {
+          "id": "a",
+          "text": "La marca vial"
+        },
+        {
+          "id": "b",
+          "text": "El semáforo"
+        },
+        {
+          "id": "c",
+          "text": "La señal vertical"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Los semáforos tienen prioridad sobre las señales verticales. La luz verde permite pasar si se cumplen las demás condiciones de seguridad.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29",
+      "image": "assets/questions/cruce-semaforo.png",
+      "imageDescription": "Semáforo con luz verde encendida y señal octogonal STOP en el mismo acceso."
+    },
+    {
+      "id": "t09-practice",
+      "topicId": 9,
+      "conceptId": "orden",
+      "format": "ordering",
+      "prompt": "Ordena estas señales de mayor a menor prioridad.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Señales verticales"
+        },
+        {
+          "id": "b",
+          "text": "Órdenes de agentes"
+        },
+        {
+          "id": "c",
+          "text": "Marcas viales"
+        },
+        {
+          "id": "d",
+          "text": "Semáforos"
+        },
+        {
+          "id": "e",
+          "text": "Señalización circunstancial que modifica el régimen normal"
+        }
+      ],
+      "answer": [
+        "b",
+        "e",
+        "d",
+        "a",
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "Las órdenes de agentes prevalecen; después la señalización circunstancial, los semáforos, las señales verticales y las marcas viales.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t10-exam",
+      "topicId": 10,
+      "conceptId": "formas",
+      "format": "singleChoice",
+      "prompt": "¿Qué tipo de indicación transmite normalmente la señal circular azul de la imagen?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Advertencia de peligro"
+        },
+        {
+          "id": "b",
+          "text": "Obligación"
+        },
+        {
+          "id": "c",
+          "text": "Prohibición"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Las señales circulares azules con símbolo blanco del grupo de obligación indican una conducta obligatoria.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-29",
+      "image": "assets/questions/senal-obligacion.png",
+      "imageDescription": "Señal circular azul con flecha blanca vertical hacia arriba."
+    },
+    {
+      "id": "t10-practice",
+      "topicId": 10,
+      "conceptId": "formas",
+      "format": "matching",
+      "prompt": "Relaciona estas formas características con su significado.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Octógono rojo"
+        },
+        {
+          "id": "b",
+          "text": "Triángulo invertido con borde rojo"
+        },
+        {
+          "id": "c",
+          "text": "Triángulo con punta hacia arriba y borde rojo"
+        }
+      ],
+      "answer": {
+        "a": "b",
+        "b": "c",
+        "c": "a"
+      },
+      "examStyle": false,
+      "explanation": "STOP tiene forma octogonal; ceda el paso, triangular invertida; el triángulo con borde rojo y punta superior suele advertir peligro.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-29",
+      "targets": [
+        {
+          "id": "a",
+          "text": "Advertencia de peligro"
+        },
+        {
+          "id": "b",
+          "text": "Detención obligatoria (STOP)"
+        },
+        {
+          "id": "c",
+          "text": "Ceda el paso"
+        }
+      ]
+    },
+    {
+      "id": "t11-exam",
+      "topicId": 11,
+      "conceptId": "continuas",
+      "format": "singleChoice",
+      "prompt": "Circulas junto a la línea continua del conjunto de marcas de la imagen. ¿Puedes cruzarla para un adelantamiento ordinario a un turismo en marcha?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, porque hay una línea discontinua al otro lado"
+        },
+        {
+          "id": "b",
+          "text": "No, debes respetar la línea más próxima a ti"
+        },
+        {
+          "id": "c",
+          "text": "Sí, si nadie viene de frente"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Cuando una continua y una discontinua están adosadas, el conductor atiende a la marca situada de su lado, sin perjuicio de las excepciones reglamentarias.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29",
+      "image": "assets/questions/marca-mixta.png",
+      "imageDescription": "Vehículo en el carril derecho, junto a una línea continua; a la izquierda de esta hay una línea discontinua."
+    },
+    {
+      "id": "t11-practice",
+      "topicId": 11,
+      "conceptId": "continuas",
+      "format": "multipleSelect",
+      "prompt": "En condiciones normales y sin excepciones reglamentarias, ¿qué significa una marca longitudinal continua entre carriles?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No se debe atravesar"
+        },
+        {
+          "id": "b",
+          "text": "No se debe circular sobre ella"
+        },
+        {
+          "id": "c",
+          "text": "Permite cambiar de carril si se señaliza"
+        },
+        {
+          "id": "d",
+          "text": "Puede separar sentidos de circulación"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "d"
+      ],
+      "examStyle": false,
+      "explanation": "Una línea continua no debe atravesarse ni pisarse en circulación ordinaria; puede separar carriles y sentidos.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t12-exam",
+      "topicId": 12,
+      "conceptId": "colores",
+      "format": "singleChoice",
+      "prompt": "El semáforo cambia a amarillo fijo y puedes detenerte con seguridad. ¿Qué debes hacer?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Acelerar para pasar"
+        },
+        {
+          "id": "b",
+          "text": "Detenerte"
+        },
+        {
+          "id": "c",
+          "text": "Continuar siempre que el rojo todavía no esté encendido"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "El amarillo fijo exige detenerse, salvo cuando ya no pueda hacerse en condiciones de seguridad.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t12-practice",
+      "topicId": 12,
+      "conceptId": "colores",
+      "format": "matching",
+      "prompt": "Relaciona cada luz circular fija con la actuación que corresponde.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Roja"
+        },
+        {
+          "id": "b",
+          "text": "Amarilla"
+        },
+        {
+          "id": "c",
+          "text": "Verde con cruce bloqueado"
+        }
+      ],
+      "answer": {
+        "a": "c",
+        "b": "b",
+        "c": "a"
+      },
+      "examStyle": false,
+      "explanation": "El rojo prohíbe pasar, el amarillo fijo exige parar salvo excepción de seguridad y el verde no justifica bloquear la intersección.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29",
+      "targets": [
+        {
+          "id": "a",
+          "text": "No entrar al cruce aunque exista permiso de paso"
+        },
+        {
+          "id": "b",
+          "text": "Detenerse salvo imposibilidad de hacerlo con seguridad"
+        },
+        {
+          "id": "c",
+          "text": "No rebasar el semáforo"
+        }
+      ]
+    },
+    {
+      "id": "t13-exam",
+      "topicId": 13,
+      "conceptId": "lateral",
+      "format": "singleChoice",
+      "prompt": "Señalizas con el intermitente para cambiar al carril izquierdo. ¿Tienes prioridad por haberlo activado?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, desde que se enciende"
+        },
+        {
+          "id": "b",
+          "text": "Sí, si lo activas con suficiente tiempo"
+        },
+        {
+          "id": "c",
+          "text": "No; debes comprobar que puedes hacer la maniobra sin interferir"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El intermitente avisa de tu intención; no concede prioridad ni sustituye la observación.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t13-practice",
+      "topicId": 13,
+      "conceptId": "lateral",
+      "format": "multipleSelect",
+      "prompt": "¿Qué actuaciones forman parte de una señalización lateral correcta?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Avisar con suficiente antelación"
+        },
+        {
+          "id": "b",
+          "text": "Mantener la señal durante el desplazamiento lateral"
+        },
+        {
+          "id": "c",
+          "text": "Considerar que los demás deben ceder por ver el intermitente"
+        },
+        {
+          "id": "d",
+          "text": "Dejar de señalizar al finalizar la maniobra"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "d"
+      ],
+      "examStyle": false,
+      "explanation": "Se anuncia la maniobra con antelación, se mantiene durante su ejecución y se cancela al terminar.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t14-exam",
+      "topicId": 14,
+      "conceptId": "obras",
+      "format": "singleChoice",
+      "prompt": "En una obra, las marcas temporales contradicen las marcas blancas habituales. No hay un agente que indique otra cosa. ¿Qué debes seguir?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Las marcas temporales"
+        },
+        {
+          "id": "b",
+          "text": "Las blancas porque son permanentes"
+        },
+        {
+          "id": "c",
+          "text": "La trayectoria más corta"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La señalización circunstancial que modifica el régimen normal prevalece sobre las marcas habituales.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t14-practice",
+      "topicId": 14,
+      "conceptId": "obras",
+      "format": "multipleSelect",
+      "prompt": "En un tramo señalizado por obras, ¿qué actuaciones son correctas?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Adaptarse al trazado temporal indicado"
+        },
+        {
+          "id": "b",
+          "text": "Obedecer las órdenes del agente que regula el paso"
+        },
+        {
+          "id": "c",
+          "text": "Ignorar las señales provisionales si conoces la vía"
+        },
+        {
+          "id": "d",
+          "text": "Seguir el itinerario antiguo aunque esté cerrado"
+        }
+      ],
+      "answer": [
+        "a",
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "Las órdenes de agentes tienen prioridad y la señalización circunstancial adapta temporalmente la circulación.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t15-exam",
+      "topicId": 15,
+      "conceptId": "conceptos",
+      "format": "singleChoice",
+      "prompt": "La velocidad máxima señalizada es 90 km/h, pero hay niebla intensa. ¿Es suficiente no superar 90?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, es siempre una velocidad segura"
+        },
+        {
+          "id": "b",
+          "text": "No, también debes adaptar la velocidad a la visibilidad"
+        },
+        {
+          "id": "c",
+          "text": "Sí, si el vehículo es nuevo"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "El límite máximo no es una velocidad recomendada en toda circunstancia; se debe poder detener el vehículo dentro del campo de visión.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t15-practice",
+      "topicId": 15,
+      "conceptId": "conceptos",
+      "format": "multipleSelect",
+      "prompt": "¿Qué circunstancias pueden obligar a circular por debajo del límite máximo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Visibilidad reducida"
+        },
+        {
+          "id": "b",
+          "text": "Calzada deslizante"
+        },
+        {
+          "id": "c",
+          "text": "Presencia de usuarios vulnerables en un tramo peligroso"
+        },
+        {
+          "id": "d",
+          "text": "Que el límite se indique en una señal nueva en lugar de antigua"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "La velocidad se adapta a la visibilidad, estado de la vía y condiciones del tráfico.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t16-exam",
+      "topicId": 16,
+      "conceptId": "asiento",
+      "format": "singleChoice",
+      "prompt": "Después de cambiar mucho la posición del asiento, ¿qué deberías hacer con los retrovisores?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Reajustarlos desde la nueva postura"
+        },
+        {
+          "id": "b",
+          "text": "No tocarlos, pues la orientación de la carretera no cambia"
+        },
+        {
+          "id": "c",
+          "text": "Ajustarlos únicamente mientras vas circulando"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La posición de los ojos cambia con el asiento: reajusta los espejos antes de circular.",
+      "sourceId": "postura",
+      "sourceUrl": "https://revista.dgt.es/es/educacion-formacion-old/conducir-mejor/2019/1001CM-Posicion-conductor.shtml",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t16-practice",
+      "topicId": 16,
+      "conceptId": "asiento",
+      "format": "multipleSelect",
+      "prompt": "¿Qué características corresponden a una postura segura al volante?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Alcanzar los pedales sin estirar completamente las piernas"
+        },
+        {
+          "id": "b",
+          "text": "Mantener los brazos ligeramente flexionados"
+        },
+        {
+          "id": "c",
+          "text": "Conducir con el respaldo casi tumbado"
+        },
+        {
+          "id": "d",
+          "text": "Ajustar el reposacabezas a la cabeza"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "d"
+      ],
+      "examStyle": false,
+      "explanation": "Una postura estable permite manejar mandos, protege en caso de impacto y evita alcances forzados.",
+      "sourceId": "postura",
+      "sourceUrl": "https://revista.dgt.es/es/educacion-formacion-old/conducir-mejor/2019/1001CM-Posicion-conductor.shtml",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t17-exam",
+      "topicId": 17,
+      "conceptId": "campo",
+      "format": "singleChoice",
+      "prompt": "Un soporte de teléfono tapa parte de la zona del parabrisas por la que ves a los peatones. ¿Qué debes hacer?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Dejarlo si el teléfono está apagado"
+        },
+        {
+          "id": "b",
+          "text": "Reubicarlo antes de conducir para no limitar la visión"
+        },
+        {
+          "id": "c",
+          "text": "Usar el teléfono solo en semáforos"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "El conductor debe conservar un campo de visión adecuado, independientemente de que el dispositivo esté encendido.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t17-practice",
+      "topicId": 17,
+      "conceptId": "campo",
+      "format": "multipleSelect",
+      "prompt": "¿Qué prácticas mantienen libre el campo de visión?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Retirar objetos que obstaculicen el parabrisas"
+        },
+        {
+          "id": "b",
+          "text": "Conservar limpios los cristales"
+        },
+        {
+          "id": "c",
+          "text": "Colgar accesorios voluminosos delante del conductor"
+        },
+        {
+          "id": "d",
+          "text": "Eliminar el vaho antes de circular"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "d"
+      ],
+      "examStyle": false,
+      "explanation": "La limpieza y la ausencia de obstáculos aseguran que puedas observar la circulación.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t18-exam",
+      "topicId": 18,
+      "conceptId": "delanteras",
+      "format": "singleChoice",
+      "prompt": "¿De qué color son las luces delanteras de posición de un turismo ordinario?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Rojas"
+        },
+        {
+          "id": "b",
+          "text": "Verdes"
+        },
+        {
+          "id": "c",
+          "text": "Blancas"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "En un turismo, las luces de posición delanteras son blancas; las traseras son rojas.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t18-practice",
+      "topicId": 18,
+      "conceptId": "delanteras",
+      "format": "matching",
+      "prompt": "Relaciona cada alumbrado delantero con su función.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Luz de posición"
+        },
+        {
+          "id": "b",
+          "text": "Luz de cruce"
+        },
+        {
+          "id": "c",
+          "text": "Luz de carretera"
+        }
+      ],
+      "answer": {
+        "a": "b",
+        "b": "c",
+        "c": "a"
+      },
+      "examStyle": false,
+      "explanation": "La posición identifica la presencia; cruce y carretera iluminan con alcances distintos.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826",
+      "reviewDate": "2026-12-29",
+      "targets": [
+        {
+          "id": "a",
+          "text": "Iluminar a larga distancia cuando no deslumbra"
+        },
+        {
+          "id": "b",
+          "text": "Indicar presencia y anchura"
+        },
+        {
+          "id": "c",
+          "text": "Iluminar sin deslumbrar normalmente al resto"
+        }
+      ]
+    },
+    {
+      "id": "t19-exam",
+      "topicId": 19,
+      "conceptId": "partes",
+      "format": "singleChoice",
+      "prompt": "En un neumático marcado 205/55 R16, ¿qué representa 205?",
+      "items": [
+        {
+          "id": "a",
+          "text": "La anchura nominal en milímetros"
+        },
+        {
+          "id": "b",
+          "text": "El diámetro de la llanta en pulgadas"
+        },
+        {
+          "id": "c",
+          "text": "La velocidad máxima del vehículo"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "205 indica anchura nominal en milímetros; 55 es la relación de altura y anchura y 16 el diámetro nominal de llanta en pulgadas.",
+      "sourceId": "neumaticos",
+      "sourceUrl": "https://www-pro.dgt.es/export/sites/web-DGT/.galleries/downloads/nuestros_servicios/permisos-de-conducir/recupera-puntos/2014-0841_INCOVIA_manual_formador.pdf",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t19-practice",
+      "topicId": 19,
+      "conceptId": "partes",
+      "format": "matching",
+      "prompt": "Interpreta las partes de la inscripción 205/55 R16.",
+      "items": [
+        {
+          "id": "a",
+          "text": "55"
+        },
+        {
+          "id": "b",
+          "text": "R"
+        },
+        {
+          "id": "c",
+          "text": "16"
+        }
+      ],
+      "answer": {
+        "a": "b",
+        "b": "c",
+        "c": "a"
+      },
+      "examStyle": false,
+      "explanation": "55 es el perfil relativo, R la estructura radial y 16 la medida de llanta.",
+      "sourceId": "neumaticos",
+      "sourceUrl": "https://www-pro.dgt.es/export/sites/web-DGT/.galleries/downloads/nuestros_servicios/permisos-de-conducir/recupera-puntos/2014-0841_INCOVIA_manual_formador.pdf",
+      "reviewDate": "2026-12-29",
+      "targets": [
+        {
+          "id": "a",
+          "text": "Diámetro nominal de llanta en pulgadas"
+        },
+        {
+          "id": "b",
+          "text": "Relación porcentual altura/anchura"
+        },
+        {
+          "id": "c",
+          "text": "Construcción radial"
+        }
+      ]
+    },
+    {
+      "id": "t20-exam",
+      "topicId": 20,
+      "conceptId": "funciones",
+      "format": "singleChoice",
+      "prompt": "¿Qué sistema está destinado a mantener inmóvil un vehículo estacionado?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Freno de servicio"
+        },
+        {
+          "id": "b",
+          "text": "Freno de estacionamiento"
+        },
+        {
+          "id": "c",
+          "text": "Sistema de dirección"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "El freno de estacionamiento mantiene el vehículo inmóvil incluso sin la actuación continua del conductor.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t20-practice",
+      "topicId": 20,
+      "conceptId": "funciones",
+      "format": "matching",
+      "prompt": "Relaciona cada función de frenado con su finalidad.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Servicio"
+        },
+        {
+          "id": "b",
+          "text": "Socorro"
+        },
+        {
+          "id": "c",
+          "text": "Estacionamiento"
+        }
+      ],
+      "answer": {
+        "a": "c",
+        "b": "a",
+        "c": "b"
+      },
+      "examStyle": false,
+      "explanation": "Las funciones son frenado ordinario, frenado de emergencia ante un fallo y mantenimiento de inmovilidad.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826",
+      "reviewDate": "2026-12-29",
+      "targets": [
+        {
+          "id": "a",
+          "text": "Detener el vehículo si falla el frenado de servicio"
+        },
+        {
+          "id": "b",
+          "text": "Mantenerlo inmóvil"
+        },
+        {
+          "id": "c",
+          "text": "Reducir velocidad y detenerlo durante la marcha normal"
+        }
+      ]
+    },
+    {
+      "id": "t21-exam",
+      "topicId": 21,
+      "conceptId": "ciclo",
+      "format": "singleChoice",
+      "prompt": "En un motor de cuatro tiempos, ¿qué fase sigue a la admisión?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Escape"
+        },
+        {
+          "id": "b",
+          "text": "Compresión"
+        },
+        {
+          "id": "c",
+          "text": "Estacionamiento"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "El ciclo convencional sigue admisión, compresión, expansión o trabajo y escape.",
+      "sourceId": "mecanica",
+      "sourceUrl": "https://www.edu.xunta.gal/centros/iesmonelos/system/files/mecanismos2011.pdf",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t21-practice",
+      "topicId": 21,
+      "conceptId": "ciclo",
+      "format": "ordering",
+      "prompt": "Ordena las etapas del ciclo de cuatro tiempos a partir de la entrada de la carga.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Escape"
+        },
+        {
+          "id": "b",
+          "text": "Compresión"
+        },
+        {
+          "id": "c",
+          "text": "Admisión"
+        },
+        {
+          "id": "d",
+          "text": "Expansión (trabajo)"
+        }
+      ],
+      "answer": [
+        "c",
+        "b",
+        "d",
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "Primero entra la carga, se comprime, la combustión produce trabajo y finalmente se expulsan los gases.",
+      "sourceId": "mecanica",
+      "sourceUrl": "https://www.edu.xunta.gal/centros/iesmonelos/system/files/mecanismos2011.pdf",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t22-exam",
+      "topicId": 22,
+      "conceptId": "turismo",
+      "format": "singleChoice",
+      "prompt": "¿Debe llevar necesariamente una rueda de repuesto un turismo particular si dispone de un sistema alternativo reglamentario que garantiza su movilidad?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, el sistema alternativo puede sustituirla"
+        },
+        {
+          "id": "b",
+          "text": "Sí, siempre las dos soluciones"
+        },
+        {
+          "id": "c",
+          "text": "No, porque no se exige ninguna solución para pinchazos"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La dotación admite rueda y herramientas o un sistema alternativo que garantice la movilidad.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t22-practice",
+      "topicId": 22,
+      "conceptId": "turismo",
+      "format": "multipleSelect",
+      "prompt": "¿Qué elementos son parte de la dotación general obligatoria de un turismo particular en España (diciembre de 2026)?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Chaleco de alta visibilidad"
+        },
+        {
+          "id": "b",
+          "text": "Baliza V16 conectada certificada"
+        },
+        {
+          "id": "c",
+          "text": "Rueda de repuesto con herramientas o sistema alternativo"
+        },
+        {
+          "id": "d",
+          "text": "Juego de bombillas de repuesto"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "La dotación general comprende chaleco, V16 reglamentaria y solución de movilidad ante pinchazo; las bombillas de repuesto no son obligatorias con carácter general.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t23-exam",
+      "topicId": 23,
+      "conceptId": "principios",
+      "format": "singleChoice",
+      "prompt": "Fuera de poblado, en circulación normal, ¿por qué lado se adelanta generalmente a otro vehículo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Por el derecho"
+        },
+        {
+          "id": "b",
+          "text": "Por el izquierdo"
+        },
+        {
+          "id": "c",
+          "text": "Por cualquiera de los dos"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Como regla general se adelanta por la izquierda; la normativa contempla ciertas excepciones.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t23-practice",
+      "topicId": 23,
+      "conceptId": "principios",
+      "format": "multipleSelect",
+      "prompt": "¿En qué situaciones puede contemplarse adelantar por la derecha, si se cumplen todas las condiciones de seguridad y demás requisitos?",
+      "items": [
+        {
+          "id": "a",
+          "text": "El vehículo de delante indica claramente que va a girar a la izquierda y queda espacio suficiente"
+        },
+        {
+          "id": "b",
+          "text": "En poblado, calzada con al menos dos carriles delimitados para el mismo sentido, sin peligro"
+        },
+        {
+          "id": "c",
+          "text": "En cualquier curva sin visibilidad"
+        },
+        {
+          "id": "d",
+          "text": "Siempre que el vehículo de delante circule despacio"
+        }
+      ],
+      "answer": [
+        "a",
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "Se contemplan excepciones concretas; la lentitud del otro vehículo no autoriza a adelantar por cualquier lado.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t24-exam",
+      "topicId": 24,
+      "conceptId": "realizacion",
+      "format": "singleChoice",
+      "prompt": "Quieres cambiar el sentido de marcha, pero la visibilidad no permite comprobar que la maniobra será segura. ¿Qué haces?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Das la vuelta rápidamente"
+        },
+        {
+          "id": "b",
+          "text": "Avisas con el claxon y giras"
+        },
+        {
+          "id": "c",
+          "text": "Buscas otro lugar adecuado"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El cambio de sentido exige que pueda hacerse sin peligro ni obstaculizar; si no hay seguridad, busca otro lugar.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t24-practice",
+      "topicId": 24,
+      "conceptId": "realizacion",
+      "format": "multipleSelect",
+      "prompt": "Antes de efectuar un cambio de sentido, ¿qué debes comprobar?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Que no esté prohibido en ese lugar"
+        },
+        {
+          "id": "b",
+          "text": "Que existe visibilidad y espacio suficientes"
+        },
+        {
+          "id": "c",
+          "text": "Que no pondrás en peligro ni obstaculizarás a otros"
+        },
+        {
+          "id": "d",
+          "text": "Que puedes hacerlo aunque otros deban frenar bruscamente"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "Hay que elegir un lugar permitido y ejecutar la maniobra sin peligro ni obstaculización indebida.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t25-exam",
+      "topicId": 25,
+      "conceptId": "diferencias",
+      "format": "singleChoice",
+      "prompt": "Te detienes ante una luz roja. ¿Cómo se clasifica esa inmovilización?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Estacionamiento"
+        },
+        {
+          "id": "b",
+          "text": "Detención"
+        },
+        {
+          "id": "c",
+          "text": "Parada voluntaria"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La detención es una inmovilización causada por una emergencia, el tráfico o una exigencia de la circulación.",
+      "sourceId": "ley",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t25-practice",
+      "topicId": 25,
+      "conceptId": "diferencias",
+      "format": "matching",
+      "prompt": "Clasifica cada inmovilización del turismo.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Esperar por un semáforo rojo"
+        },
+        {
+          "id": "b",
+          "text": "Dejar subir a un pasajero durante 40 segundos sin abandonar el vehículo"
+        },
+        {
+          "id": "c",
+          "text": "Dejar el coche durante una hora en una plaza permitida"
+        }
+      ],
+      "answer": {
+        "a": "b",
+        "b": "c",
+        "c": "a"
+      },
+      "examStyle": false,
+      "explanation": "Detención por exigencia del tráfico; parada voluntaria inferior a dos minutos sin abandonar; estacionamiento cuando no es parada ni detención.",
+      "sourceId": "ley",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722",
+      "reviewDate": "2026-12-29",
+      "targets": [
+        {
+          "id": "a",
+          "text": "Estacionamiento"
+        },
+        {
+          "id": "b",
+          "text": "Detención"
+        },
+        {
+          "id": "c",
+          "text": "Parada"
+        }
+      ]
+    },
+    {
+      "id": "t26-exam",
+      "topicId": 26,
+      "conceptId": "inicio",
+      "format": "singleChoice",
+      "prompt": "Sales de un aparcamiento privado para incorporarte a una vía pública. ¿Quién tiene preferencia?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Quienes ya circulan por la vía"
+        },
+        {
+          "id": "b",
+          "text": "Tú si señalizas primero"
+        },
+        {
+          "id": "c",
+          "text": "Tú si vienes por la derecha"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Quien se incorpora desde una propiedad debe asegurarse de que puede hacerlo y ceder a los vehículos que circulan por la vía.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t26-practice",
+      "topicId": 26,
+      "conceptId": "inicio",
+      "format": "multipleSelect",
+      "prompt": "Al incorporarte desde una posición de estacionamiento, ¿qué debes hacer?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Observar el tráfico"
+        },
+        {
+          "id": "b",
+          "text": "Advertir la maniobra"
+        },
+        {
+          "id": "c",
+          "text": "Ceder a los usuarios que ya circulan cuando corresponda"
+        },
+        {
+          "id": "d",
+          "text": "Obligar a los demás a frenar porque señalizaste"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "La incorporación exige observar, señalizar y ceder sin crear peligro ni interferir indebidamente.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t27-exam",
+      "topicId": 27,
+      "conceptId": "regla",
+      "format": "singleChoice",
+      "prompt": "En el cruce de la imagen, ambas vías son pavimentadas y de igual prioridad, sin señalización. ¿A quién debe ceder el vehículo A?",
+      "items": [
+        {
+          "id": "a",
+          "text": "A nadie"
+        },
+        {
+          "id": "b",
+          "text": "Al vehículo B"
+        },
+        {
+          "id": "c",
+          "text": "Solo a vehículos pesados"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "En un cruce equivalente sin señalización, la regla general es ceder al vehículo que llega por la derecha.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-29",
+      "image": "assets/questions/cruce-prioridad.png",
+      "imageDescription": "Cruce de dos vías pavimentadas sin señales. A se aproxima desde abajo; B desde la derecha."
+    },
+    {
+      "id": "t27-practice",
+      "topicId": 27,
+      "conceptId": "regla",
+      "format": "multipleSelect",
+      "prompt": "¿Qué casos son excepciones a la regla general de ceder a quien llega por la derecha en intersecciones sin señalización?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Vehículo en vía pavimentada frente a otro de vía sin pavimentar"
+        },
+        {
+          "id": "b",
+          "text": "Vehículo que ya circula por una glorieta frente al que pretende entrar"
+        },
+        {
+          "id": "c",
+          "text": "Vehículo más grande frente a uno pequeño"
+        },
+        {
+          "id": "d",
+          "text": "Vehículo que circula por raíles frente a los demás"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "d"
+      ],
+      "examStyle": false,
+      "explanation": "Las excepciones incluyen vías pavimentadas frente a no pavimentadas, vehículos sobre raíles y quienes circulan dentro de la glorieta.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t28-exam",
+      "topicId": 28,
+      "conceptId": "causas",
+      "format": "singleChoice",
+      "prompt": "Un agente comprueba que un coche presenta deficiencias que constituyen un riesgo especialmente grave para la seguridad vial. ¿Puede inmovilizarlo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, solo puede advertir al dueño"
+        },
+        {
+          "id": "b",
+          "text": "Sí, es una causa legal de inmovilización"
+        },
+        {
+          "id": "c",
+          "text": "Solo si ya ha ocurrido un accidente"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Las deficiencias que constituyen un riesgo especialmente grave justifican la inmovilización del vehículo.",
+      "sourceId": "ley",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t28-practice",
+      "topicId": 28,
+      "conceptId": "causas",
+      "format": "multipleSelect",
+      "prompt": "¿Qué circunstancias pueden dar lugar a inmovilización por un agente?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Carecer del seguro obligatorio"
+        },
+        {
+          "id": "b",
+          "text": "Deficiencias con riesgo especialmente grave para la seguridad vial"
+        },
+        {
+          "id": "c",
+          "text": "Negarse a las pruebas de alcohol o drogas exigidas"
+        },
+        {
+          "id": "d",
+          "text": "Que el color del coche no guste al agente"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "La ley contempla falta de seguro, deficiencias graves y negativa a las pruebas obligatorias entre las causas de inmovilización.",
+      "sourceId": "ley",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t29-exam",
+      "topicId": 29,
+      "conceptId": "detener",
+      "format": "singleChoice",
+      "prompt": "Un agente levanta verticalmente un brazo. Te aproximas hacia él y puedes detenerte con seguridad. ¿Qué debes hacer?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Continuar si vienes de frente"
+        },
+        {
+          "id": "b",
+          "text": "Detenerte sin invadir la intersección"
+        },
+        {
+          "id": "c",
+          "text": "Pasar si el semáforo está verde"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "El brazo levantado verticalmente indica detención para quienes se aproximan, salvo imposibilidad de detenerse con seguridad.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t29-practice",
+      "topicId": 29,
+      "conceptId": "detener",
+      "format": "multipleSelect",
+      "prompt": "Ante la orden de detenerse de un agente, ¿qué actuaciones son correctas?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Respetarla aunque un semáforo permita pasar"
+        },
+        {
+          "id": "b",
+          "text": "Detenerse en condiciones de seguridad"
+        },
+        {
+          "id": "c",
+          "text": "Interpretarla como una mera recomendación"
+        },
+        {
+          "id": "d",
+          "text": "Si ya estás dentro de la intersección, no detenerte dentro de ella por la señal de brazo vertical"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "d"
+      ],
+      "examStyle": false,
+      "explanation": "Las órdenes de agentes prevalecen; la señal vertical de brazo no exige que quien ya está dentro del cruce se quede detenido en él.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t30-exam",
+      "topicId": 30,
+      "conceptId": "familias",
+      "format": "singleChoice",
+      "prompt": "Un vehículo construido específicamente para ejecutar trabajos agrícolas puede pertenecer a la categoría de…",
+      "items": [
+        {
+          "id": "a",
+          "text": "Vehículo especial"
+        },
+        {
+          "id": "b",
+          "text": "Turismo por definición"
+        },
+        {
+          "id": "c",
+          "text": "Ciclomotor por definición"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Los vehículos especiales están concebidos para obras o servicios determinados, entre ellos los agrícolas.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t30-practice",
+      "topicId": 30,
+      "conceptId": "familias",
+      "format": "multipleSelect",
+      "prompt": "¿Qué características pueden corresponder a vehículos especiales?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Estar concebidos para obras o servicios determinados"
+        },
+        {
+          "id": "b",
+          "text": "Ser autopropulsados"
+        },
+        {
+          "id": "c",
+          "text": "Ser remolcados"
+        },
+        {
+          "id": "d",
+          "text": "Ser necesariamente turismos de cinco plazas"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "La categoría contempla vehículos especiales autopropulsados o remolcados destinados a determinados trabajos o servicios.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t31-exam",
+      "topicId": 31,
+      "conceptId": "curvas",
+      "format": "singleChoice",
+      "prompt": "Te acercas a una curva cerrada. ¿Cuándo conviene adaptar la velocidad?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Una vez dentro, frenando bruscamente"
+        },
+        {
+          "id": "b",
+          "text": "Antes de entrar en la curva"
+        },
+        {
+          "id": "c",
+          "text": "Después de salir"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La velocidad debe adaptarse antes de la curva para evitar maniobras bruscas y mantener el control.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t31-practice",
+      "topicId": 31,
+      "conceptId": "curvas",
+      "format": "multipleSelect",
+      "prompt": "¿Qué hábitos son adecuados al atravesar una curva con visibilidad limitada?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Reducir la velocidad antes de entrar"
+        },
+        {
+          "id": "b",
+          "text": "Mantenerse en el carril correspondiente"
+        },
+        {
+          "id": "c",
+          "text": "Ajustar la velocidad a la distancia visible"
+        },
+        {
+          "id": "d",
+          "text": "Invadir el sentido contrario para suavizar la trayectoria"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "Adaptar velocidad y trayectoria reduce el riesgo; no debe invadirse el sentido contrario para cortar una curva.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t32-exam",
+      "topicId": 32,
+      "conceptId": "efectos",
+      "format": "singleChoice",
+      "prompt": "Tras consumir alcohol, una persona cree que conduce igual de bien porque se siente segura. ¿Es una prueba fiable?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, si conduce habitualmente"
+        },
+        {
+          "id": "b",
+          "text": "Sí, si no tiene sueño"
+        },
+        {
+          "id": "c",
+          "text": "No, el alcohol puede alterar la percepción y aumentar el tiempo de reacción"
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La sensación de seguridad puede aumentar mientras disminuyen capacidades esenciales como atención y reacción.",
+      "sourceId": "efectos",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/consumo-de-alcohol/",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t32-practice",
+      "topicId": 32,
+      "conceptId": "efectos",
+      "format": "multipleSelect",
+      "prompt": "¿Qué efectos puede provocar el alcohol en la conducción?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Aumento del tiempo de reacción"
+        },
+        {
+          "id": "b",
+          "text": "Alteración de la percepción"
+        },
+        {
+          "id": "c",
+          "text": "Exceso de confianza"
+        },
+        {
+          "id": "d",
+          "text": "Mejora fiable de la visión periférica"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "El alcohol altera percepción, coordinación, valoración del riesgo y capacidad de respuesta.",
+      "sourceId": "efectos",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/consumo-de-alcohol/",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t33-exam",
+      "topicId": 33,
+      "conceptId": "diferencia",
+      "format": "singleChoice",
+      "prompt": "¿Cuál de estos elementos pertenece a la seguridad pasiva?",
+      "items": [
+        {
+          "id": "a",
+          "text": "ABS"
+        },
+        {
+          "id": "b",
+          "text": "Airbag"
+        },
+        {
+          "id": "c",
+          "text": "Control de estabilidad"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "El airbag reduce daños en un impacto; ABS y control de estabilidad ayudan a prevenirlo.",
+      "sourceId": "coche",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/viaja-seguro/en-coche",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t33-practice",
+      "topicId": 33,
+      "conceptId": "diferencia",
+      "format": "matching",
+      "prompt": "Clasifica estos ejemplos según su función principal.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sistema ABS"
+        },
+        {
+          "id": "b",
+          "text": "Cinturón de seguridad"
+        }
+      ],
+      "answer": {
+        "a": "b",
+        "b": "a"
+      },
+      "examStyle": false,
+      "explanation": "ABS es seguridad activa; el cinturón es un sistema de retención de seguridad pasiva.",
+      "sourceId": "coche",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/viaja-seguro/en-coche",
+      "reviewDate": "2026-12-29",
+      "targets": [
+        {
+          "id": "a",
+          "text": "Reducir lesiones si ocurre un impacto"
+        },
+        {
+          "id": "b",
+          "text": "Ayudar a prevenir la pérdida de control"
+        }
+      ]
+    },
+    {
+      "id": "t34-exam",
+      "topicId": 34,
+      "conceptId": "sensores",
+      "format": "singleChoice",
+      "prompt": "La cámara del sistema de asistencia está cubierta de suciedad. ¿Puedes confiar en que detectará todos los obstáculos?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, su capacidad de detección puede quedar limitada"
+        },
+        {
+          "id": "b",
+          "text": "Sí, siempre detecta a través de cualquier suciedad"
+        },
+        {
+          "id": "c",
+          "text": "Sí, si el coche circula despacio"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Los sensores y cámaras pueden verse afectados por suciedad, clima y otras limitaciones; el conductor sigue siendo responsable.",
+      "sourceId": "adas",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/sistemas-avanzados-ayuda-conduccion/Sistemas-avanzados-de-ayuda-a-la-conduccion-ADAS-/",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t34-practice",
+      "topicId": 34,
+      "conceptId": "sensores",
+      "format": "ordering",
+      "prompt": "Ordena el funcionamiento simplificado de una ayuda a la conducción que detecta un peligro y advierte o actúa.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Emitir aviso o intervención según el sistema"
+        },
+        {
+          "id": "b",
+          "text": "Captar información del entorno"
+        },
+        {
+          "id": "c",
+          "text": "Procesar la información y valorar el riesgo"
+        }
+      ],
+      "answer": [
+        "b",
+        "c",
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "El sistema capta datos, los procesa y después puede avisar o intervenir según sus funciones.",
+      "sourceId": "adas",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/sistemas-avanzados-ayuda-conduccion/Sistemas-avanzados-de-ayuda-a-la-conduccion-ADAS-/",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t35-exam",
+      "topicId": 35,
+      "conceptId": "luces",
+      "format": "singleChoice",
+      "prompt": "De noche alcanzas a un vehículo al que sigues de cerca con las luces de carretera encendidas. ¿Qué procede?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Mantenerlas porque miras hacia delante"
+        },
+        {
+          "id": "b",
+          "text": "Cambiar a cruce para no deslumbrar por los retrovisores"
+        },
+        {
+          "id": "c",
+          "text": "Apagar todo el alumbrado"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La luz de carretera debe sustituirse por la de cruce cuando pueda deslumbrar, incluso mediante los espejos del vehículo precedente.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t35-practice",
+      "topicId": 35,
+      "conceptId": "luces",
+      "format": "multipleSelect",
+      "prompt": "¿Qué precauciones son adecuadas al conducir de noche?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Adaptar la velocidad a la distancia que se puede ver"
+        },
+        {
+          "id": "b",
+          "text": "Evitar deslumbramientos a otros usuarios"
+        },
+        {
+          "id": "c",
+          "text": "Mantener el alumbrado en buen estado"
+        },
+        {
+          "id": "d",
+          "text": "Circular siempre con luces largas incluso si deslumbran"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "Debe conservarse visibilidad suficiente y evitar deslumbramientos.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t36-exam",
+      "topicId": 36,
+      "conceptId": "diferencias",
+      "format": "singleChoice",
+      "prompt": "En una autopista, ¿puedes encontrar una intersección ordinaria al mismo nivel que cruce las calzadas?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, si no existe semáforo"
+        },
+        {
+          "id": "b",
+          "text": "No, sus cruces se resuelven sin intersecciones al mismo nivel"
+        },
+        {
+          "id": "c",
+          "text": "Sí, cuando la autopista es gratuita"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Las autopistas y autovías no tienen cruces a nivel; el peaje no define esa característica.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t36-practice",
+      "topicId": 36,
+      "conceptId": "diferencias",
+      "format": "multipleSelect",
+      "prompt": "¿Qué características comparten generalmente autopistas y autovías?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Calzadas diferenciadas para cada sentido"
+        },
+        {
+          "id": "b",
+          "text": "Ausencia de cruces a nivel"
+        },
+        {
+          "id": "c",
+          "text": "Accesos controlados o limitados"
+        },
+        {
+          "id": "d",
+          "text": "Cobro obligatorio de peaje"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "Ambas tienen sentidos separados y accesos limitados o controlados, sin cruces a nivel; el peaje no es una condición común obligatoria.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t37-exam",
+      "topicId": 37,
+      "conceptId": "triada",
+      "format": "singleChoice",
+      "prompt": "Un neumático deteriorado contribuye a un siniestro. ¿A qué factor corresponde principalmente esa deficiencia?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Factor humano"
+        },
+        {
+          "id": "b",
+          "text": "Factor vehículo"
+        },
+        {
+          "id": "c",
+          "text": "Factor vía y entorno"
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La deficiencia mecánica pertenece al factor vehículo, aunque varios factores pueden concurrir en un siniestro.",
+      "sourceId": "siniestro",
+      "sourceUrl": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/dgt-en-cifras/publicaciones/informes_siniestralidad/INF_TEMA_3_El-factor-vehiculo-en-la-siniestralidad.pdf",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t37-practice",
+      "topicId": 37,
+      "conceptId": "triada",
+      "format": "matching",
+      "prompt": "Clasifica estos factores de riesgo por su origen inmediato.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Somnolencia del conductor"
+        },
+        {
+          "id": "b",
+          "text": "Neumático en mal estado"
+        },
+        {
+          "id": "c",
+          "text": "Calzada con hielo"
+        }
+      ],
+      "answer": {
+        "a": "c",
+        "b": "b",
+        "c": "a"
+      },
+      "examStyle": false,
+      "explanation": "La fatiga pertenece al factor humano, el neumático al vehículo y el hielo al entorno vial.",
+      "sourceId": "siniestro",
+      "sourceUrl": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/dgt-en-cifras/publicaciones/informes_siniestralidad/INF_TEMA_3_El-factor-vehiculo-en-la-siniestralidad.pdf",
+      "reviewDate": "2026-12-29",
+      "targets": [
+        {
+          "id": "a",
+          "text": "Vía y entorno"
+        },
+        {
+          "id": "b",
+          "text": "Vehículo"
+        },
+        {
+          "id": "c",
+          "text": "Humano"
+        }
+      ]
+    },
+    {
+      "id": "t38-exam",
+      "topicId": 38,
+      "conceptId": "orden",
+      "format": "singleChoice",
+      "prompt": "Presencias un siniestro y puedes intervenir sin ponerte en peligro. ¿Cuál es la pauta general PAS?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Proteger, avisar, socorrer"
+        },
+        {
+          "id": "b",
+          "text": "Socorrer, marcharse, avisar"
+        },
+        {
+          "id": "c",
+          "text": "Avisar, socorrer, proteger"
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "PAS prioriza la seguridad del lugar, el aviso a emergencias y después la ayuda conforme a las indicaciones y capacidades.",
+      "sourceId": "pas",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/viaja-seguro/consejos-extranjeros/en-caso-de-emergencia/index.html",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "t38-practice",
+      "topicId": 38,
+      "conceptId": "orden",
+      "format": "ordering",
+      "prompt": "Ordena las fases generales de actuación ante un siniestro.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Socorrer siguiendo las indicaciones de emergencias"
+        },
+        {
+          "id": "b",
+          "text": "Proteger sin exponerse a nuevos peligros"
+        },
+        {
+          "id": "c",
+          "text": "Avisar al 112"
+        }
+      ],
+      "answer": [
+        "b",
+        "c",
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "Primero se protege, luego se avisa al 112 y se socorre según las capacidades y las indicaciones de emergencias.",
+      "sourceId": "pas",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/viaja-seguro/consejos-extranjeros/en-caso-de-emergencia/index.html",
+      "reviewDate": "2026-12-29"
+    }
+  ]
+}
