@@ -21115,6 +21115,1708 @@
       "sourceId": "rgc",
       "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
       "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t27-regla-01",
+      "topicId": 27,
+      "conceptId": "regla",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "Sin señales de prioridad y sin concurrir ninguna excepción, ¿a quién debes ceder el paso al llegar a una intersección?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Al que llega por la izquierda."
+        },
+        {
+          "id": "b",
+          "text": "Al vehículo que se aproxima por la derecha."
+        },
+        {
+          "id": "c",
+          "text": "Al que circula por la vía más ancha."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "La regla general del artículo 57 es ceder a los vehículos procedentes de la derecha.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t27-regla-02",
+      "topicId": 27,
+      "conceptId": "regla",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En la imagen, A circula por una vía pavimentada y B llega por su derecha desde una vía sin pavimentar. No hay señalización. ¿Quién tiene preferencia?",
+      "items": [
+        {
+          "id": "a",
+          "text": "El primero que llegue al centro, independientemente del pavimento."
+        },
+        {
+          "id": "b",
+          "text": "B."
+        },
+        {
+          "id": "c",
+          "text": "A."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La vía pavimentada tiene prioridad sobre la que no está pavimentada cuando no hay señalización que disponga otra cosa.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-asfalto-tierra-cruce.png",
+      "imageDescription": "Cruce sin senalizacion: A se aproxima desde abajo por una carretera asfaltada y B desde la derecha por un camino de tierra."
+    },
+    {
+      "id": "f007-t27-regla-03",
+      "topicId": 27,
+      "conceptId": "regla",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Te aproximas a una intersección sin señalizar y un tranvía se acerca por tu izquierda. ¿Quién tiene prioridad?",
+      "items": [
+        {
+          "id": "a",
+          "text": "El tranvía."
+        },
+        {
+          "id": "b",
+          "text": "Tú, porque el tranvía llega por la izquierda."
+        },
+        {
+          "id": "c",
+          "text": "Quien circule a mayor velocidad."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Los vehículos que circulan por raíles constituyen una excepción a la regla general de la derecha.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t27-regla-04",
+      "topicId": 27,
+      "conceptId": "regla",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Tienes prioridad y el semáforo está verde, pero el tráfico te obligaría a quedar detenido sobre el cruce. ¿Puedes entrar?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, porque tienes luz verde."
+        },
+        {
+          "id": "b",
+          "text": "No, debes esperar hasta poder despejar la intersección."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si tu vehículo ocupa menos de la mitad del cruce."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Tener prioridad no permite bloquear la intersección.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t27-glorieta-01",
+      "topicId": 27,
+      "conceptId": "glorieta",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "En una glorieta ordinaria sin otra señalización de prioridad, ¿quién tiene preferencia?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Quienes pretenden entrar por la derecha."
+        },
+        {
+          "id": "b",
+          "text": "Los vehículos que ya circulan dentro de ella."
+        },
+        {
+          "id": "c",
+          "text": "Los vehículos que circulan por el carril interior, en todo caso."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "Los vehículos de la vía circular tienen preferencia sobre las incorporaciones.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t27-glorieta-02",
+      "topicId": 27,
+      "conceptId": "glorieta",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En la imagen, A circula por el carril interior y quiere salir, pero B ocupa el exterior. ¿Qué debe hacer A si no puede cambiar de carril sin peligro?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Continuar por su carril y dar otra vuelta si es necesario."
+        },
+        {
+          "id": "b",
+          "text": "Cortar la trayectoria de B para salir porque va por el interior."
+        },
+        {
+          "id": "c",
+          "text": "Detenerse en el carril interior hasta que B se detenga también."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Para salir debe prepararse el cambio al carril exterior sin interferir a quien ya lo ocupa.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-glorieta-dos-coches.png",
+      "imageDescription": "Glorieta de dos carriles; A circula por el interior y B por el exterior a su lado; ambos se aproximan a una salida a la derecha."
+    },
+    {
+      "id": "f007-t27-glorieta-03",
+      "topicId": 27,
+      "conceptId": "glorieta",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Señalizas con el intermitente derecho tu intención de cambiar al carril exterior de una glorieta. ¿Adquieres preferencia frente a quien ya circula por él?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, la señal no concede prioridad."
+        },
+        {
+          "id": "b",
+          "text": "Sí, porque anuncias la salida de la glorieta."
+        },
+        {
+          "id": "c",
+          "text": "Sí, siempre que quede menos de un cuarto de vuelta."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "El cambio de carril debe respetar a quien ocupa el carril al que se pretende acceder.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t27-preferencia-01",
+      "topicId": 27,
+      "conceptId": "preferencia",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "En un tramo estrecho sin señalización, sin gran pendiente y donde no caben dos vehículos a la vez, ¿quién tiene preferencia si se sabe quién entró primero?",
+      "items": [
+        {
+          "id": "a",
+          "text": "El que se encuentre más cerca de la salida."
+        },
+        {
+          "id": "b",
+          "text": "El de mayor MMA en todos los casos."
+        },
+        {
+          "id": "c",
+          "text": "El que entró primero."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "La prioridad inicial corresponde al primero que entró; si hay duda se aplica el orden por dificultad de maniobra.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t27-preferencia-02",
+      "topicId": 27,
+      "conceptId": "preferencia",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Dos turismos iguales se encuentran en un paso estrecho sin señales y sin gran pendiente. No se sabe cuál entró primero. A tendría que retroceder 40 m y B solo 10 m. ¿Quién tiene preferencia?",
+      "items": [
+        {
+          "id": "a",
+          "text": "A."
+        },
+        {
+          "id": "b",
+          "text": "El situado a la derecha del otro."
+        },
+        {
+          "id": "c",
+          "text": "B."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Entre vehículos del mismo tipo se favorece al que tendría que retroceder más distancia.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t27-preferencia-03",
+      "topicId": 27,
+      "conceptId": "preferencia",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "En la imagen se encuentran dos vehículos en un tramo estrecho con pendiente del 9 %. A asciende y puede llegar antes a un apartadero; B desciende. ¿Quién tiene preferencia en este supuesto?",
+      "items": [
+        {
+          "id": "a",
+          "text": "B, porque A puede llegar antes al apartadero habilitado."
+        },
+        {
+          "id": "b",
+          "text": "El de mayor MMA, independientemente del apartadero."
+        },
+        {
+          "id": "c",
+          "text": "A siempre, por circular cuesta arriba."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "En pendiente de al menos 7 % tiene prioridad el que sube salvo cuando puede llegar antes a un apartadero.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-pendiente-apartadero.png",
+      "imageDescription": "Vista esquematica de tramo estrecho con pendiente del 9 por ciento; A sube y tiene un apartadero mas cercano que B, que baja."
+    },
+    {
+      "id": "f007-t27-preferencia-04",
+      "topicId": 27,
+      "conceptId": "preferencia",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Dos vehículos se encuentran en un estrechamiento con pendiente del 6 %, sin señales. ¿Se aplica automáticamente la regla del vehículo que asciende?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, cualquier pendiente basta."
+        },
+        {
+          "id": "b",
+          "text": "Sí, si ambos son turismos."
+        },
+        {
+          "id": "c",
+          "text": "No, la regla especial de gran pendiente exige al menos un 7 %."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "Para pendientes inferiores al 7 % rigen las reglas generales del estrechamiento.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t27-orden-01",
+      "topicId": 27,
+      "conceptId": "orden",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona cada tipo de vehículo con su posición relativa en el orden de preferencia del artículo 62.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Transporte colectivo de viajeros"
+        },
+        {
+          "id": "b",
+          "text": "Transporte especial que excede dimensiones"
+        },
+        {
+          "id": "c",
+          "text": "Turismo ordinario"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "Antes que un camión ordinario"
+        },
+        {
+          "id": "b",
+          "text": "Antes que una motocicleta de dos ruedas"
+        },
+        {
+          "id": "c",
+          "text": "Antes que un conjunto ordinario"
+        }
+      ],
+      "answer": {
+        "a": "a",
+        "b": "c",
+        "c": "b"
+      },
+      "examStyle": false,
+      "explanation": "El orden refleja la dificultad reglamentaria de maniobra.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t27-orden-02",
+      "topicId": 27,
+      "conceptId": "orden",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un autobús y un camión ordinario se encuentran en un estrechamiento, sin señalización ni gran pendiente y con duda sobre quién entró primero. ¿Cuál tiene prioridad por el orden reglamentario?",
+      "items": [
+        {
+          "id": "a",
+          "text": "El autobús de transporte colectivo."
+        },
+        {
+          "id": "b",
+          "text": "El camión."
+        },
+        {
+          "id": "c",
+          "text": "El que tenga más potencia."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Los vehículos de transporte colectivo figuran por delante de camiones y furgones.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t27-orden-03",
+      "topicId": 27,
+      "conceptId": "orden",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "En igualdad de las demás circunstancias, sin gran pendiente y aplicando el orden reglamentario, se encuentran un turismo con remolque de 750 kg de MMA y un conjunto de vehículos ordinario que no pertenece a esa excepción. ¿Quién tiene prioridad?",
+      "items": [
+        {
+          "id": "a",
+          "text": "El conjunto ordinario."
+        },
+        {
+          "id": "b",
+          "text": "El turismo con remolque de 750 kg."
+        },
+        {
+          "id": "c",
+          "text": "El que tenga el remolque más ligero."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "El conjunto ordinario ocupa una posición preferente respecto a los turismos con remolque ligero.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t27-orden-04",
+      "topicId": 27,
+      "conceptId": "orden",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "En un tramo estrecho, no se sabe quién entró primero y uno tiene que retroceder. ¿Quién tiene preferencia entre una autocaravana y un autobús de transporte colectivo, sin señalización ni gran pendiente?",
+      "items": [
+        {
+          "id": "a",
+          "text": "La autocaravana."
+        },
+        {
+          "id": "b",
+          "text": "El que transporte más ocupantes."
+        },
+        {
+          "id": "c",
+          "text": "El autobús."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "El orden del artículo 62 coloca a las autocaravanas por delante del transporte colectivo.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t27-usuarios-vulnerables-01",
+      "topicId": 27,
+      "conceptId": "usuarios-vulnerables",
+      "format": "multipleSelect",
+      "difficulty": "basic",
+      "prompt": "¿En qué situaciones debes ceder el paso a los peatones que cruzan?",
+      "items": [
+        {
+          "id": "a",
+          "text": "En un paso para peatones señalizado"
+        },
+        {
+          "id": "b",
+          "text": "Al girar hacia otra vía por la que estén cruzando aunque no haya paso"
+        },
+        {
+          "id": "c",
+          "text": "Únicamente cuando exista un semáforo peatonal"
+        },
+        {
+          "id": "d",
+          "text": "Al cruzar un arcén por el que estén circulando si no disponen de zona peatonal"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "d"
+      ],
+      "examStyle": false,
+      "explanation": "La prioridad peatonal abarca varios supuestos, no solo el paso señalizado.",
+      "sourceId": "reforma",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t27-usuarios-vulnerables-02",
+      "topicId": 27,
+      "conceptId": "usuarios-vulnerables",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En la imagen, A gira a la derecha y una persona está cruzando la calle a la que entra, donde no existe paso de peatones. ¿Quién tiene prioridad?",
+      "items": [
+        {
+          "id": "a",
+          "text": "A por estar girando dentro de una intersección."
+        },
+        {
+          "id": "b",
+          "text": "La persona a pie."
+        },
+        {
+          "id": "c",
+          "text": "A porque no hay paso habilitado."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Al girar para entrar en otra vía se debe ceder a los peatones que la cruzan aunque no exista paso.",
+      "sourceId": "reforma",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-giro-peaton.png",
+      "imageDescription": "Vista cenital de interseccion sin paso de peatones marcado, A va a girar a la derecha hacia una calle que cruza un peaton."
+    },
+    {
+      "id": "f007-t27-usuarios-vulnerables-03",
+      "topicId": 27,
+      "conceptId": "usuarios-vulnerables",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "El primero de un grupo de ciclistas ya ha entrado en una glorieta. ¿Puedes aprovechar un hueco entre los integrantes para incorporarte cortando el grupo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, el grupo tiene prioridad cuando el primero ya ha entrado."
+        },
+        {
+          "id": "b",
+          "text": "Sí, porque únicamente el primero tiene prioridad."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si los siguientes ciclistas están fuera todavía."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "El grupo de ciclistas conserva la prioridad en la intersección cuando el primero ha iniciado el cruce.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t27-usuarios-vulnerables-04",
+      "topicId": 27,
+      "conceptId": "usuarios-vulnerables",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Al girar hacia un camino, encuentras animales cruzándolo sin cañada señalizada. ¿Tienes prioridad por no existir señal?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, solo tienen prioridad en cañadas señalizadas."
+        },
+        {
+          "id": "b",
+          "text": "No, debes dejarlos pasar."
+        },
+        {
+          "id": "c",
+          "text": "Sí, salvo que vayan acompañados por un agente."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Al girar para entrar en otra vía deben pasar los animales que la cruzan, aunque no exista paso específico.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t27-prioritarios-01",
+      "topicId": 27,
+      "conceptId": "prioritarios",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Cuál de estos vehículos puede ser prioritario cuando circula en servicio urgente debidamente advertido?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Un taxi que lleva prisa."
+        },
+        {
+          "id": "b",
+          "text": "Un vehículo de extinción de incendios."
+        },
+        {
+          "id": "c",
+          "text": "Un turismo con las luces de emergencia por llegar tarde."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "La normativa identifica determinados servicios, en servicio urgente y con la señalización pertinente.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t27-prioritarios-02",
+      "topicId": 27,
+      "conceptId": "prioritarios",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Se acerca una ambulancia en servicio urgente con la señal azul activada, pero sin sirena. ¿Debes considerar que puede ser prioritaria?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, se permite utilizar solo la señal luminosa cuando omitir la acústica no entraña peligro."
+        },
+        {
+          "id": "b",
+          "text": "No, sin sirena nunca puede ser prioritaria."
+        },
+        {
+          "id": "c",
+          "text": "No, salvo si circula detrás de un vehículo policial."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La normativa permite la utilización aislada de la señal luminosa en ese supuesto.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t27-prioritarios-03",
+      "topicId": 27,
+      "conceptId": "prioritarios",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Una ambulancia en servicio urgente recibe de un agente una orden de detención. ¿Puede ignorarla por ser prioritaria?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, debe obedecer al agente."
+        },
+        {
+          "id": "b",
+          "text": "Sí, porque tiene prioridad absoluta."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si utiliza señales luminosas y acústicas a la vez."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La prioridad de los servicios urgentes no elimina la obligación de obedecer al agente.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t27-prioritarios-04",
+      "topicId": 27,
+      "conceptId": "prioritarios",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "En una autovía congestionada de dos carriles para tu sentido se aproxima un vehículo de urgencia señalizado. ¿Qué debes procurar junto con los demás conductores para facilitar el paso?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Crear el espacio necesario sin generar nuevos riesgos, aplicando las reglas de facilitar su paso."
+        },
+        {
+          "id": "b",
+          "text": "Detenerte de golpe en mitad del carril sin comprobar el entorno."
+        },
+        {
+          "id": "c",
+          "text": "Cambiar siempre al arcén izquierdo aunque esté ocupado."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La actuación se adapta a la situación y debe facilitar al prioritario el acceso de forma segura.",
+      "sourceId": "reforma",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t27-barrera-01",
+      "topicId": 27,
+      "conceptId": "barrera",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "En un paso a nivel la barrera está bajando. ¿Puedes iniciar el cruce si crees que dispones de tiempo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, no debes entrar con la barrera en movimiento."
+        },
+        {
+          "id": "b",
+          "text": "Sí, si no se ve ningún tren."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si todavía queda espacio por debajo."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "El movimiento de la barrera impide iniciar el cruce.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t27-barrera-02",
+      "topicId": 27,
+      "conceptId": "barrera",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En la imagen la barrera está levantada, pero una retención al otro lado impide que tu vehículo pueda abandonar las vías. ¿Qué haces?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Esperar antes de entrar hasta que haya espacio suficiente."
+        },
+        {
+          "id": "b",
+          "text": "Entrar porque la barrera está levantada."
+        },
+        {
+          "id": "c",
+          "text": "Entrar y detenerte sobre las vías si es necesario."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Solo se entra si puede despejarse el paso sin quedar inmovilizado dentro.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-paso-nivel-cola.png",
+      "imageDescription": "Paso a nivel con barrera levantada y una fila de vehiculos detenidos inmediatamente despues de las vias, sin espacio suficiente para A."
+    },
+    {
+      "id": "f007-t27-barrera-03",
+      "topicId": 27,
+      "conceptId": "barrera",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un vehículo queda bloqueado sobre un paso a nivel y no puede retirarse en condiciones seguras. ¿Qué debe priorizar el conductor?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Volver a cerrar las puertas y tratar de empujarlo sin avisar."
+        },
+        {
+          "id": "b",
+          "text": "Permanecer dentro esperando a que llegue asistencia."
+        },
+        {
+          "id": "c",
+          "text": "Evacuar a los ocupantes a un lugar seguro y avisar del peligro lo antes posible."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La prioridad es evitar daños personales y advertir el peligro desde un lugar seguro.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t28-causas-01",
+      "topicId": 28,
+      "conceptId": "causas",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Puede un agente inmovilizar un vehículo que carece de seguro obligatorio?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí."
+        },
+        {
+          "id": "b",
+          "text": "No, si tiene la ITV en vigor."
+        },
+        {
+          "id": "c",
+          "text": "No, solo puede imponer una sanción económica."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "La ausencia del seguro obligatorio es causa de inmovilización prevista en el artículo 104.",
+      "sourceId": "ley",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t28-causas-02",
+      "topicId": 28,
+      "conceptId": "causas",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un conductor se niega a realizar las pruebas de alcohol a las que está obligado. ¿Puede inmovilizarse su vehículo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, la negativa es una causa prevista legalmente."
+        },
+        {
+          "id": "b",
+          "text": "No, si el vehículo es de otra persona."
+        },
+        {
+          "id": "c",
+          "text": "No, solo si hay un resultado positivo."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La negativa y el resultado positivo son causas de inmovilización.",
+      "sourceId": "ley",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t28-causas-03",
+      "topicId": 28,
+      "conceptId": "causas",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un turismo tiene cinco plazas autorizadas incluyendo al conductor y lleva al conductor más seis pasajeros. ¿Se alcanza el umbral de ocupación excesiva que permite inmovilizarlo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, sobran dos pasajeros respecto a cuatro plazas de pasajeros, lo que supone un 50 %."
+        },
+        {
+          "id": "b",
+          "text": "No, porque se necesitarían ocho pasajeros además del conductor."
+        },
+        {
+          "id": "c",
+          "text": "No, porque dos plazas sobre cinco equivale solo a un 40 %."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "El cálculo del 50 % excluye la plaza del conductor.",
+      "sourceId": "ley",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t28-causas-04",
+      "topicId": 28,
+      "conceptId": "causas",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Conductor y pasajero de una motocicleta llevan casco, pero un ciclista circula sin casco cuando es obligatorio. ¿Se aplica a este ciclista la inmovilización por falta de casco del artículo 104.1.c?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, se aplica a todos los usuarios sin excepción."
+        },
+        {
+          "id": "b",
+          "text": "No, porque para los ciclistas nunca es obligatorio utilizar casco."
+        },
+        {
+          "id": "c",
+          "text": "No, la ley excluye expresamente a los ciclistas de esa medida por falta de casco."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La exclusión afecta a la medida de inmovilización, no a la obligación de utilizar casco.",
+      "sourceId": "ley",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t28-fin-01",
+      "topicId": 28,
+      "conceptId": "fin",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Cuándo se levanta con carácter general una inmovilización administrativa?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Automáticamente al transcurrir 24 horas."
+        },
+        {
+          "id": "b",
+          "text": "Cuando cesa la causa que la motivó, cumplidos los requisitos aplicables."
+        },
+        {
+          "id": "c",
+          "text": "Cuando el conductor dice que se compromete a repararla."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "La medida se mantiene mientras persista el motivo y deben cumplirse los requisitos legales.",
+      "sourceId": "ley",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t28-fin-02",
+      "topicId": 28,
+      "conceptId": "fin",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un agente indica que el vehículo debe quedar inmovilizado en un lugar cercano concreto. ¿Puede ordenar que se desplace hasta ese lugar?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, siempre ha de quedarse exactamente donde fue detenido."
+        },
+        {
+          "id": "b",
+          "text": "Sí, pero solo si lo elige el conductor."
+        },
+        {
+          "id": "c",
+          "text": "Sí, puede ordenar continuar hasta el sitio designado."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La inmovilización se practica en el lugar indicado por el agente.",
+      "sourceId": "ley",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t28-fin-03",
+      "topicId": 28,
+      "conceptId": "fin",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un vehículo es inmovilizado por una manipulación de sus instrumentos de control. ¿Basta con que el conductor afirme haber eliminado la manipulación?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, si transcurren 24 horas."
+        },
+        {
+          "id": "b",
+          "text": "Sí, si abona los gastos antes de circular."
+        },
+        {
+          "id": "c",
+          "text": "No, debe certificarse su desaparición en el taller designado por el agente."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "Para los supuestos de emisiones excesivas y manipulación o elusión de controles se exige la certificación correspondiente.",
+      "sourceId": "ley",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t28-fin-04",
+      "topicId": 28,
+      "conceptId": "fin",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "¿Quién debe asumir normalmente los gastos de inmovilización cuando puede identificarse al conductor que cometió la infracción?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Siempre el titular, aunque esté identificado el conductor infractor."
+        },
+        {
+          "id": "b",
+          "text": "Siempre el fabricante del vehículo."
+        },
+        {
+          "id": "c",
+          "text": "Ese conductor."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La regla general atribuye los gastos al conductor infractor, con responsables subsidiarios y excepciones previstas.",
+      "sourceId": "ley",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t28-diferencia-01",
+      "topicId": 28,
+      "conceptId": "diferencia",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué diferencia básica existe entre inmovilizar y retirar un vehículo de la vía?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Inmovilizar impide su circulación; retirar implica trasladarlo y depositarlo en otro lugar."
+        },
+        {
+          "id": "b",
+          "text": "Retirar significa solamente prohibir que el conductor actual lo use."
+        },
+        {
+          "id": "c",
+          "text": "Ambas actuaciones consisten siempre en llevar el vehículo al depósito."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "La retirada y el depósito son medidas distintas de la inmovilización.",
+      "sourceId": "ley",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t28-diferencia-02",
+      "topicId": 28,
+      "conceptId": "diferencia",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un vehículo accidentado impide continuar la marcha y obstaculiza gravemente la vía. Si el obligado no lo retira, ¿puede hacerlo la autoridad de tráfico?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, puede ordenar su retirada y depósito."
+        },
+        {
+          "id": "b",
+          "text": "No, solo puede inmovilizarlo donde está."
+        },
+        {
+          "id": "c",
+          "text": "No, hasta que el seguro del conductor lo autorice."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La ley contempla la retirada tanto por accidente que impide seguir como por grave obstaculización.",
+      "sourceId": "ley",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t28-diferencia-03",
+      "topicId": 28,
+      "conceptId": "diferencia",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Se inmoviliza legalmente un vehículo y no hay un lugar adecuado para hacerlo sin obstaculizar la circulación. ¿Puede retirarse por esa causa?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, la inmovilización impide siempre que sea trasladado."
+        },
+        {
+          "id": "b",
+          "text": "Sí, cuando proceda y el obligado no lo retire."
+        },
+        {
+          "id": "c",
+          "text": "No, mientras no haya un accidente."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La falta de un lugar adecuado de inmovilización es una causa de retirada.",
+      "sourceId": "ley",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t28-diferencia-04",
+      "topicId": 28,
+      "conceptId": "diferencia",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un vehículo robado fue retirado por obstaculizar la vía. Su titular acredita debidamente la sustracción. ¿Se le aplican necesariamente los gastos de retirada como si hubiese estacionado allí voluntariamente?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, la ley prevé una excepción por sustracción debidamente justificada."
+        },
+        {
+          "id": "b",
+          "text": "Sí, porque el depósito elimina toda excepción."
+        },
+        {
+          "id": "c",
+          "text": "Sí, el titular siempre paga sin excepción."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "El artículo 105 excluye los casos de sustracción o uso contra la voluntad del titular debidamente justificados.",
+      "sourceId": "ley",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t29-detener-01",
+      "topicId": 29,
+      "conceptId": "detener",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En la imagen un agente extiende los dos brazos horizontalmente. Te aproximas de frente y cortas la dirección de sus brazos. ¿Qué debes hacer?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Reducir la velocidad sin detenerte obligatoriamente."
+        },
+        {
+          "id": "b",
+          "text": "Continuar porque solo se detienen los usuarios que se aproximan lateralmente."
+        },
+        {
+          "id": "c",
+          "text": "Detenerte."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La orden horizontal obliga a detenerse a quienes llegan desde direcciones que cortan la de los brazos.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-agente-brazos-horizontales.png",
+      "imageDescription": "Agente visto de frente, ambos brazos rectos extendidos horizontalmente a los lados."
+    },
+    {
+      "id": "f007-t29-detener-02",
+      "topicId": 29,
+      "conceptId": "detener",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un agente que tenía ambos brazos extendidos horizontalmente los baja sin cambiar de posición ni realizar otra señal. ¿Sigue vigente su orden de detención?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí."
+        },
+        {
+          "id": "b",
+          "text": "No, bajar los brazos permite reanudar automáticamente la marcha."
+        },
+        {
+          "id": "c",
+          "text": "No, salvo si lleva un silbato."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La orden permanece hasta que el agente cambie de posición o efectúe otra señal.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t29-detener-03",
+      "topicId": 29,
+      "conceptId": "detener",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Ya has entrado en una intersección y un agente levanta verticalmente el brazo. ¿Debes detenerte dentro de ella por esa sola señal?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, esa orden no obliga a detener a quienes ya han entrado."
+        },
+        {
+          "id": "b",
+          "text": "Sí, inmediatamente dentro de la intersección."
+        },
+        {
+          "id": "c",
+          "text": "Sí, hasta que todos los demás vehículos se hayan detenido."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "El brazo vertical no obliga a detenerse dentro de un cruce si ya se había entrado.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t29-detener-04",
+      "topicId": 29,
+      "conceptId": "detener",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Ante un agente con el brazo levantado verticalmente hay una línea de detención antes del cruce. Si puedes detenerte con seguridad, ¿dónde paras?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Justo al lado del agente, aunque sobrepases la línea."
+        },
+        {
+          "id": "b",
+          "text": "En cualquier punto dentro de la intersección."
+        },
+        {
+          "id": "c",
+          "text": "Antes de la línea de detención más cercana."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La detención debe hacerse ante la línea más cercana o, si no existe, antes del agente; en un cruce, antes de entrar.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t29-otras-01",
+      "topicId": 29,
+      "conceptId": "otras",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona las señales del agente con la acción exigida.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Toque largo de silbato"
+        },
+        {
+          "id": "b",
+          "text": "Movimiento del brazo extendido de arriba abajo dirigido a ti"
+        },
+        {
+          "id": "c",
+          "text": "Toques cortos y frecuentes de silbato"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "Reanudar la marcha"
+        },
+        {
+          "id": "b",
+          "text": "Reducir la velocidad"
+        },
+        {
+          "id": "c",
+          "text": "Detenerse"
+        }
+      ],
+      "answer": {
+        "a": "a",
+        "b": "b",
+        "c": "c"
+      },
+      "examStyle": false,
+      "explanation": "Los avisos acústicos y gestuales tienen significados diferenciados.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t29-otras-02",
+      "topicId": 29,
+      "conceptId": "otras",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En la imagen un agente mueve alternativamente el brazo extendido de arriba abajo, dirigiendo la señal a tu trayectoria perpendicular a ese brazo. ¿Qué debes hacer?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Disminuir la velocidad."
+        },
+        {
+          "id": "b",
+          "text": "Acelerar para despejar la vía."
+        },
+        {
+          "id": "c",
+          "text": "Detenerte necesariamente en todos los casos."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "El movimiento alternativo del brazo exige disminuir la velocidad a quienes se dirige.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-agente-brazo-movil.png",
+      "imageDescription": "Agente de frente, brazo derecho extendido hacia un lado, flechas curvas indican movimiento alternativamente hacia arriba y abajo."
+    },
+    {
+      "id": "f007-t29-otras-03",
+      "topicId": 29,
+      "conceptId": "otras",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un agente balancea una luz amarilla hacia ti. ¿Significa lo mismo que una luz amarilla intermitente de un semáforo convencional?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí; en ambos casos basta circular con precaución."
+        },
+        {
+          "id": "b",
+          "text": "No; la señal del agente obliga a detenerse."
+        },
+        {
+          "id": "c",
+          "text": "Sí, y ambas indican vía libre."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "El balanceo de luz roja o amarilla dirigido por un agente es una orden de detención.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t29-banderas-01",
+      "topicId": 29,
+      "conceptId": "banderas",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona los colores de las banderas de los agentes desde vehículos con su significado.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Roja"
+        },
+        {
+          "id": "b",
+          "text": "Amarilla"
+        },
+        {
+          "id": "c",
+          "text": "Verde"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "Extremar la atención o peligro"
+        },
+        {
+          "id": "b",
+          "text": "Reapertura de la calzada"
+        },
+        {
+          "id": "c",
+          "text": "Cierre temporal de la calzada"
+        }
+      ],
+      "answer": {
+        "a": "c",
+        "b": "a",
+        "c": "b"
+      },
+      "examStyle": false,
+      "explanation": "Las banderas indican distintas condiciones a partir del paso de los vehículos que las portan.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t29-banderas-02",
+      "topicId": 29,
+      "conceptId": "banderas",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En la imagen, un vehículo de agentes acaba de pasar con una bandera roja antes de una prueba ciclista. ¿Puedes circular detrás como usuario ajeno a la prueba?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, si mantienes distancia respecto a los ciclistas."
+        },
+        {
+          "id": "b",
+          "text": "Sí, hasta que pase el primer participante."
+        },
+        {
+          "id": "c",
+          "text": "No, la calzada queda temporalmente cerrada salvo a quienes sean acompañados o escoltados."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "Después del vehículo con bandera roja rige el cierre para el tráfico ajeno al autorizado.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-vehiculo-bandera-roja.png",
+      "imageDescription": "Vehiculo oficial visto desde atras con bandera roja rectangular visible en un mastil."
+    },
+    {
+      "id": "f007-t29-banderas-03",
+      "topicId": 29,
+      "conceptId": "banderas",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un auxiliar habilitado en una marcha ciclista muestra una bandera amarilla. ¿Qué significado tiene?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Extremar la atención ante un posible peligro."
+        },
+        {
+          "id": "b",
+          "text": "Que se ha reabierto la circulación."
+        },
+        {
+          "id": "c",
+          "text": "Que esa persona carece de autorización para usarla en todos los casos."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La bandera amarilla indica atención o peligro y puede ser utilizada por auxiliares habilitados.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t29-orden-parar-01",
+      "topicId": 29,
+      "conceptId": "orden-parar",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "Un agente desde un vehículo extiende un brazo fijo inclinado hacia abajo y dirige la señal a ti. ¿Qué te ordena?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Detenerte en el lado derecho."
+        },
+        {
+          "id": "b",
+          "text": "Reducir la velocidad sin detenerte."
+        },
+        {
+          "id": "c",
+          "text": "Adelantarle por la izquierda."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "El brazo inclinado hacia abajo y fijo desde el vehículo policial indica detención a la derecha.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t29-orden-parar-02",
+      "topicId": 29,
+      "conceptId": "orden-parar",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un vehículo policial situado detrás emite luz roja intermitente hacia delante, dirigida a tu coche. ¿Dónde debes detenerte?",
+      "items": [
+        {
+          "id": "a",
+          "text": "A la derecha, delante del vehículo policial, en un lugar que no genere más riesgo."
+        },
+        {
+          "id": "b",
+          "text": "Detrás del vehículo policial, adelantándolo primero si es preciso."
+        },
+        {
+          "id": "c",
+          "text": "En el carril en que circules, inmediatamente y sin buscar un lugar seguro."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La orden exige detenerse con precaución delante del vehículo policial en el lado derecho.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t29-orden-parar-03",
+      "topicId": 29,
+      "conceptId": "orden-parar",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Tras detenerte por orden del vehículo policial que circulaba detrás con su luz roja intermitente, no recibes instrucciones adicionales. ¿Qué debes hacer?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Permanecer dentro del vehículo y seguir las instrucciones del agente."
+        },
+        {
+          "id": "b",
+          "text": "Bajar inmediatamente y acercarte al coche policial."
+        },
+        {
+          "id": "c",
+          "text": "Reanudar la marcha cuando deja de verse la luz roja."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "El artículo 69 indica permanecer en el interior y atender las órdenes del agente.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t29-orden-01",
+      "topicId": 29,
+      "conceptId": "orden",
+      "format": "ordering",
+      "difficulty": "basic",
+      "prompt": "Ordena las señales de mayor a menor prioridad.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Semáforos"
+        },
+        {
+          "id": "b",
+          "text": "Señales verticales"
+        },
+        {
+          "id": "c",
+          "text": "Señalización circunstancial y balizamiento fijo"
+        },
+        {
+          "id": "d",
+          "text": "Marcas viales"
+        },
+        {
+          "id": "e",
+          "text": "Agentes"
+        }
+      ],
+      "answer": [
+        "e",
+        "c",
+        "a",
+        "b",
+        "d"
+      ],
+      "examStyle": false,
+      "explanation": "La prioridad resuelve contradicciones entre señales de categorías distintas.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t29-orden-02",
+      "topicId": 29,
+      "conceptId": "orden",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En un tramo, una señal vertical fija permite continuar y una señalización circunstancial por obras ordena un desvío incompatible. ¿Qué debes seguir?",
+      "items": [
+        {
+          "id": "a",
+          "text": "La señalización circunstancial."
+        },
+        {
+          "id": "b",
+          "text": "La marca vial original, independientemente de las dos señales."
+        },
+        {
+          "id": "c",
+          "text": "La señal vertical fija."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La señalización circunstancial que modifica el régimen normal tiene prioridad sobre la señal vertical.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t29-orden-03",
+      "topicId": 29,
+      "conceptId": "orden",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Ante dos señales verticales aplicables y contradictorias que indican límites máximos de 60 y 40 km/h, ¿qué límite debes respetar?",
+      "items": [
+        {
+          "id": "a",
+          "text": "50 km/h, como valor intermedio."
+        },
+        {
+          "id": "b",
+          "text": "60 km/h, por permitir mayor fluidez."
+        },
+        {
+          "id": "c",
+          "text": "40 km/h, por ser el más restrictivo."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "Si las señales contradictorias son del mismo tipo, prevalece la más restrictiva.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
     }
   ]
 }
