@@ -10196,6 +10196,2032 @@
       "sourceId": "rgc",
       "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
       "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t09-orden-01",
+      "topicId": 9,
+      "conceptId": "orden",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Una señal vertical prohíbe girar a la izquierda, pero un agente que regula una incidencia te ordena girar por esa calle. ¿Qué debes hacer?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Obedecer al agente, realizando el giro con seguridad."
+        },
+        {
+          "id": "b",
+          "text": "Esperar a que se retire la señal vertical."
+        },
+        {
+          "id": "c",
+          "text": "Obedecer la prohibición vertical porque es más restrictiva."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "El criterio de la señal más restrictiva se aplica si las señales son del mismo tipo. Las órdenes del agente prevalecen sobre las verticales.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t09-obligacion-01",
+      "topicId": 9,
+      "conceptId": "obligacion",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿A quién obliga una señal de tráfico?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Solo a los conductores de automóviles."
+        },
+        {
+          "id": "b",
+          "text": "A los usuarios a los que va dirigida."
+        },
+        {
+          "id": "c",
+          "text": "Solo a quienes ven una señal repetida en ambos lados."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "Las señales regulan a sus destinatarios, que pueden ser también peatones, ciclistas u otros usuarios.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t09-obligacion-02",
+      "topicId": 9,
+      "conceptId": "obligacion",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un semáforo destinado únicamente a autobuses permite que estos pasen. El semáforo circular de tu carril sigue en rojo. ¿Puedes avanzar con tu turismo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, la autorización del semáforo reservado no se aplica a tu turismo."
+        },
+        {
+          "id": "b",
+          "text": "Sí, porque los semáforos especiales siempre tienen prioridad."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si sigues al autobús por el mismo carril."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La señal reservada a un tipo de usuario no autoriza a los demás a incumplir la que les corresponde.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t09-obligacion-03",
+      "topicId": 9,
+      "conceptId": "obligacion",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Una señal de velocidad situada sobre el carril izquierdo limita solo ese carril a 60 km/h. Circulas por el carril derecho, al que corresponde un límite de 80 km/h. ¿Qué límite específico se aplica a tu carril?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Ninguno de los dos: las señales elevadas son orientativas."
+        },
+        {
+          "id": "b",
+          "text": "El de 80 km/h, sin perjuicio de otros límites aplicables al vehículo."
+        },
+        {
+          "id": "c",
+          "text": "El de 60 km/h porque toda señal sobre una calzada afecta a todos sus carriles."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Una señal de carril se aplica a los usuarios del carril indicado, no automáticamente a toda la calzada.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t09-alcance-01",
+      "topicId": 9,
+      "conceptId": "alcance",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona cada elemento con su efecto.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Panel de distancia"
+        },
+        {
+          "id": "b",
+          "text": "Panel de longitud"
+        },
+        {
+          "id": "c",
+          "text": "Señal de carril"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "Sitúa el comienzo más adelante"
+        },
+        {
+          "id": "b",
+          "text": "Se refiere al carril que indica"
+        },
+        {
+          "id": "c",
+          "text": "Indica cuánto se extiende el tramo."
+        }
+      ],
+      "answer": {
+        "a": "a",
+        "b": "c",
+        "c": "b"
+      },
+      "examStyle": false,
+      "explanation": "El alcance depende de la posición, el destinatario y la información complementaria.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t09-alcance-02",
+      "topicId": 9,
+      "conceptId": "alcance",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En el cartel de la imagen aparece una señal de peligro con un panel de 200 m. ¿Qué indica?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Que el peligro finaliza a 200 m de la señal."
+        },
+        {
+          "id": "b",
+          "text": "Que el peligro señalado se encuentra a 200 m."
+        },
+        {
+          "id": "c",
+          "text": "Que el tramo peligroso empieza aquí y dura 200 m."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "El panel de distancia sitúa el peligro más adelante, no su longitud.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-peligro-distancia.png",
+      "imageDescription": "Señal triangular con borde rojo y signo de exclamación; debajo, panel blanco con texto 200 m."
+    },
+    {
+      "id": "f007-t09-alcance-03",
+      "topicId": 9,
+      "conceptId": "alcance",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Al entrar en un poblado, junto a la señal de entrada hay una limitación de velocidad de 30 km/h. No hay señal posterior que la modifique. ¿Cuál es su alcance?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Solo hasta la primera intersección."
+        },
+        {
+          "id": "b",
+          "text": "Se aplica en todo el poblado salvo señalización que establezca otra cosa."
+        },
+        {
+          "id": "c",
+          "text": "Únicamente durante los primeros 30 m."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Una señal de reglamentación colocada junto a la entrada de poblado puede regir para todo él, salvo otra indicación.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t09-visibilidad-01",
+      "topicId": 9,
+      "conceptId": "visibilidad",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Quién debe mantener la señalización de una carretera en condiciones adecuadas?",
+      "items": [
+        {
+          "id": "a",
+          "text": "El propietario del vehículo que pase primero."
+        },
+        {
+          "id": "b",
+          "text": "Los conductores que la utilizan habitualmente."
+        },
+        {
+          "id": "c",
+          "text": "El titular de la vía, conforme a sus competencias."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "El titular de la vía es responsable de instalar y conservar la señalización adecuada.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t09-visibilidad-02",
+      "topicId": 9,
+      "conceptId": "visibilidad",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un comercio coloca un anuncio que tapa parcialmente una señal de prioridad. ¿Es admisible si el anuncio no invade la calzada?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, no debe ocultar ni dificultar la percepción de la señal."
+        },
+        {
+          "id": "b",
+          "text": "Sí, si no está sobre el pavimento."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si se ve una parte de la señal."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "El problema es también la visibilidad y comprensión de la señal, no solo ocupar físicamente la calzada.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t09-visibilidad-03",
+      "topicId": 9,
+      "conceptId": "visibilidad",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Tras la actualización del catálogo de 2025, encuentras una señal antigua que no está deteriorada y sigue siendo válida durante la transición. ¿Puedes ignorarla por no tener el nuevo diseño?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, salvo que la señal tenga iluminación propia."
+        },
+        {
+          "id": "b",
+          "text": "Sí, todas las señales antiguas quedaron anuladas de inmediato."
+        },
+        {
+          "id": "c",
+          "text": "No, el diseño antiguo válido debe respetarse durante la implantación progresiva."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La implantación del catálogo es progresiva y la coexistencia de diseños no convierte por sí sola una señal válida en inaplicable.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t09-contradicciones-01",
+      "topicId": 9,
+      "conceptId": "contradicciones",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "Dos señales verticales aplicables y simultáneas establecen límites de 70 y 50 km/h. ¿Cuál prevalece si son contradictorias?",
+      "items": [
+        {
+          "id": "a",
+          "text": "60 km/h, como valor intermedio."
+        },
+        {
+          "id": "b",
+          "text": "70 km/h."
+        },
+        {
+          "id": "c",
+          "text": "50 km/h."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "Ante señales del mismo tipo que se contradicen se cumple la prescripción más restrictiva.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t09-contradicciones-02",
+      "topicId": 9,
+      "conceptId": "contradicciones",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un tramo tiene señalización fija de 90 km/h y otra circunstancial de 60 km/h por obras, aplicable a tu carril. ¿Cuál debes respetar?",
+      "items": [
+        {
+          "id": "a",
+          "text": "90 km/h."
+        },
+        {
+          "id": "b",
+          "text": "60 km/h."
+        },
+        {
+          "id": "c",
+          "text": "Cualquiera si no hay trabajadores visibles."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La señalización circunstancial que modifica el régimen normal prevalece sobre la vertical fija contradictoria.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t09-contradicciones-03",
+      "topicId": 9,
+      "conceptId": "contradicciones",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "El semáforo circular está en rojo, pero una flecha verde hacia abajo sobre tu carril permite ocuparlo. ¿Puedes atravesar la intersección?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, el verde de carril no elimina la obligación de detenerte del semáforo circular."
+        },
+        {
+          "id": "b",
+          "text": "Sí, porque la flecha verde prevalece sobre el rojo circular."
+        },
+        {
+          "id": "c",
+          "text": "Sí, siempre que permanezcas en ese carril."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La flecha verde de carril autoriza su utilización, pero no sustituye al semáforo que regula el paso en la intersección.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t10-formas-01",
+      "topicId": 10,
+      "conceptId": "formas",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Una señal triangular con borde rojo tiene un pictograma de semáforo. ¿Qué clase de mensaje transmite?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Advierte de un peligro próximo relacionado con semáforos."
+        },
+        {
+          "id": "b",
+          "text": "Obliga a detenerse ante la propia señal."
+        },
+        {
+          "id": "c",
+          "text": "Establece una prioridad permanente."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La forma triangular de peligro alerta de una circunstancia que requiere adaptar la conducción.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t10-formas-02",
+      "topicId": 10,
+      "conceptId": "formas",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "La señal de la imagen tiene forma de rombo amarillo con borde blanco. ¿Qué indica?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Que la carretera es de sentido único."
+        },
+        {
+          "id": "b",
+          "text": "Que se aproxima una intersección en la que debes ceder siempre a la derecha."
+        },
+        {
+          "id": "c",
+          "text": "Que circulas por una calzada con prioridad en las intersecciones según la señalización aplicable."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El rombo amarillo corresponde a la señal de calzada con prioridad; no es una advertencia triangular de peligro.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-rombo-amarillo.png",
+      "imageDescription": "Rombo amarillo rodeado de un borde blanco y un contorno oscuro."
+    },
+    {
+      "id": "f007-t10-anticipacion-01",
+      "topicId": 10,
+      "conceptId": "anticipacion",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué anuncia una señal triangular con el pictograma de un automóvil que deja huellas onduladas?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Prohibición de circular con neumáticos de invierno."
+        },
+        {
+          "id": "b",
+          "text": "Fin de prohibición de adelantar."
+        },
+        {
+          "id": "c",
+          "text": "Peligro por pavimento deslizante."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "El símbolo advierte de una superficie que puede presentar baja adherencia.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t10-anticipacion-02",
+      "topicId": 10,
+      "conceptId": "anticipacion",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "La señal de la imagen anuncia un estrechamiento por tu derecha. ¿Qué debes hacer?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Girar inmediatamente a la izquierda sin comprobar el tráfico."
+        },
+        {
+          "id": "b",
+          "text": "Considerar que tienes prioridad por estar en el lado estrechado."
+        },
+        {
+          "id": "c",
+          "text": "Prever la reducción de anchura y ajustar la velocidad y posición."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La advertencia anticipa un estrechamiento, pero no concede prioridad ni ordena cambiar de carril sin seguridad.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-estrechamiento-derecha.png",
+      "imageDescription": "Triángulo con borde rojo; dentro, dos líneas negras, la izquierda recta y la derecha desplazada hacia el centro en su parte superior."
+    },
+    {
+      "id": "f007-t10-anticipacion-03",
+      "topicId": 10,
+      "conceptId": "anticipacion",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Una señal de peligro indica viento transversal, sin limitación de velocidad adicional. ¿Te obliga necesariamente a circular a 50 km/h?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, exige adaptar la velocidad al riesgo y cumplir los demás límites aplicables."
+        },
+        {
+          "id": "b",
+          "text": "Sí, todas las señales triangulares imponen 50 km/h."
+        },
+        {
+          "id": "c",
+          "text": "No, puedes mantener la velocidad aunque el viento afecte al control."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Una señal de peligro advierte de un riesgo, no suele establecer por sí sola una cifra fija de velocidad.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t10-vulnerables-01",
+      "topicId": 10,
+      "conceptId": "vulnerables",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué peligro identifica la señal P-24a del catálogo actualizado?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Prohibición de transportar animales."
+        },
+        {
+          "id": "b",
+          "text": "Posible presencia de jabalíes."
+        },
+        {
+          "id": "c",
+          "text": "Circulación de ganado exclusivamente por un carril reservado."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "Advierte del riesgo de irrupción de jabalíes en la vía.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t10-vulnerables-02",
+      "topicId": 10,
+      "conceptId": "vulnerables",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "¿Qué riesgo anuncia la señal de peligro de la imagen?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Un tramo de trenzado, con incorporación y salida próximas."
+        },
+        {
+          "id": "b",
+          "text": "Una prohibición de adelantar a turismos."
+        },
+        {
+          "id": "c",
+          "text": "Un paso estrecho con prioridad para el sentido contrario."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "El trenzado exige prever vehículos que se incorporan o salen y cuyas trayectorias pueden cruzarse.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-p35.png",
+      "imageDescription": "Triángulo de borde rojo con dos siluetas de coches y dos flechas negras que se entrecruzan."
+    },
+    {
+      "id": "f007-t10-vulnerables-03",
+      "topicId": 10,
+      "conceptId": "vulnerables",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Ves la señal P-33 antes de un tramo donde todavía tienes buena visibilidad. ¿Qué debes prever?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Que en el tramo indicado pueden aparecer condiciones que reduzcan notablemente la visibilidad."
+        },
+        {
+          "id": "b",
+          "text": "Que estás obligado a usar la luz antiniebla trasera desde la señal aunque veas perfectamente."
+        },
+        {
+          "id": "c",
+          "text": "Que la circulación está prohibida a todos los vehículos."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La señal advierte de un posible riesgo frecuente; el alumbrado y la velocidad se adaptan a las condiciones reales.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t10-ceder-01",
+      "topicId": 10,
+      "conceptId": "ceder",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Cuál es la diferencia esencial entre STOP y ceda el paso?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Ambas obligan siempre a detenerse."
+        },
+        {
+          "id": "b",
+          "text": "STOP exige detenerse siempre; el ceda obliga a detenerse solo si es preciso."
+        },
+        {
+          "id": "c",
+          "text": "El ceda exige detenerse siempre y STOP solo si hay tráfico."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "Ambas regulan prioridad, pero solo STOP exige una detención completa en todo caso.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t10-ceder-02",
+      "topicId": 10,
+      "conceptId": "ceder",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Llegas a una señal de STOP con línea de detención. La carretera transversal está completamente libre. ¿Qué haces?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Paso despacio sin detenerme porque no viene nadie."
+        },
+        {
+          "id": "b",
+          "text": "Me detengo únicamente si otro vehículo se aproxima."
+        },
+        {
+          "id": "c",
+          "text": "Me detengo en la línea y compruebo que puedo pasar."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La obligación de detención no depende de la presencia de tráfico transversal.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t10-ceder-03",
+      "topicId": 10,
+      "conceptId": "ceder",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Tras detenerte ante un STOP en la línea, un muro impide ver correctamente la carretera transversal. ¿Cómo procedes?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Ignoro la línea inicial y me detengo solo más adelante."
+        },
+        {
+          "id": "b",
+          "text": "Cruzo sin volver a detenerme porque ya cumplí el STOP."
+        },
+        {
+          "id": "c",
+          "text": "Avanzo con precaución y vuelvo a detenerme donde pueda ver sin crear peligro."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La primera detención sigue siendo obligatoria; si la visibilidad no basta, hay que realizar otra donde se pueda comprobar el paso.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t10-estrecho-01",
+      "topicId": 10,
+      "conceptId": "estrecho",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué regula la señal R-5?",
+      "items": [
+        {
+          "id": "a",
+          "text": "La preferencia del sentido contrario en un paso estrecho."
+        },
+        {
+          "id": "b",
+          "text": "La obligación de adelantar a los vehículos lentos."
+        },
+        {
+          "id": "c",
+          "text": "El comienzo de una vía de sentido único."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "R-5 indica que no debes entrar si ello obliga a los vehículos del sentido contrario a detenerse.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t10-estrecho-02",
+      "topicId": 10,
+      "conceptId": "estrecho",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Vas a entrar en el estrechamiento de la imagen y se aproxima un turismo de frente. Ambos no cabéis a la vez. ¿Quién tiene preferencia según la señal?",
+      "items": [
+        {
+          "id": "a",
+          "text": "El que se encuentre más cerca del centro del puente, aunque no haya entrado."
+        },
+        {
+          "id": "b",
+          "text": "Tú, porque la flecha roja apunta en tu sentido."
+        },
+        {
+          "id": "c",
+          "text": "El turismo que viene de frente."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La señal circular con flecha roja para tu sentido establece prioridad para el tráfico contrario.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-r5.png",
+      "imageDescription": "Señal circular con borde rojo, flecha negra descendente a la izquierda y flecha roja ascendente a la derecha."
+    },
+    {
+      "id": "f007-t10-estrecho-03",
+      "topicId": 10,
+      "conceptId": "estrecho",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Una señal R-6 te indica prioridad en un estrechamiento, pero un camión que viene de frente ya está dentro antes de tu llegada. ¿Qué haces?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Entro para obligar al camión a retroceder inmediatamente."
+        },
+        {
+          "id": "b",
+          "text": "Avanzo hasta tocar el claxon junto al camión."
+        },
+        {
+          "id": "c",
+          "text": "Espero a que termine de pasar si entrar impediría el cruce seguro."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La prioridad no justifica crear una situación peligrosa ni forzar un cruce físicamente imposible.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t10-entrada-01",
+      "topicId": 10,
+      "conceptId": "entrada",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona cada señal con su alcance.",
+      "items": [
+        {
+          "id": "a",
+          "text": "R-100"
+        },
+        {
+          "id": "b",
+          "text": "R-118"
+        },
+        {
+          "id": "c",
+          "text": "R-101"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "Circulación prohibida en ambos sentidos"
+        },
+        {
+          "id": "b",
+          "text": "Entrada prohibida a vehículos de movilidad personal."
+        },
+        {
+          "id": "c",
+          "text": "Entrada prohibida desde ese acceso"
+        }
+      ],
+      "answer": {
+        "a": "a",
+        "b": "b",
+        "c": "c"
+      },
+      "examStyle": false,
+      "explanation": "La forma y los símbolos precisan quién no puede circular o acceder.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t10-entrada-02",
+      "topicId": 10,
+      "conceptId": "entrada",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "¿Qué indica la señal de la imagen en el acceso a una calle?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Que está prohibida la circulación en ambos sentidos sin excepción."
+        },
+        {
+          "id": "b",
+          "text": "Que está prohibido estacionar en esa calle."
+        },
+        {
+          "id": "c",
+          "text": "Que no puedes entrar por ese acceso."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La señal con franja blanca horizontal sobre fondo rojo prohíbe la entrada por el acceso señalizado.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-r101.png",
+      "imageDescription": "Disco rojo con rectángulo blanco horizontal en el centro."
+    },
+    {
+      "id": "f007-t10-entrada-03",
+      "topicId": 10,
+      "conceptId": "entrada",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Una vía tiene señal R-119 y ninguna excepción señalizada. Circulas en bicicleta convencional. ¿Te afecta?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, prohíbe la entrada tanto de ciclos como de VMP."
+        },
+        {
+          "id": "b",
+          "text": "No, solo impide la entrada de patinetes eléctricos."
+        },
+        {
+          "id": "c",
+          "text": "No, porque solo limita vehículos con motor."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "R-119 abarca ciclos y vehículos de movilidad personal, a diferencia de R-118, dirigida a VMP.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t10-limites-01",
+      "topicId": 10,
+      "conceptId": "limites",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué indica la señal circular R-205 con una cifra en metros y flechas verticales?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Una longitud máxima del vehículo."
+        },
+        {
+          "id": "b",
+          "text": "Una altura máxima de paso."
+        },
+        {
+          "id": "c",
+          "text": "Una anchura máxima de paso."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "Las flechas verticales y la cifra en metros indican la altura máxima permitida.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t10-limites-02",
+      "topicId": 10,
+      "conceptId": "limites",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un camión de MMA 7.000 kg pesa realmente 3.800 kg con su carga. Se encuentra con la señal de la imagen. Si no existen otras restricciones, ¿puede pasar?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, porque su MMA supera las 4 t."
+        },
+        {
+          "id": "b",
+          "text": "Sí, su masa real no supera las 4 t indicadas."
+        },
+        {
+          "id": "c",
+          "text": "No, la señal prohíbe cualquier vehículo de mercancías."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "R-201 se refiere a la masa efectiva del vehículo con carga; no a su MMA.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-r201.png",
+      "imageDescription": "Círculo de fondo blanco con borde rojo y texto negro 4 t."
+    },
+    {
+      "id": "f007-t10-limites-03",
+      "topicId": 10,
+      "conceptId": "limites",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Una señal vertical prohíbe girar a la izquierda (R-303). ¿Se permite realizar allí un cambio de sentido de la marcha por el mero hecho de no entrar en la calle izquierda?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, la prohibición de giro a la izquierda también prohíbe el cambio de sentido."
+        },
+        {
+          "id": "b",
+          "text": "Sí, si el vehículo es un turismo."
+        },
+        {
+          "id": "c",
+          "text": "Sí, porque son maniobras distintas y la señal solo prohíbe cambiar de dirección."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "El significado de R-303 incluye la prohibición de invertir el sentido de marcha.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t10-parada-01",
+      "topicId": 10,
+      "conceptId": "parada",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué diferencia existe entre la señal circular azul con una diagonal roja y la que lleva dos diagonales formando una cruz?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Ambas prohíben siempre la parada."
+        },
+        {
+          "id": "b",
+          "text": "La cruz prohíbe solo estacionar."
+        },
+        {
+          "id": "c",
+          "text": "La primera prohíbe estacionar; la segunda, parar y estacionar."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "R-308 prohíbe el estacionamiento y R-307 prohíbe también la parada.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t10-parada-02",
+      "topicId": 10,
+      "conceptId": "parada",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "La señal de la imagen está en el lado derecho de una calle. ¿Puedes realizar una parada voluntaria de un minuto para dejar a alguien en ese lado, si no concurren excepciones?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, si permaneces en el puesto de conducción."
+        },
+        {
+          "id": "b",
+          "text": "No, la señal prohíbe también la parada."
+        },
+        {
+          "id": "c",
+          "text": "Sí, porque es inferior a dos minutos."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La duración no hace admisible la parada donde se prohíbe tanto parar como estacionar.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-r307.png",
+      "imageDescription": "Círculo azul con borde rojo y dos franjas rojas oblicuas cruzadas."
+    },
+    {
+      "id": "f007-t10-parada-03",
+      "topicId": 10,
+      "conceptId": "parada",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Existe una señal R-308 de prohibición de estacionar en el lado derecho, sin paneles. ¿Puede realizarse una parada breve sin abandonar el vehículo en un lugar donde otra norma también prohíbe parar?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, al no aparecer una cruz roja en la señal."
+        },
+        {
+          "id": "b",
+          "text": "Sí, si dura menos de dos minutos."
+        },
+        {
+          "id": "c",
+          "text": "No, la R-308 no anula otras prohibiciones de parada."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "R-308 no impone por sí sola prohibición de parar, pero deben respetarse todas las demás reglas aplicables.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t10-obligatorias-01",
+      "topicId": 10,
+      "conceptId": "obligatorias",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "Una señal circular azul con una flecha blanca que apunta a la derecha indica…",
+      "items": [
+        {
+          "id": "a",
+          "text": "Una prohibición de girar a la derecha."
+        },
+        {
+          "id": "b",
+          "text": "Que el giro a la derecha es opcional."
+        },
+        {
+          "id": "c",
+          "text": "Dirección obligatoria hacia la derecha."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "La forma circular azul impone la dirección indicada por la flecha.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t10-obligatorias-02",
+      "topicId": 10,
+      "conceptId": "obligatorias",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "La señal de la imagen indica 50 dentro de un círculo azul. ¿Qué significa?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Velocidad mínima de 50 km/h, salvo causa justificada."
+        },
+        {
+          "id": "b",
+          "text": "Velocidad máxima de 50 km/h."
+        },
+        {
+          "id": "c",
+          "text": "Velocidad aconsejada de 50 km/h."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La cifra dentro del círculo azul corresponde a la obligación de velocidad mínima.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-minima-50.png",
+      "imageDescription": "Círculo azul con cifra blanca 50."
+    },
+    {
+      "id": "f007-t10-obligatorias-03",
+      "topicId": 10,
+      "conceptId": "obligatorias",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Circulas en un tramo que impone velocidad mínima de 50 km/h y aparece una retención inesperada. ¿Debes mantener los 50 km/h hasta abandonar dicho tramo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, una señal de obligación no admite ninguna reducción."
+        },
+        {
+          "id": "b",
+          "text": "Sí, salvo que haya una señal de fin de obligación visible."
+        },
+        {
+          "id": "c",
+          "text": "No, la seguridad y las circunstancias justifican reducir incluso por debajo del mínimo."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La velocidad mínima no obliga a comprometer la seguridad cuando el tráfico exige reducir la marcha.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t10-fin-01",
+      "topicId": 10,
+      "conceptId": "fin",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué indica una señal de fin de limitación específica de velocidad?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Que termina toda obligación de circular por la derecha."
+        },
+        {
+          "id": "b",
+          "text": "Que desde ese punto no existe ningún máximo de velocidad."
+        },
+        {
+          "id": "c",
+          "text": "Que deja de aplicarse esa limitación específica."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "La señal termina una restricción determinada, no las reglas generales ni otras prescripciones vigentes.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t10-fin-02",
+      "topicId": 10,
+      "conceptId": "fin",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En una carretera convencional de un carril por sentido sin separación física, un turismo pasa una señal de fin de limitación de 60 km/h. No hay otra señal aplicable. ¿Cuál es el máximo genérico del turismo si las condiciones son adecuadas?",
+      "items": [
+        {
+          "id": "a",
+          "text": "90 km/h."
+        },
+        {
+          "id": "b",
+          "text": "60 km/h."
+        },
+        {
+          "id": "c",
+          "text": "120 km/h."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Al finalizar el límite específico rige el genérico de la carretera y del vehículo, si ninguna otra condición obliga a reducirlo.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t10-fin-03",
+      "topicId": 10,
+      "conceptId": "fin",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Una señal específica de fin de prohibición de adelantamiento aparece mientras sigue vigente una señal de máximo 70 km/h. ¿Deja también de aplicarse el máximo de 70?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, toda señal de fin de prohibición elimina todas las restricciones anteriores."
+        },
+        {
+          "id": "b",
+          "text": "Sí, pero solo mientras se adelanta."
+        },
+        {
+          "id": "c",
+          "text": "No, termina la prohibición de adelantamiento, no la limitación de velocidad."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El fin de una prohibición concreta no termina una restricción diferente que continúa vigente.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t10-orientacion-01",
+      "topicId": 10,
+      "conceptId": "orientacion",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Asocia cada señal de indicación con su función.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Flecha de sentido único en panel azul rectangular"
+        },
+        {
+          "id": "b",
+          "text": "Símbolo de túnel"
+        },
+        {
+          "id": "c",
+          "text": "P blanca sobre fondo azul"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "Indica la dirección de circulación."
+        },
+        {
+          "id": "b",
+          "text": "Identifica la entrada a un túnel"
+        },
+        {
+          "id": "c",
+          "text": "Indica estacionamiento"
+        }
+      ],
+      "answer": {
+        "a": "a",
+        "b": "b",
+        "c": "c"
+      },
+      "examStyle": false,
+      "explanation": "Las señales de indicación informan de lugares, características de la vía y condiciones de circulación.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t10-orientacion-02",
+      "topicId": 10,
+      "conceptId": "orientacion",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "La señal cuadrada azul de la imagen incluye una cifra 70. ¿Qué expresa normalmente esa señal?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Un límite máximo obligatorio de 70 km/h."
+        },
+        {
+          "id": "b",
+          "text": "Una velocidad aconsejada de 70 km/h."
+        },
+        {
+          "id": "c",
+          "text": "Una velocidad mínima obligatoria de 70 km/h."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La velocidad aconsejada se distingue por su formato rectangular o cuadrado; las restricciones y obligaciones de velocidad son circulares.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-aconsejada-70.png",
+      "imageDescription": "Panel cuadrado azul con cifra blanca 70."
+    },
+    {
+      "id": "f007-t10-orientacion-03",
+      "topicId": 10,
+      "conceptId": "orientacion",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Una señal de sentido único aparece al entrar en una calle. ¿Te autoriza a girar a la izquierda en la siguiente intersección aunque una señal R-303 aplicable lo prohíba?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, porque al ser de sentido único no hay tráfico contrario."
+        },
+        {
+          "id": "b",
+          "text": "Sí, siempre que señalices con el intermitente."
+        },
+        {
+          "id": "c",
+          "text": "No, la indicación de sentido único no elimina la prohibición de giro."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "Las señales de indicación y las de reglamentación pueden coexistir; deben cumplirse las prescripciones aplicables.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t10-paneles-01",
+      "topicId": 10,
+      "conceptId": "paneles",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona cada panel con el dato que aporta.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Longitud entre flechas"
+        },
+        {
+          "id": "b",
+          "text": "EXCEPTO con pictograma"
+        },
+        {
+          "id": "c",
+          "text": "Horario"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "Usuario excluido de la prescripción"
+        },
+        {
+          "id": "b",
+          "text": "Extensión del tramo afectado."
+        },
+        {
+          "id": "c",
+          "text": "Periodo de aplicación"
+        }
+      ],
+      "answer": {
+        "a": "b",
+        "b": "a",
+        "c": "c"
+      },
+      "examStyle": false,
+      "explanation": "Los paneles complementarios concretan el significado, destinatario y alcance de la señal principal.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t10-paneles-02",
+      "topicId": 10,
+      "conceptId": "paneles",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Una señal de prohibición de estacionar lleva un panel que indica de 8 a 14 h. Son las 16 h. ¿Te prohíbe estacionar por ese único motivo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, porque la prohibición empieza a las 8 y se mantiene hasta el día siguiente."
+        },
+        {
+          "id": "b",
+          "text": "Sí, el horario informa pero no limita la prohibición."
+        },
+        {
+          "id": "c",
+          "text": "No, has quedado fuera del horario indicado."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "Si el panel delimita el horario de aplicación, la prescripción solo opera en él, salvo otras normas.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t10-paneles-03",
+      "topicId": 10,
+      "conceptId": "paneles",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Una señal de entrada prohibida lleva debajo un panel con un pictograma de bicicleta precedido de EXCEPTO. ¿Puede entrar un usuario de VMP por esa excepción, sin más autorización?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, la señal principal no afecta a ningún vehículo que no sea automóvil."
+        },
+        {
+          "id": "b",
+          "text": "No, la excepción señalizada se refiere a las bicicletas."
+        },
+        {
+          "id": "c",
+          "text": "Sí, bicicleta y VMP son la misma categoría a estos efectos."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "El panel excluye únicamente a los destinatarios que identifica, salvo una autorización adicional aplicable.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t11-continuas-01",
+      "topicId": 11,
+      "conceptId": "continuas",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Inicias un adelantamiento desde el lado discontinuo de una marca mixta que separa sentidos opuestos. Para volver a tu carril al finalizar legalmente la maniobra debes cruzar la continua. ¿Está permitido?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, la regla permite regresar tras un adelantamiento iniciado legalmente desde el lado discontinuo."
+        },
+        {
+          "id": "b",
+          "text": "Sí, pero solo si el vehículo adelantado se ha detenido."
+        },
+        {
+          "id": "c",
+          "text": "No, la línea continua nunca puede cruzarse para volver al carril propio."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La marca mixta permite regresar al carril de origen después de iniciar el adelantamiento desde el lado discontinuo, cuando sea seguro.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t11-otras-lineas-01",
+      "topicId": 11,
+      "conceptId": "otras-lineas",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué indica normalmente una doble línea longitudinal discontinua que delimita un carril?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Que es obligatorio adelantar."
+        },
+        {
+          "id": "b",
+          "text": "Que el carril es reversible."
+        },
+        {
+          "id": "c",
+          "text": "Que el carril está reservado exclusivamente a bicicletas."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "Las dos líneas discontinuas delimitan el carril cuyo sentido puede variar conforme a la señalización.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t11-otras-lineas-02",
+      "topicId": 11,
+      "conceptId": "otras-lineas",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Las líneas longitudinales discontinuas de tu lado aparecen más próximas entre sí de lo habitual. ¿Qué debes prever?",
+      "items": [
+        {
+          "id": "a",
+          "text": "La proximidad de una línea continua o de un tramo de especial riesgo."
+        },
+        {
+          "id": "b",
+          "text": "Una autorización para adelantar a mayor velocidad."
+        },
+        {
+          "id": "c",
+          "text": "El inicio obligatorio de un carril reversible."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La marca de aviso anticipa un cambio de regulación o peligro, por lo que conviene no iniciar una maniobra que no puedas finalizar.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t11-otras-lineas-03",
+      "topicId": 11,
+      "conceptId": "otras-lineas",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Una carretera tiene una línea continua blanca de borde que delimita el arcén. Si sufres una emergencia y necesitas ocuparlo, ¿puedes atravesarla cuando sea seguro?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, ninguna línea continua puede atravesarse en caso de emergencia."
+        },
+        {
+          "id": "b",
+          "text": "Sí, las marcas de borde no tienen el mismo alcance que la continua de separación de carriles."
+        },
+        {
+          "id": "c",
+          "text": "Sí, y su continuidad autoriza circular por el arcén en cualquier momento."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La marca de borde delimita la calzada; el uso del arcén sigue regido por las normas específicas y las emergencias.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t11-detencion-01",
+      "topicId": 11,
+      "conceptId": "detencion",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona cada marca transversal con su función.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Línea discontinua transversal"
+        },
+        {
+          "id": "b",
+          "text": "Franjas blancas de cebra"
+        },
+        {
+          "id": "c",
+          "text": "Línea continua transversal"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "Paso para peatones."
+        },
+        {
+          "id": "b",
+          "text": "Lugar donde cumplir una detención obligatoria"
+        },
+        {
+          "id": "c",
+          "text": "Lugar donde ceder el paso"
+        }
+      ],
+      "answer": {
+        "a": "c",
+        "b": "a",
+        "c": "b"
+      },
+      "examStyle": false,
+      "explanation": "Las marcas transversales identifican puntos de cumplimiento o zonas de cruce.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t11-detencion-02",
+      "topicId": 11,
+      "conceptId": "detencion",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Las marcas de la imagen forman dos líneas transversales discontinuas y paralelas que delimitan un paso. ¿A qué usuario está destinado?",
+      "items": [
+        {
+          "id": "a",
+          "text": "A peatones exclusivamente."
+        },
+        {
+          "id": "b",
+          "text": "A ciclistas."
+        },
+        {
+          "id": "c",
+          "text": "A vehículos prioritarios exclusivamente."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "El paso ciclista se delimita mediante dos líneas transversales discontinuas y paralelas.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-paso-ciclista.png",
+      "imageDescription": "Vista de una calzada con dos filas paralelas de marcas blancas discontinuas transversales."
+    },
+    {
+      "id": "f007-t11-detencion-03",
+      "topicId": 11,
+      "conceptId": "detencion",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Ante una línea transversal continua, el semáforo que regula tu carril está en verde y puedes cruzar sin riesgo ni bloquear la intersección. ¿Obliga esa línea por sí sola a detenerte siempre?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, aunque el semáforo indique paso libre."
+        },
+        {
+          "id": "b",
+          "text": "No, indica dónde detenerse cuando una señal o norma lo exige."
+        },
+        {
+          "id": "c",
+          "text": "Sí, equivale siempre a una inscripción STOP."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La línea de detención fija el punto de cumplimiento de una obligación, pero no crea necesariamente esa obligación por sí sola.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t11-direcciones-01",
+      "topicId": 11,
+      "conceptId": "direcciones",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué indica una flecha de retorno pintada sobre el pavimento?",
+      "items": [
+        {
+          "id": "a",
+          "text": "La necesidad de volver cuanto antes al carril correspondiente antes de una continua."
+        },
+        {
+          "id": "b",
+          "text": "Que está permitido cambiar de sentido allí."
+        },
+        {
+          "id": "c",
+          "text": "La próxima salida obligatoria de la carretera."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "La flecha de retorno anuncia la proximidad de una marca continua y señala el retorno hacia el carril propio.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t11-direcciones-02",
+      "topicId": 11,
+      "conceptId": "direcciones",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Circulas por el carril de la imagen y la única flecha de selección apunta a la izquierda. ¿Puedes continuar recto desde ese carril?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, siempre que actives el intermitente izquierdo."
+        },
+        {
+          "id": "b",
+          "text": "Sí, las flechas de carril son recomendaciones."
+        },
+        {
+          "id": "c",
+          "text": "No, debes seguir una dirección permitida o cambiar previamente de carril de forma legal y segura."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "Las flechas de selección señalan las direcciones que deben seguir los vehículos que circulen por ese carril.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-flecha-izquierda.png",
+      "imageDescription": "Vista aérea de un carril con flecha blanca de selección que gira a la izquierda."
+    },
+    {
+      "id": "f007-t11-direcciones-03",
+      "topicId": 11,
+      "conceptId": "direcciones",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Hay una marca STOP pintada sobre tu carril de acceso, sin señal vertical y sin semáforo. ¿Debes detenerte?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, solo una señal vertical puede imponer STOP."
+        },
+        {
+          "id": "b",
+          "text": "Sí, esa inscripción también impone detención y ceder el paso."
+        },
+        {
+          "id": "c",
+          "text": "Solo si se aproxima otro vehículo."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Las marcas viales tienen significado reglamentario propio cuando no contradicen una señal de mayor prioridad.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t11-cebreado-01",
+      "topicId": 11,
+      "conceptId": "cebreado",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Puede un turismo circular normalmente por una zona cebreada delimitada por una línea continua?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, cuando no haya vehículos en la zona."
+        },
+        {
+          "id": "b",
+          "text": "Sí, si va a girar a la izquierda después."
+        },
+        {
+          "id": "c",
+          "text": "No."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "Las marcas oblicuas delimitan un área fuera de la circulación ordinaria; existen excepciones reglamentarias específicas.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t11-cebreado-02",
+      "topicId": 11,
+      "conceptId": "cebreado",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Llegas a una intersección con cuadrícula amarilla y semáforo verde. La cola del otro lado no deja sitio para tu coche. ¿Qué debes hacer?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Entrar y detenerte sobre la cuadrícula con las luces de emergencia."
+        },
+        {
+          "id": "b",
+          "text": "Entrar porque el semáforo verde te da prioridad."
+        },
+        {
+          "id": "c",
+          "text": "Esperar antes de la intersección hasta tener espacio para salir de ella."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El verde no permite bloquear la intersección; la cuadrícula recuerda la prohibición de entrar si no puedes despejarla.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t11-cebreado-03",
+      "topicId": 11,
+      "conceptId": "cebreado",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "La calzada tiene una zona cebreada de separación de carriles. Has perdido la salida y el cebreado está libre. ¿Puedes atravesarlo para tomarla si está delimitado por una continua?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, continúa por la vía y busca una alternativa permitida."
+        },
+        {
+          "id": "b",
+          "text": "Sí, porque no hay otros vehículos sobre el cebreado."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si señalizas y reduces la velocidad por debajo de 30 km/h."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La ausencia de tráfico no permite invadir una zona excluida ni atravesar su marca continua para corregir una salida perdida.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t11-colores-borde-01",
+      "topicId": 11,
+      "conceptId": "colores-borde",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué indica normalmente una línea amarilla continua junto al bordillo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Prohibición de parar y estacionar, en el tramo indicado."
+        },
+        {
+          "id": "b",
+          "text": "Prohibición de estacionar, pero parada siempre permitida."
+        },
+        {
+          "id": "c",
+          "text": "Estacionamiento permitido de duración limitada."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "La marca continua amarilla prohíbe ambas maniobras o las somete a restricciones temporales señalizadas.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t11-colores-borde-02",
+      "topicId": 11,
+      "conceptId": "colores-borde",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "La única marca restrictiva del tramo de la imagen es una línea amarilla discontinua junto al bordillo, sin otros paneles. ¿Qué está prohibido por esa marca?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Estacionar."
+        },
+        {
+          "id": "b",
+          "text": "Circular por el carril contiguo."
+        },
+        {
+          "id": "c",
+          "text": "Parar y estacionar."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La línea amarilla discontinua indica prohibición de estacionamiento, sin prohibir por sí misma la parada.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-amarilla-borde.png",
+      "imageDescription": "Vista aérea del borde de una vía, junto a una acera gris clara, con línea amarilla discontinua."
+    },
+    {
+      "id": "f007-t11-colores-borde-03",
+      "topicId": 11,
+      "conceptId": "colores-borde",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "En una obra, las marcas amarillas temporales desvían el tráfico por una trayectoria distinta a las marcas blancas fijas. ¿Cuáles debes seguir?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Las amarillas circunstanciales aplicables."
+        },
+        {
+          "id": "b",
+          "text": "Las que permitan continuar más recto."
+        },
+        {
+          "id": "c",
+          "text": "Las blancas porque son las marcas permanentes."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La señalización circunstancial que modifica el régimen normal prevalece sobre la señalización fija incompatible.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
     }
   ]
 }
