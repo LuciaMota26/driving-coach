@@ -520,6 +520,27 @@
               }
             ]
           }
+        },
+        {
+          "gate": "specification",
+          "approvedBy": "Human developer",
+          "date": "2026-12-29",
+          "target": {
+            "artifacts": [
+              {
+                "path": "specs/f007-question-bank/requirements.md",
+                "commit": "29a78a082b0b7e5de160f7f49475eb747a959c85"
+              },
+              {
+                "path": "specs/f007-question-bank/design.md",
+                "commit": "29a78a082b0b7e5de160f7f49475eb747a959c85"
+              },
+              {
+                "path": "specs/f007-question-bank/tasks.md",
+                "commit": "29a78a082b0b7e5de160f7f49475eb747a959c85"
+              }
+            ]
+          }
         }
       ],
       "reviews": []

@@ -5622,6 +5622,2610 @@
       "sourceId": "seguro",
       "sourceUrl": "https://www.boe.es/eli/es/rdlg/2004/10/29/8/con/20260626",
       "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t03-control-atencion-01",
+      "topicId": 3,
+      "conceptId": "control-atencion",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "El navegador está colocado en un soporte. En marcha, quieres introducir otra dirección con los dedos. ¿Qué debes hacer?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Introducirla mientras circulas despacio."
+        },
+        {
+          "id": "b",
+          "text": "Manipularlo si no tienes que sujetarlo con la mano."
+        },
+        {
+          "id": "c",
+          "text": "Detenerte y estacionar en un lugar seguro antes de manipularlo."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El soporte no convierte en segura ni permitida la manipulación manual del navegador durante la conducción.",
+      "sourceId": "ley-trafico",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t03-control-atencion-02",
+      "topicId": 3,
+      "conceptId": "control-atencion",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Una conversación telefónica manos libres te hace perder el hilo del tráfico. ¿Qué actuación es más adecuada?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Terminar la conversación y recuperar toda la atención."
+        },
+        {
+          "id": "b",
+          "text": "Continuarla porque no estás sujetando el teléfono."
+        },
+        {
+          "id": "c",
+          "text": "Compensar la distracción aumentando la velocidad."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "No ocupar las manos no elimina la distracción mental. La atención debe mantenerse en el tráfico.",
+      "sourceId": "ley-trafico",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t03-colaboracion-01",
+      "topicId": 3,
+      "conceptId": "colaboracion",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Para qué sirve advertir una maniobra con antelación?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Para hacer previsible nuestra intención."
+        },
+        {
+          "id": "b",
+          "text": "Para adquirir prioridad de paso."
+        },
+        {
+          "id": "c",
+          "text": "Para obligar a los demás a detenerse."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "Advertir permite que otros se anticipen, pero no cambia la prioridad.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t03-colaboracion-02",
+      "topicId": 3,
+      "conceptId": "colaboracion",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un conductor señaliza que quiere incorporarse desde una plaza de aparcamiento. ¿El intermitente le concede prioridad?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, debe comprobar que puede incorporarse sin comprometer a los demás."
+        },
+        {
+          "id": "b",
+          "text": "Sí, desde que activa el intermitente."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si ya ha girado el volante."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Señalizar la intención no autoriza a invadir la trayectoria de otros.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t03-colaboracion-03",
+      "topicId": 3,
+      "conceptId": "colaboracion",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Otro vehículo calcula mal su incorporación y te obliga a modificar tu marcha. ¿Cómo colaboras de forma segura?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Adapto mi marcha para evitar el conflicto, sin realizar maniobras bruscas."
+        },
+        {
+          "id": "b",
+          "text": "Me acerco a su parte trasera para advertirle."
+        },
+        {
+          "id": "c",
+          "text": "Acelero para defender mi prioridad."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La cooperación previene accidentes incluso ante errores ajenos; tener prioridad no justifica agravar el peligro.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t03-zona-incertidumbre-01",
+      "topicId": 3,
+      "conceptId": "zona-incertidumbre",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué representa la zona de incertidumbre de otro usuario?",
+      "items": [
+        {
+          "id": "a",
+          "text": "El carril reservado a emergencias."
+        },
+        {
+          "id": "b",
+          "text": "La distancia exacta de frenado de nuestro coche."
+        },
+        {
+          "id": "c",
+          "text": "El espacio en el que podría desplazarse de forma inesperada."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "Es una idea preventiva para anticipar movimientos posibles, no una medida fija.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t03-zona-incertidumbre-02",
+      "topicId": 3,
+      "conceptId": "zona-incertidumbre",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un autobús detenido te impide ver la acera del otro lado. ¿Qué riesgo debes prever?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Que la falta de visibilidad otorgue prioridad al vehículo que pasa."
+        },
+        {
+          "id": "b",
+          "text": "Que aparezca un peatón oculto por el autobús."
+        },
+        {
+          "id": "c",
+          "text": "Que todos los peatones esperen obligatoriamente dentro del autobús."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Los obstáculos visuales impiden anticipar movimientos; reduce la velocidad y prepárate para detenerte.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t03-zona-incertidumbre-03",
+      "topicId": 3,
+      "conceptId": "zona-incertidumbre",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Ves una pelota rodando hacia la calzada desde entre vehículos estacionados, pero no ves a nadie. ¿Qué haces?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Mantengo la velocidad porque ningún peatón ha entrado aún."
+        },
+        {
+          "id": "b",
+          "text": "Toco el claxon y paso sin variar la marcha."
+        },
+        {
+          "id": "c",
+          "text": "Reduzco de inmediato y me preparo para parar por si aparece un niño."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "Una señal indirecta puede advertir de un peligro todavía oculto. Actúa antes de que aparezca el peatón.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t03-vulnerabilidad-01",
+      "topicId": 3,
+      "conceptId": "vulnerabilidad",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona cada usuario con un riesgo que conviene anticipar.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Niño"
+        },
+        {
+          "id": "b",
+          "text": "Ciclista"
+        },
+        {
+          "id": "c",
+          "text": "Persona con movilidad reducida"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "Pérdida de equilibrio lateral."
+        },
+        {
+          "id": "b",
+          "text": "Más tiempo para cruzar"
+        },
+        {
+          "id": "c",
+          "text": "Movimiento inesperado"
+        }
+      ],
+      "answer": {
+        "a": "c",
+        "b": "a",
+        "c": "b"
+      },
+      "examStyle": false,
+      "explanation": "La conducta debe adaptarse a las necesidades y posibles movimientos de cada usuario.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t03-vulnerabilidad-02",
+      "topicId": 3,
+      "conceptId": "vulnerabilidad",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Una persona mayor tarda en terminar de cruzar cuando se enciende tu luz verde. ¿Qué haces?",
+      "items": [
+        {
+          "id": "a",
+          "text": "La aviso con el claxon para que regrese."
+        },
+        {
+          "id": "b",
+          "text": "Espero a que termine el cruce con seguridad."
+        },
+        {
+          "id": "c",
+          "text": "Avanzo lentamente hasta obligarla a acelerar."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La autorización para avanzar no permite poner en peligro a quien sigue cruzando.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t03-vulnerabilidad-03",
+      "topicId": 3,
+      "conceptId": "vulnerabilidad",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un ciclista circula cerca de coches aparcados. ¿Qué riesgo añade esa situación?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Que su presencia elimine la obligación de conservar distancia."
+        },
+        {
+          "id": "b",
+          "text": "Que deba detenerse ante cada coche estacionado."
+        },
+        {
+          "id": "c",
+          "text": "Que necesite desviarse por la apertura de una puerta."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "Una puerta puede obligar al ciclista a desplazarse lateralmente; anticipa ese espacio.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t03-peaton-circulacion-01",
+      "topicId": 3,
+      "conceptId": "peaton-circulacion",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "En una carretera sin zona peatonal practicable, ¿por qué lado camina normalmente un peatón?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Por la izquierda, viendo acercarse a los vehículos."
+        },
+        {
+          "id": "b",
+          "text": "Por el centro de la calzada."
+        },
+        {
+          "id": "c",
+          "text": "Por la derecha, siempre."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "La norma general interurbana es caminar por el lado izquierdo, con excepciones.",
+      "sourceId": "reforma-2026",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t03-peaton-circulacion-02",
+      "topicId": 3,
+      "conceptId": "peaton-circulacion",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Una persona camina empujando un ciclomotor de dos ruedas por una carretera sin acera. ¿Por qué lado debe hacerlo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Por el derecho."
+        },
+        {
+          "id": "b",
+          "text": "Por el izquierdo, sin excepción."
+        },
+        {
+          "id": "c",
+          "text": "Por cualquiera, según su destino."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Empujar un ciclomotor es uno de los supuestos de circulación peatonal por la derecha.",
+      "sourceId": "reforma-2026",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t03-peaton-circulacion-03",
+      "topicId": 3,
+      "conceptId": "peaton-circulacion",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un peatón circula de noche por el arcén de una carretera convencional. ¿Qué debe llevar para facilitar su detección?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Un elemento luminoso o reflectante adecuado visible desde al menos 150 metros."
+        },
+        {
+          "id": "b",
+          "text": "Un elemento visible a 50 metros como máximo."
+        },
+        {
+          "id": "c",
+          "text": "Solo ropa de cualquier color claro."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La visibilidad exigida en esas circunstancias es de al menos 150 metros.",
+      "sourceId": "reforma-2026",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t03-peaton-prioridad-01",
+      "topicId": 3,
+      "conceptId": "peaton-prioridad",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "Cuando giras hacia otra calle y hay peatones cruzándola, ¿qué debes hacer?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Avisar y pasar por delante."
+        },
+        {
+          "id": "b",
+          "text": "Continuar si no hay marcas de paso."
+        },
+        {
+          "id": "c",
+          "text": "Dejarles paso."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "La prioridad del peatón al girar no depende de la existencia de paso pintado.",
+      "sourceId": "reforma-2026",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t03-peaton-prioridad-02",
+      "topicId": 3,
+      "conceptId": "peaton-prioridad",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En una parada señalizada, un pasajero acaba de bajar de un tranvía y se dirige al refugio más próximo atravesando tu trayectoria. ¿Quién pasa primero?",
+      "items": [
+        {
+          "id": "a",
+          "text": "El vehículo que esté más cerca del refugio."
+        },
+        {
+          "id": "b",
+          "text": "El turismo, si circula recto."
+        },
+        {
+          "id": "c",
+          "text": "El peatón."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La protección se extiende al trayecto entre el transporte colectivo y la zona peatonal o refugio más próximo.",
+      "sourceId": "reforma-2026",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t03-peaton-prioridad-03",
+      "topicId": 3,
+      "conceptId": "peaton-prioridad",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Vas a entrar a una finca atravesando un arcén por el que camina una persona que no tiene zona peatonal. ¿Debes cederle el paso?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, porque solo tienen prioridad en la acera."
+        },
+        {
+          "id": "b",
+          "text": "No, si señalizas el giro."
+        },
+        {
+          "id": "c",
+          "text": "Sí, aunque no haya paso de peatones señalizado."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "Cruzar el arcén ocupado por peatones sin zona peatonal es un supuesto de prioridad peatonal.",
+      "sourceId": "reforma-2026",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t03-visibilidad-grandes-01",
+      "topicId": 3,
+      "conceptId": "visibilidad-grandes",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué son los ángulos muertos de un camión?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Las posiciones desde las que siempre se ve al conductor."
+        },
+        {
+          "id": "b",
+          "text": "Zonas cercanas que el conductor puede no ver."
+        },
+        {
+          "id": "c",
+          "text": "Las zonas que iluminan sus faros."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "La visibilidad desde un vehículo grande no abarca necesariamente todo el espacio próximo.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t03-visibilidad-grandes-02",
+      "topicId": 3,
+      "conceptId": "visibilidad-grandes",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un camión se separa a la izquierda para efectuar un giro a la derecha. ¿Es prudente meterte en el hueco que deja junto al bordillo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, porque el camión ha abandonado el lado derecho."
+        },
+        {
+          "id": "b",
+          "text": "No, podría cerrar ese espacio al girar."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si eres más pequeño que el camión."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Los vehículos largos necesitan espacio adicional para girar y pueden invadir el hueco interior.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t03-visibilidad-grandes-03",
+      "topicId": 3,
+      "conceptId": "visibilidad-grandes",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Desde tu moto, circulas junto a la parte delantera derecha de un autobús que señaliza un giro. No ves al conductor en sus espejos. ¿Qué haces?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Dejo de circular en paralelo y permanezco fuera de la zona de giro."
+        },
+        {
+          "id": "b",
+          "text": "Aprovecho la proximidad para pasar antes que el autobús."
+        },
+        {
+          "id": "c",
+          "text": "Mantengo mi posición porque el intermitente me protege."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "No des por hecho que te han visto. Evita los ángulos muertos y la trayectoria de giro.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t03-ciclistas-prioridad-01",
+      "topicId": 3,
+      "conceptId": "ciclistas-prioridad",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "Un ciclista circula por un paso para ciclistas señalizado. ¿Quién debe ceder si se cruzan las trayectorias?",
+      "items": [
+        {
+          "id": "a",
+          "text": "El otro vehículo."
+        },
+        {
+          "id": "b",
+          "text": "El vehículo de menor tamaño."
+        },
+        {
+          "id": "c",
+          "text": "El ciclista siempre."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "Los pasos para ciclistas señalizados constituyen un supuesto específico de prioridad ciclista.",
+      "sourceId": "reforma-2026",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t03-ciclistas-prioridad-02",
+      "topicId": 3,
+      "conceptId": "ciclistas-prioridad",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un grupo de ciclistas está entrando en una glorieta. El primero ya está dentro y tú te aproximas a la entrada. ¿Debes esperar al resto?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, el grupo se considera conjuntamente a efectos de esa prioridad."
+        },
+        {
+          "id": "b",
+          "text": "No, solo tiene prioridad quien ya está dentro."
+        },
+        {
+          "id": "c",
+          "text": "No, si hay un hueco entre dos ciclistas."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Cuando el primero ha entrado en la glorieta, la prioridad alcanza al grupo.",
+      "sourceId": "reforma-2026",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t03-ciclistas-prioridad-03",
+      "topicId": 3,
+      "conceptId": "ciclistas-prioridad",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Giras a la derecha hacia otra calle y un ciclista se aproxima por tu derecha. No hay paso ciclista pintado. ¿Qué debes hacer?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Ceder al ciclista si sus trayectorias se cruzan."
+        },
+        {
+          "id": "b",
+          "text": "Girar primero porque no hay señalización ciclista."
+        },
+        {
+          "id": "c",
+          "text": "Ceder únicamente si el ciclista va acompañado."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "El giro hacia otra vía con un ciclista próximo es un supuesto de prioridad específico, incluso sin paso pintado.",
+      "sourceId": "reforma-2026",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t03-ciclistas-distancias-01",
+      "topicId": 3,
+      "conceptId": "ciclistas-distancias",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué separación lateral mínima se exige al adelantar a un ciclista?",
+      "items": [
+        {
+          "id": "a",
+          "text": "1,5 metros."
+        },
+        {
+          "id": "b",
+          "text": "0,5 metros."
+        },
+        {
+          "id": "c",
+          "text": "1 metro."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "La anchura de seguridad mínima es de un metro y medio; hay requisitos adicionales según la vía.",
+      "sourceId": "reforma-2026",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t03-ciclistas-distancias-02",
+      "topicId": 3,
+      "conceptId": "ciclistas-distancias",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Circulas por una carretera fuera de poblado limitada a 90 km/h. Si puedes adelantar con seguridad a un ciclista, ¿a qué velocidad máxima puedes efectuar la maniobra por esta regla?",
+      "items": [
+        {
+          "id": "a",
+          "text": "70 km/h."
+        },
+        {
+          "id": "b",
+          "text": "100 km/h."
+        },
+        {
+          "id": "c",
+          "text": "90 km/h."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "El adelantamiento requiere reducir al menos 20 km/h respecto al límite de la vía antes y durante toda la maniobra.",
+      "sourceId": "reforma-2026",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t03-ciclistas-distancias-03",
+      "topicId": 3,
+      "conceptId": "ciclistas-distancias",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Una vía urbana tiene dos carriles para tu sentido. El ciclista circula por el derecho y cabría pasar a 1,5 metros sin salir de él. ¿Es suficiente?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, basta con medir la distancia lateral."
+        },
+        {
+          "id": "b",
+          "text": "No, debes cambiar completamente al carril contiguo."
+        },
+        {
+          "id": "c",
+          "text": "Sí, porque la obligación de cambiar de carril solo es interurbana."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Con más de un carril por sentido el cambio completo de carril es obligatorio al adelantar.",
+      "sourceId": "reforma-2026",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t03-proteccion-dos-ruedas-01",
+      "topicId": 3,
+      "conceptId": "proteccion-dos-ruedas",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona cada situación con la protección obligatoria correspondiente.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Motocicleta en ciudad"
+        },
+        {
+          "id": "b",
+          "text": "Ciclista de 15 años"
+        },
+        {
+          "id": "c",
+          "text": "Motocicleta en vía interurbana"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "Casco también en ciudad."
+        },
+        {
+          "id": "b",
+          "text": "Guantes de protección"
+        },
+        {
+          "id": "c",
+          "text": "Calzado cerrado"
+        }
+      ],
+      "answer": {
+        "a": "c",
+        "b": "a",
+        "c": "b"
+      },
+      "examStyle": false,
+      "explanation": "Las exigencias dependen del vehículo, la vía y la edad, además de las excepciones reglamentarias.",
+      "sourceId": "reforma-2026",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t03-proteccion-dos-ruedas-02",
+      "topicId": 3,
+      "conceptId": "proteccion-dos-ruedas",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un adulto viaja de pasajero en una motocicleta convencional por carretera. ¿Puede ir sin guantes porque no conduce?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, también debe llevar guantes de protección."
+        },
+        {
+          "id": "b",
+          "text": "Sí, si lleva casco integral."
+        },
+        {
+          "id": "c",
+          "text": "Sí, solo son obligatorios para el conductor."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "En vía interurbana la obligación de guantes incluye al pasajero de la motocicleta.",
+      "sourceId": "reforma-2026",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t03-proteccion-dos-ruedas-03",
+      "topicId": 3,
+      "conceptId": "proteccion-dos-ruedas",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un repartidor adulto trabaja en bicicleta por calles urbanas. ¿Puede prescindir del casco por tener más de 16 años?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, si lleva un chaleco reflectante."
+        },
+        {
+          "id": "b",
+          "text": "Sí, en ciudad solo se exige a menores de 16 años."
+        },
+        {
+          "id": "c",
+          "text": "No, el uso profesional obliga a llevarlo también en vías urbanas y travesías."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La actividad profesional en bicicleta tiene una obligación específica de casco; el chaleco no la sustituye.",
+      "sourceId": "reforma-2026",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t03-animales-prioridad-01",
+      "topicId": 3,
+      "conceptId": "animales-prioridad",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué debes hacer si encuentras ganado cruzando una cañada señalizada?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Cederle el paso."
+        },
+        {
+          "id": "b",
+          "text": "Usar señales acústicas para que se aparte."
+        },
+        {
+          "id": "c",
+          "text": "Pasar primero si conduces un turismo."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "En una cañada señalizada los animales tienen prioridad frente a los vehículos.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t03-animales-prioridad-02",
+      "topicId": 3,
+      "conceptId": "animales-prioridad",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Giras para entrar en una carretera por la que están cruzando animales. No hay cañada señalizada. ¿Debes dejarles pasar?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, se trata de otro supuesto de prioridad de animales."
+        },
+        {
+          "id": "b",
+          "text": "No, la prioridad solo se reconoce en cañadas."
+        },
+        {
+          "id": "c",
+          "text": "Solo si el animal está suelto."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Al girar hacia otra vía por la que cruzan animales debes dejarles pasar.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t03-animales-prioridad-03",
+      "topicId": 3,
+      "conceptId": "animales-prioridad",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un rebaño transita por el arcén y vas a cruzarlo para acceder a un camino. No hay cañada señalizada. ¿Qué procede?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Cruzar primero porque el arcén no es calzada."
+        },
+        {
+          "id": "b",
+          "text": "Dejar pasar a los animales antes de atravesar el arcén."
+        },
+        {
+          "id": "c",
+          "text": "Hacer señales acústicas para separar el rebaño."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "El cruce del arcén ocupado por animales es un caso específico de prioridad; evita asustarlos.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t03-resumen-prioridad-01",
+      "topicId": 3,
+      "conceptId": "resumen-prioridad",
+      "format": "multipleSelect",
+      "difficulty": "basic",
+      "prompt": "¿En qué situaciones debes ceder según las normas de prioridad?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Giro hacia una calle que están cruzando peatones"
+        },
+        {
+          "id": "b",
+          "text": "Grupo ciclista cuyo primero ya ha entrado en la glorieta"
+        },
+        {
+          "id": "c",
+          "text": "Cualquier vehículo solo por haber activado el intermitente."
+        }
+      ],
+      "answer": [
+        "a",
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "La prioridad se determina por la situación y las reglas aplicables, no por el mero aviso de maniobra.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t03-resumen-prioridad-02",
+      "topicId": 3,
+      "conceptId": "resumen-prioridad",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Sales de un garaje cruzando la acera y un peatón camina por ella. ¿Quién tiene prioridad?",
+      "items": [
+        {
+          "id": "a",
+          "text": "El vehículo que sale, si va despacio."
+        },
+        {
+          "id": "b",
+          "text": "El peatón."
+        },
+        {
+          "id": "c",
+          "text": "El primero que llegue al borde de la calzada."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "El vehículo que cruza la zona peatonal debe dejar pasar a quienes circulan por ella.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t03-resumen-prioridad-03",
+      "topicId": 3,
+      "conceptId": "resumen-prioridad",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "En una intersección sin señalización específica, un ciclista aislado se aproxima por tu izquierda y ambos seguís recto. No hay carril bici ni grupo. ¿Qué se aplica?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Las reglas generales de prioridad entre vehículos."
+        },
+        {
+          "id": "b",
+          "text": "El ciclista tiene prioridad automática por ser vulnerable."
+        },
+        {
+          "id": "c",
+          "text": "El turismo siempre tiene prioridad por ser de motor."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Fuera de los supuestos especiales, se aplican las reglas generales entre vehículos; la vulnerabilidad exige prudencia pero no crea prioridad automática.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t04-derecha-01",
+      "topicId": 4,
+      "conceptId": "derecha",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Una carretera de doble sentido dispone de tres carriles separados por líneas discontinuas. ¿Puedes usar el carril central para circular normalmente aunque esté libre?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, siempre que no venga ningún vehículo de frente."
+        },
+        {
+          "id": "b",
+          "text": "No, se reserva para los adelantamientos y cambios de dirección a la izquierda permitidos."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si tu velocidad es superior a la de los vehículos de la derecha."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La regla general exige circular por el carril derecho; el central tiene usos limitados y el situado más a la izquierda está prohibido para ese sentido.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t04-varios-01",
+      "topicId": 4,
+      "conceptId": "varios",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "En una autovía con varios carriles para tu sentido, ¿por cuál circulas normalmente?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Por el de la derecha."
+        },
+        {
+          "id": "b",
+          "text": "Por el central."
+        },
+        {
+          "id": "c",
+          "text": "Por el de la izquierda."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "Fuera de poblado se utiliza normalmente el carril derecho y los demás cuando las circunstancias lo aconsejen.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t04-varios-02",
+      "topicId": 4,
+      "conceptId": "varios",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En una calle urbana con carriles delimitados para tu sentido, que no es autopista ni autovía, ¿puedes elegir el más conveniente para tu destino?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, sin perjudicar la circulación de los demás."
+        },
+        {
+          "id": "b",
+          "text": "No, debes circular por el derecho hasta el último momento."
+        },
+        {
+          "id": "c",
+          "text": "Solo si conduces una motocicleta."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La elección del carril urbano permite anticipar el destino cuando se cumplen las condiciones de la norma.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t04-varios-03",
+      "topicId": 4,
+      "conceptId": "varios",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Conduces un turismo con remolque que suma 7,5 metros de longitud. En una autovía de tres carriles para tu sentido, quieres adelantar a otro vehículo que ocupa el central. ¿Puedes utilizar el izquierdo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, porque el vehículo tractor es un turismo."
+        },
+        {
+          "id": "b",
+          "text": "No, por la longitud del conjunto solo puedes usar normalmente el derecho y su inmediato."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si la MMA total no supera 3.500 kg."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Los conjuntos de más de siete metros están sujetos a esa limitación de carriles, con independencia de que el tractor sea un turismo.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t04-obligados-01",
+      "topicId": 4,
+      "conceptId": "obligados",
+      "format": "multipleSelect",
+      "difficulty": "basic",
+      "prompt": "Si no tienen vía propia y el arcén derecho es transitable y suficiente, ¿qué vehículos deben utilizarlo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Turismos con circulación normal."
+        },
+        {
+          "id": "b",
+          "text": "Vehículos especiales de MMA hasta 3.500 kg"
+        },
+        {
+          "id": "c",
+          "text": "Vehículos de tracción animal"
+        },
+        {
+          "id": "d",
+          "text": "Ciclomotores"
+        }
+      ],
+      "answer": [
+        "b",
+        "c",
+        "d"
+      ],
+      "examStyle": false,
+      "explanation": "El arcén se reserva para determinadas categorías y para supuestos de emergencia expresamente previstos.",
+      "sourceId": "reforma",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t04-obligados-02",
+      "topicId": 4,
+      "conceptId": "obligados",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Tu turismo de 1.600 kg de MMA tiene una avería y solo puede avanzar muy despacio, perturbando gravemente el tráfico. El arcén derecho es suficiente. ¿Dónde debes circular?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Por el arcén derecho, si resulta seguro continuar."
+        },
+        {
+          "id": "b",
+          "text": "Por el centro del carril derecho, aunque bloquees la circulación."
+        },
+        {
+          "id": "c",
+          "text": "Por el carril izquierdo para facilitar el adelantamiento por la derecha."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La emergencia con velocidad anormalmente reducida y perturbación grave determina esta obligación en vehículos de hasta 3.500 kg.",
+      "sourceId": "reforma",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t04-obligados-03",
+      "topicId": 4,
+      "conceptId": "obligados",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Dos ciclistas circulan por una carretera sin arcén suficiente al anochecer. ¿Pueden seguir en paralelo por la calzada?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, siempre que no ocupen dos carriles."
+        },
+        {
+          "id": "b",
+          "text": "No, deben colocarse en fila."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si llevan luces."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Cuando circulan por la calzada por falta de arcén adecuado, las condiciones de oscuridad obligan a ir en fila.",
+      "sourceId": "reforma",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t04-motos-01",
+      "topicId": 4,
+      "conceptId": "motos",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Puede cualquier motorista utilizar el arcén para evitar una retención?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, solo en los tramos habilitados y señalizados y cuando se cumplen las condiciones."
+        },
+        {
+          "id": "b",
+          "text": "Sí, aunque el tráfico circule normalmente."
+        },
+        {
+          "id": "c",
+          "text": "Sí, siempre que haya arcén pavimentado."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "El uso extraordinario del arcén por motos no es una autorización general.",
+      "sourceId": "reforma",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t04-motos-02",
+      "topicId": 4,
+      "conceptId": "motos",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En un tramo señalizado para uso extraordinario del arcén por motocicletas, el tráfico está detenido por congestión. ¿Cuál es la velocidad máxima en el arcén?",
+      "items": [
+        {
+          "id": "a",
+          "text": "60 km/h."
+        },
+        {
+          "id": "b",
+          "text": "50 km/h."
+        },
+        {
+          "id": "c",
+          "text": "30 km/h."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "En estos tramos y circunstancias se exige circulación en fila de uno y una velocidad máxima de 30 km/h.",
+      "sourceId": "reforma",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t04-motos-03",
+      "topicId": 4,
+      "conceptId": "motos",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Una motocicleta usa legalmente el arcén habilitado y encuentra a un ciclomotor obligado a circular por él. ¿Qué debe hacer?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Adelantarlo por el arcén sin alterar su velocidad."
+        },
+        {
+          "id": "b",
+          "text": "Obligarlo a pasar a la calzada mediante el claxon."
+        },
+        {
+          "id": "c",
+          "text": "Evitar ponerlo en riesgo, abandonando el arcén si es preciso."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El permiso extraordinario no desplaza la protección de los usuarios obligados a utilizar el arcén.",
+      "sourceId": "reforma",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t04-reservados-01",
+      "topicId": 4,
+      "conceptId": "reservados",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Puede un turismo ocupar normalmente un carril reservado a autobuses si está vacío?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, si va a circular a la misma velocidad."
+        },
+        {
+          "id": "b",
+          "text": "No, salvo autorización mediante señalización u otra excepción aplicable."
+        },
+        {
+          "id": "c",
+          "text": "Sí, cuando no se ve ningún autobús."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "Un carril reservado no se abre al resto del tráfico por el hecho de estar libre.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t04-reservados-02",
+      "topicId": 4,
+      "conceptId": "reservados",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un carril VAO exige dos ocupantes. Un turismo con remolque lleva tres personas. ¿Puede usarlo por cumplir la ocupación?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, los turismos con remolque están excluidos."
+        },
+        {
+          "id": "b",
+          "text": "Sí, porque supera el mínimo de ocupantes."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si el remolque no supera 750 kg."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La ocupación mínima no sustituye los requisitos de categoría del vehículo.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t04-reservados-03",
+      "topicId": 4,
+      "conceptId": "reservados",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "En un carril VAO para el que se exige más de un ocupante, circula un turismo autorizado con la señal V-15 y únicamente su conductor. ¿Puede utilizarlo por esa excepción?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, la ocupación no admite excepciones."
+        },
+        {
+          "id": "b",
+          "text": "Sí, la señal V-15 permite esa excepción al requisito de ocupación."
+        },
+        {
+          "id": "c",
+          "text": "No, salvo que transporte un remolque."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Los vehículos autorizados con V-15 o la tarjeta de estacionamiento de movilidad reducida pueden acogerse a la excepción de ocupación.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t04-variables-01",
+      "topicId": 4,
+      "conceptId": "variables",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona cada tipo de carril con una característica.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Adicional circunstancial"
+        },
+        {
+          "id": "b",
+          "text": "Sentido contrario al habitual"
+        },
+        {
+          "id": "c",
+          "text": "Reversible"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "Sentido regulado mediante señalización de carril"
+        },
+        {
+          "id": "b",
+          "text": "Habilitado temporalmente aprovechando espacio de la vía"
+        },
+        {
+          "id": "c",
+          "text": "Se circula temporalmente en sentido opuesto al ordinario."
+        }
+      ],
+      "answer": {
+        "a": "b",
+        "b": "c",
+        "c": "a"
+      },
+      "examStyle": false,
+      "explanation": "Los tres supuestos no tienen idénticas condiciones, aunque requieren especial atención a la señalización.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t04-variables-02",
+      "topicId": 4,
+      "conceptId": "variables",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Circulas de día por un carril reversible señalizado abierto para tu sentido. ¿Qué alumbrado debes utilizar?",
+      "items": [
+        {
+          "id": "a",
+          "text": "La luz de cruce."
+        },
+        {
+          "id": "b",
+          "text": "Solo la luz de posición."
+        },
+        {
+          "id": "c",
+          "text": "Ninguno si hace sol."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "En un carril reversible se exige luz de cruce tanto de día como de noche.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t04-variables-03",
+      "topicId": 4,
+      "conceptId": "variables",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Por razones de fluidez, se habilita un carril en sentido contrario al habitual. Sin limitación inferior señalizada, ¿puedes circular con un turismo sin remolque a 90 km/h?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, su límite máximo es de 80 km/h."
+        },
+        {
+          "id": "b",
+          "text": "Sí, si la vía normalmente admite 120 km/h."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si llevas la luz de cruce."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "En estos carriles por fluidez la velocidad debe estar entre 60 y 80 km/h, salvo límites inferiores establecidos, y se exige luz de cruce.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t04-corredor-01",
+      "topicId": 4,
+      "conceptId": "corredor",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "En una retención de autovía con dos carriles por sentido, ¿dónde se forma el carril de emergencia?",
+      "items": [
+        {
+          "id": "a",
+          "text": "En el carril de la derecha completo."
+        },
+        {
+          "id": "b",
+          "text": "En el arcén izquierdo exclusivamente."
+        },
+        {
+          "id": "c",
+          "text": "Entre ambos carriles."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "Los vehículos dejan un paso libre entre ambos carriles para los prioritarios.",
+      "sourceId": "reforma",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t04-corredor-02",
+      "topicId": 4,
+      "conceptId": "corredor",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Una autopista de tres carriles se detiene por congestión. Tú ocupas el carril central. ¿Hacia dónde debes orillarte para formar el paso de emergencia?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Hacia la izquierda."
+        },
+        {
+          "id": "b",
+          "text": "Hacia la derecha."
+        },
+        {
+          "id": "c",
+          "text": "No debes moverte lateralmente."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Solo la fila del carril izquierdo se orilla hacia la izquierda; las demás lo hacen hacia la derecha.",
+      "sourceId": "reforma",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t04-corredor-03",
+      "topicId": 4,
+      "conceptId": "corredor",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "En una autovía de cuatro carriles para tu sentido, los vehículos avanzan a paso de peatón. Aún no se ve ningún vehículo prioritario. ¿Dónde se debe dejar el corredor?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Entre los dos carriles centrales."
+        },
+        {
+          "id": "b",
+          "text": "Entre el carril más izquierdo y el inmediatamente contiguo."
+        },
+        {
+          "id": "c",
+          "text": "En cualquier hueco que elija el primer conductor."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La obligación nace en la retención lenta o detenida, no al aparecer la ambulancia. En tres o más carriles el paso queda junto al izquierdo.",
+      "sourceId": "reforma",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-29",
+      "image": "assets/questions/f007-retencion-cuatro-carriles.png",
+      "imageDescription": "Vista aérea de cuatro carriles del mismo sentido, con vehículos detenidos en los cuatro carriles."
+    },
+    {
+      "id": "f007-t04-nieve-01",
+      "topicId": 4,
+      "conceptId": "nieve",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "Si la nieve dificulta el tráfico en una autovía, ¿se permite adelantar?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, si se llevan cadenas."
+        },
+        {
+          "id": "b",
+          "text": "No."
+        },
+        {
+          "id": "c",
+          "text": "Sí, cuando el vehículo adelantado es lento."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "En esas condiciones se prohíbe el adelantamiento para preservar la seguridad y el paso de los servicios.",
+      "sourceId": "reforma",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t04-nieve-02",
+      "topicId": 4,
+      "conceptId": "nieve",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En una autopista de dos carriles por sentido la nieve dificulta la circulación. ¿Por cuál debes circular?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Por el de la derecha."
+        },
+        {
+          "id": "b",
+          "text": "Por el izquierdo para dejar libre el derecho."
+        },
+        {
+          "id": "c",
+          "text": "Por cualquiera si el suelo tiene huellas."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Se debe ocupar el carril derecho y dejar libre el de la izquierda para emergencias y quitanieves.",
+      "sourceId": "reforma",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t04-nieve-03",
+      "topicId": 4,
+      "conceptId": "nieve",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "En una autovía de tres carriles por sentido con circulación dificultada por nieve, ¿puedes utilizar el inmediatamente contiguo al derecho?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, y también el izquierdo si el central va despacio."
+        },
+        {
+          "id": "b",
+          "text": "No, ni siquiera si hay tres carriles."
+        },
+        {
+          "id": "c",
+          "text": "Sí, sin adelantar y dejando expedito el izquierdo."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "En tramos con al menos tres carriles se permite el inmediato al derecho, pero permanece la prohibición de adelantar.",
+      "sourceId": "reforma",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t04-frontal-01",
+      "topicId": 4,
+      "conceptId": "frontal",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué distancia debes dejar con el vehículo precedente como regla básica?",
+      "items": [
+        {
+          "id": "a",
+          "text": "La necesaria para detenerte sin colisionar si frena bruscamente."
+        },
+        {
+          "id": "b",
+          "text": "Siempre exactamente cinco metros."
+        },
+        {
+          "id": "c",
+          "text": "La longitud de tu propio vehículo."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "La distancia de seguridad depende de las circunstancias de circulación y frenado.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t04-frontal-02",
+      "topicId": 4,
+      "conceptId": "frontal",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Conduces un camión de MMA de 6.000 kg por carretera convencional de un carril por sentido, sin saturación y con adelantamiento permitido. No señalizas intención de adelantar. ¿Qué distancia mínima específica debes dejar, además de la necesaria para frenar?",
+      "items": [
+        {
+          "id": "a",
+          "text": "50 metros."
+        },
+        {
+          "id": "b",
+          "text": "No existe una distancia específica."
+        },
+        {
+          "id": "c",
+          "text": "15 metros."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Para vehículos de más de 3.500 kg o conjuntos/vehículos de más de diez metros se exige esa separación en los supuestos aplicables para facilitar adelantamientos.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t04-frontal-03",
+      "topicId": 4,
+      "conceptId": "frontal",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Conduces un camión de MMA de 6.000 kg por un tramo de carretera donde está prohibido adelantar. ¿Se exige necesariamente la separación específica de 50 metros prevista para facilitar adelantamientos?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, puedes circular pegado al precedente."
+        },
+        {
+          "id": "b",
+          "text": "Sí, en todos los tramos sin excepción."
+        },
+        {
+          "id": "c",
+          "text": "No, pero sigue siendo obligatoria una distancia que permita detenerte sin colisionar."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La prohibición de adelantar es una excepción a la separación específica; no elimina la distancia de frenado segura.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t04-lateral-01",
+      "topicId": 4,
+      "conceptId": "lateral",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Debes conservar una separación lateral adecuada aunque no estés adelantando?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, en función de las circunstancias."
+        },
+        {
+          "id": "b",
+          "text": "No, solo al adelantar."
+        },
+        {
+          "id": "c",
+          "text": "Solo cuando hay marcas discontinuas."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "La separación lateral es una medida general de seguridad entre usuarios.",
+      "sourceId": "reforma",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t04-lateral-02",
+      "topicId": 4,
+      "conceptId": "lateral",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En una carretera convencional limitada a 80 km/h, vas a adelantar a un ciclomotor. ¿A qué velocidad máxima puedes hacerlo por la regla de protección del usuario vulnerable?",
+      "items": [
+        {
+          "id": "a",
+          "text": "60 km/h."
+        },
+        {
+          "id": "b",
+          "text": "80 km/h."
+        },
+        {
+          "id": "c",
+          "text": "90 km/h."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La reducción mínima de 20 km/h respecto al límite también se aplica al adelantamiento interurbano de ciclomotores.",
+      "sourceId": "reforma",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t04-lateral-03",
+      "topicId": 4,
+      "conceptId": "lateral",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "En una carretera de doble sentido, un ciclista circula por el arcén contrario. Quieres adelantar a otro ciclista, pero al hacerlo pondrías en riesgo al del sentido opuesto. ¿Qué haces?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Espero hasta poder completar la maniobra sin poner en riesgo a ninguno."
+        },
+        {
+          "id": "b",
+          "text": "Adelanto porque el segundo circula por el arcén."
+        },
+        {
+          "id": "c",
+          "text": "Adelanto si consigo dejar 1,5 metros al primero."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "No se permite poner en peligro ni entorpecer a quienes vienen en sentido contrario, aunque circulen por el arcén.",
+      "sourceId": "reforma",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t05-placas-01",
+      "topicId": 5,
+      "conceptId": "placas",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un turismo arrastra un remolque de MMA de 750 kg. ¿Qué matrícula debe llevar ese remolque detrás?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Una propia de fondo rojo únicamente."
+        },
+        {
+          "id": "b",
+          "text": "Ninguna, si el turismo conserva su placa."
+        },
+        {
+          "id": "c",
+          "text": "La del vehículo tractor."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El remolque de hasta 750 kg lleva la matrícula del tractor; no requiere matrícula propia de remolque pesado.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t05-placas-02",
+      "topicId": 5,
+      "conceptId": "placas",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un turismo arrastra un remolque de MMA de 1.200 kg. ¿Qué placas corresponden en la parte trasera del remolque?",
+      "items": [
+        {
+          "id": "a",
+          "text": "La matrícula propia del remolque y la del vehículo tractor."
+        },
+        {
+          "id": "b",
+          "text": "Solo la matrícula propia del remolque."
+        },
+        {
+          "id": "c",
+          "text": "Solo la matrícula del tractor."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Los remolques de más de 750 kg llevan su placa propia de fondo rojo y la del tractor detrás.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t05-emergencia-01",
+      "topicId": 5,
+      "conceptId": "emergencia",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué color identifica la señal luminosa V-1 de los vehículos prioritarios?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Verde."
+        },
+        {
+          "id": "b",
+          "text": "Azul."
+        },
+        {
+          "id": "c",
+          "text": "Amarillo auto."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "La señal V-1 azul identifica la función prioritaria en los supuestos reglamentarios.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t05-emergencia-02",
+      "topicId": 5,
+      "conceptId": "emergencia",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un vehículo de obras lleva una señal luminosa amarilla V-2 encendida. ¿Le concede por sí misma prioridad de paso?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, si trabaja en una carretera fuera de poblado."
+        },
+        {
+          "id": "b",
+          "text": "Sí, equivale a la señal azul de emergencia."
+        },
+        {
+          "id": "c",
+          "text": "No, advierte de su presencia o actividad."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La V-2 es una señal de advertencia; no equivale por sí sola a la prioridad en un servicio urgente.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t05-emergencia-03",
+      "topicId": 5,
+      "conceptId": "emergencia",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Se aproxima una ambulancia en servicio urgente con señalización prioritaria. ¿Cuál es la actuación adecuada?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Invadir una zona peatonal sin comprobar si hay peatones."
+        },
+        {
+          "id": "b",
+          "text": "Facilitar su paso sin generar otro peligro, apartándome o deteniéndome si es necesario."
+        },
+        {
+          "id": "c",
+          "text": "Acelerar para que no tenga que adelantarme."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "El paso prioritario se facilita adoptando medidas seguras y acordes con las circunstancias.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t05-otros-01",
+      "topicId": 5,
+      "conceptId": "otros",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona cada distintivo con su función.",
+      "items": [
+        {
+          "id": "a",
+          "text": "V-17"
+        },
+        {
+          "id": "b",
+          "text": "V-10"
+        },
+        {
+          "id": "c",
+          "text": "V-14"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "Aprendizaje de la conducción"
+        },
+        {
+          "id": "b",
+          "text": "Taxi libre."
+        },
+        {
+          "id": "c",
+          "text": "Transporte escolar"
+        }
+      ],
+      "answer": {
+        "a": "b",
+        "b": "c",
+        "c": "a"
+      },
+      "examStyle": false,
+      "explanation": "Los distintivos del vehículo identifican actividades o situaciones diferentes.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t05-otros-02",
+      "topicId": 5,
+      "conceptId": "otros",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "¿Qué distintivo identifica a un vehículo que realiza transporte escolar conforme a su normativa?",
+      "items": [
+        {
+          "id": "a",
+          "text": "V-13."
+        },
+        {
+          "id": "b",
+          "text": "V-6."
+        },
+        {
+          "id": "c",
+          "text": "V-10."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "V-10 identifica el transporte escolar, no la condición de conductor novel ni la longitud.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t05-otros-03",
+      "topicId": 5,
+      "conceptId": "otros",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un vehículo lleva paneles naranjas correspondientes al transporte de mercancías peligrosas. ¿Qué señal identifica esa actividad?",
+      "items": [
+        {
+          "id": "a",
+          "text": "V-11."
+        },
+        {
+          "id": "b",
+          "text": "V-23."
+        },
+        {
+          "id": "c",
+          "text": "V-20."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La V-11 identifica el transporte de mercancías peligrosas; la V-20 indica carga posterior que sobresale y la V-23 facilita el reconocimiento del contorno.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t05-limites-01",
+      "topicId": 5,
+      "conceptId": "limites",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Asocia las señales del vehículo con su significado.",
+      "items": [
+        {
+          "id": "a",
+          "text": "V-4"
+        },
+        {
+          "id": "b",
+          "text": "V-19"
+        },
+        {
+          "id": "c",
+          "text": "V-13"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "Conductor novel"
+        },
+        {
+          "id": "b",
+          "text": "Distintivo de inspección técnica periódica."
+        },
+        {
+          "id": "c",
+          "text": "Limitación de velocidad"
+        }
+      ],
+      "answer": {
+        "a": "c",
+        "b": "b",
+        "c": "a"
+      },
+      "examStyle": false,
+      "explanation": "Una placa o distintivo puede indicar límites, experiencia del conductor o inspección del vehículo.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t05-limites-02",
+      "topicId": 5,
+      "conceptId": "limites",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un vehículo no puede superar 40 km/h por sus características constructivas. ¿Qué distintivo corresponde a esa condición?",
+      "items": [
+        {
+          "id": "a",
+          "text": "V-20, carga que sobresale."
+        },
+        {
+          "id": "b",
+          "text": "V-5, vehículo lento."
+        },
+        {
+          "id": "c",
+          "text": "V-13, conductor novel."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La V-5 informa de que el vehículo no puede superar esa velocidad por construcción.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t05-limites-03",
+      "topicId": 5,
+      "conceptId": "limites",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un conjunto de vehículos tiene una longitud de 12,5 metros. ¿Qué señal identifica esa característica?",
+      "items": [
+        {
+          "id": "a",
+          "text": "V-6, vehículo largo."
+        },
+        {
+          "id": "b",
+          "text": "V-19, inspección técnica."
+        },
+        {
+          "id": "c",
+          "text": "V-5, vehículo lento."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La señal V-6 identifica a vehículos o conjuntos cuya longitud supera 12 metros, no su velocidad ni la vigencia de la ITV.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t05-v16-01",
+      "topicId": 5,
+      "conceptId": "v16",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "Desde 2026, ¿qué dispositivo de preseñalización debe llevar un turismo matriculado en España?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Una baliza V-16 conectada de modelo certificado."
+        },
+        {
+          "id": "b",
+          "text": "Cualquier baliza que emita luz amarilla."
+        },
+        {
+          "id": "c",
+          "text": "Únicamente dos triángulos."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "La baliza conectada certificada sustituye a los triángulos y balizas no conectadas para estos vehículos.",
+      "sourceId": "v16",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/tecnologia-e-innovacion-en-carretera/dispositivos-de-presenalizacion-v16/",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t05-v16-02",
+      "topicId": 5,
+      "conceptId": "v16",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Has encendido la baliza V-16 conectada tras una avería. ¿Se ha solicitado automáticamente la grúa?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, la baliza contacta automáticamente con el 112."
+        },
+        {
+          "id": "b",
+          "text": "Sí, la baliza llama al seguro."
+        },
+        {
+          "id": "c",
+          "text": "No, debes solicitar la asistencia por separado."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La baliza señaliza y transmite la ubicación, pero no solicita auxilio ni identifica el tipo de incidencia.",
+      "sourceId": "v16",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/tecnologia-e-innovacion-en-carretera/dispositivos-de-presenalizacion-v16/",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t05-v16-03",
+      "topicId": 5,
+      "conceptId": "v16",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Compras una baliza anunciada como conectada, pero el modelo no aparece certificado en la lista oficial de la DGT. ¿Es suficiente que tenga conexión?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, si conectas la baliza a tu teléfono."
+        },
+        {
+          "id": "b",
+          "text": "No, debe ser un modelo certificado incluido en el listado oficial."
+        },
+        {
+          "id": "c",
+          "text": "Sí, cualquier equipo con GPS sirve."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Tener GPS o conectividad no demuestra el cumplimiento de los requisitos de certificación.",
+      "sourceId": "v16",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/tecnologia-e-innovacion-en-carretera/dispositivos-de-presenalizacion-v16/",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t05-carga-01",
+      "topicId": 5,
+      "conceptId": "carga",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "Una carga sobresale legalmente por la parte posterior de un vehículo. ¿Con qué panel debe señalizarse?",
+      "items": [
+        {
+          "id": "a",
+          "text": "V-20."
+        },
+        {
+          "id": "b",
+          "text": "V-6."
+        },
+        {
+          "id": "c",
+          "text": "V-13."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "El panel de franjas rojas y blancas V-20 advierte del saliente posterior.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t05-carga-02",
+      "topicId": 5,
+      "conceptId": "carga",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un portabicicletas vacío sobresale de la parte posterior del turismo. ¿Debe señalizarse el saliente?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, si la matrícula se mantiene visible."
+        },
+        {
+          "id": "b",
+          "text": "No, solo cuentan las bicicletas transportadas."
+        },
+        {
+          "id": "c",
+          "text": "Sí, aunque no lleve bicicletas."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El propio soporte puede constituir carga que sobresale y debe señalizarse cuando proceda.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t05-carga-03",
+      "topicId": 5,
+      "conceptId": "carga",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "La carga sobresale por detrás ocupando toda la anchura del vehículo. ¿Cómo deben colocarse los paneles V-20?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Un único panel en el centro."
+        },
+        {
+          "id": "b",
+          "text": "Dos paneles con las franjas inclinadas en paralelo."
+        },
+        {
+          "id": "c",
+          "text": "Dos paneles, en los extremos, con las franjas formando una V invertida."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "Cuando la carga saliente ocupa toda la anchura se exige un panel en cada extremo y la disposición de V invertida.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t05-etiquetas-01",
+      "topicId": 5,
+      "conceptId": "etiquetas",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona cada etiqueta ambiental con su color característico.",
+      "items": [
+        {
+          "id": "a",
+          "text": "B"
+        },
+        {
+          "id": "b",
+          "text": "ECO"
+        },
+        {
+          "id": "c",
+          "text": "C"
+        },
+        {
+          "id": "d",
+          "text": "0 emisiones"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "Verde"
+        },
+        {
+          "id": "b",
+          "text": "Azul"
+        },
+        {
+          "id": "c",
+          "text": "Azul y verde"
+        },
+        {
+          "id": "d",
+          "text": "Amarillo."
+        }
+      ],
+      "answer": {
+        "a": "d",
+        "b": "c",
+        "c": "a",
+        "d": "b"
+      },
+      "examStyle": false,
+      "explanation": "Los colores permiten reconocer las categorías ambientales, no la vigencia de la ITV.",
+      "sourceId": "eco",
+      "sourceUrl": "https://www.dgt.es/nuestros-servicios/tu-vehiculo/tus-vehiculos/distintivo-ambiental/",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t05-etiquetas-02",
+      "topicId": 5,
+      "conceptId": "etiquetas",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Si colocas el distintivo ambiental en un turismo con parabrisas delantero, ¿dónde debe ir?",
+      "items": [
+        {
+          "id": "a",
+          "text": "En el ángulo inferior derecho, por dentro."
+        },
+        {
+          "id": "b",
+          "text": "En el centro superior del parabrisas."
+        },
+        {
+          "id": "c",
+          "text": "En el ángulo inferior izquierdo del parabrisas."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La posición indicada facilita su identificación sin obstaculizar la visión.",
+      "sourceId": "eco",
+      "sourceUrl": "https://www.dgt.es/nuestros-servicios/tu-vehiculo/tus-vehiculos/distintivo-ambiental/",
+      "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t05-etiquetas-03",
+      "topicId": 5,
+      "conceptId": "etiquetas",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Tu turismo tiene distintivo C. ¿Te garantiza por sí solo circular por cualquier zona de bajas emisiones de España?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, debes consultar las restricciones vigentes de cada zona."
+        },
+        {
+          "id": "b",
+          "text": "Sí, siempre que la ITV esté en vigor."
+        },
+        {
+          "id": "c",
+          "text": "Sí, todas las zonas aplican las mismas condiciones de acceso."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La categoría ambiental sirve para aplicar restricciones, pero las condiciones concretas dependen de la regulación y señalización aplicables.",
+      "sourceId": "eco",
+      "sourceUrl": "https://www.dgt.es/nuestros-servicios/tu-vehiculo/tus-vehiculos/distintivo-ambiental/",
+      "reviewDate": "2026-12-29"
     }
   ]
 }
