@@ -16365,6 +16365,2700 @@
       "sourceId": "rgc",
       "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
       "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t19-partes-01",
+      "topicId": 19,
+      "conceptId": "partes",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué parte del neumático está diseñada para contactar directamente con la calzada?",
+      "items": [
+        {
+          "id": "a",
+          "text": "La banda de rodadura."
+        },
+        {
+          "id": "b",
+          "text": "El flanco."
+        },
+        {
+          "id": "c",
+          "text": "El talón."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "La banda de rodadura aporta el dibujo que facilita el agarre y la evacuación de agua.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t19-partes-02",
+      "topicId": 19,
+      "conceptId": "partes",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En un neumático 205/55 R16 91V, ¿qué indica el número 16?",
+      "items": [
+        {
+          "id": "a",
+          "text": "La anchura del neumático en centímetros."
+        },
+        {
+          "id": "b",
+          "text": "La altura del flanco en milímetros."
+        },
+        {
+          "id": "c",
+          "text": "El diámetro de la llanta en pulgadas."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El número posterior a R corresponde al diámetro de la llanta.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t19-partes-03",
+      "topicId": 19,
+      "conceptId": "partes",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Dos neumáticos tienen la inscripción 205/55 R16 y distinto índice de carga. ¿Basta la coincidencia de medidas para asegurar que ambos son adecuados?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, si ambos tienen la misma estructura radial."
+        },
+        {
+          "id": "b",
+          "text": "No; también deben cumplir las características e índices exigidos para el vehículo."
+        },
+        {
+          "id": "c",
+          "text": "Sí, el índice de carga solo afecta a la comodidad."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La medida no es el único requisito de compatibilidad; los índices de carga y velocidad también importan.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t19-presion-01",
+      "topicId": 19,
+      "conceptId": "presion",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿En qué condiciones se recomienda comprobar la presión de los neumáticos?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Inmediatamente después de un recorrido largo."
+        },
+        {
+          "id": "b",
+          "text": "Después de frenar varias veces para calentarlos."
+        },
+        {
+          "id": "c",
+          "text": "En frío."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "La presión aumenta con la temperatura; la referencia del fabricante suele ser en frío.",
+      "sourceId": "meteo",
+      "sourceUrl": "https://www.dgt.es/microdatos/doc-extra/2026/Guia_fenomenos_atmosfericos_adversos_WEB.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t19-presion-02",
+      "topicId": 19,
+      "conceptId": "presion",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En la imagen, el dibujo de un neumático se desgasta más por ambos hombros que por el centro. ¿Qué puede contribuir a ello?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Una presión insuficiente."
+        },
+        {
+          "id": "b",
+          "text": "Un índice de velocidad superior al mínimo."
+        },
+        {
+          "id": "c",
+          "text": "Una presión excesiva."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La presión baja aumenta la deformación del neumático y favorece ese patrón de desgaste.",
+      "sourceId": "meteo",
+      "sourceUrl": "https://www.dgt.es/microdatos/doc-extra/2026/Guia_fenomenos_atmosfericos_adversos_WEB.pdf",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-desgaste-hombros.png",
+      "imageDescription": "Vista frontal de banda de rodadura, con desgaste en ambos hombros y dibujo profundo en la zona central."
+    },
+    {
+      "id": "f007-t19-presion-03",
+      "topicId": 19,
+      "conceptId": "presion",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Tras recorrer muchos kilómetros compruebas que la presión supera el valor recomendado en frío. ¿Debes desinflar los neumáticos hasta ese valor?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, porque el valor indicado debe mantenerse idéntico a cualquier temperatura."
+        },
+        {
+          "id": "b",
+          "text": "No; espera a que se enfríen para comprobarla según el fabricante."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si no se ha encendido el aviso de presión."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Ajustar en caliente al valor de frío puede dejar una presión insuficiente cuando se enfríen.",
+      "sourceId": "meteo",
+      "sourceUrl": "https://www.dgt.es/microdatos/doc-extra/2026/Guia_fenomenos_atmosfericos_adversos_WEB.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t19-presion-04",
+      "topicId": 19,
+      "conceptId": "presion",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "El vehículo avisa de presión baja en una rueda. ¿Qué conviene hacer?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Aumentar la presión de las otras tres ruedas hasta igualar el aviso."
+        },
+        {
+          "id": "b",
+          "text": "Reiniciar el aviso sin comprobar nada."
+        },
+        {
+          "id": "c",
+          "text": "Comprobar la presión y el estado de la rueda en condiciones seguras."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El sistema de vigilancia alerta de una posible pérdida; no sustituye la comprobación.",
+      "sourceId": "meteo",
+      "sourceUrl": "https://www.dgt.es/microdatos/doc-extra/2026/Guia_fenomenos_atmosfericos_adversos_WEB.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t19-desgaste-01",
+      "topicId": 19,
+      "conceptId": "desgaste",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Cuál es la profundidad mínima legal del dibujo en las ranuras principales de un turismo ordinario?",
+      "items": [
+        {
+          "id": "a",
+          "text": "3,0 mm."
+        },
+        {
+          "id": "b",
+          "text": "1,0 mm."
+        },
+        {
+          "id": "c",
+          "text": "1,6 mm."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "El anexo VII fija 1,6 mm para los turismos M1, aunque conviene cambiar antes si el estado lo requiere.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t19-desgaste-02",
+      "topicId": 19,
+      "conceptId": "desgaste",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "La imagen muestra una medida de 1,3 mm en una ranura principal del neumático de un turismo. ¿Cumple el mínimo legal?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, si los otros neumáticos superan 1,6 mm."
+        },
+        {
+          "id": "b",
+          "text": "Sí, porque supera 1,0 mm."
+        },
+        {
+          "id": "c",
+          "text": "No, debe ser al menos 1,6 mm."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El mínimo exigible debe mantenerse en cada neumático, no como promedio.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-dibujo-13mm.png",
+      "imageDescription": "Seccion esquematica de banda de rodadura con una ranura principal y una medida vertical de profundidad de 1,3 mm."
+    },
+    {
+      "id": "f007-t19-desgaste-03",
+      "topicId": 19,
+      "conceptId": "desgaste",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un turismo tiene neumáticos con 4 mm de dibujo y uno presenta un abultamiento en el flanco. ¿Es suficiente el dibujo para considerarlo en buen estado?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, porque supera holgadamente el mínimo legal."
+        },
+        {
+          "id": "b",
+          "text": "No, el abultamiento puede indicar un daño estructural."
+        },
+        {
+          "id": "c",
+          "text": "Sí, siempre que la presión sea correcta."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "El dibujo no descarta daños de carcasa; debe revisarse y sustituirse si corresponde antes de circular.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t19-desgaste-04",
+      "topicId": 19,
+      "conceptId": "desgaste",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Según la normativa vigente, ¿coincide el mínimo de dibujo exigido a un turismo M1 y a un camión N3?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí; ambos tienen un mínimo de 1,6 mm."
+        },
+        {
+          "id": "b",
+          "text": "No; 1,0 mm para M1 y 1,6 mm para N3."
+        },
+        {
+          "id": "c",
+          "text": "No; 1,6 mm para M1 y 1,0 mm para N3."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La modificación de mayo de 2026 establece mínimos diferentes según la categoría.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t19-agarre-01",
+      "topicId": 19,
+      "conceptId": "agarre",
+      "format": "multipleSelect",
+      "difficulty": "basic",
+      "prompt": "¿Qué circunstancias pueden reducir la adherencia disponible?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Mantener una conducción suave con neumáticos correctos"
+        },
+        {
+          "id": "b",
+          "text": "Neumáticos con presión inadecuada"
+        },
+        {
+          "id": "c",
+          "text": "Aceite en la calzada"
+        },
+        {
+          "id": "d",
+          "text": "Gravilla suelta"
+        }
+      ],
+      "answer": [
+        "b",
+        "c",
+        "d"
+      ],
+      "examStyle": false,
+      "explanation": "La superficie y el contacto neumático-calzada condicionan las fuerzas que pueden transmitirse.",
+      "sourceId": "meteo",
+      "sourceUrl": "https://www.dgt.es/microdatos/doc-extra/2026/Guia_fenomenos_atmosfericos_adversos_WEB.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t19-agarre-02",
+      "topicId": 19,
+      "conceptId": "agarre",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En una curva mojada, ¿por qué conviene evitar acelerar bruscamente?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Porque durante una curva aumenta necesariamente la presión de todos los neumáticos."
+        },
+        {
+          "id": "b",
+          "text": "Porque el motor deja de transmitir fuerza en las curvas."
+        },
+        {
+          "id": "c",
+          "text": "Porque el neumático ya necesita adherencia para mantener la trayectoria."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "Girar y acelerar simultáneamente exige más adherencia.",
+      "sourceId": "meteo",
+      "sourceUrl": "https://www.dgt.es/microdatos/doc-extra/2026/Guia_fenomenos_atmosfericos_adversos_WEB.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t19-agarre-03",
+      "topicId": 19,
+      "conceptId": "agarre",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Dispones de neumáticos nuevos pero atraviesas una zona de firme con aceite. ¿Puedes mantener el mismo ritmo de conducción que en seco?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, los neumáticos nuevos compensan cualquier cambio de superficie."
+        },
+        {
+          "id": "b",
+          "text": "Sí, si dispone de control de estabilidad."
+        },
+        {
+          "id": "c",
+          "text": "No, el firme sigue ofreciendo menos adherencia."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "Los sistemas y el buen estado de las ruedas ayudan, pero no eliminan la pérdida de agarre por el firme.",
+      "sourceId": "meteo",
+      "sourceUrl": "https://www.dgt.es/microdatos/doc-extra/2026/Guia_fenomenos_atmosfericos_adversos_WEB.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t19-agua-01",
+      "topicId": 19,
+      "conceptId": "agua",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué sucede cuando aparece el aquaplaning?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Una película de agua impide el contacto adecuado entre neumático y calzada."
+        },
+        {
+          "id": "b",
+          "text": "El motor se para por la lluvia."
+        },
+        {
+          "id": "c",
+          "text": "La rueda se bloquea por un exceso de presión del freno."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "El agua no se evacúa suficientemente y se pierde adherencia.",
+      "sourceId": "meteo",
+      "sourceUrl": "https://www.dgt.es/microdatos/doc-extra/2026/Guia_fenomenos_atmosfericos_adversos_WEB.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t19-agua-02",
+      "topicId": 19,
+      "conceptId": "agua",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Al pasar por una balsa notas que la dirección responde peor. ¿Qué conviene hacer si se produce aquaplaning?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Frenar a fondo y girar con rapidez."
+        },
+        {
+          "id": "b",
+          "text": "Acelerar para atravesar antes la balsa."
+        },
+        {
+          "id": "c",
+          "text": "Levantar el acelerador suavemente y evitar frenazos o volantazos."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "Evita aumentar la demanda de adherencia hasta recuperar contacto con el firme.",
+      "sourceId": "meteo",
+      "sourceUrl": "https://www.dgt.es/microdatos/doc-extra/2026/Guia_fenomenos_atmosfericos_adversos_WEB.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t19-agua-03",
+      "topicId": 19,
+      "conceptId": "agua",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un turismo con neumáticos en el mínimo legal se aproxima a una balsa profunda. ¿Qué es correcto?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Acelerar para que el dibujo expulse más agua."
+        },
+        {
+          "id": "b",
+          "text": "Mantener la velocidad si lleva ABS."
+        },
+        {
+          "id": "c",
+          "text": "Reducir la velocidad antes de llegar; el dibujo legal no elimina el riesgo."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El riesgo depende de velocidad, agua, presión y estado del neumático.",
+      "sourceId": "meteo",
+      "sourceUrl": "https://www.dgt.es/microdatos/doc-extra/2026/Guia_fenomenos_atmosfericos_adversos_WEB.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t19-neumaticos-01",
+      "topicId": 19,
+      "conceptId": "neumaticos",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué significa la letra R en la medida habitual de un neumático?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Neumático de repuesto."
+        },
+        {
+          "id": "b",
+          "text": "Construcción radial."
+        },
+        {
+          "id": "c",
+          "text": "Resistencia reforzada a los pinchazos."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "La letra R identifica su estructura interna radial.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t19-neumaticos-02",
+      "topicId": 19,
+      "conceptId": "neumaticos",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Montas una rueda de repuesto temporal. ¿Qué debes respetar?",
+      "items": [
+        {
+          "id": "a",
+          "text": "La velocidad máxima habitual del vehículo sin restricciones."
+        },
+        {
+          "id": "b",
+          "text": "Las limitaciones de uso y velocidad indicadas para esa rueda."
+        },
+        {
+          "id": "c",
+          "text": "Únicamente la presión de las ruedas normales."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Una rueda temporal no ofrece las mismas prestaciones que una normal.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t19-neumaticos-03",
+      "topicId": 19,
+      "conceptId": "neumaticos",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un neumático se revienta mientras circulas. ¿Qué reacción es adecuada?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sujetar el volante, reducir progresivamente la marcha y buscar una detención segura."
+        },
+        {
+          "id": "b",
+          "text": "Frenar con máxima intensidad nada más notarlo."
+        },
+        {
+          "id": "c",
+          "text": "Dar un volantazo inmediato hacia el arcén."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Las maniobras bruscas pueden agravar la pérdida de estabilidad.",
+      "sourceId": "meteo",
+      "sourceUrl": "https://www.dgt.es/microdatos/doc-extra/2026/Guia_fenomenos_atmosfericos_adversos_WEB.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t20-funciones-01",
+      "topicId": 20,
+      "conceptId": "funciones",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Si falla el sistema de frenado de servicio, ¿qué función debe garantizar el frenado de socorro?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Mantener las ruedas alineadas al aparcar."
+        },
+        {
+          "id": "b",
+          "text": "Aumentar la potencia del motor cuesta arriba."
+        },
+        {
+          "id": "c",
+          "text": "Poder detener el vehículo incluso ante ese fallo."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El frenado de socorro permite detener el vehículo cuando falla el servicio.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t20-funciones-02",
+      "topicId": 20,
+      "conceptId": "funciones",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "En una bajada larga se utiliza el freno motor. ¿Sustituye por completo al freno de servicio?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, ayuda a controlar la velocidad pero no sustituye al freno de servicio."
+        },
+        {
+          "id": "b",
+          "text": "Sí, porque ambos producen la misma fuerza en todas las ruedas."
+        },
+        {
+          "id": "c",
+          "text": "Sí, siempre que se circule en una marcha corta."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "El freno motor retiene la transmisión; hay que usar el de servicio cuando corresponda.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t20-mecanismos-01",
+      "topicId": 20,
+      "conceptId": "mecanismos",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona cada componente con el sistema de frenado en que se utiliza.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Pastillas y pinza"
+        },
+        {
+          "id": "b",
+          "text": "Zapatas y tambor"
+        },
+        {
+          "id": "c",
+          "text": "Líquido de frenos"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "Freno de disco"
+        },
+        {
+          "id": "b",
+          "text": "Circuito hidráulico convencional"
+        },
+        {
+          "id": "c",
+          "text": "Freno de tambor"
+        }
+      ],
+      "answer": {
+        "a": "a",
+        "b": "c",
+        "c": "b"
+      },
+      "examStyle": false,
+      "explanation": "Los sistemas convierten la fuerza del pedal en fricción que reduce el movimiento.",
+      "sourceId": "manual",
+      "sourceUrl": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/nuestros_servicios/permisos-de-conducir/Accesibilidad/TeoricaAbreviada_LecturaFacil_2023-12_Interactivo.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t20-mecanismos-02",
+      "topicId": 20,
+      "conceptId": "mecanismos",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En la imagen, ¿qué tipo de freno aparece?",
+      "items": [
+        {
+          "id": "a",
+          "text": "De disco."
+        },
+        {
+          "id": "b",
+          "text": "Freno motor."
+        },
+        {
+          "id": "c",
+          "text": "De tambor."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La pinza actúa sobre un disco que gira con la rueda.",
+      "sourceId": "manual",
+      "sourceUrl": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/nuestros_servicios/permisos-de-conducir/Accesibilidad/TeoricaAbreviada_LecturaFacil_2023-12_Interactivo.pdf",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-freno-disco.png",
+      "imageDescription": "Vista lateral de un conjunto de freno de rueda con rotor metalico circular y pinza que rodea un sector de su borde."
+    },
+    {
+      "id": "f007-t20-mecanismos-03",
+      "topicId": 20,
+      "conceptId": "mecanismos",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "¿Puede un vehículo tener desgaste importante de las pastillas aunque el líquido de frenos esté al nivel correcto?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, son comprobaciones distintas."
+        },
+        {
+          "id": "b",
+          "text": "No, el nivel correcto demuestra que las pastillas no están desgastadas."
+        },
+        {
+          "id": "c",
+          "text": "No, salvo si el ABS está averiado."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "El desgaste de los elementos de fricción exige inspección propia.",
+      "sourceId": "manual",
+      "sourceUrl": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/nuestros_servicios/permisos-de-conducir/Accesibilidad/TeoricaAbreviada_LecturaFacil_2023-12_Interactivo.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t20-bloqueo-01",
+      "topicId": 20,
+      "conceptId": "bloqueo",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Cuál es la función principal del ABS?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Evitar cualquier derrape al acelerar."
+        },
+        {
+          "id": "b",
+          "text": "Mantener una velocidad constante."
+        },
+        {
+          "id": "c",
+          "text": "Evitar el bloqueo de las ruedas durante la frenada."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "El antibloqueo modula la presión de frenado y ayuda a mantener la capacidad de dirección.",
+      "sourceId": "abs",
+      "sourceUrl": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/conoce_la_dgt/que-hacemos/conocimiento-e-investigacion/Efectividad-Sistemas-de-Seguridad-Vehiculos.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t20-bloqueo-02",
+      "topicId": 20,
+      "conceptId": "bloqueo",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En una frenada de emergencia con ABS, notas vibraciones en el pedal. ¿Qué haces?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Soltar el freno hasta que cese la vibración."
+        },
+        {
+          "id": "b",
+          "text": "Mantener firmemente la presión sobre el freno."
+        },
+        {
+          "id": "c",
+          "text": "Soltar y volver a pisar repetidamente el pedal."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Las pulsaciones pueden indicar que el antibloqueo está actuando; no interrumpas la frenada de emergencia.",
+      "sourceId": "abs",
+      "sourceUrl": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/conoce_la_dgt/que-hacemos/conocimiento-e-investigacion/Efectividad-Sistemas-de-Seguridad-Vehiculos.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t20-bloqueo-03",
+      "topicId": 20,
+      "conceptId": "bloqueo",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "¿Garantiza el ABS que el vehículo siempre se detendrá en una distancia menor, cualquiera que sea el firme?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, porque aumenta por sí mismo la adherencia del neumático."
+        },
+        {
+          "id": "b",
+          "text": "Sí, incluso sobre cualquier firme suelto."
+        },
+        {
+          "id": "c",
+          "text": "No; su función principal es evitar el bloqueo y conservar capacidad de dirección."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La distancia depende del firme y otras condiciones; el sistema no crea adherencia adicional.",
+      "sourceId": "abs",
+      "sourceUrl": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/conoce_la_dgt/que-hacemos/conocimiento-e-investigacion/Efectividad-Sistemas-de-Seguridad-Vehiculos.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t20-ayudas-01",
+      "topicId": 20,
+      "conceptId": "ayudas",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona cada ayuda electrónica con su función principal.",
+      "items": [
+        {
+          "id": "a",
+          "text": "ABS"
+        },
+        {
+          "id": "b",
+          "text": "BAS"
+        },
+        {
+          "id": "c",
+          "text": "AEB"
+        },
+        {
+          "id": "d",
+          "text": "ESP/ESC"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "Ayudar a conservar estabilidad"
+        },
+        {
+          "id": "b",
+          "text": "Reforzar una frenada de emergencia detectada"
+        },
+        {
+          "id": "c",
+          "text": "Iniciar o intensificar frenada ante un riesgo detectado"
+        },
+        {
+          "id": "d",
+          "text": "Evitar bloqueo al frenar"
+        }
+      ],
+      "answer": {
+        "a": "d",
+        "b": "b",
+        "c": "c",
+        "d": "a"
+      },
+      "examStyle": false,
+      "explanation": "Cada ayuda interviene sobre riesgos específicos, sin sustituir al conductor.",
+      "sourceId": "freno",
+      "sourceUrl": "https://revista.dgt.es/es/formacion-educacion/conducir-mejor/2023/0315-Frenadas.shtml",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t20-ayudas-02",
+      "topicId": 20,
+      "conceptId": "ayudas",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "El conductor pisa el freno demasiado débilmente al detectar un obstáculo y un sistema aumenta la fuerza de frenado. ¿Qué ayuda realiza esa función?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Asistencia de frenado BAS."
+        },
+        {
+          "id": "b",
+          "text": "Dirección asistida."
+        },
+        {
+          "id": "c",
+          "text": "Control de crucero convencional."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La asistencia de frenado detecta la demanda de emergencia y potencia la frenada.",
+      "sourceId": "freno",
+      "sourceUrl": "https://revista.dgt.es/es/formacion-educacion/conducir-mejor/2023/0315-Frenadas.shtml",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t20-ayudas-03",
+      "topicId": 20,
+      "conceptId": "ayudas",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Tu turismo tiene frenado automático de emergencia. ¿Puedes reducir por ello la distancia de seguridad?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, cuando la velocidad es inferior a la máxima permitida."
+        },
+        {
+          "id": "b",
+          "text": "No, la ayuda puede no detectar el peligro o no detener el vehículo a tiempo."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si también dispone de ABS."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Los asistentes son una protección complementaria y no sustituyen la anticipación.",
+      "sourceId": "freno",
+      "sourceUrl": "https://revista.dgt.es/es/formacion-educacion/conducir-mejor/2023/0315-Frenadas.shtml",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t20-tecnica-01",
+      "topicId": 20,
+      "conceptId": "tecnica",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué ayuda a evitar el calentamiento excesivo de los frenos en un descenso largo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Circular en punto muerto y pisar continuamente el freno."
+        },
+        {
+          "id": "b",
+          "text": "Seleccionar una marcha adecuada y aprovechar el freno motor."
+        },
+        {
+          "id": "c",
+          "text": "Mantener pisado el embrague en toda la bajada."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "El freno motor permite controlar la velocidad reduciendo la demanda sobre los frenos.",
+      "sourceId": "freno",
+      "sourceUrl": "https://revista.dgt.es/es/formacion-educacion/conducir-mejor/2023/0315-Frenadas.shtml",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t20-tecnica-02",
+      "topicId": 20,
+      "conceptId": "tecnica",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Antes de una curva cerrada, ¿cuándo conviene adaptar la velocidad?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Solo al salir de la curva."
+        },
+        {
+          "id": "b",
+          "text": "Principalmente antes de entrar en ella."
+        },
+        {
+          "id": "c",
+          "text": "Una vez dentro, frenando lo más fuerte posible."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Anticipar la reducción deja más adherencia para mantener la trayectoria.",
+      "sourceId": "freno",
+      "sourceUrl": "https://revista.dgt.es/es/formacion-educacion/conducir-mejor/2023/0315-Frenadas.shtml",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t20-tecnica-03",
+      "topicId": 20,
+      "conceptId": "tecnica",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Tras mantener el pedal de freno pisado durante un descenso prolongado notas que la frenada pierde eficacia. ¿Qué puede estar sucediendo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Una mejora de la asistencia de frenado."
+        },
+        {
+          "id": "b",
+          "text": "Una recuperación automática de la adherencia."
+        },
+        {
+          "id": "c",
+          "text": "Un sobrecalentamiento de los frenos."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El calor excesivo puede reducir la eficacia de los frenos; hay que detenerse de forma segura si aparece pérdida de eficacia.",
+      "sourceId": "freno",
+      "sourceUrl": "https://revista.dgt.es/es/formacion-educacion/conducir-mejor/2023/0315-Frenadas.shtml",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t20-revision-01",
+      "topicId": 20,
+      "conceptId": "revision",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Cuál de estos síntomas merece una revisión del sistema de frenado?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Un pedal con recorrido anormal y pérdida de eficacia."
+        },
+        {
+          "id": "b",
+          "text": "La luz de marcha atrás al seleccionar R."
+        },
+        {
+          "id": "c",
+          "text": "La indicación del odómetro al circular."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "Los cambios en la respuesta del freno pueden indicar un defecto.",
+      "sourceId": "mant",
+      "sourceUrl": "https://revista.dgt.es/es/motor/noticias/2017/1009Mantenimiento-coche.shtml",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t20-revision-02",
+      "topicId": 20,
+      "conceptId": "revision",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "El líquido de frenos está por debajo del mínimo. ¿Qué conviene hacer?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Considerarlo normal si la ITV está vigente."
+        },
+        {
+          "id": "b",
+          "text": "Rellenarlo y seguir sin comprobar la causa."
+        },
+        {
+          "id": "c",
+          "text": "Revisar el sistema para averiguar si hay desgaste o una fuga."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "Un descenso del nivel puede advertir un problema de seguridad.",
+      "sourceId": "mant",
+      "sourceUrl": "https://revista.dgt.es/es/motor/noticias/2017/1009Mantenimiento-coche.shtml",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t20-revision-03",
+      "topicId": 20,
+      "conceptId": "revision",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Al frenar en asfalto seco el vehículo tiende a desviarse hacia un lado. ¿Es suficiente compensarlo girando el volante?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, siempre que mantenga la trayectoria."
+        },
+        {
+          "id": "b",
+          "text": "No; debe revisarse la causa, que puede afectar al frenado o al contacto con la vía."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si el vehículo no emite ningún aviso electrónico."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Una frenada desequilibrada o un problema de ruedas/suspensión comprometen la seguridad.",
+      "sourceId": "mant",
+      "sourceUrl": "https://revista.dgt.es/es/motor/noticias/2017/1009Mantenimiento-coche.shtml",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t21-ciclo-01",
+      "topicId": 21,
+      "conceptId": "ciclo",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En la imagen, la mezcla acaba de arder y el pistón baja con ambas válvulas cerradas. ¿Qué sucede en esa fase?",
+      "items": [
+        {
+          "id": "a",
+          "text": "El pistón sube para expulsar los gases quemados."
+        },
+        {
+          "id": "b",
+          "text": "La presión de los gases empuja el pistón y produce trabajo."
+        },
+        {
+          "id": "c",
+          "text": "Se comprime la carga antes de la combustión."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La expansión es la fase que entrega trabajo al mecanismo del motor.",
+      "sourceId": "mecanica",
+      "sourceUrl": "https://www.edu.xunta.gal/centros/iesmonelos/system/files/mecanismos2011.pdf",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-expansion-piston.png",
+      "imageDescription": "Esquema de cilindro con ambas valvulas cerradas, gases en combustion y piston descendente indicado con una flecha."
+    },
+    {
+      "id": "f007-t21-ciclo-02",
+      "topicId": 21,
+      "conceptId": "ciclo",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "¿En qué se distingue normalmente el encendido de un motor diésel del de uno de gasolina?",
+      "items": [
+        {
+          "id": "a",
+          "text": "El diésel utiliza el calor del aire comprimido para inflamar el combustible inyectado."
+        },
+        {
+          "id": "b",
+          "text": "El diésel emplea una chispa en cada combustión y la gasolina no."
+        },
+        {
+          "id": "c",
+          "text": "Ambos necesitan una chispa en cada combustión."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Los motores diésel convencionales funcionan por encendido por compresión y los de gasolina por chispa.",
+      "sourceId": "mecanica",
+      "sourceUrl": "https://www.edu.xunta.gal/centros/iesmonelos/system/files/mecanismos2011.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t21-alternativas-01",
+      "topicId": 21,
+      "conceptId": "alternativas",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué combina un vehículo híbrido convencional?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Dos motores diésel obligatoriamente."
+        },
+        {
+          "id": "b",
+          "text": "Un motor térmico y uno o más motores eléctricos."
+        },
+        {
+          "id": "c",
+          "text": "Un motor eléctrico sin ninguna fuente de energía."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "El híbrido combina ambas tecnologías de propulsión.",
+      "sourceId": "manual",
+      "sourceUrl": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/nuestros_servicios/permisos-de-conducir/Accesibilidad/TeoricaAbreviada_LecturaFacil_2023-12_Interactivo.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t21-alternativas-02",
+      "topicId": 21,
+      "conceptId": "alternativas",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "¿Qué finalidad tiene la frenada regenerativa en un vehículo eléctrico o híbrido?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Convertir toda la energía del movimiento en calor."
+        },
+        {
+          "id": "b",
+          "text": "Impedir que el vehículo necesite frenos de fricción."
+        },
+        {
+          "id": "c",
+          "text": "Recuperar parte de la energía del movimiento para almacenarla."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El motor eléctrico puede actuar como generador, sin eliminar los demás frenos.",
+      "sourceId": "manual",
+      "sourceUrl": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/nuestros_servicios/permisos-de-conducir/Accesibilidad/TeoricaAbreviada_LecturaFacil_2023-12_Interactivo.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t21-alternativas-03",
+      "topicId": 21,
+      "conceptId": "alternativas",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "¿Un coche eléctrico de batería carece de emisiones de cualquier clase en circulación?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No; no tiene emisiones por el tubo de escape, pero puede producir partículas por desgaste."
+        },
+        {
+          "id": "b",
+          "text": "No; siempre produce los mismos gases de escape que un diésel."
+        },
+        {
+          "id": "c",
+          "text": "Sí; no genera ninguna partícula al rodar."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La ausencia de emisiones de escape no implica ausencia de todos los impactos.",
+      "sourceId": "manual",
+      "sourceUrl": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/nuestros_servicios/permisos-de-conducir/Accesibilidad/TeoricaAbreviada_LecturaFacil_2023-12_Interactivo.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t21-recorrido-01",
+      "topicId": 21,
+      "conceptId": "recorrido",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona los elementos de la transmisión con su función.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Diferencial"
+        },
+        {
+          "id": "b",
+          "text": "Palieres"
+        },
+        {
+          "id": "c",
+          "text": "Caja de cambios"
+        },
+        {
+          "id": "d",
+          "text": "Embrague"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "Acoplar y desacoplar el motor"
+        },
+        {
+          "id": "b",
+          "text": "Transmitir el giro a las ruedas motrices"
+        },
+        {
+          "id": "c",
+          "text": "Adaptar par y velocidad de giro"
+        },
+        {
+          "id": "d",
+          "text": "Permitir giros distintos de ruedas de un eje"
+        }
+      ],
+      "answer": {
+        "a": "d",
+        "b": "b",
+        "c": "c",
+        "d": "a"
+      },
+      "examStyle": false,
+      "explanation": "Cada elemento cumple una función dentro del recorrido de la energía.",
+      "sourceId": "mecanica",
+      "sourceUrl": "https://www.edu.xunta.gal/centros/iesmonelos/system/files/mecanismos2011.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t21-recorrido-02",
+      "topicId": 21,
+      "conceptId": "recorrido",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Al tomar una curva, las ruedas de un eje recorren distancias diferentes. ¿Qué elemento permite que giren a diferente velocidad?",
+      "items": [
+        {
+          "id": "a",
+          "text": "El radiador."
+        },
+        {
+          "id": "b",
+          "text": "El diferencial."
+        },
+        {
+          "id": "c",
+          "text": "El alternador."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "El diferencial permite distintas velocidades de giro entre las ruedas correspondientes.",
+      "sourceId": "mecanica",
+      "sourceUrl": "https://www.edu.xunta.gal/centros/iesmonelos/system/files/mecanismos2011.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t21-recorrido-03",
+      "topicId": 21,
+      "conceptId": "recorrido",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "A igual velocidad de marcha, cambias a una relación más larga. ¿Qué efecto suele tener sobre las revoluciones del motor?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Disminuyen."
+        },
+        {
+          "id": "b",
+          "text": "Permanecen necesariamente iguales."
+        },
+        {
+          "id": "c",
+          "text": "Aumentan siempre."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La relación más larga reduce el régimen del motor a la misma velocidad; debe ser adecuada para el esfuerzo.",
+      "sourceId": "mecanica",
+      "sourceUrl": "https://www.edu.xunta.gal/centros/iesmonelos/system/files/mecanismos2011.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t21-refrigeracion-01",
+      "topicId": 21,
+      "conceptId": "refrigeracion",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona los componentes con su cometido.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Aceite"
+        },
+        {
+          "id": "b",
+          "text": "Termostato"
+        },
+        {
+          "id": "c",
+          "text": "Radiador"
+        },
+        {
+          "id": "d",
+          "text": "Filtro de aceite"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "Regular el paso de refrigerante según temperatura"
+        },
+        {
+          "id": "b",
+          "text": "Disipar calor del refrigerante"
+        },
+        {
+          "id": "c",
+          "text": "Retener impurezas"
+        },
+        {
+          "id": "d",
+          "text": "Lubricar piezas móviles"
+        }
+      ],
+      "answer": {
+        "a": "d",
+        "b": "a",
+        "c": "b",
+        "d": "c"
+      },
+      "examStyle": false,
+      "explanation": "Lubricación y refrigeración protegen el motor mediante funciones diferentes.",
+      "sourceId": "mant",
+      "sourceUrl": "https://revista.dgt.es/es/motor/noticias/2017/1009Mantenimiento-coche.shtml",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t21-refrigeracion-02",
+      "topicId": 21,
+      "conceptId": "refrigeracion",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Con el motor muy caliente aparece un aviso de sobretemperatura. ¿Qué acción debes evitar?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Consultar las instrucciones del fabricante."
+        },
+        {
+          "id": "b",
+          "text": "Abrir el tapón del circuito de refrigeración mientras está caliente."
+        },
+        {
+          "id": "c",
+          "text": "Buscar un lugar seguro para detenerte."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "El refrigerante presurizado puede salir violentamente y producir quemaduras.",
+      "sourceId": "mant",
+      "sourceUrl": "https://revista.dgt.es/es/motor/noticias/2017/1009Mantenimiento-coche.shtml",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t21-refrigeracion-03",
+      "topicId": 21,
+      "conceptId": "refrigeracion",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "¿Es correcto comprobar el nivel de aceite con el coche muy inclinado y utilizar esa lectura como referencia definitiva?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, la inclinación no influye en la medición."
+        },
+        {
+          "id": "b",
+          "text": "Sí, si el testigo de presión está apagado."
+        },
+        {
+          "id": "c",
+          "text": "No; debe seguirse el procedimiento del fabricante, normalmente sobre una superficie horizontal."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La inclinación altera el nivel medido y puede dar una lectura incorrecta.",
+      "sourceId": "mant",
+      "sourceUrl": "https://revista.dgt.es/es/motor/noticias/2017/1009Mantenimiento-coche.shtml",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t21-otros-01",
+      "topicId": 21,
+      "conceptId": "otros",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona los elementos de un coche térmico convencional con su función.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Alternador"
+        },
+        {
+          "id": "b",
+          "text": "Batería de 12 V"
+        },
+        {
+          "id": "c",
+          "text": "Filtro de aire"
+        },
+        {
+          "id": "d",
+          "text": "Catalizador"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "Retener partículas del aire de admisión"
+        },
+        {
+          "id": "b",
+          "text": "Reducir contaminantes de escape"
+        },
+        {
+          "id": "c",
+          "text": "Generar electricidad y recargar la batería"
+        },
+        {
+          "id": "d",
+          "text": "Alimentar sistemas eléctricos"
+        }
+      ],
+      "answer": {
+        "a": "c",
+        "b": "d",
+        "c": "a",
+        "d": "b"
+      },
+      "examStyle": false,
+      "explanation": "Cada elemento forma parte de un sistema auxiliar distinto.",
+      "sourceId": "manual",
+      "sourceUrl": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/nuestros_servicios/permisos-de-conducir/Accesibilidad/TeoricaAbreviada_LecturaFacil_2023-12_Interactivo.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t21-otros-02",
+      "topicId": 21,
+      "conceptId": "otros",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Con el motor en marcha permanece encendido el testigo del sistema de carga de batería. ¿Qué puede indicar?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Un problema en el sistema de carga."
+        },
+        {
+          "id": "b",
+          "text": "Que el nivel de refrigerante es necesariamente bajo."
+        },
+        {
+          "id": "c",
+          "text": "Que las pastillas de freno están desgastadas."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La batería y el alternador forman parte del sistema eléctrico; la señal no es la de aceite o refrigeración.",
+      "sourceId": "manual",
+      "sourceUrl": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/nuestros_servicios/permisos-de-conducir/Accesibilidad/TeoricaAbreviada_LecturaFacil_2023-12_Interactivo.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t21-otros-03",
+      "topicId": 21,
+      "conceptId": "otros",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un filtro de aire de admisión está muy obstruido. ¿Qué función puede verse afectada directamente?",
+      "items": [
+        {
+          "id": "a",
+          "text": "El suministro de aire al motor térmico."
+        },
+        {
+          "id": "b",
+          "text": "El control de oscilaciones del muelle."
+        },
+        {
+          "id": "c",
+          "text": "El reparto del líquido de frenos."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La admisión necesita un flujo adecuado de aire limpio.",
+      "sourceId": "manual",
+      "sourceUrl": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/nuestros_servicios/permisos-de-conducir/Accesibilidad/TeoricaAbreviada_LecturaFacil_2023-12_Interactivo.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t21-suspension-01",
+      "topicId": 21,
+      "conceptId": "suspension",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué función cumplen los amortiguadores?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Transmitir el giro del motor a las ruedas."
+        },
+        {
+          "id": "b",
+          "text": "Aumentar la presión del circuito hidráulico de frenado."
+        },
+        {
+          "id": "c",
+          "text": "Controlar las oscilaciones de los muelles."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "La amortiguación evita rebotes excesivos y contribuye al contacto estable con la calzada.",
+      "sourceId": "revision",
+      "sourceUrl": "https://revista-org.dgt.es/es/reportajes/2015/07JULIO/0707la-importancia-de-la-puesta-a-punto-antes-de-viajar.shtml",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t21-suspension-02",
+      "topicId": 21,
+      "conceptId": "suspension",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "El vehículo rebota varias veces al pasar sobre un bache. ¿Qué sistema conviene revisar especialmente?",
+      "items": [
+        {
+          "id": "a",
+          "text": "La iluminación de matrícula."
+        },
+        {
+          "id": "b",
+          "text": "El sistema de escape."
+        },
+        {
+          "id": "c",
+          "text": "La suspensión."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "Un amortiguador deteriorado puede controlar mal las oscilaciones.",
+      "sourceId": "revision",
+      "sourceUrl": "https://revista-org.dgt.es/es/reportajes/2015/07JULIO/0707la-importancia-de-la-puesta-a-punto-antes-de-viajar.shtml",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t21-suspension-03",
+      "topicId": 21,
+      "conceptId": "suspension",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "¿Unos amortiguadores desgastados afectan únicamente a la comodidad de los ocupantes?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, siempre que el sistema ABS funcione."
+        },
+        {
+          "id": "b",
+          "text": "No, también pueden empeorar la adherencia, estabilidad y frenada."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si los neumáticos son nuevos."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La suspensión mantiene el contacto de las ruedas con el suelo; su desgaste afecta a la seguridad.",
+      "sourceId": "revision",
+      "sourceUrl": "https://revista-org.dgt.es/es/reportajes/2015/07JULIO/0707la-importancia-de-la-puesta-a-punto-antes-de-viajar.shtml",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t21-rutina-01",
+      "topicId": 21,
+      "conceptId": "rutina",
+      "format": "multipleSelect",
+      "difficulty": "basic",
+      "prompt": "¿Qué comprobaciones son útiles antes de emprender un viaje largo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Funcionamiento de luces y limpiaparabrisas"
+        },
+        {
+          "id": "b",
+          "text": "Esperar al siguiente aviso del cuadro para revisar todo"
+        },
+        {
+          "id": "c",
+          "text": "Niveles de líquidos según el fabricante"
+        },
+        {
+          "id": "d",
+          "text": "Estado y presión de neumáticos"
+        }
+      ],
+      "answer": [
+        "a",
+        "c",
+        "d"
+      ],
+      "examStyle": false,
+      "explanation": "La revisión preventiva permite detectar incidencias antes de salir.",
+      "sourceId": "mant",
+      "sourceUrl": "https://revista.dgt.es/es/motor/noticias/2017/1009Mantenimiento-coche.shtml",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t21-rutina-02",
+      "topicId": 21,
+      "conceptId": "rutina",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "¿Cada cuánto se debe sustituir la correa de distribución de un motor que la utiliza?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Exactamente cada vez que se pasa la ITV."
+        },
+        {
+          "id": "b",
+          "text": "Siempre a los mismos kilómetros en todos los motores."
+        },
+        {
+          "id": "c",
+          "text": "Según los intervalos y condiciones indicados por su fabricante."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "Los intervalos dependen del diseño, tiempo y condiciones de uso.",
+      "sourceId": "mant",
+      "sourceUrl": "https://revista.dgt.es/es/motor/noticias/2017/1009Mantenimiento-coche.shtml",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t21-rutina-03",
+      "topicId": 21,
+      "conceptId": "rutina",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un vehículo tiene ITV favorable reciente. ¿Debe mantener igualmente su plan de mantenimiento?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí; la inspección no sustituye el mantenimiento periódico."
+        },
+        {
+          "id": "b",
+          "text": "No, la inspección garantiza que no habrá averías hasta el próximo vencimiento."
+        },
+        {
+          "id": "c",
+          "text": "Solo es necesario si se enciende un testigo rojo."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Una ITV favorable acredita el resultado de la inspección en ese momento, no el estado futuro.",
+      "sourceId": "mant",
+      "sourceUrl": "https://revista.dgt.es/es/motor/noticias/2017/1009Mantenimiento-coche.shtml",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t22-turismo-01",
+      "topicId": 22,
+      "conceptId": "turismo",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué elemento de alta visibilidad forma parte del equipo obligatorio de un turismo particular?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Un chaleco reflectante homologado."
+        },
+        {
+          "id": "b",
+          "text": "Un abrigo de color claro."
+        },
+        {
+          "id": "c",
+          "text": "Una linterna de mano."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "El chaleco debe cumplir los requisitos y conviene llevarlo accesible.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t22-turismo-02",
+      "topicId": 22,
+      "conceptId": "turismo",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un turismo particular circula en España sin extintor ni juego de bombillas de repuesto, pero con su dotación general obligatoria completa. ¿Le faltan elementos obligatorios por esos dos conceptos?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, el extintor es obligatorio en todo turismo."
+        },
+        {
+          "id": "b",
+          "text": "Sí, ambos son obligatorios en cualquier turismo."
+        },
+        {
+          "id": "c",
+          "text": "No, no se exigen con carácter general en un turismo particular sin remolque."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "Estos accesorios no forman parte de la dotación general obligatoria de un turismo particular sin remolque.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t22-turismo-03",
+      "topicId": 22,
+      "conceptId": "turismo",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Desde octubre de 2026, ¿debe llevar una motocicleta un chaleco reflectante de alta visibilidad?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, únicamente los turismos tienen esa obligación."
+        },
+        {
+          "id": "b",
+          "text": "Solo si circula entre la puesta y la salida del sol."
+        },
+        {
+          "id": "c",
+          "text": "Sí, debe llevarlo conforme al anexo XII reformado."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El RD 518/2026 añade el chaleco de alta visibilidad a la dotación de las motocicletas.",
+      "sourceId": "reforma",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t22-averia-01",
+      "topicId": 22,
+      "conceptId": "averia",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué clase de V16 se exige desde el 1 de enero de 2026 a los turismos españoles obligados?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Conectada y certificada."
+        },
+        {
+          "id": "b",
+          "text": "Una luminosa sin conectividad."
+        },
+        {
+          "id": "c",
+          "text": "Cualquier luz amarilla magnética."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "La baliza debe cumplir la normativa de conectividad y certificación.",
+      "sourceId": "v16",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/tecnologia-e-innovacion-en-carretera/Dispositivos-de-presenalizacion-V16",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t22-averia-02",
+      "topicId": 22,
+      "conceptId": "averia",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Al activar una V16 conectada certificada, ¿necesitas emparejarla con tu teléfono para transmitir la ubicación?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, mediante una aplicación que identifique la matrícula."
+        },
+        {
+          "id": "b",
+          "text": "No, cuenta con los medios de comunicación necesarios."
+        },
+        {
+          "id": "c",
+          "text": "Sí, mediante Bluetooth."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "El dispositivo integra sus medios de geolocalización y comunicación.",
+      "sourceId": "v16",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/tecnologia-e-innovacion-en-carretera/Dispositivos-de-presenalizacion-V16",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t22-averia-03",
+      "topicId": 22,
+      "conceptId": "averia",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un vehículo se avería y su V16 está activada. ¿Garantiza que ya se ha solicitado una grúa?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No; la baliza señaliza y transmite la ubicación, pero no solicita asistencia."
+        },
+        {
+          "id": "b",
+          "text": "Sí, avisa automáticamente a la aseguradora."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si transmite correctamente su ubicación a Tráfico."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Si se necesita asistencia o ayuda de emergencia hay que solicitarla por el medio adecuado.",
+      "sourceId": "v16",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/tecnologia-e-innovacion-en-carretera/Dispositivos-de-presenalizacion-V16",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t22-averia-04",
+      "topicId": 22,
+      "conceptId": "averia",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Una baliza V16 tiene conectividad, pero su modelo no figura en el listado oficial de dispositivos certificados. ¿Es suficiente que emita luz amarilla?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No; debe corresponder a un modelo certificado."
+        },
+        {
+          "id": "b",
+          "text": "Sí, si tiene conectividad con una aplicación móvil."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si la luz se observa desde lejos."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La conectividad y el aspecto no sustituyen la certificación reglamentaria.",
+      "sourceId": "v16",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/tecnologia-e-innovacion-en-carretera/Dispositivos-de-presenalizacion-V16",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t22-rueda-01",
+      "topicId": 22,
+      "conceptId": "rueda",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona cada solución de movilidad con una precaución.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Rueda temporal"
+        },
+        {
+          "id": "b",
+          "text": "Rueda normal de repuesto"
+        },
+        {
+          "id": "c",
+          "text": "Kit reparapinchazos"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "Características compatibles"
+        },
+        {
+          "id": "b",
+          "text": "Comprobar que el tipo de daño admite reparación con el kit"
+        },
+        {
+          "id": "c",
+          "text": "Respetar sus límites de uso"
+        }
+      ],
+      "answer": {
+        "a": "c",
+        "b": "a",
+        "c": "b"
+      },
+      "examStyle": false,
+      "explanation": "No todas las soluciones sirven para todos los neumáticos o averías.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t22-rueda-02",
+      "topicId": 22,
+      "conceptId": "rueda",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Tienes un pinchazo y el kit no puede resolver el daño del flanco. ¿Qué conviene hacer?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Conducir hasta el taller con el neumático sin presión."
+        },
+        {
+          "id": "b",
+          "text": "Solicitar asistencia si no hay otra alternativa segura."
+        },
+        {
+          "id": "c",
+          "text": "Usar el doble de producto aunque contradiga las instrucciones."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Los kits tienen limitaciones y no deben utilizarse fuera de ellas.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t22-rueda-03",
+      "topicId": 22,
+      "conceptId": "rueda",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Pinchas en una autovía y no puedes situarte en un lugar que permita cambiar la rueda con seguridad. ¿Qué haces?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Cambiar la rueda en el arcén aunque invadas la calzada."
+        },
+        {
+          "id": "b",
+          "text": "Priorizar la señalización y tu seguridad y pedir asistencia."
+        },
+        {
+          "id": "c",
+          "text": "Continuar por la autovía con la rueda totalmente desinflada."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Disponer de una rueda de repuesto no obliga a cambiarla en un lugar peligroso.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t22-frecuencias-01",
+      "topicId": 22,
+      "conceptId": "frecuencias",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Cuándo corresponde la primera ITV periódica a un turismo particular ordinario nuevo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Al cumplir dos años."
+        },
+        {
+          "id": "b",
+          "text": "Al cumplir cuatro años."
+        },
+        {
+          "id": "c",
+          "text": "Al cumplir seis años."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "La frecuencia general del M1 particular comienza a los cuatro años.",
+      "sourceId": "itv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12841",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t22-frecuencias-02",
+      "topicId": 22,
+      "conceptId": "frecuencias",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un turismo particular de siete años supera hoy su ITV periódica. ¿Cuál es la periodicidad que corresponde por su antigüedad actual?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Cada año."
+        },
+        {
+          "id": "b",
+          "text": "Cada seis meses."
+        },
+        {
+          "id": "c",
+          "text": "Cada dos años."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "Los turismos particulares de más de cuatro y hasta diez años tienen frecuencia bienal.",
+      "sourceId": "itv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12841",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t22-frecuencias-03",
+      "topicId": 22,
+      "conceptId": "frecuencias",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Una motocicleta ordinaria de once años debe pasar la ITV. ¿Con qué frecuencia?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Cada dos años."
+        },
+        {
+          "id": "b",
+          "text": "Cada año."
+        },
+        {
+          "id": "c",
+          "text": "Cada seis meses."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "A diferencia de un turismo, una motocicleta ordinaria conserva la frecuencia bienal después de cuatro años.",
+      "sourceId": "itv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12841",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t22-frecuencias-04",
+      "topicId": 22,
+      "conceptId": "frecuencias",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Una furgoneta de mercancías N1 de ocho años supera su ITV. ¿Qué frecuencia le corresponde?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Semestral."
+        },
+        {
+          "id": "b",
+          "text": "Bienal."
+        },
+        {
+          "id": "c",
+          "text": "Anual."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "Los N1 de más de seis y hasta diez años se inspeccionan anualmente.",
+      "sourceId": "itv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12841",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t22-frecuencias-05",
+      "topicId": 22,
+      "conceptId": "frecuencias",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un vehículo de mercancías con MMA de exactamente 3.500 kg, clasificado N1, tiene cinco años. ¿Qué frecuencia general le corresponde?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Anual."
+        },
+        {
+          "id": "b",
+          "text": "Semestral."
+        },
+        {
+          "id": "c",
+          "text": "Bienal."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El límite de 3.500 kg incluido corresponde a N1; de dos a seis años se inspecciona cada dos años.",
+      "sourceId": "itv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12841",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t22-frecuencias-06",
+      "topicId": 22,
+      "conceptId": "frecuencias",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un camión de mercancías N2 con once años de antigüedad, ¿cada cuánto debe superar la ITV?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Cada año."
+        },
+        {
+          "id": "b",
+          "text": "Cada seis meses."
+        },
+        {
+          "id": "c",
+          "text": "Cada dos años."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Los N2/N3 tienen frecuencia anual hasta diez años y semestral después.",
+      "sourceId": "itv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12841",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t22-frecuencias-07",
+      "topicId": 22,
+      "conceptId": "frecuencias",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "La ITV anual de tu turismo particular vence el 20 de diciembre. La superas el 5 de diciembre. ¿Qué fecha se toma como referencia para calcular el nuevo vencimiento?",
+      "items": [
+        {
+          "id": "a",
+          "text": "El 20 de diciembre."
+        },
+        {
+          "id": "b",
+          "text": "El 5 de diciembre."
+        },
+        {
+          "id": "c",
+          "text": "El 1 de enero siguiente."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Si el resultado es favorable dentro de los 30 días naturales anteriores al vencimiento, se conserva la referencia anterior.",
+      "sourceId": "itv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12841",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t22-frecuencias-08",
+      "topicId": 22,
+      "conceptId": "frecuencias",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un vehículo está catalogado como mixto adaptable. ¿Qué frecuencia de ITV se aplica por regla general?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Siempre semestral."
+        },
+        {
+          "id": "b",
+          "text": "La de la categoría N en la que pueda catalogarse."
+        },
+        {
+          "id": "c",
+          "text": "Siempre la de un turismo particular M1."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "El RD 920/2017 remite a la categoría N correspondiente para vehículos mixtos.",
+      "sourceId": "itv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12841",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t22-frecuencias-09",
+      "topicId": 22,
+      "conceptId": "frecuencias",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "¿Cuándo corresponde la primera ITV periódica a un ciclomotor ordinario de dos ruedas nuevo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Al cumplir tres años."
+        },
+        {
+          "id": "b",
+          "text": "Al cumplir dos años."
+        },
+        {
+          "id": "c",
+          "text": "Al cumplir cuatro años."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Los ciclomotores L1e tienen la primera inspección a los tres años y luego frecuencia bienal.",
+      "sourceId": "itv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12841",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t22-revisiones-01",
+      "topicId": 22,
+      "conceptId": "revisiones",
+      "format": "multipleSelect",
+      "difficulty": "basic",
+      "prompt": "¿Qué elementos se comprueban en la ITV periódica cuando son aplicables?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Visibilidad y alumbrado"
+        },
+        {
+          "id": "b",
+          "text": "Preferencias de diseño interior del propietario"
+        },
+        {
+          "id": "c",
+          "text": "Frenos y dirección"
+        },
+        {
+          "id": "d",
+          "text": "Emisiones y ruido"
+        }
+      ],
+      "answer": [
+        "a",
+        "c",
+        "d"
+      ],
+      "examStyle": false,
+      "explanation": "La inspección comprueba requisitos técnicos y de seguridad, no preferencias estéticas.",
+      "sourceId": "itv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12841",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t22-revisiones-02",
+      "topicId": 22,
+      "conceptId": "revisiones",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Tras un accidente se daña de forma importante la estructura de anclaje de la suspensión. La DGT impone una ITV extraordinaria. ¿Cuándo debe realizarse?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Solo si se cumple la antigüedad habitual de la primera ITV."
+        },
+        {
+          "id": "b",
+          "text": "Tras reparar el daño y antes de volver a poner el vehículo en circulación."
+        },
+        {
+          "id": "c",
+          "text": "Al llegar la siguiente ITV periódica aunque siga circulando."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La inspección extraordinaria verifica la aptitud del vehículo tras la reparación.",
+      "sourceId": "itv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12841",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t22-revisiones-03",
+      "topicId": 22,
+      "conceptId": "revisiones",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un turismo ordinario con parabrisas ha recibido el distintivo V-19. ¿Dónde se debe colocar?",
+      "items": [
+        {
+          "id": "a",
+          "text": "En el centro de la luneta trasera."
+        },
+        {
+          "id": "b",
+          "text": "En el ángulo inferior izquierdo, por su cara exterior."
+        },
+        {
+          "id": "c",
+          "text": "En el ángulo superior derecho del parabrisas, por su cara interior."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El distintivo se sitúa de forma reglamentaria en el ángulo superior derecho interior.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t22-defectos-01",
+      "topicId": 22,
+      "conceptId": "defectos",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona cada resultado de la ITV con el defecto de mayor gravedad detectado.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Negativa"
+        },
+        {
+          "id": "b",
+          "text": "Desfavorable"
+        },
+        {
+          "id": "c",
+          "text": "Favorable"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "Grave"
+        },
+        {
+          "id": "b",
+          "text": "Muy grave"
+        },
+        {
+          "id": "c",
+          "text": "Ninguno o leves"
+        }
+      ],
+      "answer": {
+        "a": "b",
+        "b": "a",
+        "c": "c"
+      },
+      "examStyle": false,
+      "explanation": "La calificación determina si el vehículo puede circular y en qué condiciones.",
+      "sourceId": "itv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12841",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t22-defectos-02",
+      "topicId": 22,
+      "conceptId": "defectos",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Tu ITV es desfavorable por un defecto grave. ¿Puedes utilizar el coche para ir a trabajar mientras esperas la reparación?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, si no conduces por autopista."
+        },
+        {
+          "id": "b",
+          "text": "No; solo para los desplazamientos autorizados de reparación o regularización y regreso a inspección."
+        },
+        {
+          "id": "c",
+          "text": "Sí, durante el plazo concedido para repararlo."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Una ITV desfavorable restringe la circulación; el plazo no es permiso para el uso cotidiano.",
+      "sourceId": "itv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12841",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t22-defectos-03",
+      "topicId": 22,
+      "conceptId": "defectos",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "La ITV da resultado negativo. ¿Puedes conducir el vehículo desde la estación hasta un taller cercano?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, debe trasladarse por medios ajenos al propio vehículo."
+        },
+        {
+          "id": "b",
+          "text": "Sí, si el taller está a poca distancia."
+        },
+        {
+          "id": "c",
+          "text": "Sí, durante los primeros 15 días."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Los defectos muy graves impiden circular por medios propios.",
+      "sourceId": "itv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12841",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t22-defectos-04",
+      "topicId": 22,
+      "conceptId": "defectos",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "La ITV es favorable pero constan defectos leves. ¿Cuál es el plazo máximo estatal para repararlos?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Dos meses."
+        },
+        {
+          "id": "b",
+          "text": "Hasta la siguiente ITV sin límite adicional."
+        },
+        {
+          "id": "c",
+          "text": "Quince días naturales."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "El artículo 11 exige subsanar los defectos leves en un máximo de dos meses, sin nueva inspección por ellos si el resultado fue favorable.",
+      "sourceId": "itv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12841",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t22-defectos-05",
+      "topicId": 22,
+      "conceptId": "defectos",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Has superado el plazo concedido tras una ITV desfavorable y presentas el vehículo reparado. ¿Qué inspección procede?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Ninguna inspección si presentas una factura de reparación."
+        },
+        {
+          "id": "b",
+          "text": "Una inspección técnica completa."
+        },
+        {
+          "id": "c",
+          "text": "Solo comprobar los defectos anteriores, en cualquier caso."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Fuera del plazo concedido se exige una inspección completa, sin perjuicio de posibles sanciones.",
+      "sourceId": "itv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12841",
+      "reviewDate": "2026-12-30"
     }
   ]
 }
