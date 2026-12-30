@@ -19059,6 +19059,2062 @@
       "sourceId": "itv",
       "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12841",
       "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t23-principios-01",
+      "topicId": 23,
+      "conceptId": "principios",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "El vehículo precedente indica claramente que va a girar a la izquierda y deja suficiente espacio a su derecha. ¿Por dónde debe efectuarse el adelantamiento si es seguro?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Siempre por la izquierda."
+        },
+        {
+          "id": "b",
+          "text": "Por la derecha, extremando las precauciones."
+        },
+        {
+          "id": "c",
+          "text": "Por cualquiera de los lados con independencia del giro."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Es una excepción expresa a la regla general de adelantar por la izquierda.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t23-principios-02",
+      "topicId": 23,
+      "conceptId": "principios",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "En una retención, todos los carriles están ocupados y el derecho avanza más deprisa. ¿Se considera adelantamiento ese avance relativo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, aunque no cambies de carril."
+        },
+        {
+          "id": "b",
+          "text": "No, y se puede cambiar de carril libremente para ganar posiciones."
+        },
+        {
+          "id": "c",
+          "text": "No; tampoco autoriza a cambiar de carril para avanzar más rápido."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "En circulación saturada el avance depende de los vehículos precedentes y los cambios tienen otros fines autorizados.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t23-principios-03",
+      "topicId": 23,
+      "conceptId": "principios",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "En una calle de poblado con dos carriles delimitados para el mismo sentido, un coche circula más despacio por el izquierdo. ¿Puedes adelantarlo por el derecho si no hay peligro?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, pero solo si se trata de un ciclomotor."
+        },
+        {
+          "id": "b",
+          "text": "Sí, es una excepción permitida dentro de poblado."
+        },
+        {
+          "id": "c",
+          "text": "No, incluso dentro de poblado está siempre prohibido."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Se permite adelantar por la derecha en calzadas urbanas de varios carriles delimitados para el sentido de marcha.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t23-principios-04",
+      "topicId": 23,
+      "conceptId": "principios",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un tranvía marcha por la zona central de una vía de doble sentido. ¿Por qué lado se debe adelantar si hay espacio suficiente y es seguro?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Por su izquierda en todos los casos."
+        },
+        {
+          "id": "b",
+          "text": "Por el carril del sentido contrario."
+        },
+        {
+          "id": "c",
+          "text": "Por su derecha."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El tranvía que circula por la zona central de una vía de doble sentido constituye una excepción.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t23-fases-01",
+      "topicId": 23,
+      "conceptId": "fases",
+      "format": "ordering",
+      "difficulty": "basic",
+      "prompt": "Ordena las etapas de un adelantamiento ordinario con cambio de carril.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Señalizar y regresar gradualmente al carril adecuado"
+        },
+        {
+          "id": "b",
+          "text": "Desplazarse y efectuar el adelantamiento"
+        },
+        {
+          "id": "c",
+          "text": "Comprobar el espacio y los demás usuarios"
+        },
+        {
+          "id": "d",
+          "text": "Advertir el desplazamiento lateral"
+        }
+      ],
+      "answer": [
+        "c",
+        "d",
+        "b",
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "La observación precede a la señalización y el retorno debe hacerse sin cortar el paso.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t23-fases-02",
+      "topicId": 23,
+      "conceptId": "fases",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En la imagen, A quiere adelantar a B, pero C ya está realizando el adelantamiento desde atrás. ¿Qué debe hacer A?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Esperar y respetar la maniobra de C."
+        },
+        {
+          "id": "b",
+          "text": "Cambiar de carril porque circula delante de C."
+        },
+        {
+          "id": "c",
+          "text": "Salir inmediatamente detrás de C."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Antes de adelantar debes comprobar que ningún conductor que te sigue ha iniciado la maniobra.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-adelanto-iniciado.png",
+      "imageDescription": "Vista cenital de carretera de doble sentido: B delante de A; C ya circula en el carril contrario adelantando desde atras a A."
+    },
+    {
+      "id": "f007-t23-fases-03",
+      "topicId": 23,
+      "conceptId": "fases",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Empiezas a adelantar y compruebas que no puedes acabar sin riesgo. ¿Qué exige la norma?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Superar temporalmente el límite de velocidad para terminar."
+        },
+        {
+          "id": "b",
+          "text": "Reducir rápidamente la marcha y regresar de forma segura al carril, avisando a quienes siguen."
+        },
+        {
+          "id": "c",
+          "text": "Mantener la trayectoria hasta acabar porque ya señalizaste."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "El artículo 85 exige desistir si las circunstancias dificultan acabar de manera segura.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t23-fases-04",
+      "topicId": 23,
+      "conceptId": "fases",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Tras adelantar a otro turismo, ¿puedes volver inmediatamente a la derecha aunque le obligues a frenar un poco?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No; debes reintegrarte gradualmente sin obligarlo a cambiar su velocidad o trayectoria."
+        },
+        {
+          "id": "b",
+          "text": "Sí, porque quien adelanta tiene prioridad para volver."
+        },
+        {
+          "id": "c",
+          "text": "Sí, siempre que actives el intermitente derecho."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "El regreso debe efectuarse cuando resulte seguro, sin cortar el paso.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t23-adelantado-01",
+      "topicId": 23,
+      "conceptId": "adelantado",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "Mientras otro vehículo te adelanta, ¿puedes aumentar la velocidad?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, está prohibido aumentar la velocidad durante esa maniobra."
+        },
+        {
+          "id": "b",
+          "text": "Sí, si el adelantamiento se realiza correctamente."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si todavía no has alcanzado el límite de la vía."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "El conductor adelantado no debe dificultar la maniobra.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t23-adelantado-02",
+      "topicId": 23,
+      "conceptId": "adelantado",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un vehículo te está adelantando y aparece una situación que puede ponerlo en peligro. ¿Qué debes hacer como norma general?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Disminuir la velocidad para facilitar la maniobra."
+        },
+        {
+          "id": "b",
+          "text": "Mantener siempre la velocidad aunque exista peligro."
+        },
+        {
+          "id": "c",
+          "text": "Acelerar para quedar delante antes de que termine."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "El vehículo adelantado debe reducir su velocidad ante una situación peligrosa.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t23-adelantado-03",
+      "topicId": 23,
+      "conceptId": "adelantado",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Quien intenta adelantarte desiste claramente y reduce su velocidad para volver detrás de ti. Reducir tú también dificultaría su regreso. ¿Debes reducirla necesariamente?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, y puedes impedir que vuelva a su carril."
+        },
+        {
+          "id": "b",
+          "text": "No, si con ello se pone en peligro la circulación, pero debes facilitar su regreso."
+        },
+        {
+          "id": "c",
+          "text": "Sí, en todos los casos sin excepción."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La excepción permite mantener la marcha si reducirla agravaría el peligro, facilitando igualmente su regreso.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t23-separacion-01",
+      "topicId": 23,
+      "conceptId": "separacion",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "Al adelantar a una bicicleta en una carretera de un carril por sentido, ¿qué separación lateral mínima se exige?",
+      "items": [
+        {
+          "id": "a",
+          "text": "2 m."
+        },
+        {
+          "id": "b",
+          "text": "1 m."
+        },
+        {
+          "id": "c",
+          "text": "1,5 m."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "Debe dejarse como mínimo 1,5 m ocupando parte o todo el carril contiguo o contrario según proceda.",
+      "sourceId": "reforma",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t23-separacion-02",
+      "topicId": 23,
+      "conceptId": "separacion",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En la imagen, el turismo se dispone a adelantar a una bicicleta en una calzada de dos carriles por sentido. ¿Es suficiente ocupar solo una parte del carril contiguo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, debe cambiar de carril completamente."
+        },
+        {
+          "id": "b",
+          "text": "Sí, si deja al menos 1,5 m sin cambiar completamente."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si la bicicleta circula pegada a la derecha."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Si hay más de un carril por sentido, el cambio de carril completo es obligatorio.",
+      "sourceId": "reforma",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-ciclista-dos-carriles.png",
+      "imageDescription": "Carretera de doble calzada y dos carriles por sentido. Turismo detras de una bicicleta en el carril derecho, izquierdo libre."
+    },
+    {
+      "id": "f007-t23-separacion-03",
+      "topicId": 23,
+      "conceptId": "separacion",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Fuera de poblado, en un tramo limitado a 80 km/h, vas a adelantar a un ciclomotor. ¿A qué velocidad máxima puedes efectuar la maniobra según la regla vigente?",
+      "items": [
+        {
+          "id": "a",
+          "text": "80 km/h, siempre que dejes 1,5 m."
+        },
+        {
+          "id": "b",
+          "text": "100 km/h si acabas pronto."
+        },
+        {
+          "id": "c",
+          "text": "60 km/h, o menos si la seguridad lo exige."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La reducción exigida respecto al límite es al menos de 20 km/h antes y durante toda la maniobra.",
+      "sourceId": "reforma",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t23-separacion-04",
+      "topicId": 23,
+      "conceptId": "separacion",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "En una carretera limitada a 90 km/h adelantas a un grupo de ciclistas. ¿Cuándo debe cumplirse la reducción de velocidad exigida?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Solo al encontrarse en paralelo con el primer ciclista."
+        },
+        {
+          "id": "b",
+          "text": "Únicamente durante el regreso al carril derecho."
+        },
+        {
+          "id": "c",
+          "text": "Antes de iniciar la maniobra y durante toda su ejecución."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La norma protege a todo el grupo, considerado una unidad móvil.",
+      "sourceId": "reforma",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t23-separacion-05",
+      "topicId": 23,
+      "conceptId": "separacion",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Para adelantar a un ciclista habría que invadir el carril contrario, por cuyo arcén circula otro ciclista. ¿Puedes hacerlo si le obligas a apartarse?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No; no debes poner en peligro ni entorpecer a quien viene en sentido contrario, aunque circule por el arcén."
+        },
+        {
+          "id": "b",
+          "text": "Sí, si mantienes 1,5 m respecto al ciclista adelantado."
+        },
+        {
+          "id": "c",
+          "text": "Sí, porque el ciclista de sentido contrario circula por el arcén."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "También se debe proteger al usuario que circula en sentido contrario.",
+      "sourceId": "reforma",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t23-separacion-06",
+      "topicId": 23,
+      "conceptId": "separacion",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "En poblado, una vía está limitada a 30 km/h. Según el artículo 85, ¿se exige siempre reducir exactamente a un máximo de 10 km/h para adelantar a un ciclista?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No; en poblado se puede superar el límite durante la maniobra."
+        },
+        {
+          "id": "b",
+          "text": "Sí, esta reducción se exige en todas las vías."
+        },
+        {
+          "id": "c",
+          "text": "No; la reducción de 20 km/h respecto al límite se exige fuera de poblado, sin perjuicio de adaptar la velocidad en ciudad."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La regla específica de reducción de 20 km/h para adelantar a estos usuarios es interurbana.",
+      "sourceId": "reforma",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t23-inmovilizados-01",
+      "topicId": 23,
+      "conceptId": "inmovilizados",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "Al rebasar un vehículo averiado que ocupa tu carril, ¿qué separación lateral mínima exige la norma vigente?",
+      "items": [
+        {
+          "id": "a",
+          "text": "1 m."
+        },
+        {
+          "id": "b",
+          "text": "1,5 m."
+        },
+        {
+          "id": "c",
+          "text": "0,5 m."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "La nueva regla exige al menos 1,5 m respecto al vehículo inmovilizado en las circunstancias previstas.",
+      "sourceId": "reforma",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t23-inmovilizados-02",
+      "topicId": 23,
+      "conceptId": "inmovilizados",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En una vía limitada a 70 km/h, hay un vehículo averiado ocupando parte de tu carril. ¿Cuál es la máxima velocidad para rebasarlo conforme a la reducción exigida?",
+      "items": [
+        {
+          "id": "a",
+          "text": "70 km/h."
+        },
+        {
+          "id": "b",
+          "text": "50 km/h."
+        },
+        {
+          "id": "c",
+          "text": "60 km/h."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Debe reducirse la velocidad al menos 20 km/h respecto al límite.",
+      "sourceId": "reforma",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t23-inmovilizados-03",
+      "topicId": 23,
+      "conceptId": "inmovilizados",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "En la imagen, una furgoneta averiada bloquea tu carril, hay línea continua y puedes ver que el sentido contrario está libre. ¿Puede rebasarse ocupando el contrario?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, una línea continua impide rebasar cualquier vehículo inmovilizado."
+        },
+        {
+          "id": "b",
+          "text": "Sí, aunque no tengas visibilidad suficiente."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si puede hacerse sin peligro y respetando separación y reducción de velocidad exigidas."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El artículo 88 permite rebasar un vehículo inmovilizado por avería en un tramo de prohibición si la maniobra es segura.",
+      "sourceId": "reforma",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-averia-linea-continua.png",
+      "imageDescription": "Carretera de doble sentido con linea central continua, furgoneta inmovilizada con baliza luminosa en el carril derecho y turismo aproximandose por detras."
+    },
+    {
+      "id": "f007-t23-inmovilizados-04",
+      "topicId": 23,
+      "conceptId": "inmovilizados",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Una fila de turismos está detenida ante una retención y existe línea continua. ¿Pueden rebasarse por el contrario aplicando la excepción de vehículo inmovilizado?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, si no se mueve durante más de dos minutos."
+        },
+        {
+          "id": "b",
+          "text": "No, su inmovilización obedece a necesidades del tráfico."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si mantienes 1,5 m de separación."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La excepción no comprende vehículos inmovilizados por las necesidades normales del tráfico.",
+      "sourceId": "reforma",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t23-lugares-01",
+      "topicId": 23,
+      "conceptId": "lugares",
+      "format": "multipleSelect",
+      "difficulty": "basic",
+      "prompt": "¿En qué lugares está prohibido adelantar conforme a la regla general vigente?",
+      "items": [
+        {
+          "id": "a",
+          "text": "En toda recta fuera de poblado independientemente de las señales"
+        },
+        {
+          "id": "b",
+          "text": "En pasos a nivel y sus proximidades"
+        },
+        {
+          "id": "c",
+          "text": "En intersecciones con vías para ciclistas y sus proximidades"
+        },
+        {
+          "id": "d",
+          "text": "En pasos de peatones señalizados y sus proximidades"
+        }
+      ],
+      "answer": [
+        "b",
+        "c",
+        "d"
+      ],
+      "examStyle": false,
+      "explanation": "El artículo 87 establece prohibiciones específicas para esos lugares.",
+      "sourceId": "reforma",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t23-lugares-02",
+      "topicId": 23,
+      "conceptId": "lugares",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "¿Puede un turismo adelantar a otro dentro de un túnel con un único carril para su sentido?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, si ninguno de los vehículos supera la velocidad máxima."
+        },
+        {
+          "id": "b",
+          "text": "No."
+        },
+        {
+          "id": "c",
+          "text": "Sí, siempre que la línea central sea discontinua."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "En túneles con un carril por sentido se prohíbe el adelantamiento.",
+      "sourceId": "reforma",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t23-lugares-03",
+      "topicId": 23,
+      "conceptId": "lugares",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "¿Puede adelantarse en una curva de visibilidad reducida si ambos sentidos están delimitados y no se invade la zona del contrario?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, si la maniobra puede realizarse con seguridad y no hay otra prohibición."
+        },
+        {
+          "id": "b",
+          "text": "Sí, aunque se invada el contrario mientras no se vea tráfico."
+        },
+        {
+          "id": "c",
+          "text": "No, todas las curvas de visibilidad reducida prohíben adelantar sin excepción."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Es una excepción del artículo 87.1.a para sentidos claramente delimitados sin invasión.",
+      "sourceId": "reforma",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t23-lugares-04",
+      "topicId": 23,
+      "conceptId": "lugares",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un turismo quiere adelantar a otro en una intersección por una calzada cuya prioridad está expresamente señalizada. ¿Existe una excepción a la prohibición general de adelantar en cruces?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, cuando la calzada tiene prioridad señalizada, siempre que sea seguro y no concurra otra prohibición."
+        },
+        {
+          "id": "b",
+          "text": "Sí, pero solo si se adelanta por el arcén."
+        },
+        {
+          "id": "c",
+          "text": "No, todas las intersecciones prohíben adelantar."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La prioridad expresamente indicada constituye una excepción específica.",
+      "sourceId": "reforma",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t24-realizacion-01",
+      "topicId": 24,
+      "conceptId": "realizacion",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Quieres invertir el sentido de marcha pero mientras esperas impides continuar a los vehículos que te siguen. ¿Qué debes hacer si es posible?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Desplazarte al carril contrario y esperar allí."
+        },
+        {
+          "id": "b",
+          "text": "Permanecer en el centro de la calzada hasta que todos se detengan."
+        },
+        {
+          "id": "c",
+          "text": "Salir de la calzada por la derecha y esperar un momento oportuno."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El artículo 78 contempla salir por el lado derecho para no obstaculizar la circulación.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t24-realizacion-02",
+      "topicId": 24,
+      "conceptId": "realizacion",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Giras a la izquierda para entrar en una calle perpendicular. ¿Es un cambio de sentido de marcha?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, porque abandonas la vía inicial."
+        },
+        {
+          "id": "b",
+          "text": "Sí, cualquier giro a la izquierda es cambio de sentido."
+        },
+        {
+          "id": "c",
+          "text": "No, es un cambio de dirección."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El cambio de sentido invierte la orientación de marcha; tomar una vía distinta es cambio de dirección.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t24-prohibido-01",
+      "topicId": 24,
+      "conceptId": "prohibido",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Puede efectuarse un cambio de sentido en un paso a nivel?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, si no se acerca ningún tren."
+        },
+        {
+          "id": "b",
+          "text": "Sí, si la barrera está abierta."
+        },
+        {
+          "id": "c",
+          "text": "No."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "Los pasos a nivel son lugares prohibidos para el cambio de sentido.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t24-prohibido-02",
+      "topicId": 24,
+      "conceptId": "prohibido",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En un tramo donde se prohíbe adelantar, no hay autorización expresa para cambiar de sentido. ¿Puedes invertir la marcha?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, la prohibición general de cambio de sentido se aplica también allí."
+        },
+        {
+          "id": "b",
+          "text": "Sí, porque cambiar de sentido no es adelantar."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si no existen otros vehículos a la vista."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La prohibición de adelantamiento también impide cambiar de sentido, salvo autorización expresa.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t24-prohibido-03",
+      "topicId": 24,
+      "conceptId": "prohibido",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "En una autovía existe un lugar especialmente habilitado y señalizado para invertir el sentido. ¿Rige allí la prohibición general de hacerlo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, existe una excepción en los lugares habilitados al efecto."
+        },
+        {
+          "id": "b",
+          "text": "No, también puede efectuarse en cualquier abertura de la mediana."
+        },
+        {
+          "id": "c",
+          "text": "Sí, incluso en los lugares específicamente habilitados."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La excepción se limita a los lugares habilitados; no permite usar cualquier hueco de la mediana.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t24-excepciones-01",
+      "topicId": 24,
+      "conceptId": "excepciones",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "Como complemento de un estacionamiento, ¿qué recorrido máximo puede tener la marcha atrás?",
+      "items": [
+        {
+          "id": "a",
+          "text": "15 m, sin invadir un cruce."
+        },
+        {
+          "id": "b",
+          "text": "15 m, aunque invada una intersección."
+        },
+        {
+          "id": "c",
+          "text": "20 m, si no hay vehículos."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "Los dos requisitos se aplican conjuntamente a esa maniobra complementaria.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t24-excepciones-02",
+      "topicId": 24,
+      "conceptId": "excepciones",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En la imagen, el turismo debe retroceder 9 m para estacionar, pero en ese recorrido invadiría una intersección. ¿Es válida la maniobra?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, porque no supera el máximo de 15 m."
+        },
+        {
+          "id": "b",
+          "text": "Sí, si en ese momento no llegan otros usuarios."
+        },
+        {
+          "id": "c",
+          "text": "No, aunque recorra menos de 15 m."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "En el estacionamiento complementario está prohibido invadir un cruce de vías.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-retroceso-cruce.png",
+      "imageDescription": "Vista cenital de calle con una interseccion. El turismo se encuentra pasado el cruce; la plaza esta antes del cruce. Una flecha discontinua indica el recorrido de retroceso de 9 metros, que invade la interseccion."
+    },
+    {
+      "id": "f007-t24-excepciones-03",
+      "topicId": 24,
+      "conceptId": "excepciones",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "En una calle sin salida no puedes avanzar, girar ni invertir el sentido. La única salida segura exige retroceder 25 m. ¿Lo permite la regla de marcha atrás?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, el máximo de 15 m se aplica en todos los casos."
+        },
+        {
+          "id": "b",
+          "text": "Sí, en este supuesto excepcional y solo el recorrido mínimo indispensable."
+        },
+        {
+          "id": "c",
+          "text": "Sí, y puedes seguir retrocediendo hasta el lugar que prefieras."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "El límite de 15 m es para maniobras complementarias; en imposibilidad de continuar rige el mínimo indispensable.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t24-precauciones-01",
+      "topicId": 24,
+      "conceptId": "precauciones",
+      "format": "multipleSelect",
+      "difficulty": "basic",
+      "prompt": "¿Qué precauciones debes adoptar antes y durante la marcha atrás?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Confiar únicamente en la cámara trasera"
+        },
+        {
+          "id": "b",
+          "text": "Retroceder lentamente"
+        },
+        {
+          "id": "c",
+          "text": "Comprobar que no hay peligro, usando ayuda si es preciso"
+        },
+        {
+          "id": "d",
+          "text": "Advertir la maniobra con las señales previstas"
+        }
+      ],
+      "answer": [
+        "b",
+        "c",
+        "d"
+      ],
+      "examStyle": false,
+      "explanation": "La marcha atrás requiere observación, señalización y máxima precaución.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t24-precauciones-02",
+      "topicId": 24,
+      "conceptId": "precauciones",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Al retroceder oyes un aviso y observas un peatón cerca de la trayectoria. ¿Qué haces?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Detenerte de inmediato y reanudar solo si es seguro."
+        },
+        {
+          "id": "b",
+          "text": "Continuar a paso muy lento porque ya señalizaste."
+        },
+        {
+          "id": "c",
+          "text": "Continuar si el sensor no emite una alerta continua."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "El artículo 81 exige detenerse con rapidez ante avisos o proximidad de otros usuarios.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t24-precauciones-03",
+      "topicId": 24,
+      "conceptId": "precauciones",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Te pasas una salida de autovía y estás a unos pocos metros de ella. ¿Puedes retroceder por el arcén para tomarla?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, si utilizas las luces de emergencia."
+        },
+        {
+          "id": "b",
+          "text": "Sí, si retrocedes menos de 15 m."
+        },
+        {
+          "id": "c",
+          "text": "No, continúa hasta una salida adecuada."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La marcha atrás está prohibida en autopistas y autovías.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t25-diferencias-01",
+      "topicId": 25,
+      "conceptId": "diferencias",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Cuál es la duración máxima que caracteriza una parada voluntaria si no se abandona el vehículo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Menos de dos minutos."
+        },
+        {
+          "id": "b",
+          "text": "Dos minutos o más."
+        },
+        {
+          "id": "c",
+          "text": "Menos de cinco minutos."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "La parada dura menos de dos minutos y el conductor no abandona el vehículo.",
+      "sourceId": "ley",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t25-diferencias-02",
+      "topicId": 25,
+      "conceptId": "diferencias",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Te inmovilizas voluntariamente durante un minuto, bajas del coche y entras en una tienda. ¿Qué maniobra es?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Detención."
+        },
+        {
+          "id": "b",
+          "text": "Estacionamiento."
+        },
+        {
+          "id": "c",
+          "text": "Parada."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Si se abandona el vehículo no es parada, aunque dure menos de dos minutos.",
+      "sourceId": "ley",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t25-diferencias-03",
+      "topicId": 25,
+      "conceptId": "diferencias",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Una retención te obliga a permanecer inmóvil durante tres minutos sin abandonar el coche. ¿Cómo se clasifica?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Parada."
+        },
+        {
+          "id": "b",
+          "text": "Estacionamiento."
+        },
+        {
+          "id": "c",
+          "text": "Detención."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La causa impuesta por la circulación determina la detención, no la duración.",
+      "sourceId": "ley",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t25-colocar-01",
+      "topicId": 25,
+      "conceptId": "colocar",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "En una carretera interurbana, ¿dónde debe hacerse una parada voluntaria permitida?",
+      "items": [
+        {
+          "id": "a",
+          "text": "En la parte transitable del arcén."
+        },
+        {
+          "id": "b",
+          "text": "En cualquiera de los dos bordes de la calzada."
+        },
+        {
+          "id": "c",
+          "text": "Fuera de la calzada, a la derecha, dejando libre la parte transitable del arcén."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "La norma general exige dejar libre calzada y arcén transitable.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t25-colocar-02",
+      "topicId": 25,
+      "conceptId": "colocar",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En la imagen, la calle urbana tiene un único sentido y no hay señalización que restrinja el estacionamiento. ¿En qué lados se puede estacionar si se respetan los demás requisitos?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Solo en el izquierdo."
+        },
+        {
+          "id": "b",
+          "text": "Solo en el derecho."
+        },
+        {
+          "id": "c",
+          "text": "En el derecho o en el izquierdo."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "En vías urbanas de sentido único también se permite el lado izquierdo.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-aparcar-sentido-unico.png",
+      "imageDescription": "Vista cenital de calle urbana con flechas de un unico sentido de circulacion y bordes sin restricciones representadas."
+    },
+    {
+      "id": "f007-t25-colocar-03",
+      "topicId": 25,
+      "conceptId": "colocar",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Dejas un turismo junto al borde de la calzada y queda un espacio de solo 2,7 m hasta una línea continua que no puede atravesarse. ¿Es correcto si dura menos de un minuto?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, si permaneces en el coche con las luces de emergencia."
+        },
+        {
+          "id": "b",
+          "text": "No; se considera peligrosa u obstaculizadora esa colocación, aunque sea una parada."
+        },
+        {
+          "id": "c",
+          "text": "Sí, al durar menos de dos minutos."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Dejar menos de tres metros hasta la marca que no puede atravesarse es uno de los supuestos del artículo 91.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t25-seguridad-01",
+      "topicId": 25,
+      "conceptId": "seguridad",
+      "format": "multipleSelect",
+      "difficulty": "basic",
+      "prompt": "Al abandonar el puesto de conducción de un turismo estacionado, ¿qué actuaciones proceden?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Impedir su uso sin autorización si te alejas"
+        },
+        {
+          "id": "b",
+          "text": "Parar el motor y desconectar el arranque"
+        },
+        {
+          "id": "c",
+          "text": "Accionar el freno de estacionamiento"
+        },
+        {
+          "id": "d",
+          "text": "Dejar siempre el cambio en punto muerto en una pendiente"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "El conductor debe evitar un desplazamiento involuntario y el uso no autorizado.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t25-seguridad-02",
+      "topicId": 25,
+      "conceptId": "seguridad",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En una pendiente descendente, dejas estacionado un turismo manual. Además del freno de estacionamiento, ¿qué marcha indica la norma que debes dejar engranada?",
+      "items": [
+        {
+          "id": "a",
+          "text": "La primera."
+        },
+        {
+          "id": "b",
+          "text": "El punto muerto."
+        },
+        {
+          "id": "c",
+          "text": "La marcha atrás."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "Se deja primera en pendiente ascendente y marcha atrás en descendente.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t25-seguridad-03",
+      "topicId": 25,
+      "conceptId": "seguridad",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un conjunto formado por turismo y remolque se estaciona en una pendiente sensible. ¿Debe quedar además debidamente calzado conforme a la regla aplicable?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, si el remolque tiene menos de 750 kg de MMA."
+        },
+        {
+          "id": "b",
+          "text": "No, porque solo se aplica a camiones de más de 3.500 kg."
+        },
+        {
+          "id": "c",
+          "text": "Sí, también se aplica a los conjuntos de vehículos."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La regla de calzado incluye los conjuntos, autobuses y vehículos de más de 3.500 kg.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t25-parar-01",
+      "topicId": 25,
+      "conceptId": "parar",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Se permite parar voluntariamente sobre un paso de peatones señalizado?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No."
+        },
+        {
+          "id": "b",
+          "text": "Sí, durante menos de dos minutos."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si se permanece dentro del vehículo."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "Los pasos de peatones están incluidos entre los lugares donde se prohíbe parar.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t25-parar-02",
+      "topicId": 25,
+      "conceptId": "parar",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Detienes voluntariamente el coche 30 segundos en un carril reservado al transporte público urbano. ¿Es correcto por tratarse de una parada breve?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, cuando los intermitentes de emergencia están encendidos."
+        },
+        {
+          "id": "b",
+          "text": "No, se prohíbe parar en ese carril reservado."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si no viene un autobús."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "El tiempo breve no elimina una prohibición de parada.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t25-parar-03",
+      "topicId": 25,
+      "conceptId": "parar",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Una señal prohíbe parar, pero el vehículo precedente está detenido por el tráfico y te obliga a parar tu marcha. ¿Infringes esa señal solo por esa inmovilización?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, cualquier inmovilización equivale a una parada."
+        },
+        {
+          "id": "b",
+          "text": "No; es una detención impuesta por la circulación."
+        },
+        {
+          "id": "c",
+          "text": "Sí, salvo que dure menos de dos minutos."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Las prohibiciones de parada voluntaria no impiden obedecer al tráfico o las normas.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t25-parar-04",
+      "topicId": 25,
+      "conceptId": "parar",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "En una intersección urbana, la posición de tu vehículo impediría un giro autorizado. ¿Puedes parar allí durante un minuto?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, si no abandonas el vehículo."
+        },
+        {
+          "id": "b",
+          "text": "No, la parada dificultaría el giro de otros vehículos."
+        },
+        {
+          "id": "c",
+          "text": "Sí, porque en poblado nunca está prohibido parar en cruces."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "En cruces y proximidades está prohibido parar si se dificulta el giro.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t25-estacionar-01",
+      "topicId": 25,
+      "conceptId": "estacionar",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Dónde está prohibido estacionar aunque no exista una señal vertical específica de prohibición de estacionar?",
+      "items": [
+        {
+          "id": "a",
+          "text": "En una plaza de aparcamiento habilitada y libre."
+        },
+        {
+          "id": "b",
+          "text": "En doble fila."
+        },
+        {
+          "id": "c",
+          "text": "En el lado izquierdo de una vía urbana de sentido único donde está permitido."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "Estacionar en doble fila está prohibido por regla general.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t25-estacionar-02",
+      "topicId": 25,
+      "conceptId": "estacionar",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Una zona de carga y descarga está señalizada y el horario reservado está activo. ¿Puedes dejar allí tu turismo particular sin realizar ninguna operación autorizada?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, si dejas las luces de emergencia encendidas."
+        },
+        {
+          "id": "b",
+          "text": "Sí, si no hay vehículos esperando."
+        },
+        {
+          "id": "c",
+          "text": "No."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El espacio está reservado durante el horario indicado.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t25-estacionar-03",
+      "topicId": 25,
+      "conceptId": "estacionar",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "¿Puedes dejar tu turismo estacionado delante de un vado correctamente señalizado si eres dueño del garaje?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, si dejas una nota de contacto."
+        },
+        {
+          "id": "b",
+          "text": "Sí, porque el vado pertenece al titular del garaje."
+        },
+        {
+          "id": "c",
+          "text": "No, la prohibición general también se aplica aunque seas propietario."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La señalización del vado protege su acceso, no crea una plaza privada en la vía.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t25-estacionar-04",
+      "topicId": 25,
+      "conceptId": "estacionar",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Una autocaravana estacionada en la vía despliega un toldo que sobresale de su perímetro. ¿Cumple las condiciones generales de estacionamiento vigentes desde octubre de 2026?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, siempre que no se viertan líquidos."
+        },
+        {
+          "id": "b",
+          "text": "No, los elementos propios no deben desbordar el perímetro."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si no modifica la posición de sus ruedas."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "El artículo 92.4 distingue estacionar de extender elementos fuera del perímetro y exige no verter fluidos.",
+      "sourceId": "reforma",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t26-inicio-01",
+      "topicId": 26,
+      "conceptId": "inicio",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué debe hacer quien pretende incorporarse a la circulación desde un estacionamiento?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Iniciar la marcha cuando activa el intermitente."
+        },
+        {
+          "id": "b",
+          "text": "Incorporarse primero y comprobar después los espejos."
+        },
+        {
+          "id": "c",
+          "text": "Advertir su intención y ceder a quienes ya circulan."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "La incorporación no otorga preferencia; hay que observar y señalizar.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t26-inicio-02",
+      "topicId": 26,
+      "conceptId": "inicio",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En poblado, un autobús anuncia que quiere salir de una parada señalizada. ¿Cómo debes actuar si puedes facilitarlo sin peligro?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Desplazarte lateralmente o reducir la velocidad, deteniéndote si es preciso."
+        },
+        {
+          "id": "b",
+          "text": "Acelerar porque el autobús siempre debe esperar."
+        },
+        {
+          "id": "c",
+          "text": "Detenerte obligatoriamente en mitad de una intersección aunque generes peligro."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Los demás conductores deben facilitar especialmente la salida del transporte colectivo sin crear riesgo.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t26-inicio-03",
+      "topicId": 26,
+      "conceptId": "inicio",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un autobús sale de una parada señalizada en poblado con el intermitente puesto. ¿Queda su conductor dispensado de comprobar que la incorporación es segura?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, siempre que la parada tenga señal vertical."
+        },
+        {
+          "id": "b",
+          "text": "Sí, el intermitente le otorga prioridad absoluta."
+        },
+        {
+          "id": "c",
+          "text": "No, aunque otros deban facilitarle la maniobra, sigue obligado a evitar riesgos."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La obligación de facilitar no elimina la obligación del conductor del autobús de incorporarse con precaución.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t26-carriles-01",
+      "topicId": 26,
+      "conceptId": "carriles",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué carril permite adaptar la velocidad para incorporarse a una vía?",
+      "items": [
+        {
+          "id": "a",
+          "text": "El de deceleración."
+        },
+        {
+          "id": "b",
+          "text": "El reversible."
+        },
+        {
+          "id": "c",
+          "text": "El de aceleración."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "El carril de aceleración permite ajustar la marcha antes de entrar.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t26-carriles-02",
+      "topicId": 26,
+      "conceptId": "carriles",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En la imagen conduces el vehículo A por un carril de aceleración y el tráfico de la vía principal no deja un hueco seguro. ¿Qué principio debes respetar?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Obligar a los vehículos de la vía principal a desplazarse al carril izquierdo."
+        },
+        {
+          "id": "b",
+          "text": "Ceder el paso a quienes circulan por la vía principal y adaptar tu marcha."
+        },
+        {
+          "id": "c",
+          "text": "Incorporarte por tener el intermitente activado."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La incorporación exige ceder; no hay prioridad automática por estar en un carril de aceleración.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-aceleracion-ocupada.png",
+      "imageDescription": "Vista cenital de calzada con carril de aceleracion a la derecha; vehiculo A en el carril de incorporacion y trafico en el carril principal."
+    },
+    {
+      "id": "f007-t26-carriles-03",
+      "topicId": 26,
+      "conceptId": "carriles",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "¿Dónde debes comprobar inicialmente si puedes incorporarte a la vía desde un carril de aceleración, deteniéndote si es necesario?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Al final, siempre después de haber acelerado al máximo."
+        },
+        {
+          "id": "b",
+          "text": "Solo después de entrar en la vía principal."
+        },
+        {
+          "id": "c",
+          "text": "Al principio del carril de aceleración."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El artículo 72.4 sitúa esa comprobación en el principio del carril.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t26-carriles-04",
+      "topicId": 26,
+      "conceptId": "carriles",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Vas a abandonar una autovía por una salida con carril de deceleración. ¿Qué debes procurar?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Reducir bruscamente en el carril principal antes de entrar en el de deceleración."
+        },
+        {
+          "id": "b",
+          "text": "Mantenerte en el izquierdo hasta el comienzo de la salida."
+        },
+        {
+          "id": "c",
+          "text": "Situarte en el carril más próximo a la salida con antelación y entrar lo antes posible en el de deceleración."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La preparación temprana evita cambios bruscos y permite reducir en el espacio destinado a ello.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t26-cambio-carril-01",
+      "topicId": 26,
+      "conceptId": "cambio-carril",
+      "format": "ordering",
+      "difficulty": "basic",
+      "prompt": "Ordena las comprobaciones y acciones de un cambio de carril sin peligro.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Señalizar la intención"
+        },
+        {
+          "id": "b",
+          "text": "Desplazarse suavemente"
+        },
+        {
+          "id": "c",
+          "text": "Confirmar que el hueco sigue libre"
+        },
+        {
+          "id": "d",
+          "text": "Observar espejos y zona lateral"
+        }
+      ],
+      "answer": [
+        "d",
+        "a",
+        "c",
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "La señalización no sustituye la observación ni la comprobación final.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t26-cambio-carril-02",
+      "topicId": 26,
+      "conceptId": "cambio-carril",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un coche circula por el carril que deseas ocupar. ¿Quién tiene preferencia?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Quien circula por el carril de la derecha en todos los casos."
+        },
+        {
+          "id": "b",
+          "text": "El que ya circula por ese carril."
+        },
+        {
+          "id": "c",
+          "text": "Quien activa primero el intermitente."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "El desplazamiento lateral respeta la prioridad de quien ocupa el carril de destino.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t26-cambio-carril-03",
+      "topicId": 26,
+      "conceptId": "cambio-carril",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Dos conductores quieren cambiarse simultáneamente al mismo carril libre. ¿Basta con haber señalizado antes para tener garantizada la maniobra?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, si se trata de quien viene por la derecha."
+        },
+        {
+          "id": "b",
+          "text": "Sí, el primero en señalizar adquiere preferencia."
+        },
+        {
+          "id": "c",
+          "text": "No; deben comprobar las trayectorias y abstenerse si existe peligro."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El intermitente comunica una intención, no garantiza que el movimiento pueda hacerse con seguridad.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t26-giro-01",
+      "topicId": 26,
+      "conceptId": "giro",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Junto a qué borde debe situarse un turismo para girar a la derecha si no hay señalización especial?",
+      "items": [
+        {
+          "id": "a",
+          "text": "En el centro de cualquier calzada."
+        },
+        {
+          "id": "b",
+          "text": "Junto al izquierdo."
+        },
+        {
+          "id": "c",
+          "text": "Junto al borde derecho."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "La posición previa al giro permite realizarlo en el menor espacio, salvo otra señalización.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t26-giro-02",
+      "topicId": 26,
+      "conceptId": "giro",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En una calzada de doble sentido con un carril por sentido, sin acondicionamiento especial, ¿cómo debes colocarte para girar a la izquierda?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Completamente dentro del carril contrario."
+        },
+        {
+          "id": "b",
+          "text": "Cerca de la separación entre sentidos, sin ocupar el contrario."
+        },
+        {
+          "id": "c",
+          "text": "Pegado al borde derecho en todos los casos."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "El artículo 75 exige aproximarse a la separación sin invadir el sentido contrario.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t26-giro-03",
+      "topicId": 26,
+      "conceptId": "giro",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "En la imagen, un ciclomotor de dos ruedas circula por una carretera interurbana sin carril especial de giro. Quiere girar a la izquierda. ¿Desde dónde inicia el giro?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Desde la derecha, fuera de la calzada si es posible."
+        },
+        {
+          "id": "b",
+          "text": "Desde el carril contrario al de su marcha."
+        },
+        {
+          "id": "c",
+          "text": "Desde el eje de la calzada, igual que un turismo."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Para ciclos y ciclomotores de dos ruedas fuera de poblado se establece esa disposición especial cuando no hay carril acondicionado.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-ciclomotor-giro-izq.png",
+      "imageDescription": "Vista cenital de carretera interurbana de doble sentido con cruce a la izquierda; ciclomotor en el carril de su marcha cerca del borde derecho."
+    },
+    {
+      "id": "f007-t26-giro-04",
+      "topicId": 26,
+      "conceptId": "giro",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "En una calzada de doble sentido con tres carriles separados por líneas discontinuas, ¿dónde se coloca un turismo para preparar un giro a la izquierda si no hay otra señalización?",
+      "items": [
+        {
+          "id": "a",
+          "text": "En el carril central."
+        },
+        {
+          "id": "b",
+          "text": "En el borde derecho."
+        },
+        {
+          "id": "c",
+          "text": "En el izquierdo de los tres."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "El artículo 75 prevé específicamente el carril central en esta configuración.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
     }
   ]
 }
