@@ -8226,6 +8226,1976 @@
       "sourceId": "eco",
       "sourceUrl": "https://www.dgt.es/nuestros-servicios/tu-vehiculo/tus-vehiculos/distintivo-ambiental/",
       "reviewDate": "2026-12-29"
+    },
+    {
+      "id": "f007-t06-resistencias-01",
+      "topicId": 6,
+      "conceptId": "resistencias",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Dos turismos idénticos circulan a igual velocidad en llano. Uno lleva un cofre vacío en el techo. ¿Cuál tenderá a consumir más?",
+      "items": [
+        {
+          "id": "a",
+          "text": "El que lleva el cofre, por la mayor resistencia aerodinámica."
+        },
+        {
+          "id": "b",
+          "text": "Los dos exactamente lo mismo, porque la velocidad es igual."
+        },
+        {
+          "id": "c",
+          "text": "El que no lleva el cofre, porque pesa menos."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Los accesorios exteriores aumentan la resistencia al aire incluso si no transportan carga.",
+      "sourceId": "dgt",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/conviertete-en-un-buen-conductor/consejos-generales/conduccion-eficiente/index.html",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t06-resistencias-02",
+      "topicId": 6,
+      "conceptId": "resistencias",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un turismo gasta 15 litros en 250 km. Otro gasta 13 litros en 200 km. ¿Cuál tiene menor consumo medio por cada 100 km?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Ambos tienen el mismo consumo medio."
+        },
+        {
+          "id": "b",
+          "text": "El primero: 6 L/100 km frente a 6,5."
+        },
+        {
+          "id": "c",
+          "text": "El segundo, porque gasta menos litros en total."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Se divide el combustible consumido entre la distancia recorrida y se multiplica por 100; no basta comparar litros totales.",
+      "sourceId": "dgt",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/conviertete-en-un-buen-conductor/consejos-generales/conduccion-eficiente/index.html",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t06-anticipacion-01",
+      "topicId": 6,
+      "conceptId": "anticipacion",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué hábito favorece una conducción eficiente?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Acelerar con fuerza entre cada reducción de velocidad."
+        },
+        {
+          "id": "b",
+          "text": "Retrasar las frenadas hasta el último momento."
+        },
+        {
+          "id": "c",
+          "text": "Mantener un ritmo estable y anticipar los cambios."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "La anticipación evita pérdidas de energía por cambios de ritmo innecesarios.",
+      "sourceId": "dgt",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/conviertete-en-un-buen-conductor/consejos-generales/conduccion-eficiente/index.html",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t06-anticipacion-02",
+      "topicId": 6,
+      "conceptId": "anticipacion",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Observas a distancia que se está formando una cola de vehículos. ¿Qué conviene hacer?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Levantar el acelerador con antelación y reducir progresivamente."
+        },
+        {
+          "id": "b",
+          "text": "Poner punto muerto para aprovechar toda la inercia."
+        },
+        {
+          "id": "c",
+          "text": "Mantener la velocidad hasta llegar a la cola y frenar con fuerza."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La reducción anticipada y controlada ahorra energía sin sacrificar la capacidad de retención.",
+      "sourceId": "dgt",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/conviertete-en-un-buen-conductor/consejos-generales/conduccion-eficiente/index.html",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t06-anticipacion-03",
+      "topicId": 6,
+      "conceptId": "anticipacion",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "En una bajada larga, ¿es preferible poner punto muerto para reducir el consumo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, porque en punto muerto el motor no consume combustible."
+        },
+        {
+          "id": "b",
+          "text": "Sí, siempre que los frenos funcionen correctamente."
+        },
+        {
+          "id": "c",
+          "text": "No: conviene mantener una marcha adecuada y aprovechar el freno motor."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La marcha engranada permite controlar la velocidad mediante la retención del motor. El punto muerto no garantiza menor consumo y reduce el control.",
+      "sourceId": "dgt",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/conviertete-en-un-buen-conductor/consejos-generales/conduccion-eficiente/index.html",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t06-arranque-01",
+      "topicId": 6,
+      "conceptId": "arranque",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "Al iniciar la marcha con un turismo moderno de motor térmico, ¿qué hábito es más eficiente?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Arrancar sin acelerones e iniciar la marcha con suavidad siguiendo las indicaciones del fabricante."
+        },
+        {
+          "id": "b",
+          "text": "Calentar el motor acelerando en vacío durante varios minutos."
+        },
+        {
+          "id": "c",
+          "text": "Arrancar con el acelerador a fondo."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "No es necesario acelerar ni mantener el motor al ralentí durante un calentamiento prolongado en condiciones normales.",
+      "sourceId": "dgt",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/conviertete-en-un-buen-conductor/consejos-generales/conduccion-eficiente/index.html",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t06-arranque-02",
+      "topicId": 6,
+      "conceptId": "arranque",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Circulas en una marcha larga y el motor empieza a vibrar porque el régimen es demasiado bajo para la pendiente. ¿Qué haces?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Mantener la marcha larga a cualquier coste para ahorrar."
+        },
+        {
+          "id": "b",
+          "text": "Poner punto muerto hasta terminar la subida."
+        },
+        {
+          "id": "c",
+          "text": "Seleccionar una marcha más corta adecuada a la situación."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La marcha eficiente es la que permite al motor trabajar sin esfuerzo excesivo; no siempre es la más larga disponible.",
+      "sourceId": "dgt",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/conviertete-en-un-buen-conductor/consejos-generales/conduccion-eficiente/index.html",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t06-arranque-03",
+      "topicId": 6,
+      "conceptId": "arranque",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un coche con sistema de parada y arranque automático está detenido en una retención prolongada. ¿Cómo se aprovecha de forma adecuada?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Apagando manualmente el motor mientras el coche aún se desplaza."
+        },
+        {
+          "id": "b",
+          "text": "Desactivándolo siempre, porque el ralentí evita cualquier consumo extra."
+        },
+        {
+          "id": "c",
+          "text": "Dejando actuar el sistema según las indicaciones del fabricante y las condiciones de seguridad."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El sistema puede evitar ralentí innecesario cuando el vehículo se detiene; no se debe apagar el motor en marcha.",
+      "sourceId": "dgt",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/conviertete-en-un-buen-conductor/consejos-generales/conduccion-eficiente/index.html",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t06-estado-01",
+      "topicId": 6,
+      "conceptId": "estado",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona cada revisión con el efecto que interesa controlar.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Filtro en mal estado"
+        },
+        {
+          "id": "b",
+          "text": "Presión insuficiente"
+        },
+        {
+          "id": "c",
+          "text": "Cofre de techo sin usar"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "Funcionamiento menos eficiente del motor."
+        },
+        {
+          "id": "b",
+          "text": "Resistencia al aire adicional"
+        },
+        {
+          "id": "c",
+          "text": "Mayor resistencia a la rodadura"
+        }
+      ],
+      "answer": {
+        "a": "a",
+        "b": "c",
+        "c": "b"
+      },
+      "examStyle": false,
+      "explanation": "La conducción eficiente también depende del mantenimiento y del equipamiento.",
+      "sourceId": "dgt",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/conviertete-en-un-buen-conductor/consejos-generales/conduccion-eficiente/index.html",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t06-estado-02",
+      "topicId": 6,
+      "conceptId": "estado",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Vas a realizar un viaje con el turismo cargado. ¿Qué presión de neumáticos conviene utilizar?",
+      "items": [
+        {
+          "id": "a",
+          "text": "La misma que para el vehículo descargado, aunque el fabricante indique otra."
+        },
+        {
+          "id": "b",
+          "text": "La recomendada en frío por el fabricante para esa carga."
+        },
+        {
+          "id": "c",
+          "text": "La máxima que aparece en el flanco del neumático, en todos los casos."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La presión depende de la carga y de las especificaciones del vehículo; el máximo del neumático no es la presión recomendada de uso.",
+      "sourceId": "dgt",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/conviertete-en-un-buen-conductor/consejos-generales/conduccion-eficiente/index.html",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t06-estado-03",
+      "topicId": 6,
+      "conceptId": "estado",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "En un día húmedo se empaña el parabrisas. ¿Debes evitar la climatización para ahorrar combustible?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, basta con reducir la velocidad."
+        },
+        {
+          "id": "b",
+          "text": "No, utiliza el desempañado necesario para recuperar visibilidad."
+        },
+        {
+          "id": "c",
+          "text": "Sí, mientras puedas ver parcialmente a través del cristal."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La visibilidad y la seguridad prevalecen sobre cualquier ahorro energético.",
+      "sourceId": "dgt",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/conviertete-en-un-buen-conductor/consejos-generales/conduccion-eficiente/index.html",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t06-emisiones-01",
+      "topicId": 6,
+      "conceptId": "emisiones",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona cada factor con su efecto más característico.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Partículas y NOx"
+        },
+        {
+          "id": "b",
+          "text": "Ruido del tráfico"
+        },
+        {
+          "id": "c",
+          "text": "CO2"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "Cambio climático"
+        },
+        {
+          "id": "b",
+          "text": "Contaminación del aire"
+        },
+        {
+          "id": "c",
+          "text": "Molestias para el entorno."
+        }
+      ],
+      "answer": {
+        "a": "b",
+        "b": "c",
+        "c": "a"
+      },
+      "examStyle": false,
+      "explanation": "Los impactos de la circulación no se limitan al consumo de combustible.",
+      "sourceId": "dgt",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/conviertete-en-un-buen-conductor/consejos-generales/conduccion-eficiente/index.html",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t06-emisiones-02",
+      "topicId": 6,
+      "conceptId": "emisiones",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Vas a cambiar el aceite del motor. ¿Dónde debes entregar el aceite usado?",
+      "items": [
+        {
+          "id": "a",
+          "text": "En una instalación autorizada para gestionarlo."
+        },
+        {
+          "id": "b",
+          "text": "En un desagüe si se diluye previamente."
+        },
+        {
+          "id": "c",
+          "text": "En un contenedor de residuos domésticos ordinarios."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Los residuos del mantenimiento requieren una gestión adecuada para evitar contaminación.",
+      "sourceId": "dgt",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/conviertete-en-un-buen-conductor/consejos-generales/conduccion-eficiente/index.html",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t06-emisiones-03",
+      "topicId": 6,
+      "conceptId": "emisiones",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un coche eléctrico circula por una zona residencial. ¿Desaparece todo su impacto ambiental por no emitir gases de escape en marcha?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, no genera ningún impacto ambiental al circular."
+        },
+        {
+          "id": "b",
+          "text": "No, siguen existiendo otros impactos, como el ruido de rodadura o las partículas del desgaste."
+        },
+        {
+          "id": "c",
+          "text": "Sí, salvo cuando está recargando."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La ausencia de emisiones de escape no elimina todos los efectos del transporte sobre el medio ambiente.",
+      "sourceId": "dgt",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/conviertete-en-un-buen-conductor/consejos-generales/conduccion-eficiente/index.html",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t07-vehiculo-01",
+      "topicId": 7,
+      "conceptId": "vehiculo",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un neumático de turismo tiene 1,4 mm de profundidad en las ranuras principales. No presenta cortes visibles. ¿Cumple el mínimo legal?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, si el firme está seco."
+        },
+        {
+          "id": "b",
+          "text": "No, debe alcanzar al menos 1,6 mm."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si los demás neumáticos superan 1,6 mm."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La profundidad mínima se exige a cada neumático en sus ranuras principales, independientemente de las condiciones meteorológicas.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t07-vehiculo-02",
+      "topicId": 7,
+      "conceptId": "vehiculo",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Tras circular, el motor está caliente y detectas un aviso de temperatura del refrigerante. ¿Cómo compruebas el circuito sin exponerte a una quemadura?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Añade agua a través del tapón mientras el motor está caliente."
+        },
+        {
+          "id": "b",
+          "text": "Detén el vehículo con seguridad y espera a que se enfríe; sigue el manual o solicita asistencia."
+        },
+        {
+          "id": "c",
+          "text": "Abre inmediatamente el tapón para liberar la presión."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "El circuito caliente puede estar presurizado y expulsar líquido o vapor a alta temperatura.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t07-equipo-01",
+      "topicId": 7,
+      "conceptId": "equipo",
+      "format": "multipleSelect",
+      "difficulty": "basic",
+      "prompt": "Selecciona elementos exigidos en un turismo matriculado en España en circulación ordinaria.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Baliza V-16 conectada certificada"
+        },
+        {
+          "id": "b",
+          "text": "Rueda de repuesto o sistema alternativo adecuado"
+        },
+        {
+          "id": "c",
+          "text": "Chaleco de alta visibilidad"
+        },
+        {
+          "id": "d",
+          "text": "Juego obligatorio de todas las bombillas de repuesto."
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "La dotación incluye medios reglamentarios de señalización, visibilidad y solución de pinchazos; no un juego obligatorio de bombillas.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t07-equipo-02",
+      "topicId": 7,
+      "conceptId": "equipo",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un turismo no lleva rueda de repuesto, pero dispone del sistema alternativo de reparación que garantiza su movilidad. ¿Es admisible?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, todos los turismos deben llevar una rueda completa."
+        },
+        {
+          "id": "b",
+          "text": "Sí, la dotación permite un sistema alternativo adecuado."
+        },
+        {
+          "id": "c",
+          "text": "Solo si el turismo circula exclusivamente en poblado."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "El Reglamento General de Vehículos admite un sistema alternativo que garantice la movilidad.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t07-equipo-03",
+      "topicId": 7,
+      "conceptId": "equipo",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Antes de salir compruebas que tienes una V-16 antigua sin conexión que aún funciona correctamente. ¿Basta como dispositivo reglamentario para un turismo español en diciembre de 2026?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, debe ser una V-16 conectada certificada."
+        },
+        {
+          "id": "b",
+          "text": "Sí, si también llevas dos triángulos."
+        },
+        {
+          "id": "c",
+          "text": "Sí, mientras conserve su homologación anterior."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La validez anterior de los dispositivos no conectados terminó al finalizar 2025.",
+      "sourceId": "v16",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/tecnologia-e-innovacion-en-carretera/dispositivos-de-presenalizacion-v16/",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t07-ruta-01",
+      "topicId": 7,
+      "conceptId": "ruta",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué conviene comprobar antes de realizar un viaje largo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Solo el precio de los peajes."
+        },
+        {
+          "id": "b",
+          "text": "El estado de las vías, la previsión meteorológica y las posibles paradas."
+        },
+        {
+          "id": "c",
+          "text": "Únicamente la distancia total."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "Planificar incluye prever dificultades y descansos, además de la ruta.",
+      "sourceId": "dgt",
+      "sourceUrl": "https://www.dgt.es/comunicacion/noticias/cansancio-estas-son-las-senales-de-alarma/",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t07-ruta-02",
+      "topicId": 7,
+      "conceptId": "ruta",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "La ruta más corta atraviesa una zona donde se esperan condiciones meteorológicas adversas. Hay una alternativa segura algo más larga. ¿Qué conviene valorar?",
+      "items": [
+        {
+          "id": "a",
+          "text": "La distancia exclusivamente, porque siempre prima ahorrar kilómetros."
+        },
+        {
+          "id": "b",
+          "text": "La seguridad de la alternativa, aunque aumente el recorrido."
+        },
+        {
+          "id": "c",
+          "text": "Evitar consultar incidencias para no retrasar el viaje."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "El tiempo y distancia no son los únicos criterios; hay que considerar las condiciones y restricciones de la vía.",
+      "sourceId": "dgt",
+      "sourceUrl": "https://www.dgt.es/comunicacion/noticias/cansancio-estas-son-las-senales-de-alarma/",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t07-ruta-03",
+      "topicId": 7,
+      "conceptId": "ruta",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "La navegación indica un cambio de ruta imprevisto y necesitas introducir manualmente una nueva dirección. Viajas sola. ¿Qué haces?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Busco un lugar permitido y seguro para detenerme antes de manipular el navegador."
+        },
+        {
+          "id": "b",
+          "text": "Introduzco la dirección al circular lentamente por el carril derecho."
+        },
+        {
+          "id": "c",
+          "text": "Lo manipulo durante el próximo tramo recto sin tráfico."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Un imprevisto de ruta no justifica distraerse manipulando el navegador en marcha.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t07-estado-conductor-01",
+      "topicId": 7,
+      "conceptId": "estado-conductor",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué situación desaconseja iniciar un viaje en coche?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Haber previsto paradas de descanso."
+        },
+        {
+          "id": "b",
+          "text": "Notar sueño y dificultad para mantener la atención."
+        },
+        {
+          "id": "c",
+          "text": "Haber descansado bien antes del trayecto."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "La aptitud del conductor es un requisito básico de seguridad.",
+      "sourceId": "dgt",
+      "sourceUrl": "https://www.dgt.es/comunicacion/noticias/cansancio-estas-son-las-senales-de-alarma/",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t07-estado-conductor-02",
+      "topicId": 7,
+      "conceptId": "estado-conductor",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Después de tomar por primera vez un medicamento, notas mareo antes de un viaje. ¿Qué debes hacer?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Tomar café y conducir sin esperar."
+        },
+        {
+          "id": "b",
+          "text": "No conducir mientras tengas síntomas; consultar el prospecto y a un profesional sanitario."
+        },
+        {
+          "id": "c",
+          "text": "Conducir despacio hasta comprobar si desaparece el mareo."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Si el medicamento o los síntomas afectan a la capacidad de conducir, no se debe iniciar la marcha.",
+      "sourceId": "dgt",
+      "sourceUrl": "https://www.dgt.es/comunicacion/noticias/cansancio-estas-son-las-senales-de-alarma/",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t07-estado-conductor-03",
+      "topicId": 7,
+      "conceptId": "estado-conductor",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Has dormido muy poco, aunque aún no has tomado alcohol ni medicamentos. ¿Significa esto que estás en condiciones de hacer un viaje largo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, porque solo las sustancias afectan a la capacidad de conducir."
+        },
+        {
+          "id": "b",
+          "text": "No, la falta de sueño puede reducir la capacidad de atención y reacción por sí sola."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si haces una parada al cumplirse dos horas."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La falta de descanso es un factor de riesgo independiente y requiere recuperar condiciones adecuadas antes de conducir.",
+      "sourceId": "dgt",
+      "sourceUrl": "https://www.dgt.es/comunicacion/noticias/cansancio-estas-son-las-senales-de-alarma/",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t07-proteccion-01",
+      "topicId": 7,
+      "conceptId": "proteccion",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "En un turismo con plazas traseras utilizables, ¿dónde debe viajar normalmente un menor que mide 125 cm?",
+      "items": [
+        {
+          "id": "a",
+          "text": "En cualquier plaza si va acompañado."
+        },
+        {
+          "id": "b",
+          "text": "Delante con el cinturón de adulto."
+        },
+        {
+          "id": "c",
+          "text": "Detrás, con un sistema infantil homologado adecuado."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "Los menores de hasta 135 cm deben usar el sistema infantil correspondiente y ocupar plazas traseras salvo excepciones reglamentarias.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t07-proteccion-02",
+      "topicId": 7,
+      "conceptId": "proteccion",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un menor de exactamente 135 cm viaja en un turismo particular con plazas traseras libres. ¿Le alcanza todavía la obligación de usar sistema infantil?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, porque solo se aplica a estaturas inferiores a 135 cm."
+        },
+        {
+          "id": "b",
+          "text": "Sí, el límite incluye los 135 cm."
+        },
+        {
+          "id": "c",
+          "text": "No, si tiene más de diez años."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La obligación alcanza a los menores de edad cuya estatura sea igual o inferior a 135 cm.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t07-proteccion-03",
+      "topicId": 7,
+      "conceptId": "proteccion",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Por una excepción permitida, se instala en la plaza delantera una silla infantil orientada hacia atrás. ¿Qué condición debe cumplirse respecto al airbag frontal?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Puede permanecer activado si el asiento está completamente retrasado."
+        },
+        {
+          "id": "b",
+          "text": "Debe estar activado para sujetar la silla."
+        },
+        {
+          "id": "c",
+          "text": "Debe quedar desactivado o no existir."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El despliegue del airbag frontal puede lesionar gravemente al menor en una silla a contramarcha; debe estar desactivado.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t07-pausas-01",
+      "topicId": 7,
+      "conceptId": "pausas",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué referencia orientativa recomienda la DGT para parar en trayectos largos?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Aproximadamente cada dos horas o 200 km."
+        },
+        {
+          "id": "b",
+          "text": "Cada cuatro horas como mínimo."
+        },
+        {
+          "id": "c",
+          "text": "Únicamente cuando se agote el combustible."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "Programar descansos reduce la fatiga antes de que aparezca; pueden ser necesarios antes.",
+      "sourceId": "dgt",
+      "sourceUrl": "https://www.dgt.es/comunicacion/noticias/cansancio-estas-son-las-senales-de-alarma/",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t07-pausas-02",
+      "topicId": 7,
+      "conceptId": "pausas",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Llevas 45 minutos al volante y empiezas a cabecear. ¿Debes esperar a completar dos horas para descansar?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, si abres las ventanillas hasta llegar a ese tiempo."
+        },
+        {
+          "id": "b",
+          "text": "Sí, las pausas solo son eficaces a partir de dos horas."
+        },
+        {
+          "id": "c",
+          "text": "No, debes detenerte en un lugar seguro cuanto antes."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "Ante síntomas de somnolencia se interrumpe la conducción sin esperar a la pausa programada.",
+      "sourceId": "dgt",
+      "sourceUrl": "https://www.dgt.es/comunicacion/noticias/cansancio-estas-son-las-senales-de-alarma/",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t07-pausas-03",
+      "topicId": 7,
+      "conceptId": "pausas",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Tras una pausa corta sigues teniendo dificultad para mantener los ojos abiertos. ¿Qué decisión es más segura?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Conducir hasta la próxima parada prevista porque ya has descansado."
+        },
+        {
+          "id": "b",
+          "text": "Reanudarla con música alta y una ventanilla abierta."
+        },
+        {
+          "id": "c",
+          "text": "No reanudar la marcha hasta recuperar condiciones adecuadas."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "Una pausa no garantiza recuperar la alerta; el sueño persistente exige más descanso u otra alternativa segura.",
+      "sourceId": "dgt",
+      "sourceUrl": "https://www.dgt.es/comunicacion/noticias/cansancio-estas-son-las-senales-de-alarma/",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t07-adaptacion-01",
+      "topicId": 7,
+      "conceptId": "adaptacion",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Cómo conviene adaptar la distancia de seguimiento cuando llueve?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Aumentándola."
+        },
+        {
+          "id": "b",
+          "text": "Manteniéndola siempre igual."
+        },
+        {
+          "id": "c",
+          "text": "Reduciéndola para ver mejor al vehículo precedente."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "El pavimento mojado puede aumentar la distancia de frenado.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t07-adaptacion-02",
+      "topicId": 7,
+      "conceptId": "adaptacion",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "El límite de una carretera es 90 km/h, pero una niebla densa reduce mucho la visibilidad. ¿A qué velocidad debes circular?",
+      "items": [
+        {
+          "id": "a",
+          "text": "A la velocidad del coche precedente, sin tener en cuenta la visibilidad."
+        },
+        {
+          "id": "b",
+          "text": "A una que permita detenerte dentro de la distancia visible, aunque sea inferior al límite."
+        },
+        {
+          "id": "c",
+          "text": "A 90 km/h si llevas las luces adecuadas."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "El límite máximo no equivale a una velocidad segura en todas las circunstancias.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t07-adaptacion-03",
+      "topicId": 7,
+      "conceptId": "adaptacion",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Circulas por una autovía con lluvia intensa y te aproximas a una retención detenida. ¿Cómo actúas?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Circulo por el arcén para evitar la cola."
+        },
+        {
+          "id": "b",
+          "text": "Mantengo la velocidad hasta estar cerca de la retención para no frenar al tráfico."
+        },
+        {
+          "id": "c",
+          "text": "Reduzco progresivamente, aumento el margen de seguridad y formo el corredor de emergencia cuando corresponda."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La adaptación a la lluvia y a la congestión requiere anticipación, distancia y cumplimiento de las reglas del carril de emergencia.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t07-emergencia-01",
+      "topicId": 7,
+      "conceptId": "emergencia",
+      "format": "ordering",
+      "difficulty": "basic",
+      "prompt": "Ordena las etapas generales de la conducta PAS ante un siniestro.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Socorrer"
+        },
+        {
+          "id": "b",
+          "text": "Avisar"
+        },
+        {
+          "id": "c",
+          "text": "Proteger"
+        }
+      ],
+      "answer": [
+        "c",
+        "b",
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "Primero se evita agravar el peligro, luego se solicita ayuda y se presta auxilio sin ponerse en riesgo.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t07-emergencia-02",
+      "topicId": 7,
+      "conceptId": "emergencia",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un turismo queda inmovilizado y las condiciones impiden a sus ocupantes salir con seguridad. ¿Dónde deben esperar?",
+      "items": [
+        {
+          "id": "a",
+          "text": "En el habitáculo con los cinturones abrochados."
+        },
+        {
+          "id": "b",
+          "text": "De pie junto al vehículo en el arcén."
+        },
+        {
+          "id": "c",
+          "text": "Detrás del turismo, dentro del mismo carril."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Si no es posible abandonar el vehículo con seguridad, se permanece dentro con el cinturón puesto.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t07-emergencia-03",
+      "topicId": 7,
+      "conceptId": "emergencia",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Tras un accidente leve, ambos vehículos pueden circular con seguridad. ¿Dónde deben cumplimentar el parte los implicados?",
+      "items": [
+        {
+          "id": "a",
+          "text": "En un lugar seguro fuera de la vía."
+        },
+        {
+          "id": "b",
+          "text": "En el arcén de la autopista para conservar la posición del accidente."
+        },
+        {
+          "id": "c",
+          "text": "En el carril ocupado, con los intermitentes de emergencia."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "No se debe rellenar el parte en la plataforma de circulación; debe hacerse en un lugar seguro fuera de la vía.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t08-plazas-01",
+      "topicId": 8,
+      "conceptId": "plazas",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Una motocicleta está autorizada para llevar pasajero. La conductora quiere llevar a su hijo de 9 años, con protección y calzado adecuados, detrás y con los pies en los reposapiés. ¿Puede hacerlo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, se aplica la excepción para mayores de siete años cuando conduce su progenitor."
+        },
+        {
+          "id": "b",
+          "text": "Sí, pero debe colocar al niño entre ella y el manillar."
+        },
+        {
+          "id": "c",
+          "text": "No, en ningún caso puede viajar un menor de trece años."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La excepción permite pasajeros mayores de siete años con progenitor, tutor o adulto autorizado, cumpliendo las condiciones de seguridad.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t08-plazas-02",
+      "topicId": 8,
+      "conceptId": "plazas",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Una persona de 17 años quiere llevar a un niño de 18 kg capaz de sentarse solo en un asiento adicional adecuado de su bicicleta de una plaza. ¿Puede hacerlo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, si circula únicamente por vía urbana."
+        },
+        {
+          "id": "b",
+          "text": "No, el conductor debe ser mayor de edad."
+        },
+        {
+          "id": "c",
+          "text": "Sí, porque el niño pesa menos de 22 kg."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La masa y aptitud del menor no bastan: el conductor del ciclo debe ser mayor de edad para llevar pasajeros.",
+      "sourceId": "reforma",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t08-animales-01",
+      "topicId": 8,
+      "conceptId": "animales",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Cómo debe viajar un perro dentro de un turismo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Con un sistema adecuado que impida que interfiera con el conductor."
+        },
+        {
+          "id": "b",
+          "text": "En brazos del conductor si el trayecto es corto."
+        },
+        {
+          "id": "c",
+          "text": "Suelto en el asiento delantero si es de pequeño tamaño."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "La colocación y sujeción del animal deben preservar la libertad de movimientos y atención de quien conduce.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t08-animales-02",
+      "topicId": 8,
+      "conceptId": "animales",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Llevas a un perro tranquilo suelto en el asiento trasero. ¿Es suficiente que nunca intente pasar delante?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, debe viajar sujeto o separado de manera adecuada, también por el riesgo ante una frenada."
+        },
+        {
+          "id": "b",
+          "text": "Sí, siempre que vaya detrás del asiento del conductor."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si está acostumbrado al coche."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "El comportamiento habitual no elimina el peligro de desplazamiento repentino durante la marcha o una colisión.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t08-animales-03",
+      "topicId": 8,
+      "conceptId": "animales",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un transportín con un gato está colocado sin fijar sobre la banqueta trasera. ¿Es correcta esa colocación por estar el animal dentro?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, porque el animal no puede escapar."
+        },
+        {
+          "id": "b",
+          "text": "No, también debe asegurarse el transportín de forma adecuada."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si el transportín es suficientemente ligero."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Un transportín sin fijación puede salir despedido. Deben asegurarse tanto el animal como el sistema que lo contiene.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t08-limites-01",
+      "topicId": 8,
+      "conceptId": "limites",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona cada término con su significado.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Tara"
+        },
+        {
+          "id": "b",
+          "text": "Masa real"
+        },
+        {
+          "id": "c",
+          "text": "MMA"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "Masa máxima autorizada en circulación."
+        },
+        {
+          "id": "b",
+          "text": "Masa del vehículo sin personas ni carga, en condiciones reglamentarias"
+        },
+        {
+          "id": "c",
+          "text": "Masa efectiva en ese momento"
+        }
+      ],
+      "answer": {
+        "a": "b",
+        "b": "c",
+        "c": "a"
+      },
+      "examStyle": false,
+      "explanation": "La tara, la masa efectiva y el límite autorizado representan cosas distintas.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t08-limites-02",
+      "topicId": 8,
+      "conceptId": "limites",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un turismo tiene una tara de 1.250 kg, una MMA de 1.750 kg y transporta a cuatro personas que en total pesan 280 kg, incluido el conductor. ¿Cuánto margen queda para equipaje por razón de MMA?",
+      "items": [
+        {
+          "id": "a",
+          "text": "500 kg."
+        },
+        {
+          "id": "b",
+          "text": "780 kg."
+        },
+        {
+          "id": "c",
+          "text": "220 kg."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La diferencia MMA menos tara es 500 kg; al descontar los 280 kg de ocupantes quedan 220 kg, sin perjuicio de otros límites.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t08-limites-03",
+      "topicId": 8,
+      "conceptId": "limites",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "El conjunto de datos de la imagen corresponde a un turismo. Si se añaden 120 kg de equipaje, ¿se respetará su MMA?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, porque los ocupantes no cuentan como carga."
+        },
+        {
+          "id": "b",
+          "text": "No, la masa real será de 1.920 kg frente a 1.900 kg de MMA."
+        },
+        {
+          "id": "c",
+          "text": "Sí, porque el equipaje pesa menos que la carga útil de 550 kg."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "A la tara de 1.350 kg se suman los 450 kg de ocupantes y los 120 kg de equipaje. La masa real supera la máxima en 20 kg.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826&p=20260626&tn=1",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-masas-turismo.png",
+      "imageDescription": "Turismo: tara 1.350 kg; MMA 1.900 kg; masa conjunta de ocupantes 450 kg."
+    },
+    {
+      "id": "f007-t08-estiba-01",
+      "topicId": 8,
+      "conceptId": "estiba",
+      "format": "multipleSelect",
+      "difficulty": "basic",
+      "prompt": "Selecciona formas adecuadas de estibar equipaje pesado.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Situar los objetos pesados lo más abajo posible"
+        },
+        {
+          "id": "b",
+          "text": "Sujetar los objetos para que no se desplacen"
+        },
+        {
+          "id": "c",
+          "text": "Colocar maletas pesadas sueltas sobre la bandeja trasera."
+        },
+        {
+          "id": "d",
+          "text": "Repartir el peso sin sobrecargar un eje"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "d"
+      ],
+      "examStyle": false,
+      "explanation": "La estabilidad y la protección de ocupantes dependen de la distribución y sujeción de la carga.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t08-estiba-02",
+      "topicId": 8,
+      "conceptId": "estiba",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Llevas una maleta pesada y otra más ligera. ¿Cómo conviene disponerlas en el maletero?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Las dos a un solo lado del maletero, aunque desequilibren el vehículo."
+        },
+        {
+          "id": "b",
+          "text": "La pesada encima de la ligera para aprovechar el espacio."
+        },
+        {
+          "id": "c",
+          "text": "La pesada abajo, bien sujeta, sin perjudicar el reparto de pesos."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "Se busca mantener el centro de gravedad bajo y una distribución equilibrada, asegurando la carga.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t08-estiba-03",
+      "topicId": 8,
+      "conceptId": "estiba",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "El turismo va cargado para un viaje y sus luces de cruce ahora apuntan demasiado alto. ¿Qué debes hacer?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Compensarlo circulando con las luces de posición en lugar de cruce."
+        },
+        {
+          "id": "b",
+          "text": "Ajustar el reglaje de faros según la carga, si el vehículo lo permite, y comprobar la presión indicada."
+        },
+        {
+          "id": "c",
+          "text": "Mantener el reglaje porque la carga siempre mejora la visibilidad."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La carga puede variar la inclinación del vehículo y la altura del haz; evita deslumbrar y adapta los neumáticos según fabricante.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t08-maximos-01",
+      "topicId": 8,
+      "conceptId": "maximos",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Asocia cada dimensión con su límite general ordinario, sin excepciones.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Altura"
+        },
+        {
+          "id": "b",
+          "text": "Anchura"
+        },
+        {
+          "id": "c",
+          "text": "Vehículo articulado"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "2,55 m"
+        },
+        {
+          "id": "b",
+          "text": "16,50 m."
+        },
+        {
+          "id": "c",
+          "text": "4,00 m"
+        }
+      ],
+      "answer": {
+        "a": "c",
+        "b": "a",
+        "c": "b"
+      },
+      "examStyle": false,
+      "explanation": "Los límites ordinarios dependen de la dimensión y configuración del vehículo.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t08-maximos-02",
+      "topicId": 8,
+      "conceptId": "maximos",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "¿Cuál es la longitud máxima ordinaria de un tren de carretera, excluidas autorizaciones y supuestos especiales?",
+      "items": [
+        {
+          "id": "a",
+          "text": "18,75 m."
+        },
+        {
+          "id": "b",
+          "text": "16,50 m."
+        },
+        {
+          "id": "c",
+          "text": "12 m."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "El límite ordinario para un tren de carretera es 18,75 m; no coincide con el de vehículos articulados.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t08-maximos-03",
+      "topicId": 8,
+      "conceptId": "maximos",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un autobús rígido ordinario tiene tres ejes y mide 14,5 m. Si cumple el resto de requisitos, ¿respeta el máximo de longitud general de su categoría?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, todos los autobuses rígidos están limitados a 13,5 m."
+        },
+        {
+          "id": "b",
+          "text": "Sí, el límite de un autobús rígido de más de dos ejes es de 15 m."
+        },
+        {
+          "id": "c",
+          "text": "No, todo vehículo rígido tiene un máximo de 12 m."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "El límite del autobús rígido distingue entre los de dos ejes y los de más de dos ejes.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t08-turismos-01",
+      "topicId": 8,
+      "conceptId": "turismos",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Por dónde puede sobresalir una carga ordinaria en un turismo de anchura superior a un metro, dentro de los límites reglamentarios?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Por detrás."
+        },
+        {
+          "id": "b",
+          "text": "Por delante y detrás por igual."
+        },
+        {
+          "id": "c",
+          "text": "Por ambos laterales."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "En un turismo, la excepción general al contorno de carga es el saliente posterior, con sus límites y señalización.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t08-turismos-02",
+      "topicId": 8,
+      "conceptId": "turismos",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un turismo de 4,5 m de largo transporta una carga indivisible. ¿Cuánto puede sobresalir como máximo por detrás según el porcentaje permitido?",
+      "items": [
+        {
+          "id": "a",
+          "text": "90 cm."
+        },
+        {
+          "id": "b",
+          "text": "67,5 cm."
+        },
+        {
+          "id": "c",
+          "text": "45 cm."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "El 15 % de 4,5 m equivale a 0,675 m; se deben cumplir las demás condiciones y señalizar el saliente.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t08-turismos-03",
+      "topicId": 8,
+      "conceptId": "turismos",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un turismo de 4,8 m transporta una carga divisible que sobresale 60 cm por detrás. ¿Es correcto por razón de longitud, aunque coloque un panel V-20?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, la carga divisible solo puede sobresalir 48 cm."
+        },
+        {
+          "id": "b",
+          "text": "Sí, porque no alcanza el 15 % de la longitud."
+        },
+        {
+          "id": "c",
+          "text": "Sí, porque el panel V-20 permite ampliar el límite."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "El porcentaje del 15 % solo corresponde a cargas indivisibles; para las divisibles es del 10 %. Señalizar no legaliza el exceso.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t08-mercancias-01",
+      "topicId": 8,
+      "conceptId": "mercancias",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "En un vehículo exclusivo de mercancías de más de 5 m, ¿cuál es el máximo saliente posterior ordinario de una viga indivisible?",
+      "items": [
+        {
+          "id": "a",
+          "text": "2 m."
+        },
+        {
+          "id": "b",
+          "text": "Un tercio de su longitud."
+        },
+        {
+          "id": "c",
+          "text": "3 m."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "A los vehículos de más de cinco metros les corresponden máximos de dos metros delante y tres detrás para cargas longitudinales indivisibles.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t08-mercancias-02",
+      "topicId": 8,
+      "conceptId": "mercancias",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un vehículo exclusivo de mercancías mide exactamente 5 m. Transporta una viga indivisible. ¿Qué regla se utiliza para calcular el saliente delantero?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Dos metros, porque mide al menos 5 m."
+        },
+        {
+          "id": "b",
+          "text": "El 10 % de la longitud del vehículo."
+        },
+        {
+          "id": "c",
+          "text": "Un tercio de la longitud del vehículo."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La regla de un tercio comprende los vehículos de longitud igual o inferior a cinco metros; los dos metros se aplican si supera esa longitud.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t08-mercancias-03",
+      "topicId": 8,
+      "conceptId": "mercancias",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un camión de anchura 2,10 m lleva una pieza indivisible de 2,70 m, centrada, que sobresale 30 cm por cada lado. ¿Es admisible bajo los límites ordinarios del saliente lateral?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, siempre que señalice los extremos."
+        },
+        {
+          "id": "b",
+          "text": "No, la anchura total supera los 2,55 m."
+        },
+        {
+          "id": "c",
+          "text": "Sí, porque el saliente de cada lado es inferior a 40 cm."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Deben cumplirse simultáneamente el límite de saliente lateral y el de anchura total; no basta con cumplir uno.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t08-senalizacion-01",
+      "topicId": 8,
+      "conceptId": "senalizacion",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Dónde se coloca el panel V-20 cuando una carga sobresale por detrás?",
+      "items": [
+        {
+          "id": "a",
+          "text": "En la parte delantera del vehículo."
+        },
+        {
+          "id": "b",
+          "text": "En el extremo posterior de la carga, perpendicular al eje longitudinal del vehículo."
+        },
+        {
+          "id": "c",
+          "text": "En la luneta trasera, aunque la carga sobresalga más atrás."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "El panel advierte de la posición del extremo que sobresale, no de la posición original del vehículo.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t08-senalizacion-02",
+      "topicId": 8,
+      "conceptId": "senalizacion",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Una carga sobresale legalmente por detrás de un turismo que circula de noche. ¿Es suficiente el panel V-20?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, el panel reflectante sustituye a toda otra señal."
+        },
+        {
+          "id": "b",
+          "text": "No, debe llevar también una luz roja en el saliente posterior."
+        },
+        {
+          "id": "c",
+          "text": "No, debe añadirse una luz blanca en la parte posterior."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "En oscuridad o mala visibilidad, el saliente posterior también se identifica mediante luz roja.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t08-senalizacion-03",
+      "topicId": 8,
+      "conceptId": "senalizacion",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un turismo lleva una carga que sobresale legalmente por detrás y que ocupa toda su anchura. ¿Qué disposición de la señalización corresponde?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Un panel V-20 en cualquier extremo, porque la carga no supera la anchura."
+        },
+        {
+          "id": "b",
+          "text": "Dos paneles V-20 con las franjas orientadas en paralelo."
+        },
+        {
+          "id": "c",
+          "text": "Dos paneles V-20 en los extremos, formando una V invertida con las franjas."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "Dos paneles en los extremos permiten identificar la anchura de la carga que sobresale; deben formar la geometría reglamentaria.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t08-lugar-01",
+      "topicId": 8,
+      "conceptId": "lugar",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Dónde deben realizarse preferentemente las operaciones de carga y descarga?",
+      "items": [
+        {
+          "id": "a",
+          "text": "En la calzada, siempre que se active la señal de emergencia."
+        },
+        {
+          "id": "b",
+          "text": "Fuera de la vía."
+        },
+        {
+          "id": "c",
+          "text": "En el arcén, aunque haya otra zona habilitada."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "La prioridad es efectuar la operación fuera de la vía para no comprometer la circulación.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t08-lugar-02",
+      "topicId": 8,
+      "conceptId": "lugar",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Es imprescindible descargar en una vía urbana y existe una limitación municipal de horarios. ¿Qué debes hacer?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Descargar en cualquier momento si utilizas los intermitentes."
+        },
+        {
+          "id": "b",
+          "text": "Descargar sobre el paso de peatones si no lo está usando nadie."
+        },
+        {
+          "id": "c",
+          "text": "Respetar el horario y las reglas de parada o estacionamiento, sin crear peligro."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La carga y descarga en la vía es excepcional y está sujeta a restricciones de circulación y municipales.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t08-lugar-03",
+      "topicId": 8,
+      "conceptId": "lugar",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Una caja cae de tu vehículo y queda en la calzada de una carretera. No puedes recuperarla sin exponerte al tráfico. ¿Qué es lo adecuado?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Señalizar el peligro de forma segura y solicitar ayuda para retirarla."
+        },
+        {
+          "id": "b",
+          "text": "Salir inmediatamente y cruzar el tráfico para recogerla."
+        },
+        {
+          "id": "c",
+          "text": "Dejarla sin advertir a nadie porque no es posible retirarla personalmente."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Debe evitarse un nuevo peligro, advertir la situación y organizar la retirada segura del obstáculo.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
     }
   ]
 }
