@@ -14666,6 +14666,1705 @@
       "sourceId": "rgc",
       "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
       "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t16-asiento-01",
+      "topicId": 16,
+      "conceptId": "asiento",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona cada ajuste del puesto de conducción con su finalidad.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Respaldo"
+        },
+        {
+          "id": "b",
+          "text": "Distancia del asiento"
+        },
+        {
+          "id": "c",
+          "text": "Reposacabezas"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "Alcanzar los pedales con las piernas algo flexionadas"
+        },
+        {
+          "id": "b",
+          "text": "Reducir el riesgo de lesión cervical"
+        },
+        {
+          "id": "c",
+          "text": "Apoyar espalda y hombros"
+        }
+      ],
+      "answer": {
+        "a": "c",
+        "b": "a",
+        "c": "b"
+      },
+      "examStyle": false,
+      "explanation": "Los tres ajustes permiten controlar el vehículo y mejorar la protección en un choque.",
+      "sourceId": "postura",
+      "sourceUrl": "https://revista.dgt.es/es/educacion-formacion-old/conducir-mejor/2019/1001CM-Posicion-conductor.shtml",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t16-asiento-02",
+      "topicId": 16,
+      "conceptId": "asiento",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Para pisar el embrague hasta el fondo tienes que separar la espalda del respaldo. ¿Qué conviene hacer?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Acercar el asiento hasta poder pisarlo con la pierna algo flexionada."
+        },
+        {
+          "id": "b",
+          "text": "Elevar el reposacabezas sin cambiar el asiento."
+        },
+        {
+          "id": "c",
+          "text": "Reclinar más el respaldo."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Debes alcanzar los pedales manteniendo el control y una postura estable.",
+      "sourceId": "postura",
+      "sourceUrl": "https://revista.dgt.es/es/educacion-formacion-old/conducir-mejor/2019/1001CM-Posicion-conductor.shtml",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t16-asiento-03",
+      "topicId": 16,
+      "conceptId": "asiento",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un conductor lleva el cinturón abrochado pero el respaldo está muy reclinado. ¿Qué riesgo aumenta?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Que el reposacabezas bloquee los pedales."
+        },
+        {
+          "id": "b",
+          "text": "Deslizarse por debajo de la banda abdominal en un choque."
+        },
+        {
+          "id": "c",
+          "text": "Que el cinturón se tense más eficazmente."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La postura reclinada favorece el efecto submarino y reduce la protección del cinturón.",
+      "sourceId": "postura",
+      "sourceUrl": "https://revista.dgt.es/es/educacion-formacion-old/conducir-mejor/2019/1001CM-Posicion-conductor.shtml",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t16-manual-01",
+      "topicId": 16,
+      "conceptId": "manual",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Para qué sirve el embrague en un cambio manual?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Para mantener inmóvil el vehículo estacionado."
+        },
+        {
+          "id": "b",
+          "text": "Para variar la dirección de las ruedas."
+        },
+        {
+          "id": "c",
+          "text": "Para acoplar o desacoplar motor y transmisión."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "Al pisarlo se interrumpe la transmisión de fuerza del motor.",
+      "sourceId": "manual",
+      "sourceUrl": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/nuestros_servicios/permisos-de-conducir/Accesibilidad/TeoricaAbreviada_LecturaFacil_2023-12_Interactivo.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t16-manual-02",
+      "topicId": 16,
+      "conceptId": "manual",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En la imagen, ¿qué pedal permite desacoplar el motor de la transmisión?",
+      "items": [
+        {
+          "id": "a",
+          "text": "El C."
+        },
+        {
+          "id": "b",
+          "text": "El A."
+        },
+        {
+          "id": "c",
+          "text": "El B."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "En un manual el embrague queda a la izquierda, el freno en el centro y el acelerador a la derecha.",
+      "sourceId": "manual",
+      "sourceUrl": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/nuestros_servicios/permisos-de-conducir/Accesibilidad/TeoricaAbreviada_LecturaFacil_2023-12_Interactivo.pdf",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-pedales-abc.png",
+      "imageDescription": "Tres pedales de un cambio manual, identificados de izquierda a derecha por A, B y C."
+    },
+    {
+      "id": "f007-t16-manual-03",
+      "topicId": 16,
+      "conceptId": "manual",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "¿Es aconsejable bajar una pendiente larga manteniendo pisado el embrague?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, si se deja una marcha seleccionada."
+        },
+        {
+          "id": "b",
+          "text": "Sí, porque aumenta la retención del motor."
+        },
+        {
+          "id": "c",
+          "text": "No, se pierde la retención del motor y se depende más del freno."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "Aunque haya una marcha seleccionada, pisar el embrague desacopla el motor y elimina su efecto de retención.",
+      "sourceId": "manual",
+      "sourceUrl": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/nuestros_servicios/permisos-de-conducir/Accesibilidad/TeoricaAbreviada_LecturaFacil_2023-12_Interactivo.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t16-automatico-01",
+      "topicId": 16,
+      "conceptId": "automatico",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona las posiciones habituales del selector automático con su función.",
+      "items": [
+        {
+          "id": "a",
+          "text": "D"
+        },
+        {
+          "id": "b",
+          "text": "R"
+        },
+        {
+          "id": "c",
+          "text": "P"
+        },
+        {
+          "id": "d",
+          "text": "N"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "Marcha adelante"
+        },
+        {
+          "id": "b",
+          "text": "Estacionamiento"
+        },
+        {
+          "id": "c",
+          "text": "Punto muerto"
+        },
+        {
+          "id": "d",
+          "text": "Marcha atrás"
+        }
+      ],
+      "answer": {
+        "a": "a",
+        "b": "d",
+        "c": "b",
+        "d": "c"
+      },
+      "examStyle": false,
+      "explanation": "Las letras del selector indican funciones distintas.",
+      "sourceId": "manual",
+      "sourceUrl": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/nuestros_servicios/permisos-de-conducir/Accesibilidad/TeoricaAbreviada_LecturaFacil_2023-12_Interactivo.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t16-automatico-02",
+      "topicId": 16,
+      "conceptId": "automatico",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Quieres pasar de D a R para aparcar. ¿Cuándo debes hacerlo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Solo después de apagar el motor."
+        },
+        {
+          "id": "b",
+          "text": "Una vez detenido el vehículo."
+        },
+        {
+          "id": "c",
+          "text": "Mientras aún avanza lentamente."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "El cambio de sentido de marcha debe realizarse con el vehículo parado.",
+      "sourceId": "manual",
+      "sourceUrl": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/nuestros_servicios/permisos-de-conducir/Accesibilidad/TeoricaAbreviada_LecturaFacil_2023-12_Interactivo.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t16-automatico-03",
+      "topicId": 16,
+      "conceptId": "automatico",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "En una pendiente, ¿basta con seleccionar P para dejar estacionado un automático?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí; el freno de estacionamiento está reservado a cambios manuales."
+        },
+        {
+          "id": "b",
+          "text": "No; utiliza también el freno de estacionamiento según el fabricante."
+        },
+        {
+          "id": "c",
+          "text": "Sí, siempre que el motor se mantenga en marcha."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La posición P bloquea la transmisión, pero no sustituye al freno de estacionamiento.",
+      "sourceId": "manual",
+      "sourceUrl": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/nuestros_servicios/permisos-de-conducir/Accesibilidad/TeoricaAbreviada_LecturaFacil_2023-12_Interactivo.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t16-volante-01",
+      "topicId": 16,
+      "conceptId": "volante",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué función tiene la dirección asistida?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Reducir el esfuerzo necesario para orientar las ruedas."
+        },
+        {
+          "id": "b",
+          "text": "Evitar que se bloqueen al frenar."
+        },
+        {
+          "id": "c",
+          "text": "Mantener automáticamente la distancia con otros vehículos."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "La asistencia facilita el giro del volante, no asume la conducción.",
+      "sourceId": "manual",
+      "sourceUrl": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/nuestros_servicios/permisos-de-conducir/Accesibilidad/TeoricaAbreviada_LecturaFacil_2023-12_Interactivo.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t16-volante-02",
+      "topicId": 16,
+      "conceptId": "volante",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Estrenas un coche y no encuentras el mando de desempañado. ¿Qué es más adecuado?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Usar siempre el mismo mando que en tu coche anterior."
+        },
+        {
+          "id": "b",
+          "text": "Familiarizarte con los mandos antes de iniciar la marcha."
+        },
+        {
+          "id": "c",
+          "text": "Buscarlo mirando fijamente el cuadro mientras conduces."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La ubicación de los controles depende del vehículo; conocerlos evita distracciones.",
+      "sourceId": "manual",
+      "sourceUrl": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/nuestros_servicios/permisos-de-conducir/Accesibilidad/TeoricaAbreviada_LecturaFacil_2023-12_Interactivo.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t16-volante-03",
+      "topicId": 16,
+      "conceptId": "volante",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Si la dirección asistida convencional pierde asistencia, ¿qué puede ocurrir?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Que los frenos dejen de actuar necesariamente."
+        },
+        {
+          "id": "b",
+          "text": "Que sea necesario ejercer mucho más esfuerzo para girar."
+        },
+        {
+          "id": "c",
+          "text": "Que la dirección se vuelva automáticamente más sensible."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La pérdida de asistencia aumenta el esfuerzo y puede exigir detenerse de forma segura.",
+      "sourceId": "manual",
+      "sourceUrl": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/nuestros_servicios/permisos-de-conducir/Accesibilidad/TeoricaAbreviada_LecturaFacil_2023-12_Interactivo.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t16-instrumentos-01",
+      "topicId": 16,
+      "conceptId": "instrumentos",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Asocia cada instrumento con la magnitud que muestra.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Velocímetro"
+        },
+        {
+          "id": "b",
+          "text": "Odómetro"
+        },
+        {
+          "id": "c",
+          "text": "Cuentarrevoluciones"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "Régimen de giro del motor"
+        },
+        {
+          "id": "b",
+          "text": "Velocidad instantánea"
+        },
+        {
+          "id": "c",
+          "text": "Distancia recorrida"
+        }
+      ],
+      "answer": {
+        "a": "b",
+        "b": "c",
+        "c": "a"
+      },
+      "examStyle": false,
+      "explanation": "Son magnitudes diferentes, aunque aparezcan juntas en el cuadro.",
+      "sourceId": "manual",
+      "sourceUrl": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/nuestros_servicios/permisos-de-conducir/Accesibilidad/TeoricaAbreviada_LecturaFacil_2023-12_Interactivo.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t16-instrumentos-02",
+      "topicId": 16,
+      "conceptId": "instrumentos",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Al dar contacto se encienden varios testigos y se apagan al arrancar. ¿Indica necesariamente una avería?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, si se enciende más de un testigo a la vez."
+        },
+        {
+          "id": "b",
+          "text": "Sí, todo testigo rojo encendido al dar contacto implica avería."
+        },
+        {
+          "id": "c",
+          "text": "No; puede ser la comprobación inicial de los sistemas."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La comprobación inicial es normal; los avisos persistentes requieren atención.",
+      "sourceId": "manual",
+      "sourceUrl": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/nuestros_servicios/permisos-de-conducir/Accesibilidad/TeoricaAbreviada_LecturaFacil_2023-12_Interactivo.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t16-instrumentos-03",
+      "topicId": 16,
+      "conceptId": "instrumentos",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Durante la marcha aparece el testigo rojo de presión de aceite. ¿Qué actuación es apropiada?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Aumentar las revoluciones y continuar hasta casa."
+        },
+        {
+          "id": "b",
+          "text": "Esperar a que se encienda también el testigo de temperatura."
+        },
+        {
+          "id": "c",
+          "text": "Detenerse en cuanto sea seguro y apagar el motor para evitar daños."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La pérdida de presión de lubricación puede dañar gravemente el motor.",
+      "sourceId": "manual",
+      "sourceUrl": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/nuestros_servicios/permisos-de-conducir/Accesibilidad/TeoricaAbreviada_LecturaFacil_2023-12_Interactivo.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t17-campo-01",
+      "topicId": 17,
+      "conceptId": "campo",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un turismo lleva una cortinilla contra el sol en una ventanilla posterior. ¿Qué condición debe cumplir respecto a los espejos?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Disponer de dos retrovisores exteriores reglamentarios."
+        },
+        {
+          "id": "b",
+          "text": "Disponer de un retrovisor exterior en el lado del conductor, aunque no tenga el derecho."
+        },
+        {
+          "id": "c",
+          "text": "Disponer únicamente de retrovisor interior."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "El artículo 19 condiciona esta posibilidad a dos espejos exteriores adecuados.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t17-campo-02",
+      "topicId": 17,
+      "conceptId": "campo",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un distintivo obligatorio tapa una parte relevante de tu visión delantera. ¿Es correcto colocarlo así?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, porque cualquier distintivo obligatorio prevalece sobre la visibilidad."
+        },
+        {
+          "id": "b",
+          "text": "No; los distintivos deben colocarse sin perjudicar la visión."
+        },
+        {
+          "id": "c",
+          "text": "Sí, siempre que el conductor pueda ver por las ventanillas laterales."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La obligación de colocar un distintivo no permite obstaculizar el campo visual.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t17-vaho-01",
+      "topicId": 17,
+      "conceptId": "vaho",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona cada problema con una medida apropiada antes o durante la marcha.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Hielo exterior antes de salir"
+        },
+        {
+          "id": "b",
+          "text": "Vaho interior"
+        },
+        {
+          "id": "c",
+          "text": "Agua de lluvia"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "Desempañado y aire acondicionado si está disponible"
+        },
+        {
+          "id": "b",
+          "text": "Rascador adecuado"
+        },
+        {
+          "id": "c",
+          "text": "Limpiaparabrisas"
+        }
+      ],
+      "answer": {
+        "a": "b",
+        "b": "a",
+        "c": "c"
+      },
+      "examStyle": false,
+      "explanation": "Cada problema exige conservar o recuperar una visión suficiente.",
+      "sourceId": "meteo",
+      "sourceUrl": "https://www.dgt.es/microdatos/doc-extra/2026/Guia_fenomenos_atmosfericos_adversos_WEB.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t17-vaho-02",
+      "topicId": 17,
+      "conceptId": "vaho",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "El parabrisas está empañado por dentro y la recirculación está activada. ¿Qué ayuda a desempañarlo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Activar solamente el limpiaparabrisas exterior."
+        },
+        {
+          "id": "b",
+          "text": "Dirigir aire hacia el cristal y favorecer la renovación y deshumidificación del aire."
+        },
+        {
+          "id": "c",
+          "text": "Mantener la recirculación y apagar el sistema de ventilación."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "El vaho interior requiere retirar humedad del aire y dirigir el flujo al cristal.",
+      "sourceId": "meteo",
+      "sourceUrl": "https://www.dgt.es/microdatos/doc-extra/2026/Guia_fenomenos_atmosfericos_adversos_WEB.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t17-vaho-03",
+      "topicId": 17,
+      "conceptId": "vaho",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Las escobillas dejan franjas de agua incluso después de limpiar el parabrisas. ¿Qué procede?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Revisarlas y sustituirlas si están deterioradas."
+        },
+        {
+          "id": "b",
+          "text": "Añadir agua al depósito y dar por resuelto el problema."
+        },
+        {
+          "id": "c",
+          "text": "Usarlas solo a máxima velocidad de forma permanente."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Unas escobillas deterioradas no limpian correctamente aunque haya líquido suficiente.",
+      "sourceId": "meteo",
+      "sourceUrl": "https://www.dgt.es/microdatos/doc-extra/2026/Guia_fenomenos_atmosfericos_adversos_WEB.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t17-reglaje-01",
+      "topicId": 17,
+      "conceptId": "reglaje",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué debe verse principalmente en el retrovisor interior de un turismo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "La parte delantera del capó."
+        },
+        {
+          "id": "b",
+          "text": "El lateral izquierdo del coche."
+        },
+        {
+          "id": "c",
+          "text": "El espacio posterior a través de la luneta."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "El retrovisor interior proporciona visión hacia atrás.",
+      "sourceId": "espejos",
+      "sourceUrl": "https://revista.dgt.es/es/reportajes/2015/07JULIO/0730posicion-correcta-en-5-pasos.shtml",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t17-reglaje-02",
+      "topicId": 17,
+      "conceptId": "reglaje",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Después de ajustar el respaldo, los retrovisores ya no encuadran correctamente la vía. ¿Qué haces?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Mover la cabeza constantemente para compensarlo."
+        },
+        {
+          "id": "b",
+          "text": "Reglarlos de nuevo con el vehículo parado."
+        },
+        {
+          "id": "c",
+          "text": "Mantener el reglaje anterior porque no cambia con el asiento."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La posición de los ojos cambia con el ajuste del asiento.",
+      "sourceId": "espejos",
+      "sourceUrl": "https://revista.dgt.es/es/reportajes/2015/07JULIO/0730posicion-correcta-en-5-pasos.shtml",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t17-reglaje-03",
+      "topicId": 17,
+      "conceptId": "reglaje",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Si el retrovisor interior no permite cubrir el campo posterior exigido, ¿qué espejo exterior adicional resulta necesario en la dotación tradicional de un turismo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Solo otro retrovisor interior."
+        },
+        {
+          "id": "b",
+          "text": "El derecho, además del izquierdo."
+        },
+        {
+          "id": "c",
+          "text": "Ninguno si funciona el izquierdo."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Cuando el interior no proporciona el campo exigido se requiere el exterior derecho; la homologación concreta puede exigir más dispositivos.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t17-angulos-01",
+      "topicId": 17,
+      "conceptId": "angulos",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué es el ángulo muerto de un retrovisor?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Una zona del entorno que el espejo no permite observar suficientemente."
+        },
+        {
+          "id": "b",
+          "text": "El campo de visión cubierto simultáneamente por todos los espejos."
+        },
+        {
+          "id": "c",
+          "text": "La parte más lejana que refleja el espejo."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "Un ángulo muerto puede ocultar otros usuarios aunque los espejos estén bien ajustados.",
+      "sourceId": "espejos",
+      "sourceUrl": "https://revista.dgt.es/es/reportajes/2015/07JULIO/0730posicion-correcta-en-5-pasos.shtml",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t17-angulos-02",
+      "topicId": 17,
+      "conceptId": "angulos",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En la imagen, el coche A quiere cambiar al carril derecho. ¿Por qué no basta con mirar su retrovisor derecho?",
+      "items": [
+        {
+          "id": "a",
+          "text": "La motocicleta puede estar fuera del campo que cubre ese espejo."
+        },
+        {
+          "id": "b",
+          "text": "La motocicleta circula delante del coche A."
+        },
+        {
+          "id": "c",
+          "text": "El retrovisor interior siempre muestra ese carril completo."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La moto se encuentra junto al coche, en una posible zona ciega; hay que verificarla antes de desplazarse.",
+      "sourceId": "espejos",
+      "sourceUrl": "https://revista.dgt.es/es/reportajes/2015/07JULIO/0730posicion-correcta-en-5-pasos.shtml",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-moto-lateral.png",
+      "imageDescription": "Vista superior de dos carriles del mismo sentido; coche A en el izquierdo y motocicleta a la altura de su parte trasera derecha."
+    },
+    {
+      "id": "f007-t17-angulos-03",
+      "topicId": 17,
+      "conceptId": "angulos",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "El detector de ángulo muerto no emite ningún aviso y quieres cambiar de carril. ¿Es suficiente para iniciar la maniobra?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, porque el sensor elimina cualquier zona ciega."
+        },
+        {
+          "id": "b",
+          "text": "No; comprueba personalmente que puedes hacerlo sin peligro."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si has activado el intermitente."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Las ayudas pueden no detectar todos los usuarios y no sustituyen la comprobación del conductor.",
+      "sourceId": "espejos",
+      "sourceUrl": "https://revista.dgt.es/es/reportajes/2015/07JULIO/0730posicion-correcta-en-5-pasos.shtml",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t17-conduccion-01",
+      "topicId": 17,
+      "conceptId": "conduccion",
+      "format": "multipleSelect",
+      "difficulty": "basic",
+      "prompt": "¿Qué medidas son apropiadas cuando disminuye mucho la visibilidad?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Mantener siempre la velocidad máxima de la vía"
+        },
+        {
+          "id": "b",
+          "text": "Utilizar el alumbrado exigido"
+        },
+        {
+          "id": "c",
+          "text": "Aumentar la separación con el vehículo precedente"
+        },
+        {
+          "id": "d",
+          "text": "Adaptar la velocidad a lo que se alcanza a ver"
+        }
+      ],
+      "answer": [
+        "b",
+        "c",
+        "d"
+      ],
+      "examStyle": false,
+      "explanation": "La velocidad, distancia y alumbrado deben adaptarse a las condiciones reales.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t17-conduccion-02",
+      "topicId": 17,
+      "conceptId": "conduccion",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Llegas a un cambio de rasante que no permite ver la calzada que lo sigue. ¿Qué es lo adecuado?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Mantener la velocidad si no hay señal específica de peligro."
+        },
+        {
+          "id": "b",
+          "text": "Aumentar la velocidad para pasar antes por la zona sin visión."
+        },
+        {
+          "id": "c",
+          "text": "Reducir la velocidad para poder reaccionar ante un obstáculo oculto."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La ausencia de una señal no elimina la obligación de adaptar la velocidad.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t17-conduccion-03",
+      "topicId": 17,
+      "conceptId": "conduccion",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "En niebla, el vehículo de delante se aleja y ya casi no ves sus luces. ¿Qué haces?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Acortar la distancia para utilizar sus luces como referencia fija."
+        },
+        {
+          "id": "b",
+          "text": "Acelerar hasta volver a ver claramente su matrícula."
+        },
+        {
+          "id": "c",
+          "text": "Mantener una velocidad que permita detenerte dentro de tu campo visible."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "No debes depender de seguir las luces de otro vehículo; conserva distancia y velocidad seguras.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t18-delanteras-01",
+      "topicId": 18,
+      "conceptId": "delanteras",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Con las luces de posición encendidas, comienza a anochecer y debes circular por una calle iluminada. ¿Qué falta?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Solo el antiniebla delantero."
+        },
+        {
+          "id": "b",
+          "text": "Solo el alumbrado de circulación diurna."
+        },
+        {
+          "id": "c",
+          "text": "El alumbrado de cruce."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "Las de posición identifican la presencia, pero no sustituyen al cruce de noche.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t18-delanteras-02",
+      "topicId": 18,
+      "conceptId": "delanteras",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "¿Las luces de circulación diurna sustituyen al alumbrado de cruce al entrar en un túnel suficientemente iluminado?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, si también están encendidas las de posición."
+        },
+        {
+          "id": "b",
+          "text": "Sí, si el túnel tiene iluminación propia."
+        },
+        {
+          "id": "c",
+          "text": "No, en esa situación se exige el de cruce."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El uso de luces diurnas no elimina las obligaciones específicas de los túneles.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t18-traseras-01",
+      "topicId": 18,
+      "conceptId": "traseras",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona cada luz posterior con su color habitual reglamentario.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Marcha atrás"
+        },
+        {
+          "id": "b",
+          "text": "Intermitente"
+        },
+        {
+          "id": "c",
+          "text": "Freno"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "Blanco"
+        },
+        {
+          "id": "b",
+          "text": "Rojo"
+        },
+        {
+          "id": "c",
+          "text": "Amarillo auto"
+        }
+      ],
+      "answer": {
+        "a": "a",
+        "b": "c",
+        "c": "b"
+      },
+      "examStyle": false,
+      "explanation": "El color permite distinguir la función de la señal emitida.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t18-traseras-02",
+      "topicId": 18,
+      "conceptId": "traseras",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En la imagen se ven dos catadióptricos traseros rojos de forma triangular. ¿Qué tipo de vehículo identifican?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Una motocicleta."
+        },
+        {
+          "id": "b",
+          "text": "Un remolque."
+        },
+        {
+          "id": "c",
+          "text": "Un turismo sin remolque."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La forma triangular diferencia los catadióptricos traseros de los remolques.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-reflectores-triangulares.png",
+      "imageDescription": "Parte posterior de un vehiculo con dos reflectores rojos triangulares, uno a cada lado."
+    },
+    {
+      "id": "f007-t18-traseras-03",
+      "topicId": 18,
+      "conceptId": "traseras",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un vehículo tiene exactamente 2,10 m de anchura. ¿Es obligatorio el alumbrado de gálibo únicamente por esa anchura?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, desde exactamente 2,10 m."
+        },
+        {
+          "id": "b",
+          "text": "Sí, desde exactamente 2 m."
+        },
+        {
+          "id": "c",
+          "text": "No, el requisito general de anchura se aplica cuando supera 2,10 m."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El umbral reglamentario es superior a 2,10 m; puede haber otros requisitos de homologación.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t18-traseras-04",
+      "topicId": 18,
+      "conceptId": "traseras",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "¿Qué color debe emitir la luz que ilumina la matrícula posterior?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Amarillo auto."
+        },
+        {
+          "id": "b",
+          "text": "Rojo."
+        },
+        {
+          "id": "c",
+          "text": "Blanco."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La matrícula debe poder leerse mediante iluminación blanca.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t18-noche-01",
+      "topicId": 18,
+      "conceptId": "noche",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "En una vía urbana suficientemente iluminada, de noche, ¿qué alumbrado usas al circular con un turismo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Posición y carretera."
+        },
+        {
+          "id": "b",
+          "text": "Posición y cruce."
+        },
+        {
+          "id": "c",
+          "text": "Solo posición."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "Dentro de poblado se utiliza el cruce al circular por la noche.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t18-noche-02",
+      "topicId": 18,
+      "conceptId": "noche",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Fuera de poblado circulas a 70 km/h por una carretera sin iluminación suficiente, sin riesgo de deslumbrar. Tu coche dispone de largas. ¿Qué procede?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Utilizar exclusivamente antiniebla delantero."
+        },
+        {
+          "id": "b",
+          "text": "Utilizar únicamente posición."
+        },
+        {
+          "id": "c",
+          "text": "Utilizar carretera junto con posición."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El alumbrado de carretera es obligatorio en esas condiciones si no procede sustituirlo por cruce.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t18-noche-03",
+      "topicId": 18,
+      "conceptId": "noche",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Fuera de poblado, de noche, a 35 km/h en una carretera insuficientemente iluminada y sin otros usuarios a los que deslumbrar, ¿es obligatorio usar carretera?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, independientemente de la velocidad."
+        },
+        {
+          "id": "b",
+          "text": "No; a esa velocidad basta el cruce y se puede usar carretera si no deslumbra."
+        },
+        {
+          "id": "c",
+          "text": "No; está prohibido utilizar carretera por debajo de 40 km/h."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La obligación de carretera en esas circunstancias se refiere a velocidades superiores a 40 km/h.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t18-noche-04",
+      "topicId": 18,
+      "conceptId": "noche",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Con visión normal, en un tramo no puedes distinguir un vehículo oscuro a 50 m. ¿Cómo se considera su iluminación según la regla reglamentaria?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Suficiente si hay farolas, aunque no iluminen ese tramo."
+        },
+        {
+          "id": "b",
+          "text": "Insuficiente."
+        },
+        {
+          "id": "c",
+          "text": "Suficiente si puedes leer tu velocímetro."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La definición depende de la capacidad de distinguir vehículos o leer una matrícula a las distancias reglamentarias, no de la mera presencia de farolas.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t18-deslumbramiento-01",
+      "topicId": 18,
+      "conceptId": "deslumbramiento",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué luz debes usar en lugar de carretera si puedes deslumbrar a quien viene de frente?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Antiniebla trasera."
+        },
+        {
+          "id": "b",
+          "text": "Cruce."
+        },
+        {
+          "id": "c",
+          "text": "Posición sola."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "El cruce reduce el deslumbramiento sin dejar de iluminar la vía.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t18-deslumbramiento-02",
+      "topicId": 18,
+      "conceptId": "deslumbramiento",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En la imagen conduces el vehículo B con luces largas y alcanzas al vehículo A. ¿Qué debes hacer?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Apagar las luces de posición y mantener las largas."
+        },
+        {
+          "id": "b",
+          "text": "Mantener las largas porque A circula en tu mismo sentido."
+        },
+        {
+          "id": "c",
+          "text": "Cambiar a cruce si puedes deslumbrar a A por sus retrovisores."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El deslumbramiento también puede producirse a través de los espejos del vehículo precedente.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-largas-retrovisor.png",
+      "imageDescription": "Vista superior de dos coches en el mismo carril y sentido: B detras de A, con haces luminosos que alcanzan al coche A."
+    },
+    {
+      "id": "f007-t18-deslumbramiento-03",
+      "topicId": 18,
+      "conceptId": "deslumbramiento",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "En una recta, un vehículo que viene de frente te deslumbra y pierdes parte de la visión. ¿Cómo actúas?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Encender las largas para obligarle a cambiarlas."
+        },
+        {
+          "id": "b",
+          "text": "Reducir la velocidad y, si es necesario, detenerte."
+        },
+        {
+          "id": "c",
+          "text": "Mantener la velocidad mirando directamente sus faros."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "No compenses el deslumbramiento con más luz; adapta la marcha a tu capacidad de ver.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t18-dia-01",
+      "topicId": 18,
+      "conceptId": "dia",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué luz debe llevar encendida una motocicleta durante el día en cualquier vía a la que se aplica el reglamento?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Cruce."
+        },
+        {
+          "id": "b",
+          "text": "Carretera en todo momento."
+        },
+        {
+          "id": "c",
+          "text": "Posición sola."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "La regla especial de las motocicletas exige corto alcance también de día.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t18-dia-02",
+      "topicId": 18,
+      "conceptId": "dia",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Con buen sol, circulas por un carril reversible con un turismo. ¿Qué luz debes encender?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Ninguna, si el vehículo es visible."
+        },
+        {
+          "id": "b",
+          "text": "Cruce."
+        },
+        {
+          "id": "c",
+          "text": "Solo posición."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "En los carriles reversibles se exige cruce incluso durante el día.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t18-dia-03",
+      "topicId": 18,
+      "conceptId": "dia",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Se habilita un carril adicional circunstancial para aliviar la congestión. Circulas por uno de sus carriles señalizados a pleno día. ¿Es suficiente el alumbrado diurno automático?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No; se exige el de cruce."
+        },
+        {
+          "id": "b",
+          "text": "Sí, salvo si llueve."
+        },
+        {
+          "id": "c",
+          "text": "Sí, para turismos, pero no para motocicletas."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Los carriles adicionales circunstanciales requieren luces de cruce durante el día.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t18-reglas-01",
+      "topicId": 18,
+      "conceptId": "reglas",
+      "format": "multipleSelect",
+      "difficulty": "basic",
+      "prompt": "¿En qué situaciones meteorológicas especialmente desfavorables debe encenderse la antiniebla trasera?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Nubes densas de polvo"
+        },
+        {
+          "id": "b",
+          "text": "Niebla espesa"
+        },
+        {
+          "id": "c",
+          "text": "Lluvia muy intensa"
+        },
+        {
+          "id": "d",
+          "text": "Lluvia ligera con buena visibilidad"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "La trasera es muy intensa; su uso se reserva a condiciones especialmente desfavorables.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t18-reglas-02",
+      "topicId": 18,
+      "conceptId": "reglas",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Llueve intensamente y la visibilidad disminuye sensiblemente, pero no se dan condiciones especialmente desfavorables. ¿Qué es correcto?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Encender siempre la antiniebla trasera si funciona el limpiaparabrisas."
+        },
+        {
+          "id": "b",
+          "text": "Circular solo con las luces diurnas."
+        },
+        {
+          "id": "c",
+          "text": "Utilizar el alumbrado adecuado, sin encender la antiniebla trasera por ese solo motivo."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La reducción sensible de visibilidad exige alumbrado, pero la trasera tiene un criterio más restrictivo.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t18-reglas-03",
+      "topicId": 18,
+      "conceptId": "reglas",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "De noche circulas con cielo despejado por una calzada de 6,4 m de anchura señalizada con sucesión de curvas. ¿Puedes usar antiniebla delantera?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, porque solo se permite cuando hay niebla."
+        },
+        {
+          "id": "b",
+          "text": "Sí, y también la antiniebla trasera por tratarse de una vía estrecha."
+        },
+        {
+          "id": "c",
+          "text": "Sí, además del alumbrado que corresponda."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El artículo 106 permite la delantera también en vías estrechas de hasta 6,50 m con sucesión de curvas señalizada.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t18-reglas-04",
+      "topicId": 18,
+      "conceptId": "reglas",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Tras dejar atrás una zona de niebla espesa recuperas una visión normal. ¿Qué haces con la antiniebla trasera?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Mantenerla si la delantera sigue encendida."
+        },
+        {
+          "id": "b",
+          "text": "Apagarla cuando dejen de darse las condiciones especialmente desfavorables."
+        },
+        {
+          "id": "c",
+          "text": "Mantenerla encendida hasta acabar el viaje."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La antiniebla trasera puede deslumbrar y no debe permanecer encendida sin causa.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t18-posicion-01",
+      "topicId": 18,
+      "conceptId": "posicion",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "Un turismo está inmovilizado de noche en el arcén de una carretera. ¿Qué alumbrado debe mantener encendido, sin perjuicio de señalizar la avería?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Posición."
+        },
+        {
+          "id": "b",
+          "text": "Carretera."
+        },
+        {
+          "id": "c",
+          "text": "Cruce exclusivamente."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "El alumbrado de posición señala el vehículo inmovilizado de noche.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t18-posicion-02",
+      "topicId": 18,
+      "conceptId": "posicion",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Estacionas de noche en una vía urbana que no es travesía, donde la iluminación permite distinguir bien el vehículo. ¿Son obligatorias las luces de posición?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, siempre que sea de noche."
+        },
+        {
+          "id": "b",
+          "text": "Sí, salvo que estaciones en batería."
+        },
+        {
+          "id": "c",
+          "text": "No en esas condiciones."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "Existe una excepción para vehículos estacionados en vías urbanas no travesías suficientemente iluminadas.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t18-posicion-03",
+      "topicId": 18,
+      "conceptId": "posicion",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Estacionas en línea de noche en una travesía insuficientemente iluminada. ¿Qué alternativa a todas las luces de posición está permitida?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Las luces de carretera solamente."
+        },
+        {
+          "id": "b",
+          "text": "La antiniebla trasera solamente."
+        },
+        {
+          "id": "c",
+          "text": "Las dos de posición del lado correspondiente a la calzada."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "En esa situación se admiten las luces de estacionamiento o las de posición del lado de la calzada.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t18-posicion-04",
+      "topicId": 18,
+      "conceptId": "posicion",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Una avería irreparable en ruta obliga a circular con alumbrado de menor alcance. Si es posible continuar con seguridad, ¿cómo debes ajustar la velocidad?",
+      "items": [
+        {
+          "id": "a",
+          "text": "De forma que puedas detenerte dentro de la zona iluminada."
+        },
+        {
+          "id": "b",
+          "text": "Mantenerla si conoces la carretera."
+        },
+        {
+          "id": "c",
+          "text": "Reducirla siempre a exactamente 40 km/h."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "No hay una cifra única; la velocidad debe permitir detenerse en el espacio visible.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
     }
   ]
 }
