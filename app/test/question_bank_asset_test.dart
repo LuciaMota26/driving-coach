@@ -15,9 +15,8 @@ void main() {
   test('bundled questions cover every topic with distinct variants', () {
     final bank = resources.bank;
     expect(resources.topics.length, 38);
-    expect(bank.questions.length, greaterThanOrEqualTo(76));
-    expect(bank.coveredConcepts.length, greaterThanOrEqualTo(38));
-    expect(resources.conceptCount, greaterThan(bank.coveredConcepts.length));
+    expect(bank.questions.length, greaterThanOrEqualTo(3 * resources.conceptCount));
+    expect(bank.coveredConcepts.length, resources.conceptCount);
     expect(
       bank.coveredConcepts.map((key) => key.topicId).toSet(),
       resources.topics.keys.toSet(),
@@ -28,15 +27,14 @@ void main() {
     );
     for (final concept in bank.coveredConcepts) {
       final variants = bank.forConcept(concept);
-      expect(variants.length, greaterThanOrEqualTo(2), reason: '$concept');
+      expect(variants.length, greaterThanOrEqualTo(3), reason: '$concept');
       expect(variants.any((q) => q.examStyle && q.items.length == 3), isTrue);
       expect(resources.conceptFor(concept).id, concept.conceptId);
     }
   });
 
-  test('completed content batches cover every concept and difficulty', () {
-    const completedTopics = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34];
-    for (final topicId in completedTopics) {
+  test('full syllabus inventory has every concept and difficulty', () {
+    for (final topicId in resources.topics.keys) {
       for (final section in resources.topics[topicId]!.sections) {
         for (final concept in section.concepts) {
           final variants = resources.bank.forConcept((

@@ -25292,6 +25292,2131 @@
       "sourceId": "adas",
       "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/sistemas-avanzados-ayuda-conduccion/Sistemas-avanzados-de-ayuda-a-la-conduccion-ADAS-/",
       "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t35-luces-01",
+      "topicId": 35,
+      "conceptId": "luces",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué alumbrado debe utilizar un turismo de noche en una calle suficientemente iluminada?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Solo posición."
+        },
+        {
+          "id": "b",
+          "text": "Carretera de forma permanente."
+        },
+        {
+          "id": "c",
+          "text": "Posición y cruce."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "El alumbrado de cruce permite circular de noche en poblado sin deslumbrar.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t35-luces-02",
+      "topicId": 35,
+      "conceptId": "luces",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En la imagen, A circula con luz de carretera y alcanza a otro turismo. ¿Cuándo debe cambiar a cruce?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Antes de que pueda deslumbrarlo por los retrovisores."
+        },
+        {
+          "id": "b",
+          "text": "Solo si se aproxima otro vehículo de frente."
+        },
+        {
+          "id": "c",
+          "text": "Solamente cuando lo haya adelantado."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "También se puede deslumbrar al conductor precedente a través de sus espejos.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-noche-retrovisores.png",
+      "imageDescription": "Dos turismos que circulan de noche en el mismo sentido. A, detrás, proyecta un haz de luz hacia el turismo precedente."
+    },
+    {
+      "id": "f007-t35-luces-03",
+      "topicId": 35,
+      "conceptId": "luces",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "En una carretera sin iluminación circulas con luces de cruce por la presencia de otros vehículos. ¿Qué debe determinar tu velocidad?",
+      "items": [
+        {
+          "id": "a",
+          "text": "El alcance teórico de las luces de carretera, aunque estén apagadas."
+        },
+        {
+          "id": "b",
+          "text": "La posibilidad de detenerte dentro de la zona visible."
+        },
+        {
+          "id": "c",
+          "text": "La máxima genérica si la calzada está seca."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "El campo de visión real limita la velocidad segura, independientemente de la máxima autorizada.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t35-adaptacion-01",
+      "topicId": 35,
+      "conceptId": "adaptacion",
+      "format": "multipleSelect",
+      "difficulty": "basic",
+      "prompt": "Selecciona hábitos que ayudan a ver mejor de noche.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Usar gafas oscuras de día y de noche"
+        },
+        {
+          "id": "b",
+          "text": "Mantener siempre la máxima velocidad permitida"
+        },
+        {
+          "id": "c",
+          "text": "Evitar mirar directamente los faros de frente"
+        },
+        {
+          "id": "d",
+          "text": "Mantener limpios los faros y parabrisas"
+        },
+        {
+          "id": "e",
+          "text": "Regular el brillo del salpicadero"
+        }
+      ],
+      "answer": [
+        "c",
+        "d",
+        "e"
+      ],
+      "examStyle": false,
+      "explanation": "Conviene evitar reflejos, contraste excesivo y velocidades que superen el campo visible.",
+      "sourceId": "meteo",
+      "sourceUrl": "https://www.dgt.es/microdatos/doc-extra/2026/Guia_fenomenos_atmosfericos_adversos_WEB.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t35-adaptacion-02",
+      "topicId": 35,
+      "conceptId": "adaptacion",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un vehículo contrario te deslumbra de noche. ¿Qué medida es adecuada?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Mantener la velocidad y cerrar parcialmente los ojos."
+        },
+        {
+          "id": "b",
+          "text": "Moderar la velocidad y, si es necesario, detenerte con seguridad."
+        },
+        {
+          "id": "c",
+          "text": "Encender las luces de carretera para compensar."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Disminuir la velocidad permite conservar margen de reacción mientras recuperas la visión.",
+      "sourceId": "meteo",
+      "sourceUrl": "https://www.dgt.es/microdatos/doc-extra/2026/Guia_fenomenos_atmosfericos_adversos_WEB.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t35-adaptacion-03",
+      "topicId": 35,
+      "conceptId": "adaptacion",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Después de atravesar un tramo muy iluminado, entras en una zona oscura. ¿Qué debes tener en cuenta?",
+      "items": [
+        {
+          "id": "a",
+          "text": "La visión necesita adaptarse y durante ese intervalo puede ser necesario reducir la velocidad."
+        },
+        {
+          "id": "b",
+          "text": "El cambio de luz solo afecta a quienes no llevan gafas."
+        },
+        {
+          "id": "c",
+          "text": "La adaptación es inmediata si los faros están encendidos."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "El cambio brusco de luminosidad puede disminuir temporalmente la capacidad de percibir obstáculos.",
+      "sourceId": "meteo",
+      "sourceUrl": "https://www.dgt.es/microdatos/doc-extra/2026/Guia_fenomenos_atmosfericos_adversos_WEB.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t35-lluvia-01",
+      "topicId": 35,
+      "conceptId": "lluvia",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué sucede cuando aparece aquaplaning?",
+      "items": [
+        {
+          "id": "a",
+          "text": "La presión de los frenos aumenta por la lluvia."
+        },
+        {
+          "id": "b",
+          "text": "El neumático se adhiere más debido al agua."
+        },
+        {
+          "id": "c",
+          "text": "Una película de agua reduce o elimina el contacto del neumático con el firme."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "El agua entre rueda y pavimento dificulta transmitir fuerzas al suelo.",
+      "sourceId": "meteo",
+      "sourceUrl": "https://www.dgt.es/microdatos/doc-extra/2026/Guia_fenomenos_atmosfericos_adversos_WEB.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t35-lluvia-02",
+      "topicId": 35,
+      "conceptId": "lluvia",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Comienza a llover después de varios días secos. ¿Por qué conviene extremar la precaución?",
+      "items": [
+        {
+          "id": "a",
+          "text": "El agua puede mezclarse con residuos y reducir la adherencia."
+        },
+        {
+          "id": "b",
+          "text": "La distancia de frenado se mantiene igual si el neumático está nuevo."
+        },
+        {
+          "id": "c",
+          "text": "La adherencia solo se reduce después de una hora de lluvia."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La mezcla de agua y suciedad puede volver muy resbaladiza la calzada al principio de la lluvia.",
+      "sourceId": "meteo",
+      "sourceUrl": "https://www.dgt.es/microdatos/doc-extra/2026/Guia_fenomenos_atmosfericos_adversos_WEB.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t35-lluvia-03",
+      "topicId": 35,
+      "conceptId": "lluvia",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Notas pérdida de agarre al atravesar una acumulación de agua. ¿Qué actuación es apropiada?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Acelerar para atravesar el agua cuanto antes."
+        },
+        {
+          "id": "b",
+          "text": "Frenar y girar bruscamente a la vez."
+        },
+        {
+          "id": "c",
+          "text": "Soltar suavemente el acelerador y evitar frenazos o giros bruscos."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "Las maniobras suaves facilitan recuperar el contacto y el control sin exigir fuerzas excesivas al neumático.",
+      "sourceId": "meteo",
+      "sourceUrl": "https://www.dgt.es/microdatos/doc-extra/2026/Guia_fenomenos_atmosfericos_adversos_WEB.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t35-niebla-01",
+      "topicId": 35,
+      "conceptId": "niebla",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Asocia cada situación de visibilidad con la utilización de la luz antiniebla trasera.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Niebla espesa"
+        },
+        {
+          "id": "b",
+          "text": "Mejora de la visibilidad tras niebla espesa"
+        },
+        {
+          "id": "c",
+          "text": "Lluvia débil con buena visibilidad"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "Apagarla cuando dejen de darse esas condiciones"
+        },
+        {
+          "id": "b",
+          "text": "Obligatoria en condiciones especialmente desfavorables"
+        },
+        {
+          "id": "c",
+          "text": "No procede encenderla"
+        }
+      ],
+      "answer": {
+        "a": "b",
+        "b": "a",
+        "c": "c"
+      },
+      "examStyle": false,
+      "explanation": "La luz trasera es intensa y debe reservarse para los supuestos reglamentarios especialmente desfavorables.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t35-niebla-02",
+      "topicId": 35,
+      "conceptId": "niebla",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Con niebla espesa, un turismo lleva encendidas las luces de cruce. ¿Debe utilizar además la antiniebla trasera?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, aunque ya utilice cruce."
+        },
+        {
+          "id": "b",
+          "text": "No, las de cruce la sustituyen en todos los casos."
+        },
+        {
+          "id": "c",
+          "text": "Solo si carece de antiniebla delantera."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La trasera es obligatoria con condiciones especialmente desfavorables como niebla espesa.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t35-niebla-03",
+      "topicId": 35,
+      "conceptId": "niebla",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "De día y sin niebla, circulas por una carretera de 6 m de anchura señalizada con sucesión de curvas próximas. ¿Puede utilizarse la antiniebla delantera?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, es uno de los supuestos permitidos."
+        },
+        {
+          "id": "b",
+          "text": "No, salvo si llueve intensamente."
+        },
+        {
+          "id": "c",
+          "text": "Sí, pero solo junto a la antiniebla trasera."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "El RGC permite la delantera en tramos estrechos de hasta 6,50 m con sucesión señalizada de curvas. La trasera tiene requisitos diferentes.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t35-hielo-01",
+      "topicId": 35,
+      "conceptId": "hielo",
+      "format": "multipleSelect",
+      "difficulty": "basic",
+      "prompt": "Marca lugares o condiciones en los que puede persistir hielo.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Tramos secos a temperaturas altas"
+        },
+        {
+          "id": "b",
+          "text": "Tramos húmedos con temperaturas muy bajas"
+        },
+        {
+          "id": "c",
+          "text": "Zonas de sombra durante una helada"
+        },
+        {
+          "id": "d",
+          "text": "Puentes expuestos al frío"
+        }
+      ],
+      "answer": [
+        "b",
+        "c",
+        "d"
+      ],
+      "examStyle": false,
+      "explanation": "El hielo puede permanecer en puntos fríos cuando otras zonas de la ruta ya parecen despejadas.",
+      "sourceId": "meteo",
+      "sourceUrl": "https://www.dgt.es/microdatos/doc-extra/2026/Guia_fenomenos_atmosfericos_adversos_WEB.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t35-hielo-02",
+      "topicId": 35,
+      "conceptId": "hielo",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En una carretera helada, ¿cómo debes utilizar los mandos del vehículo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Suavemente, con mayor distancia de seguridad."
+        },
+        {
+          "id": "b",
+          "text": "Aumentando la velocidad para reducir el tiempo sobre el hielo."
+        },
+        {
+          "id": "c",
+          "text": "Con frenazos cortos y repetidos para probar el agarre."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "El agarre reducido exige anticipación y evitar cambios bruscos de fuerza.",
+      "sourceId": "meteo",
+      "sourceUrl": "https://www.dgt.es/microdatos/doc-extra/2026/Guia_fenomenos_atmosfericos_adversos_WEB.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t35-hielo-03",
+      "topicId": 35,
+      "conceptId": "hielo",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Es obligatorio utilizar cadenas y el turismo no dispone de neumáticos autorizados que las sustituyan. ¿En qué ruedas debes colocar al menos las cadenas adecuadas?",
+      "items": [
+        {
+          "id": "a",
+          "text": "En las ruedas traseras, incluso si es de tracción delantera."
+        },
+        {
+          "id": "b",
+          "text": "En las ruedas motrices."
+        },
+        {
+          "id": "c",
+          "text": "En las dos ruedas del mismo lado."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Los dispositivos exigidos deben colocarse al menos sobre las ruedas motrices, de acuerdo con su homologación y las instrucciones.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t35-viento-01",
+      "topicId": 35,
+      "conceptId": "viento",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué riesgo principal provoca una ráfaga fuerte de viento lateral?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Un aumento de la adherencia lateral de las ruedas."
+        },
+        {
+          "id": "b",
+          "text": "Una reducción automática de la velocidad máxima del vehículo."
+        },
+        {
+          "id": "c",
+          "text": "Un desplazamiento inesperado de la trayectoria."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "El viento produce una fuerza lateral que puede desviar el vehículo.",
+      "sourceId": "meteo",
+      "sourceUrl": "https://www.dgt.es/microdatos/doc-extra/2026/Guia_fenomenos_atmosfericos_adversos_WEB.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t35-viento-02",
+      "topicId": 35,
+      "conceptId": "viento",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En la imagen, A adelanta a un camión mientras sopla viento lateral. ¿En qué momento puede variar bruscamente el efecto del viento?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Solo al comenzar el descenso de una pendiente."
+        },
+        {
+          "id": "b",
+          "text": "Únicamente al accionar el intermitente."
+        },
+        {
+          "id": "c",
+          "text": "Al dejar atrás la protección que proporciona el camión."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El camión puede apantallar temporalmente el viento y al rebasarlo reaparece la exposición.",
+      "sourceId": "meteo",
+      "sourceUrl": "https://www.dgt.es/microdatos/doc-extra/2026/Guia_fenomenos_atmosfericos_adversos_WEB.pdf",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-viento-camion.png",
+      "imageDescription": "Turismo A circula paralelo a un camión en el carril izquierdo de una autovía; flechas horizontales de viento desde la derecha."
+    },
+    {
+      "id": "f007-t35-viento-03",
+      "topicId": 35,
+      "conceptId": "viento",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Al salir de un túnel con aviso de viento fuerte, ¿qué preparación es más segura?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Moderar la velocidad antes de salir y sujetar el volante con firmeza."
+        },
+        {
+          "id": "b",
+          "text": "Compensar por adelantado girando bruscamente hacia un lado."
+        },
+        {
+          "id": "c",
+          "text": "Esperar a sufrir la primera desviación para ajustar la velocidad."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Prepararse para ráfagas sin anticipar un giro exagerado reduce el riesgo de invadir otro carril.",
+      "sourceId": "meteo",
+      "sourceUrl": "https://www.dgt.es/microdatos/doc-extra/2026/Guia_fenomenos_atmosfericos_adversos_WEB.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t36-diferencias-01",
+      "topicId": 36,
+      "conceptId": "diferencias",
+      "format": "multipleSelect",
+      "difficulty": "basic",
+      "prompt": "Selecciona características comunes de autopistas y autovías.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Cruces regulados por semáforos en la calzada principal"
+        },
+        {
+          "id": "b",
+          "text": "Ausencia de cruces al mismo nivel"
+        },
+        {
+          "id": "c",
+          "text": "Accesos limitados"
+        },
+        {
+          "id": "d",
+          "text": "Calzadas diferenciadas por sentido"
+        },
+        {
+          "id": "e",
+          "text": "Peaje obligatorio"
+        }
+      ],
+      "answer": [
+        "b",
+        "c",
+        "d"
+      ],
+      "examStyle": false,
+      "explanation": "Ambas vías están diseñadas para circulación de alta capacidad con separación de sentidos y accesos controlados.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t36-diferencias-02",
+      "topicId": 36,
+      "conceptId": "diferencias",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Una autopista no cobra peaje. ¿Deja por ello de ser una autopista?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, el cobro no determina la categoría de la vía."
+        },
+        {
+          "id": "b",
+          "text": "Sí, salvo si tiene tres carriles por sentido."
+        },
+        {
+          "id": "c",
+          "text": "Sí, toda vía gratuita es autovía."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La clasificación depende de las características de la vía, no del cobro.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t36-diferencias-03",
+      "topicId": 36,
+      "conceptId": "diferencias",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Una persona de 20 años circula en bicicleta por el arcén de una autovía donde no está prohibida su entrada. ¿Puede hacer lo mismo en una autopista?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, la excepción para bicicletas se limita a autovías."
+        },
+        {
+          "id": "b",
+          "text": "Sí, ambos tipos admiten bicicletas por el arcén."
+        },
+        {
+          "id": "c",
+          "text": "Sí, cuando no se cobra peaje."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "El RGC prohíbe bicicletas en autopistas; en autovías admite la excepción para ciclistas mayores de 14 años si no está prohibido.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t36-carriles-01",
+      "topicId": 36,
+      "conceptId": "carriles",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Cuál es el carril de circulación habitual de un turismo en una autovía fuera de poblado?",
+      "items": [
+        {
+          "id": "a",
+          "text": "El situado más a la derecha."
+        },
+        {
+          "id": "b",
+          "text": "Cualquiera, sin atender al tráfico."
+        },
+        {
+          "id": "c",
+          "text": "El central si hay tres carriles."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "Se utiliza normalmente el carril derecho, pudiendo usar los restantes cuando las circunstancias lo aconsejen conforme a la norma.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t36-carriles-02",
+      "topicId": 36,
+      "conceptId": "carriles",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En una autopista sin límite específico, ¿cuál es la velocidad mínima genérica de un turismo en condiciones normales?",
+      "items": [
+        {
+          "id": "a",
+          "text": "80 km/h."
+        },
+        {
+          "id": "b",
+          "text": "60 km/h."
+        },
+        {
+          "id": "c",
+          "text": "50 km/h."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La mínima general en autopista y autovía es 60 km/h, salvo las circunstancias o excepciones previstas.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t36-carriles-03",
+      "topicId": 36,
+      "conceptId": "carriles",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "En la imagen, A acaba de adelantar a B y tiene la derecha libre durante un tramo amplio. ¿Qué debe hacer?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Mantenerse en el izquierdo si circula a 120 km/h."
+        },
+        {
+          "id": "b",
+          "text": "Permanecer en el izquierdo hasta que alguien solicite paso."
+        },
+        {
+          "id": "c",
+          "text": "Volver al carril derecho cuando pueda hacerlo con seguridad."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La velocidad máxima no autoriza a ocupar permanentemente un carril distinto del derecho.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-autovia-retorno-derecha.png",
+      "imageDescription": "Autovía de dos carriles, A circula por el izquierdo tras adelantar a B, situado bastante más atrás a la derecha; el carril derecho está despejado por delante."
+    },
+    {
+      "id": "f007-t36-entrada-salida-01",
+      "topicId": 36,
+      "conceptId": "entrada-salida",
+      "format": "ordering",
+      "difficulty": "basic",
+      "prompt": "Ordena las acciones para utilizar una salida de autovía.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Adaptar la velocidad en el carril de salida"
+        },
+        {
+          "id": "b",
+          "text": "Señalizar la maniobra y entrar en el carril de deceleración"
+        },
+        {
+          "id": "c",
+          "text": "Situarse con antelación en el carril más próximo a la salida"
+        }
+      ],
+      "answer": [
+        "c",
+        "b",
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "La salida se prepara anticipadamente, sin frenar innecesariamente en el carril principal.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t36-entrada-salida-02",
+      "topicId": 36,
+      "conceptId": "entrada-salida",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Al final del carril de aceleración no hay un hueco seguro para incorporarte. ¿Quién debe ceder el paso?",
+      "items": [
+        {
+          "id": "a",
+          "text": "El que circule a mayor velocidad."
+        },
+        {
+          "id": "b",
+          "text": "El vehículo que pretende incorporarse."
+        },
+        {
+          "id": "c",
+          "text": "El que ya circula por la autovía."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "El conductor que se incorpora debe ceder el paso, sin perjuicio de facilitar la maniobra cuando sea posible.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t36-entrada-salida-03",
+      "topicId": 36,
+      "conceptId": "entrada-salida",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Se te pasa la salida y ya has rebasado la zona de separación. ¿Cómo puedes corregir el itinerario?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Cruzar hacia el carril de salida por la zona rayada."
+        },
+        {
+          "id": "b",
+          "text": "Retroceder lentamente por el arcén."
+        },
+        {
+          "id": "c",
+          "text": "Continuar hasta la siguiente salida."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "No se permite retroceder en autopista o autovía por haber perdido una salida.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t36-corredor-01",
+      "topicId": 36,
+      "conceptId": "corredor",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Entre qué carriles se deja el paso de emergencia en una autopista con dos carriles por sentido cuando hay retención y se circula a paso de peatón?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sobre el carril izquierdo completo."
+        },
+        {
+          "id": "b",
+          "text": "Entre ambos carriles."
+        },
+        {
+          "id": "c",
+          "text": "Por el arcén derecho necesariamente."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "En una calzada de dos carriles se forma un espacio libre entre ellos.",
+      "sourceId": "reforma",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t36-corredor-02",
+      "topicId": 36,
+      "conceptId": "corredor",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "La imagen muestra una autovía con tres carriles detenidos y A situado en el central. ¿Hacia qué lado debe orillarse A para formar el carril de emergencia?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Hacia la izquierda."
+        },
+        {
+          "id": "b",
+          "text": "Debe mantenerse centrado mientras no vea una ambulancia."
+        },
+        {
+          "id": "c",
+          "text": "Hacia la derecha."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "En tres o más carriles solo el situado más a la izquierda se orilla hacia la izquierda; los demás hacia la derecha.",
+      "sourceId": "reforma",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-retencion-tres-carriles.png",
+      "imageDescription": "Tres carriles de igual sentido ocupados por filas de vehículos detenidos; A está en el carril central."
+    },
+    {
+      "id": "f007-t36-corredor-03",
+      "topicId": 36,
+      "conceptId": "corredor",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "La nieve dificulta la circulación en una autovía de tres carriles por sentido. ¿Qué conducta establece la regulación específica?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Circular exclusivamente por el izquierdo para evitar acumulaciones de nieve."
+        },
+        {
+          "id": "b",
+          "text": "Adelantar por el izquierdo si se llevan cadenas."
+        },
+        {
+          "id": "c",
+          "text": "No adelantar; dejar libre el carril izquierdo y circular por la derecha o el contiguo."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La norma reserva los carriles de la izquierda para mantener el acceso de servicios de emergencia y conservación.",
+      "sourceId": "reforma",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t36-motos-01",
+      "topicId": 36,
+      "conceptId": "motos",
+      "format": "multipleSelect",
+      "difficulty": "basic",
+      "prompt": "¿Qué requisitos permiten a una motocicleta usar el arcén por congestión conforme a la regulación vigente?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Circular en columna de a uno"
+        },
+        {
+          "id": "b",
+          "text": "Velocidad máxima de 30 km/h"
+        },
+        {
+          "id": "c",
+          "text": "Tráfico de los carriles detenido"
+        },
+        {
+          "id": "d",
+          "text": "Utilizarlo siempre que haya tráfico denso"
+        },
+        {
+          "id": "e",
+          "text": "Tramo expresamente habilitado y señalizado"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c",
+        "e"
+      ],
+      "examStyle": false,
+      "explanation": "Es una autorización condicionada, no un permiso general para circular por cualquier arcén.",
+      "sourceId": "reforma",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t36-motos-02",
+      "topicId": 36,
+      "conceptId": "motos",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En un tramo señalizado para el uso del arcén por motocicletas, el tráfico circula lentamente pero no está detenido. ¿Puede utilizarlo por congestión?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, la habilitación exige que los carriles estén detenidos."
+        },
+        {
+          "id": "b",
+          "text": "Sí, mientras no supere 30 km/h."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si circula en columna de a uno."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "El límite de velocidad y la circulación en fila no sustituyen el requisito de congestión con carriles detenidos.",
+      "sourceId": "reforma",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t36-motos-03",
+      "topicId": 36,
+      "conceptId": "motos",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Una motocicleta circula por un arcén habilitado durante una retención y encuentra un usuario obligado a circular por él. ¿Qué debe hacer?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Exigirle que entre en la calzada para dejar espacio."
+        },
+        {
+          "id": "b",
+          "text": "No ponerle en riesgo y abandonar el arcén si es preciso."
+        },
+        {
+          "id": "c",
+          "text": "Adelantarlo siempre por el propio arcén sin reducir la velocidad."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La autorización para motocicletas no prevalece sobre la seguridad de los usuarios obligados a circular por el arcén.",
+      "sourceId": "reforma",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t36-averia-01",
+      "topicId": 36,
+      "conceptId": "averia",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "Si una emergencia obliga a circular a velocidad anormalmente reducida por autovía y el vehículo puede continuar con seguridad, ¿qué procede?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Seguir hasta la salida inicialmente prevista."
+        },
+        {
+          "id": "b",
+          "text": "Abandonar la vía por la primera salida posible."
+        },
+        {
+          "id": "c",
+          "text": "Parar en medio del carril para informar al resto."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "Se debe salir por la primera salida cuando una emergencia obliga a circular anormalmente despacio.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t36-averia-02",
+      "topicId": 36,
+      "conceptId": "averia",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "El turismo queda averiado en una autovía y existe una zona segura fuera de la plataforma, accesible sin exposición al tráfico. ¿Qué deben hacer sus ocupantes?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Esperar en el arcén junto al coche."
+        },
+        {
+          "id": "b",
+          "text": "Cruzar los carriles para llegar a la mediana."
+        },
+        {
+          "id": "c",
+          "text": "Salir por el lado contrario al flujo de tráfico y refugiarse fuera de la plataforma."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "Hay que utilizar un refugio seguro sin caminar ni permanecer por carriles o arcenes.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t36-averia-03",
+      "topicId": 36,
+      "conceptId": "averia",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Una avería impide continuar y no es posible salir del turismo sin exponerse al tráfico. ¿Qué conducta deben adoptar los ocupantes?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Salir siempre al arcén porque está prohibido esperar dentro."
+        },
+        {
+          "id": "b",
+          "text": "Permanecer dentro con el cinturón abrochado y pedir asistencia, señalizando de forma segura."
+        },
+        {
+          "id": "c",
+          "text": "Permanecer dentro con los cinturones desabrochados para salir rápidamente."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Si no se puede abandonar el vehículo con seguridad, el RGC dispone que permanezcan en el habitáculo con el cinturón abrochado.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t36-distancia-01",
+      "topicId": 36,
+      "conceptId": "distancia",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona estos supuestos de distancia de seguridad en un túnel sin intención de adelantar.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Turismo de MMA inferior a 3.500 kg"
+        },
+        {
+          "id": "b",
+          "text": "Camión de MMA superior a 3.500 kg"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "100 m o 4 s"
+        },
+        {
+          "id": "b",
+          "text": "150 m o 6 s"
+        }
+      ],
+      "answer": {
+        "a": "a",
+        "b": "b"
+      },
+      "examStyle": false,
+      "explanation": "El RGC establece dos referencias mínimas según la MMA del vehículo.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t36-distancia-02",
+      "topicId": 36,
+      "conceptId": "distancia",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En un túnel de doble sentido hay un solo carril para tu sentido. ¿Puedes adelantar invadiendo el sentido contrario si se ve lejos?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, está prohibido en este supuesto."
+        },
+        {
+          "id": "b",
+          "text": "Sí, si llevas las luces de carretera."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si la línea central es discontinua."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "El adelantamiento en túneles de doble sentido solo se admite si hay más de un carril para el propio sentido y no se invade el contrario.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t36-distancia-03",
+      "topicId": 36,
+      "conceptId": "distancia",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "En un túnel, un vehículo de 4.000 kg de MMA no pretende adelantar. ¿Qué separación mínima específica establece el reglamento?",
+      "items": [
+        {
+          "id": "a",
+          "text": "100 metros o cuatro segundos."
+        },
+        {
+          "id": "b",
+          "text": "150 metros o seis segundos."
+        },
+        {
+          "id": "c",
+          "text": "50 metros o dos segundos."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Por superar 3.500 kg de MMA se aplica la referencia específica mayor.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t37-triada-01",
+      "topicId": 37,
+      "conceptId": "triada",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona cada factor de riesgo con su categoría principal.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Neumáticos desgastados"
+        },
+        {
+          "id": "b",
+          "text": "Firme con hielo"
+        },
+        {
+          "id": "c",
+          "text": "Conductor distraído"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "Factor vehículo"
+        },
+        {
+          "id": "b",
+          "text": "Factor humano"
+        },
+        {
+          "id": "c",
+          "text": "Factor vía y entorno"
+        }
+      ],
+      "answer": {
+        "a": "a",
+        "b": "c",
+        "c": "b"
+      },
+      "examStyle": false,
+      "explanation": "Los tres factores pueden concurrir y aumentar el riesgo de siniestro.",
+      "sourceId": "siniestro",
+      "sourceUrl": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/dgt-en-cifras/publicaciones/informes_siniestralidad/INF_TEMA_3_El-factor-vehiculo-en-la-siniestralidad.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t37-triada-02",
+      "topicId": 37,
+      "conceptId": "triada",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un conductor atento circula con neumáticos muy desgastados y llueve. ¿Qué factores aumentan el riesgo en este ejemplo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "El vehículo y el entorno de la vía."
+        },
+        {
+          "id": "b",
+          "text": "Solo el estado de la vía, ya que el neumático no influye sobre mojado."
+        },
+        {
+          "id": "c",
+          "text": "Solo el factor humano porque conduce una persona."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La adherencia depende tanto del estado de los neumáticos como de las condiciones del firme.",
+      "sourceId": "siniestro",
+      "sourceUrl": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/dgt-en-cifras/publicaciones/informes_siniestralidad/INF_TEMA_3_El-factor-vehiculo-en-la-siniestralidad.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t37-triada-03",
+      "topicId": 37,
+      "conceptId": "triada",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un turismo en buen estado se sale de la vía cuando su conductor fatigado toma una curva mojada a velocidad inadecuada. ¿Cómo conviene analizar el siniestro?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Como circunstancia inevitable, explicada exclusivamente por la lluvia."
+        },
+        {
+          "id": "b",
+          "text": "Como interacción de factores humanos y de la vía, sin descartar otros tras investigar."
+        },
+        {
+          "id": "c",
+          "text": "Como fallo mecánico demostrado por la salida de vía."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La prevención requiere identificar factores concurrentes, sin atribuir automáticamente una sola causa.",
+      "sourceId": "siniestro",
+      "sourceUrl": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/dgt-en-cifras/publicaciones/informes_siniestralidad/INF_TEMA_3_El-factor-vehiculo-en-la-siniestralidad.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t37-tipos-01",
+      "topicId": 37,
+      "conceptId": "tipos",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona cada siniestro con su descripción.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Atropello"
+        },
+        {
+          "id": "b",
+          "text": "Salida de vía"
+        },
+        {
+          "id": "c",
+          "text": "Colisión frontal"
+        },
+        {
+          "id": "d",
+          "text": "Colisión por alcance"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "El vehículo abandona la calzada"
+        },
+        {
+          "id": "b",
+          "text": "Impacto contra la parte trasera del vehículo precedente"
+        },
+        {
+          "id": "c",
+          "text": "Impacto de un vehículo contra un peatón"
+        },
+        {
+          "id": "d",
+          "text": "Impacto entre vehículos que circulan en sentidos opuestos"
+        }
+      ],
+      "answer": {
+        "a": "c",
+        "b": "a",
+        "c": "d",
+        "d": "b"
+      },
+      "examStyle": false,
+      "explanation": "Las categorías describen cómo ocurre el siniestro y pueden combinarse.",
+      "sourceId": "siniestro",
+      "sourceUrl": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/dgt-en-cifras/publicaciones/informes_siniestralidad/INF_TEMA_3_El-factor-vehiculo-en-la-siniestralidad.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t37-tipos-02",
+      "topicId": 37,
+      "conceptId": "tipos",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "¿Qué tipo de colisión representa la imagen?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Por alcance."
+        },
+        {
+          "id": "b",
+          "text": "Lateral por cruce de trayectorias."
+        },
+        {
+          "id": "c",
+          "text": "Frontal entre sentidos opuestos."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "El choque contra la parte trasera del vehículo precedente es una colisión por alcance.",
+      "sourceId": "siniestro",
+      "sourceUrl": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/dgt-en-cifras/publicaciones/informes_siniestralidad/INF_TEMA_3_El-factor-vehiculo-en-la-siniestralidad.pdf",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-colision-alcance.png",
+      "imageDescription": "Dos turismos orientados en el mismo sentido, con la parte delantera de A en contacto con la parte trasera de B."
+    },
+    {
+      "id": "f007-t37-tipos-03",
+      "topicId": 37,
+      "conceptId": "tipos",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un turismo pierde el control y sale de la calzada antes de volcar, sin chocar con otro vehículo. ¿Puede ser un siniestro vial?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Solo si se produce un atropello a continuación."
+        },
+        {
+          "id": "b",
+          "text": "Sí, aunque no intervenga un segundo vehículo."
+        },
+        {
+          "id": "c",
+          "text": "No, debe existir al menos una colisión entre dos vehículos."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Las salidas de vía y los vuelcos son siniestros aunque no haya otro vehículo implicado.",
+      "sourceId": "siniestro",
+      "sourceUrl": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/dgt-en-cifras/publicaciones/informes_siniestralidad/INF_TEMA_3_El-factor-vehiculo-en-la-siniestralidad.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t37-detencion-01",
+      "topicId": 37,
+      "conceptId": "detencion",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué dos distancias componen la distancia total de detención?",
+      "items": [
+        {
+          "id": "a",
+          "text": "La de seguridad y la de adelantamiento."
+        },
+        {
+          "id": "b",
+          "text": "La de reacción y la de frenado."
+        },
+        {
+          "id": "c",
+          "text": "La de frenado y la de visibilidad."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "La distancia de detención incluye lo que recorremos antes de empezar a frenar y durante la frenada.",
+      "sourceId": "siniestro",
+      "sourceUrl": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/dgt-en-cifras/publicaciones/informes_siniestralidad/INF_TEMA_3_El-factor-vehiculo-en-la-siniestralidad.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t37-detencion-02",
+      "topicId": 37,
+      "conceptId": "detencion",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En la imagen, se recorre el tramo A-B antes de pisar el freno y el B-C durante la frenada. Si A-B mide 18 m y B-C 32 m, ¿cuál es la distancia de detención?",
+      "items": [
+        {
+          "id": "a",
+          "text": "50 metros."
+        },
+        {
+          "id": "b",
+          "text": "18 metros."
+        },
+        {
+          "id": "c",
+          "text": "32 metros."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Hay que sumar los dos tramos: 18 + 32 = 50 metros.",
+      "sourceId": "siniestro",
+      "sourceUrl": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/dgt-en-cifras/publicaciones/informes_siniestralidad/INF_TEMA_3_El-factor-vehiculo-en-la-siniestralidad.pdf",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-t37-detencion-calculo.png",
+      "imageDescription": "Tres puntos A, B y C sobre un carril recto; A-B tiene 18 m de longitud y B-C 32 m; tres siluetas del mismo turismo muestran su recorrido."
+    },
+    {
+      "id": "f007-t37-detencion-03",
+      "topicId": 37,
+      "conceptId": "detencion",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Si duplicas la velocidad y mantienes el mismo tiempo de reacción y la misma deceleración durante la frenada, ¿cómo varían las distancias?",
+      "items": [
+        {
+          "id": "a",
+          "text": "La de reacción permanece constante y la de frenado se duplica."
+        },
+        {
+          "id": "b",
+          "text": "Ambas se duplican."
+        },
+        {
+          "id": "c",
+          "text": "La de reacción se duplica y la de frenado se cuadruplica."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "Con tiempo de reacción fijo, la primera varía linealmente con la velocidad; con deceleración fija, la segunda depende de su cuadrado.",
+      "sourceId": "siniestro",
+      "sourceUrl": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/dgt-en-cifras/publicaciones/informes_siniestralidad/INF_TEMA_3_El-factor-vehiculo-en-la-siniestralidad.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t37-prevencion-01",
+      "topicId": 37,
+      "conceptId": "prevencion",
+      "format": "multipleSelect",
+      "difficulty": "basic",
+      "prompt": "Selecciona medidas de conducción defensiva.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Adaptar la velocidad a la visibilidad"
+        },
+        {
+          "id": "b",
+          "text": "Mantener una separación suficiente"
+        },
+        {
+          "id": "c",
+          "text": "Confiar siempre en que el otro cederá el paso"
+        },
+        {
+          "id": "d",
+          "text": "Reducir la separación para evitar incorporaciones"
+        },
+        {
+          "id": "e",
+          "text": "Prever errores de otros usuarios"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "e"
+      ],
+      "examStyle": false,
+      "explanation": "Anticipar peligros y disponer de margen permite reaccionar de forma segura.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t37-prevencion-02",
+      "topicId": 37,
+      "conceptId": "prevencion",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Tienes prioridad en una intersección, pero otro turismo se aproxima muy deprisa sin dar muestras de detenerse. ¿Qué debes hacer?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Mantener la velocidad porque la prioridad elimina el riesgo."
+        },
+        {
+          "id": "b",
+          "text": "Prever su posible error y reducir la velocidad, deteniéndote si fuera necesario."
+        },
+        {
+          "id": "c",
+          "text": "Acelerar para cruzar antes."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La prioridad no evita una colisión; las reglas de prevención exigen adaptar la conducción al peligro.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t37-prevencion-03",
+      "topicId": 37,
+      "conceptId": "prevencion",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "El límite de una vía es 90 km/h, pero hay mala visibilidad, lluvia y tráfico denso. ¿Qué conducta es defensiva?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Elegir una velocidad inferior si hace falta y aumentar la separación."
+        },
+        {
+          "id": "b",
+          "text": "Mantener 90 km/h si conoces bien la carretera."
+        },
+        {
+          "id": "c",
+          "text": "Disminuir la separación para seguir las luces del precedente."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La máxima legal no es una velocidad objetivo y las condiciones adversas requieren márgenes mayores.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t38-orden-01",
+      "topicId": 38,
+      "conceptId": "orden",
+      "format": "ordering",
+      "difficulty": "basic",
+      "prompt": "Ordena las etapas generales de la conducta PAS.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Proteger el entorno sin exponerse"
+        },
+        {
+          "id": "b",
+          "text": "Avisar a emergencias"
+        },
+        {
+          "id": "c",
+          "text": "Socorrer con seguridad y según sus indicaciones"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "Primero se evita agravar el incidente, después se alerta a los servicios de emergencia y se ayuda a las víctimas.",
+      "sourceId": "pas",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/viaja-seguro/consejos-extranjeros/en-caso-de-emergencia/index.html",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t38-orden-02",
+      "topicId": 38,
+      "conceptId": "orden",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Llamas al 112 tras un accidente de tráfico. ¿Qué datos resultan especialmente útiles?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Localización, sentido de marcha, vehículos y heridos, estado y peligros presentes."
+        },
+        {
+          "id": "b",
+          "text": "Solo el nombre de la aseguradora de cada implicado."
+        },
+        {
+          "id": "c",
+          "text": "Únicamente la matrícula de tu vehículo."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Una descripción precisa permite movilizar los medios adecuados y encontrar el lugar.",
+      "sourceId": "pas",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/viaja-seguro/consejos-extranjeros/en-caso-de-emergencia/index.html",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t38-orden-03",
+      "topicId": 38,
+      "conceptId": "orden",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Presencias un accidente pero el tráfico sigue pasando junto al vehículo siniestrado y no hay acceso seguro a los heridos. ¿Qué debes priorizar?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Esperar a que llegue otra persona sin pedir ayuda."
+        },
+        {
+          "id": "b",
+          "text": "Ponerte a salvo, alertar al 112 del peligro y seguir sus instrucciones."
+        },
+        {
+          "id": "c",
+          "text": "Correr por la calzada para evaluar primero las lesiones."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "No se debe crear una nueva víctima; activar los servicios de emergencia es una forma de prestar auxilio.",
+      "sourceId": "pas",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/viaja-seguro/consejos-extranjeros/en-caso-de-emergencia/index.html",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t38-baliza-01",
+      "topicId": 38,
+      "conceptId": "baliza",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué dispositivo de preseñalización es reglamentario en 2026 para un turismo matriculado en España obligado a llevarlo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Una V16 sin conectividad adquirida antes de 2026."
+        },
+        {
+          "id": "b",
+          "text": "Dos triángulos de emergencia como único dispositivo."
+        },
+        {
+          "id": "c",
+          "text": "Baliza V16 conectada y certificada."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "Desde enero de 2026 se exige la V16 conectada certificada en los vehículos españoles obligados.",
+      "sourceId": "v16",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/tecnologia-e-innovacion-en-carretera/Dispositivos-de-presenalizacion-V16/",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t38-baliza-02",
+      "topicId": 38,
+      "conceptId": "baliza",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "El turismo de la imagen se ha averiado. Si puede hacerlo sin exponerse, ¿dónde debe colocar el conductor la baliza V16?",
+      "items": [
+        {
+          "id": "a",
+          "text": "En la parte más alta posible del vehículo."
+        },
+        {
+          "id": "b",
+          "text": "En el asfalto a unos metros por detrás del vehículo."
+        },
+        {
+          "id": "c",
+          "text": "En el interior junto a los pedales."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La V16 permite advertir de la inmovilización sin caminar por la vía.",
+      "sourceId": "v16",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/tecnologia-e-innovacion-en-carretera/Dispositivos-de-presenalizacion-V16/",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-turismo-inmovilizado.png",
+      "imageDescription": "Turismo detenido en el arcén derecho de una autovía, con tráfico circulando por los carriles de la izquierda."
+    },
+    {
+      "id": "f007-t38-baliza-03",
+      "topicId": 38,
+      "conceptId": "baliza",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Tras un siniestro con heridos, activas correctamente la baliza V16 conectada. ¿Es suficiente para solicitar asistencia sanitaria?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, si está homologada y su batería está cargada."
+        },
+        {
+          "id": "b",
+          "text": "Sí, la baliza comunica automáticamente el estado de cada herido."
+        },
+        {
+          "id": "c",
+          "text": "No, debes avisar también al 112."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La baliza comunica la localización de la incidencia para señalización, pero no sustituye la llamada al servicio de emergencia.",
+      "sourceId": "v16",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/tecnologia-e-innovacion-en-carretera/Dispositivos-de-presenalizacion-V16/",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t38-obligaciones-01",
+      "topicId": 38,
+      "conceptId": "obligaciones",
+      "format": "multipleSelect",
+      "difficulty": "basic",
+      "prompt": "Selecciona deberes de los usuarios implicados en un accidente.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Auxiliar o solicitar auxilio cuando haya víctimas"
+        },
+        {
+          "id": "b",
+          "text": "Facilitar los datos requeridos y colaborar"
+        },
+        {
+          "id": "c",
+          "text": "Detenerse sin crear peligro"
+        },
+        {
+          "id": "d",
+          "text": "Retirarse sin identificarse si no se consideran responsables"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "La obligación de auxilio y colaboración no depende de quién haya causado el accidente.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t38-obligaciones-02",
+      "topicId": 38,
+      "conceptId": "obligaciones",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Hay heridos en una colisión y un implicado quiere alterar las huellas antes de la llegada de los agentes. ¿Es correcto hacerlo para facilitar su reclamación al seguro?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, deben preservarse salvo cuando haya que proteger a personas o restablecer la seguridad."
+        },
+        {
+          "id": "b",
+          "text": "Sí, si hace fotografías primero."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si los vehículos implicados tienen seguro."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Con víctimas, no se deben alterar elementos relevantes salvo las excepciones de seguridad previstas.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t38-obligaciones-03",
+      "topicId": 38,
+      "conceptId": "obligaciones",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Golpeas un turismo estacionado sin que haya heridos y su propietario no está presente. ¿Basta con irte porque no has dañado a ninguna persona?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, si el importe del daño parece pequeño."
+        },
+        {
+          "id": "b",
+          "text": "No, debes tomar medidas para facilitar cuanto antes tus datos al afectado."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si puedes localizar su matrícula más tarde."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Los daños materiales también generan obligaciones de identificación, directamente o mediante agentes cuando proceda.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t38-valorar-01",
+      "topicId": 38,
+      "conceptId": "valorar",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué debes comprobar inicialmente en una víctima en una zona segura?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Si responde y si respira normalmente."
+        },
+        {
+          "id": "b",
+          "text": "Si puede ponerse de pie sin ayuda."
+        },
+        {
+          "id": "c",
+          "text": "Si recuerda la matrícula del vehículo."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "La respuesta y la respiración permiten detectar una posible emergencia vital.",
+      "sourceId": "rcp",
+      "sourceUrl": "https://www.comunidad.madrid/noticias/2025/10/16/summa-112-comunidad-madrid-recuerda-importancia-reconocimiento-precoz-paro-cardiaco-reanimacion",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t38-valorar-02",
+      "topicId": 38,
+      "conceptId": "valorar",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Una víctima adulta está inconsciente y no respira normalmente. ¿Qué actuación es apropiada?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Avisar al 112, pedir un DEA si hay disponible e iniciar RCP siguiendo las instrucciones del operador."
+        },
+        {
+          "id": "b",
+          "text": "Darle agua antes de llamar a emergencias."
+        },
+        {
+          "id": "c",
+          "text": "Esperar sin intervenir hasta que recupere la conciencia."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La detección precoz y las compresiones guiadas por emergencias son prioritarias ante una posible parada cardiorrespiratoria.",
+      "sourceId": "rcp",
+      "sourceUrl": "https://www.comunidad.madrid/noticias/2025/10/16/summa-112-comunidad-madrid-recuerda-importancia-reconocimiento-precoz-paro-cardiaco-reanimacion",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t38-valorar-03",
+      "topicId": 38,
+      "conceptId": "valorar",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Una víctima adulta no responde y presenta únicamente jadeos aislados e irregulares. ¿Deben considerarse una respiración normal?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, por lo que no es necesario alertar al 112 hasta que cesen."
+        },
+        {
+          "id": "b",
+          "text": "No, avisa al 112 y sigue sus instrucciones de reanimación."
+        },
+        {
+          "id": "c",
+          "text": "Sí, siempre que se observe algún movimiento del tórax."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Los jadeos agónicos pueden aparecer en una parada cardiorrespiratoria y no constituyen respiración normal.",
+      "sourceId": "rcp",
+      "sourceUrl": "https://www.comunidad.madrid/noticias/2025/10/16/summa-112-comunidad-madrid-recuerda-importancia-reconocimiento-precoz-paro-cardiaco-reanimacion",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t38-heridas-01",
+      "topicId": 38,
+      "conceptId": "heridas",
+      "format": "multipleSelect",
+      "difficulty": "basic",
+      "prompt": "Selecciona las actuaciones generalmente adecuadas ante una víctima de tráfico consciente y herida.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Protegerla del frío o calor"
+        },
+        {
+          "id": "b",
+          "text": "Tranquilizarla"
+        },
+        {
+          "id": "c",
+          "text": "Darle comida o bebida"
+        },
+        {
+          "id": "d",
+          "text": "Manipular una posible fractura"
+        },
+        {
+          "id": "e",
+          "text": "Vigilar su estado y seguir al 112"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "e"
+      ],
+      "examStyle": false,
+      "explanation": "Ayudar sin agravar las lesiones y seguir las indicaciones profesionales es esencial.",
+      "sourceId": "victimas",
+      "sourceUrl": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/nuestros_servicios/victimas/WEB_GUIA_AYUDA_AFECTADOS_SINIESTROS.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t38-heridas-02",
+      "topicId": 38,
+      "conceptId": "heridas",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Una víctima presenta una herida con sangrado externo importante y no hay un objeto clavado. ¿Qué puede hacerse mientras llega ayuda, si es seguro?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Esperar sin comprimir aunque el sangrado sea abundante."
+        },
+        {
+          "id": "b",
+          "text": "Aplicar presión directa con un paño limpio y seguir las instrucciones del 112."
+        },
+        {
+          "id": "c",
+          "text": "Lavar repetidamente la herida en lugar de comprimirla."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La presión directa puede limitar un sangrado externo importante; sigue las indicaciones de los servicios de emergencia.",
+      "sourceId": "victimas",
+      "sourceUrl": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/nuestros_servicios/victimas/WEB_GUIA_AYUDA_AFECTADOS_SINIESTROS.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t38-heridas-03",
+      "topicId": 38,
+      "conceptId": "heridas",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un motorista herido está consciente, respira normalmente y no existe peligro inmediato en el lugar. ¿Debes quitarle el casco por comodidad?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, evita retirarlo y moverlo; sigue las instrucciones de emergencias."
+        },
+        {
+          "id": "b",
+          "text": "Sí, para comprobar si tiene un golpe visible en la cabeza."
+        },
+        {
+          "id": "c",
+          "text": "Sí, siempre que el motorista pueda hablar."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La retirada innecesaria del casco puede agravar lesiones; solo se justifica ante necesidad vital siguiendo indicaciones profesionales.",
+      "sourceId": "victimas",
+      "sourceUrl": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/nuestros_servicios/victimas/WEB_GUIA_AYUDA_AFECTADOS_SINIESTROS.pdf",
+      "reviewDate": "2026-12-30"
     }
   ]
 }
