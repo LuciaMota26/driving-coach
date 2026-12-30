@@ -35,7 +35,7 @@ void main() {
   });
 
   test('completed content batches cover every concept and difficulty', () {
-    const completedTopics = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11];
+    const completedTopics = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15];
     for (final topicId in completedTopics) {
       for (final section in resources.topics[topicId]!.sections) {
         for (final concept in section.concepts) {

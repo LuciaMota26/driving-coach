@@ -12222,6 +12222,2450 @@
       "sourceId": "senales",
       "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
       "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t12-colores-01",
+      "topicId": 12,
+      "conceptId": "colores",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Llegas a una intersección con el semáforo rojo situado al otro lado del cruce. Hay una línea de detención antes de la intersección. ¿Dónde debes parar?",
+      "items": [
+        {
+          "id": "a",
+          "text": "En el centro de la intersección, dejando libre la línea."
+        },
+        {
+          "id": "b",
+          "text": "Justo debajo del semáforo al otro lado de la intersección."
+        },
+        {
+          "id": "c",
+          "text": "Antes de la línea de detención, sin entrar en la intersección."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La ubicación del semáforo no permite entrar en el cruce con rojo; hay que respetar la línea anterior.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t12-intermitentes-01",
+      "topicId": 12,
+      "conceptId": "intermitentes",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "Ante un semáforo con dos luces rojas que parpadean alternativamente en un paso a nivel, ¿qué debes hacer?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No pasar mientras adviertan la prohibición temporal."
+        },
+        {
+          "id": "b",
+          "text": "Tratar las luces como un ceda el paso."
+        },
+        {
+          "id": "c",
+          "text": "Continuar tras comprobar que no ves un tren."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "Las luces rojas intermitentes prohíben temporalmente el paso; no basta con ceder.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t12-intermitentes-02",
+      "topicId": 12,
+      "conceptId": "intermitentes",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Con el semáforo de la imagen encendido, quieres girar a la derecha y el carril de destino está libre. ¿Qué puedes hacer?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Girar con precaución en esa dirección, cediendo a quienes corresponda."
+        },
+        {
+          "id": "b",
+          "text": "Esperar obligatoriamente hasta que desaparezca el rojo circular."
+        },
+        {
+          "id": "c",
+          "text": "Continuar recto porque se ha encendido una luz verde."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La flecha verde adicional autoriza únicamente el movimiento señalado, incluso con rojo circular, y no concede prioridad incondicional.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-rojo-flecha-derecha.png",
+      "imageDescription": "Semáforo circular con luz roja encendida y módulo adicional negro con flecha verde luminosa a la derecha."
+    },
+    {
+      "id": "f007-t12-intermitentes-03",
+      "topicId": 12,
+      "conceptId": "intermitentes",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un semáforo amarillo intermitente está situado junto a una señal STOP aplicable. La intersección está libre. ¿Es suficiente pasar despacio?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, siempre que no haya vehículos en la vía transversal."
+        },
+        {
+          "id": "b",
+          "text": "No, hay que detenerse completamente por el STOP y después ceder si procede."
+        },
+        {
+          "id": "c",
+          "text": "Sí, el amarillo intermitente anula cualquier señal vertical."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "El amarillo intermitente exige precaución y no elimina otras obligaciones de detenerse.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t12-intermitentes-04",
+      "topicId": 12,
+      "conceptId": "intermitentes",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Según la regla general vigente desde octubre de 2026, ¿puede coincidir una luz amarilla intermitente para vehículos con luz verde fija del semáforo peatonal del mismo paso?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, siempre que el límite urbano sea de 30 km/h."
+        },
+        {
+          "id": "b",
+          "text": "Sí, es la combinación ordinaria prevista para los pasos peatonales."
+        },
+        {
+          "id": "c",
+          "text": "No, como norma general no deben coincidir."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La reforma establece como regla general evitar esa coincidencia y que el amarillo intermitente para vehículos vaya precedido de rojo fijo.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t12-ocupacion-01",
+      "topicId": 12,
+      "conceptId": "ocupacion",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué indica un aspa roja en un semáforo cuadrado situado sobre un carril?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Que no se puede ocupar ese carril."
+        },
+        {
+          "id": "b",
+          "text": "Que se puede utilizar con precaución."
+        },
+        {
+          "id": "c",
+          "text": "Que el límite de velocidad de ese carril es 30 km/h."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "La aspa roja prohíbe ocupar el carril indicado; quienes estén en él deben abandonarlo cuanto antes de forma segura.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t12-ocupacion-02",
+      "topicId": 12,
+      "conceptId": "ocupacion",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Circulas por el carril cuyo semáforo se muestra en la imagen. ¿Qué debes hacer?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Incorporarte al carril que indica la flecha tan pronto como puedas hacerlo con seguridad."
+        },
+        {
+          "id": "b",
+          "text": "Continuar por tu carril hasta que aparezca una aspa roja."
+        },
+        {
+          "id": "c",
+          "text": "Detenerte de inmediato en ese carril."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La flecha oblicua blanca o amarilla advierte del cierre próximo e indica el carril hacia el que debes desplazarte.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-carril-flecha-oblicua.png",
+      "imageDescription": "Semáforo cuadrado de fondo negro con flecha amarilla oblicua apuntando hacia abajo y a la derecha."
+    },
+    {
+      "id": "f007-t12-ocupacion-03",
+      "topicId": 12,
+      "conceptId": "ocupacion",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Una flecha verde hacia abajo permite ocupar tu carril, pero al llegar al cruce hay una señal vertical de ceda el paso. ¿Sigues teniendo que ceder?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, cualquier luz verde prevalece sobre un ceda."
+        },
+        {
+          "id": "b",
+          "text": "Sí, la autorización de ocupar el carril no elimina las normas de prioridad."
+        },
+        {
+          "id": "c",
+          "text": "No, si la señal vertical está situada a la derecha del carril."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La luz verde de ocupación tiene una función distinta de la luz circular de paso; no anula el ceda.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t12-peatones-01",
+      "topicId": 12,
+      "conceptId": "peatones",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué indica al peatón la silueta roja fija de un semáforo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Que puede cruzar si no ve vehículos."
+        },
+        {
+          "id": "b",
+          "text": "Que debe cruzar antes de que cambie a verde."
+        },
+        {
+          "id": "c",
+          "text": "Que no debe comenzar a cruzar."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "La silueta roja impide iniciar el cruce.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t12-peatones-02",
+      "topicId": 12,
+      "conceptId": "peatones",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Estás atravesando correctamente una calzada y el semáforo peatonal verde empieza a parpadear. ¿Qué significa?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Que se ha iniciado otro periodo de verde completo."
+        },
+        {
+          "id": "b",
+          "text": "Que se está agotando el tiempo disponible para finalizar el cruce."
+        },
+        {
+          "id": "c",
+          "text": "Que debes detenerte en el centro de la calzada hasta que vuelva el verde fijo."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "El verde intermitente anuncia el final próximo del intervalo de paso; conviene terminar el cruce con seguridad.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t12-peatones-03",
+      "topicId": 12,
+      "conceptId": "peatones",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un semáforo verde tiene forma de bicicleta y el semáforo circular de tu carril de turismo está en rojo. ¿Puedes continuar en coche?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, si no hay ciclistas cruzando."
+        },
+        {
+          "id": "b",
+          "text": "No, la silueta de ciclo regula únicamente a sus destinatarios."
+        },
+        {
+          "id": "c",
+          "text": "Sí, porque las señales verdes siempre autorizan a todos los usuarios."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Los semáforos específicos de ciclos no autorizan la marcha de un turismo.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t12-transporte-01",
+      "topicId": 12,
+      "conceptId": "transporte",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona cada franja luminosa fija de un semáforo reservado con su indicación.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Oblicua"
+        },
+        {
+          "id": "b",
+          "text": "Vertical"
+        },
+        {
+          "id": "c",
+          "text": "Horizontal"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "Paso de frente"
+        },
+        {
+          "id": "b",
+          "text": "Giro hacia el lado señalado."
+        },
+        {
+          "id": "c",
+          "text": "Prohibición de paso"
+        }
+      ],
+      "answer": {
+        "a": "b",
+        "b": "a",
+        "c": "c"
+      },
+      "examStyle": false,
+      "explanation": "La orientación de la luz blanca determina la dirección autorizada o la detención.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t12-transporte-02",
+      "topicId": 12,
+      "conceptId": "transporte",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Conduces un vehículo autorizado en un carril reservado y el semáforo correspondiente muestra la franja blanca fija de la imagen. ¿Qué movimiento está permitido?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Girar únicamente a la derecha."
+        },
+        {
+          "id": "b",
+          "text": "Continuar de frente."
+        },
+        {
+          "id": "c",
+          "text": "Ninguno: debes detenerte."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La franja vertical fija permite avanzar de frente a los vehículos a los que se dirige el semáforo.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-sem-franja-vertical.png",
+      "imageDescription": "Luz circular oscura con franja vertical blanca iluminada."
+    },
+    {
+      "id": "f007-t12-transporte-03",
+      "topicId": 12,
+      "conceptId": "transporte",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "El semáforo reservado a un autobús de línea regular muestra una franja blanca oblicua que comienza a parpadear. ¿A qué luz ordinaria equivale?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Amarilla fija."
+        },
+        {
+          "id": "b",
+          "text": "Amarilla intermitente."
+        },
+        {
+          "id": "c",
+          "text": "Verde circular fija."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La franja vertical u oblicua intermitente exige la detención en las condiciones del amarillo fijo, salvo que no sea posible frenar con seguridad.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t13-lateral-01",
+      "topicId": 13,
+      "conceptId": "lateral",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En una autovía señalizas con el intermitente que quieres ocupar el carril contiguo, pero un vehículo ya circula por él. ¿Qué debes hacer?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Mantener el intermitente hasta obligar al otro conductor a frenar."
+        },
+        {
+          "id": "b",
+          "text": "Cambiar de carril porque el intermitente te otorga preferencia."
+        },
+        {
+          "id": "c",
+          "text": "Esperar hasta poder cambiar sin interferir con su trayectoria."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La señalización expresa la intención; el conductor que cambia de carril debe respetar al que ya lo ocupa.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t13-lateral-02",
+      "topicId": 13,
+      "conceptId": "lateral",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Has terminado un desplazamiento lateral y tu coche ya ha adoptado su nueva trayectoria. ¿Cuándo debes dejar de señalizarlo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "En cuanto se haya completado el desplazamiento."
+        },
+        {
+          "id": "b",
+          "text": "Al terminar todo el viaje si vas a hacer otra maniobra semejante."
+        },
+        {
+          "id": "c",
+          "text": "Después de recorrer al menos cien metros en el carril nuevo."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La advertencia luminosa corresponde al desplazamiento que se está efectuando y cesa una vez completado.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t13-brazo-01",
+      "topicId": 13,
+      "conceptId": "brazo",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona las señales realizadas con el brazo izquierdo y la maniobra.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Horizontal, palma hacia atrás"
+        },
+        {
+          "id": "b",
+          "text": "Horizontal, palma hacia abajo"
+        },
+        {
+          "id": "c",
+          "text": "Doblado hacia arriba, palma extendida"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "Desplazamiento a la derecha"
+        },
+        {
+          "id": "b",
+          "text": "Desplazamiento a la izquierda"
+        },
+        {
+          "id": "c",
+          "text": "Marcha atrás."
+        }
+      ],
+      "answer": {
+        "a": "c",
+        "b": "b",
+        "c": "a"
+      },
+      "examStyle": false,
+      "explanation": "La dirección de la mano y su posición permiten diferenciar las advertencias manuales.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t13-brazo-02",
+      "topicId": 13,
+      "conceptId": "brazo",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "El conductor que va delante extiende el brazo izquierdo en horizontal, con la palma hacia abajo. Su intermitente derecho está encendido. Si ves claramente ambas indicaciones, ¿cuál prevalece?",
+      "items": [
+        {
+          "id": "a",
+          "text": "La señal válida realizada con el brazo."
+        },
+        {
+          "id": "b",
+          "text": "El intermitente, siempre."
+        },
+        {
+          "id": "c",
+          "text": "Ninguna de ellas; ambas se anulan entre sí."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Una advertencia manual correctamente realizada y perceptible anula la óptica contradictoria.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t13-brazo-03",
+      "topicId": 13,
+      "conceptId": "brazo",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Tienes que reducir considerablemente la velocidad por una retención repentina. Si es posible advertirlo sin comprometer la seguridad, ¿qué señal reglamentaria puedes usar?",
+      "items": [
+        {
+          "id": "a",
+          "text": "El intermitente izquierdo, aunque sigas recto."
+        },
+        {
+          "id": "b",
+          "text": "El empleo reiterado de las luces de frenado."
+        },
+        {
+          "id": "c",
+          "text": "La luz de marcha atrás."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Una reducción considerable se advierte mediante las luces de frenado reiteradas o la señal manual prevista, si resulta posible.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t13-brazo-04",
+      "topicId": 13,
+      "conceptId": "brazo",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un VMP dispone de intermitentes eléctricos. Según la reforma de octubre de 2026, ¿puede su conductor sustituir siempre la indicación con el brazo por esos intermitentes?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, los intermitentes eximen siempre de usar el brazo."
+        },
+        {
+          "id": "b",
+          "text": "Sí, excepto si circula de noche."
+        },
+        {
+          "id": "c",
+          "text": "No, debe advertir las maniobras con el brazo, conforme a la señal reglamentaria."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El artículo 155 establece expresamente la obligación de avisar las maniobras con el brazo para los conductores de VMP.",
+      "sourceId": "reforma",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t13-emergencia-01",
+      "topicId": 13,
+      "conceptId": "emergencia",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué advierten normalmente las luces de emergencia?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Una intención de girar simultáneamente a ambos lados."
+        },
+        {
+          "id": "b",
+          "text": "Una autorización para detenerse en cualquier lugar."
+        },
+        {
+          "id": "c",
+          "text": "Una situación de peligro o inmovilización que se debe señalizar."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "Los cuatro intermitentes advierten de riesgo; no eliminan otras obligaciones.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t13-emergencia-02",
+      "topicId": 13,
+      "conceptId": "emergencia",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Detienes el turismo en doble fila para hacer una compra y enciendes las luces de emergencia. ¿Está permitido por el hecho de encenderlas?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, si vas a tardar poco."
+        },
+        {
+          "id": "b",
+          "text": "No, no convierten un estacionamiento prohibido en permitido."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si los demás vehículos pueden rodearte."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La señalización de emergencia no autoriza a incumplir las normas de parada y estacionamiento.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t13-emergencia-03",
+      "topicId": 13,
+      "conceptId": "emergencia",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Tu turismo queda inmovilizado por avería en una autovía durante el día. Dispone de luces de emergencia y una V-16 conectada certificada. ¿Basta con encender los cuatro intermitentes?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, si el vehículo es de color claro."
+        },
+        {
+          "id": "b",
+          "text": "No, también debes utilizar el dispositivo reglamentario de preseñalización en las condiciones aplicables."
+        },
+        {
+          "id": "c",
+          "text": "Sí, la baliza solo es necesaria entre la puesta y salida del sol."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La señal de emergencia y el dispositivo V-16 cumplen funciones complementarias; uno no sustituye al otro.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t13-destellos-01",
+      "topicId": 13,
+      "conceptId": "destellos",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Cómo deben realizarse las advertencias ópticas mediante destellos?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Alternando las luces durante varios minutos."
+        },
+        {
+          "id": "b",
+          "text": "Manteniendo las luces largas fijas hasta que el otro conductor responda."
+        },
+        {
+          "id": "c",
+          "text": "En intervalos muy cortos y evitando deslumbrar."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "El reglamento permite destellos breves para advertir, no para deslumbrar ni presionar.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t13-destellos-02",
+      "topicId": 13,
+      "conceptId": "destellos",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Vas a adelantar fuera de poblado y quieres advertir de tu intención al vehículo precedente. ¿Puedes hacerlo con destellos breves sin deslumbrar?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, únicamente se permite tocar el claxon."
+        },
+        {
+          "id": "b",
+          "text": "No, los destellos solo se autorizan de noche."
+        },
+        {
+          "id": "c",
+          "text": "Sí, pueden sustituir la advertencia acústica prevista."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La advertencia óptica se admite para las finalidades autorizadas de advertencia acústica.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t13-destellos-03",
+      "topicId": 13,
+      "conceptId": "destellos",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un conductor te hace destellos repetidos para que le cedas el carril aunque no existe situación de peligro ni finalidad reglamentaria de advertencia. ¿Le conceden preferencia?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, los destellos no alteran las reglas de prioridad y no deben utilizarse para exigir paso."
+        },
+        {
+          "id": "b",
+          "text": "Sí, siempre que utilice las luces de cruce y no las largas."
+        },
+        {
+          "id": "c",
+          "text": "Sí, los avisos luminosos tienen prioridad sobre la señalización."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La finalidad de avisar no atribuye derechos de paso ni legitima el uso inadecuado de las luces.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t13-claxon-01",
+      "topicId": 13,
+      "conceptId": "claxon",
+      "format": "multipleSelect",
+      "difficulty": "basic",
+      "prompt": "Selecciona los supuestos en los que un conductor de vehículo no prioritario puede realizar una advertencia acústica.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Fuera de poblado, para advertir que pretende adelantar"
+        },
+        {
+          "id": "b",
+          "text": "Para que avance más deprisa el coche de delante."
+        },
+        {
+          "id": "c",
+          "text": "Para advertir su presencia en un servicio urgente excepcional conforme al reglamento"
+        },
+        {
+          "id": "d",
+          "text": "Para evitar un posible accidente"
+        }
+      ],
+      "answer": [
+        "a",
+        "c",
+        "d"
+      ],
+      "examStyle": false,
+      "explanation": "El claxon está reservado a fines de seguridad y otros supuestos reglados, no a manifestar impaciencia.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t13-claxon-02",
+      "topicId": 13,
+      "conceptId": "claxon",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Dentro de poblado quieres adelantar a otro turismo y no hay riesgo inmediato de accidente. ¿Puedes usar el claxon solo para anunciar el adelantamiento?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, si solo lo pulsas una vez."
+        },
+        {
+          "id": "b",
+          "text": "No, ese supuesto de advertencia acústica se permite fuera de poblado."
+        },
+        {
+          "id": "c",
+          "text": "Sí, igual que en una carretera interurbana."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "El aviso acústico por intención de adelantar está limitado a fuera de poblado; evitar un accidente es un supuesto distinto.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t13-claxon-03",
+      "topicId": 13,
+      "conceptId": "claxon",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "En una calle estrecha de poblado observas a un peatón que parece no haberte visto y existe peligro de colisión. ¿Está permitido utilizar brevemente el claxon para evitarla?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, la prevención de un posible accidente es una finalidad autorizada, además de actuar para evitar el peligro."
+        },
+        {
+          "id": "b",
+          "text": "Sí, y su uso te da prioridad para continuar."
+        },
+        {
+          "id": "c",
+          "text": "No, dentro de poblado nunca se puede usar el claxon."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La prevención de accidentes justifica el aviso acústico también en poblado, pero no sustituye la maniobra preventiva.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t13-prioritarios-01",
+      "topicId": 13,
+      "conceptId": "prioritarios",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué señales emplean normalmente los vehículos prioritarios en servicio urgente?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Únicamente la luz de emergencia."
+        },
+        {
+          "id": "b",
+          "text": "La señal luminosa azul V-1 y la señal acústica especial."
+        },
+        {
+          "id": "c",
+          "text": "La luz amarilla V-2 y el claxon ordinario."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "Las señales especiales identifican el servicio prioritario; existen condiciones para omitir la acústica.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t13-prioritarios-02",
+      "topicId": 13,
+      "conceptId": "prioritarios",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un vehículo prioritario presta un servicio urgente y utiliza la V-1, pero no su sirena porque hacerlo no supone peligro para otros usuarios. ¿Puede emplear solo la señal luminosa?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, si circula dentro de poblado."
+        },
+        {
+          "id": "b",
+          "text": "No, debe usar sirena siempre y en todo lugar."
+        },
+        {
+          "id": "c",
+          "text": "Sí, cuando omitir la acústica no entrañe peligro."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "Se admite el uso exclusivo de la señal luminosa cuando no usar la acústica no entraña peligro.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t13-prioritarios-03",
+      "topicId": 13,
+      "conceptId": "prioritarios",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "En un servicio urgente excepcional debidamente justificado, un conductor de un turismo particular utiliza las advertencias previstas para ese supuesto. ¿Puede saltarse un semáforo rojo por esta razón?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, las luces de emergencia le convierten en prioritario."
+        },
+        {
+          "id": "b",
+          "text": "Sí, si advierte con el claxon y los demás usuarios le ven."
+        },
+        {
+          "id": "c",
+          "text": "No, sigue obligado a respetar las normas de circulación."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El vehículo no prioritario en servicio urgente excepcional debe respetar las normas y no adquiere las facultades de un prioritario.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t14-obras-01",
+      "topicId": 14,
+      "conceptId": "obras",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "La señal provisional de la imagen se ha colocado por una incidencia que no es una obra. ¿Es válido el color de fondo en ese supuesto?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, el fondo naranja corresponde a otras alteraciones temporales del régimen de circulación."
+        },
+        {
+          "id": "b",
+          "text": "No, toda señal provisional debe tener fondo amarillo."
+        },
+        {
+          "id": "c",
+          "text": "No, las señales naranjas son exclusivamente informativas."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "El catálogo distingue señales temporales por obras o conservación (amarillo) de las debidas a otras circunstancias (naranja) cuando el fondo ordinario sería blanco.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-limite-naranja.png",
+      "imageDescription": "Señal circular con borde rojo, fondo naranja y cifra negra 60."
+    },
+    {
+      "id": "f007-t14-personal-01",
+      "topicId": 14,
+      "conceptId": "personal",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Puede el personal autorizado de una obra regular el paso mediante paletas reglamentarias?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, dentro de las funciones para las que se encuentra habilitado."
+        },
+        {
+          "id": "b",
+          "text": "No, únicamente pueden hacerlo agentes uniformados en cualquier circunstancia."
+        },
+        {
+          "id": "c",
+          "text": "Sí, pero solo cuando se cierre toda la carretera."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "El personal habilitado para la regulación de paso puede emplear la señalización reglamentaria correspondiente.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t14-personal-02",
+      "topicId": 14,
+      "conceptId": "personal",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En una obra con paso alternativo, un trabajador habilitado te muestra una paleta STOP. ¿Qué debes hacer?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Continuar hasta el primer cono y detenerte allí, aunque rebases la señal."
+        },
+        {
+          "id": "b",
+          "text": "Continuar si no ves ningún vehículo en el sentido contrario."
+        },
+        {
+          "id": "c",
+          "text": "Detenerte y esperar la autorización de paso."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La paleta de detención es una indicación que debe respetarse aunque la calzada parezca libre.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t14-personal-03",
+      "topicId": 14,
+      "conceptId": "personal",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un trabajador habilitado te indica que puedes avanzar por el paso alternativo, pero un agente que regula el mismo tramo te ordena detenerte. ¿Qué indicación debes obedecer?",
+      "items": [
+        {
+          "id": "a",
+          "text": "La del trabajador, porque conoce la obra."
+        },
+        {
+          "id": "b",
+          "text": "La orden del agente."
+        },
+        {
+          "id": "c",
+          "text": "La que hayas recibido primero."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Las órdenes de los agentes prevalecen sobre cualquier otra señalización o indicación de regulación.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t14-barreras-01",
+      "topicId": 14,
+      "conceptId": "barreras",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué indica una fila de conos que delimita una zona de obras?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Que puedes cruzar entre ellos si no ves trabajadores."
+        },
+        {
+          "id": "b",
+          "text": "Que no debes franquear la línea que forman."
+        },
+        {
+          "id": "c",
+          "text": "Que el límite de velocidad de ese tramo es siempre 30 km/h."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "La línea real o imaginaria de conos es un elemento delimitador que no se puede atravesar.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t14-barreras-02",
+      "topicId": 14,
+      "conceptId": "barreras",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "La imagen muestra una barrera móvil aún en posición transversal a la calzada del acceso. ¿Puedes rodearla si el paso parece libre?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, si las luces del entorno están apagadas."
+        },
+        {
+          "id": "b",
+          "text": "Sí, si pasas a velocidad muy reducida."
+        },
+        {
+          "id": "c",
+          "text": "No, mientras cierre el acceso no debes franquearla."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El dispositivo móvil impide temporalmente el paso mientras está en posición de cierre.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-barrera-cerrada.png",
+      "imageDescription": "Calzada de acceso con una barrera de franjas rojas y blancas colocada horizontalmente de lado a lado."
+    },
+    {
+      "id": "f007-t14-barreras-03",
+      "topicId": 14,
+      "conceptId": "barreras",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Una fila de luces amarillas intermitentes delimita el cierre de un carril por una incidencia. ¿Tienen el mismo efecto que un semáforo amarillo intermitente aislado?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, se puede atravesar la línea siempre que se extreme la precaución."
+        },
+        {
+          "id": "b",
+          "text": "Sí, autorizan el paso con preferencia sobre las marcas."
+        },
+        {
+          "id": "c",
+          "text": "No, las luces de balizamiento impiden atravesar la línea que forman."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La función depende del dispositivo. La línea de luces amarillas de balizamiento constituye una delimitación de paso prohibido.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t14-borde-01",
+      "topicId": 14,
+      "conceptId": "borde",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona cada elemento de guía con su finalidad.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Hito de arista"
+        },
+        {
+          "id": "b",
+          "text": "Hito de vértice"
+        },
+        {
+          "id": "c",
+          "text": "Captafaro horizontal"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "Señalar la separación de dos corrientes"
+        },
+        {
+          "id": "b",
+          "text": "Facilitar la percepción del trazado, sobre todo con poca luz."
+        },
+        {
+          "id": "c",
+          "text": "Delimitar visualmente el borde de la carretera"
+        }
+      ],
+      "answer": {
+        "a": "c",
+        "b": "a",
+        "c": "b"
+      },
+      "examStyle": false,
+      "explanation": "Los dispositivos de guía mejoran la identificación de bordes y trayectoria.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t14-borde-02",
+      "topicId": 14,
+      "conceptId": "borde",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Al aproximarte de noche a una bifurcación, observas un hito de vértice. ¿Qué indica?",
+      "items": [
+        {
+          "id": "a",
+          "text": "El lugar de separación de las corrientes de tráfico."
+        },
+        {
+          "id": "b",
+          "text": "Que el ramal derecho tiene prioridad en las intersecciones."
+        },
+        {
+          "id": "c",
+          "text": "Que ambos ramales están cerrados."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "El hito de vértice ayuda a reconocer el punto de divergencia; no ordena la prioridad.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t14-borde-03",
+      "topicId": 14,
+      "conceptId": "borde",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Una carretera dispone de paneles direccionales permanentes en una curva. ¿Qué información aportan además de orientar el sentido del trazado?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Ayudan a percibir la peligrosidad de la curva y adaptar la velocidad."
+        },
+        {
+          "id": "b",
+          "text": "Permiten atravesar las marcas continuas si la curva es muy cerrada."
+        },
+        {
+          "id": "c",
+          "text": "Fijan siempre un límite numérico de 40 km/h."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Los paneles direccionales permanentes ayudan a anticipar el trazado y la reducción necesaria, sin establecer por sí solos un máximo numérico fijo.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t14-proteccion-01",
+      "topicId": 14,
+      "conceptId": "proteccion",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué función esencial tienen las barreras de seguridad instaladas en los márgenes de una carretera?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Indicar la velocidad mínima obligatoria."
+        },
+        {
+          "id": "b",
+          "text": "Reservar una parte de la carretera para estacionar."
+        },
+        {
+          "id": "c",
+          "text": "Limitar las consecuencias de una posible salida de vía."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "Son sistemas de contención que reducen daños en caso de salida de la trayectoria.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t14-proteccion-02",
+      "topicId": 14,
+      "conceptId": "proteccion",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "¿Qué dispositivo protege principalmente frente a caídas por el borde de un tablero de puente?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Un pretil."
+        },
+        {
+          "id": "b",
+          "text": "Un hito de arista."
+        },
+        {
+          "id": "c",
+          "text": "Una marca de ceda el paso."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Los pretiles son sistemas de contención diseñados para estructuras como puentes y muros.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t14-proteccion-03",
+      "topicId": 14,
+      "conceptId": "proteccion",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un elemento de contención situado en el inicio de una bifurcación está diseñado para gestionar el impacto de vehículos contra él. ¿Qué es?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Un atenuador de impacto."
+        },
+        {
+          "id": "b",
+          "text": "Un captafaro horizontal."
+        },
+        {
+          "id": "c",
+          "text": "Un panel direccional provisional."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Los atenuadores de impacto son dispositivos de contención ubicados, entre otros lugares, en divergencias y bifurcaciones.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t14-paso-01",
+      "topicId": 14,
+      "conceptId": "paso",
+      "format": "ordering",
+      "difficulty": "basic",
+      "prompt": "Ordena las actuaciones al aproximarte a un tramo en obras y superar la zona.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Detectar la preseñalización y reducir progresivamente"
+        },
+        {
+          "id": "b",
+          "text": "Seguir la trayectoria provisional y mantener separación"
+        },
+        {
+          "id": "c",
+          "text": "Recuperar el régimen ordinario cuando lo permita la señalización"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "La anticipación, el paso seguro y la vuelta a la regulación normal son sucesivos.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t14-paso-02",
+      "topicId": 14,
+      "conceptId": "paso",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Una limitación temporal de 40 km/h sigue señalizada después de dejar atrás la maquinaria. ¿Puedes volver ya a 80 km/h porque no ves trabajadores?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, la limitación desaparece al pasar la última máquina."
+        },
+        {
+          "id": "b",
+          "text": "Sí, si las condiciones de visibilidad son buenas."
+        },
+        {
+          "id": "c",
+          "text": "No, debes respetar la limitación mientras continúe siendo aplicable."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La presencia de maquinaria no determina por sí sola el fin de una limitación; atiende la señalización vigente.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t14-paso-03",
+      "topicId": 14,
+      "conceptId": "paso",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "En una obra con carril estrecho, el vehículo de delante reduce mucho la velocidad por la proximidad de trabajadores. ¿Qué actuación es la más adecuada?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Rebasarlo atravesando la línea de conos si la zona de obras parece despejada."
+        },
+        {
+          "id": "b",
+          "text": "Mantener la velocidad hasta aproximarte mucho al vehículo anterior."
+        },
+        {
+          "id": "c",
+          "text": "Aumentar el margen y adaptar la marcha sin invadir las zonas balizadas."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El paso por obras requiere ajustar el ritmo y preservar la seguridad de los trabajadores y demás usuarios, respetando la delimitación.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t15-conceptos-01",
+      "topicId": 15,
+      "conceptId": "conceptos",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En una carretera convencional limitada a 90 km/h, una curva de visibilidad reducida impide detenerte dentro de la parte visible a esa velocidad. ¿Qué debes hacer?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Reducir hasta una velocidad que permita controlar el vehículo y detenerte en la distancia visible."
+        },
+        {
+          "id": "b",
+          "text": "Circular a 90 km/h usando señales acústicas para que otros se aparten."
+        },
+        {
+          "id": "c",
+          "text": "Mantener 90 km/h porque la señal establece una velocidad segura."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La velocidad máxima es un límite legal; debe reducirse cuando las circunstancias hacen insegura esa velocidad.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t15-conceptos-02",
+      "topicId": 15,
+      "conceptId": "conceptos",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Una vía tiene un máximo de 80 km/h, tráfico fluido y condiciones normales. Decides circular continuamente a 20 km/h sin causa. ¿Es admisible por no superar el máximo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, siempre que actives las luces de emergencia."
+        },
+        {
+          "id": "b",
+          "text": "Sí, el máximo es la única limitación que debes respetar."
+        },
+        {
+          "id": "c",
+          "text": "No, la velocidad anormalmente reducida injustificada también puede infringir las normas."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "Las normas establecen también mínimos y prohíben entorpecer injustificadamente la circulación.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t15-vehiculos-01",
+      "topicId": 15,
+      "conceptId": "vehiculos",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona el vehículo con su máximo genérico en autopista fuera de poblado.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Automóvil con remolque"
+        },
+        {
+          "id": "b",
+          "text": "Autobús ordinario con cinturones y pasajeros sentados"
+        },
+        {
+          "id": "c",
+          "text": "Turismo sin remolque"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "120 km/h"
+        },
+        {
+          "id": "b",
+          "text": "100 km/h"
+        },
+        {
+          "id": "c",
+          "text": "90 km/h."
+        }
+      ],
+      "answer": {
+        "a": "c",
+        "b": "b",
+        "c": "a"
+      },
+      "examStyle": false,
+      "explanation": "Los máximos genéricos dependen del tipo de vehículo y vía.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t15-vehiculos-02",
+      "topicId": 15,
+      "conceptId": "vehiculos",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Conduces un vehículo clasificado como mixto adaptable en una carretera convencional sin separación física ni señal específica. ¿Cuál es su máximo genérico?",
+      "items": [
+        {
+          "id": "a",
+          "text": "80 km/h."
+        },
+        {
+          "id": "b",
+          "text": "90 km/h."
+        },
+        {
+          "id": "c",
+          "text": "100 km/h."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "El mixto adaptable forma parte del grupo que tiene 90 km/h en carretera convencional, a diferencia de la furgoneta.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t15-vehiculos-03",
+      "topicId": 15,
+      "conceptId": "vehiculos",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Conforme a la reforma vigente desde octubre de 2026, ¿a qué máximo puede circular por una autovía fuera de poblado un autobús que lleva pasajeros de pie debidamente autorizados?",
+      "items": [
+        {
+          "id": "a",
+          "text": "80 km/h."
+        },
+        {
+          "id": "b",
+          "text": "100 km/h."
+        },
+        {
+          "id": "c",
+          "text": "90 km/h."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "En ese supuesto se aplica el máximo de 80 km/h en cualquier tipo de vía fuera de poblado.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t15-vehiculos-04",
+      "topicId": 15,
+      "conceptId": "vehiculos",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un turismo con un remolque ligero de MMA 500 kg circula por una autopista interurbana sin límite específico. ¿Qué máximo genérico tiene el conjunto?",
+      "items": [
+        {
+          "id": "a",
+          "text": "90 km/h."
+        },
+        {
+          "id": "b",
+          "text": "120 km/h."
+        },
+        {
+          "id": "c",
+          "text": "100 km/h."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "El límite de un automóvil con remolque no depende de que el remolque sea ligero.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t15-vehiculos-05",
+      "topicId": 15,
+      "conceptId": "vehiculos",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un camión realiza transporte de mercancías peligrosas en una autovía fuera de poblado sin señal que establezca otro máximo. ¿Cuál es el límite genérico aplicable?",
+      "items": [
+        {
+          "id": "a",
+          "text": "70 km/h."
+        },
+        {
+          "id": "b",
+          "text": "80 km/h."
+        },
+        {
+          "id": "c",
+          "text": "90 km/h."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Se resta 10 km/h al límite genérico de 90 km/h del camión en autovía.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t15-vehiculos-06",
+      "topicId": 15,
+      "conceptId": "vehiculos",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "En una carretera convencional con separación física entre ambos sentidos no se ha señalizado una velocidad específica mayor. ¿Puede un turismo circular a 100 km/h solo por existir esa separación?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, el titular de la vía debe haber fijado el límite de 100 km/h."
+        },
+        {
+          "id": "b",
+          "text": "Sí, la separación física eleva automáticamente el máximo."
+        },
+        {
+          "id": "c",
+          "text": "Sí, siempre que se trate de una carretera con arcén pavimentado."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La separación física permite fijar 100 km/h a determinadas categorías, pero no eleva por sí sola el límite genérico de 90.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t15-especiales-01",
+      "topicId": 15,
+      "conceptId": "especiales",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona cada supuesto con su máximo genérico interurbano, sin condiciones especiales adicionales.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Vía sin pavimentar"
+        },
+        {
+          "id": "b",
+          "text": "Vehículo especial que lleva remolque"
+        },
+        {
+          "id": "c",
+          "text": "Ciclomotor de dos ruedas"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "25 km/h"
+        },
+        {
+          "id": "b",
+          "text": "45 km/h"
+        },
+        {
+          "id": "c",
+          "text": "30 km/h."
+        }
+      ],
+      "answer": {
+        "a": "c",
+        "b": "a",
+        "c": "b"
+      },
+      "examStyle": false,
+      "explanation": "Las condiciones constructivas, el tipo de vehículo y el pavimento determinan límites específicos.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t15-especiales-02",
+      "topicId": 15,
+      "conceptId": "especiales",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un vehículo especial sin remolque ni otras características que permitan el límite de 70 km/h dispone de señalización de frenado. ¿Cuál es su máximo ordinario?",
+      "items": [
+        {
+          "id": "a",
+          "text": "60 km/h."
+        },
+        {
+          "id": "b",
+          "text": "25 km/h."
+        },
+        {
+          "id": "c",
+          "text": "40 km/h."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "Los especiales ordinarios que no pertenecen a los supuestos de 25 o 70 km/h tienen un máximo de 40 km/h.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t15-especiales-03",
+      "topicId": 15,
+      "conceptId": "especiales",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Una bicicleta desciende por una carretera interurbana en un tramo que permite desarrollar una velocidad superior a 45 km/h con seguridad, sin señal que lo prohíba. ¿Puede superar 45 km/h?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, el reglamento prevé esa excepción para bicicletas."
+        },
+        {
+          "id": "b",
+          "text": "Sí, y la misma excepción se aplica a los ciclomotores."
+        },
+        {
+          "id": "c",
+          "text": "No, el máximo de 45 es absoluto para bicicletas y ciclomotores."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La excepción de superar el máximo de 45 cuando las condiciones lo permiten se aplica a los conductores de bicicletas, no a los ciclomotores.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t15-limites-urbanos-01",
+      "topicId": 15,
+      "conceptId": "limites-urbanos",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona la configuración de una vía urbana con su máximo genérico, sin señalización específica.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Plataforma única de acera y calzada"
+        },
+        {
+          "id": "b",
+          "text": "Un carril por sentido"
+        },
+        {
+          "id": "c",
+          "text": "Dos carriles generales por sentido"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "30 km/h"
+        },
+        {
+          "id": "b",
+          "text": "20 km/h"
+        },
+        {
+          "id": "c",
+          "text": "50 km/h."
+        }
+      ],
+      "answer": {
+        "a": "b",
+        "b": "a",
+        "c": "c"
+      },
+      "examStyle": false,
+      "explanation": "Los límites urbanos dependen de la plataforma y de los carriles de cada sentido.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t15-limites-urbanos-02",
+      "topicId": 15,
+      "conceptId": "limites-urbanos",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "La calle de la imagen tiene un carril de circulación general y un carril reservado a autobuses por sentido. ¿Cuál es el máximo genérico para un turismo, sin señal específica?",
+      "items": [
+        {
+          "id": "a",
+          "text": "20 km/h."
+        },
+        {
+          "id": "b",
+          "text": "50 km/h."
+        },
+        {
+          "id": "c",
+          "text": "30 km/h."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "Los carriles reservados para determinados usuarios o para transporte público no cuentan al determinar este máximo.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-urbana-bus.png",
+      "imageDescription": "Vista superior de una calle urbana con dos sentidos; en cada sentido un carril general y otro con inscripción BUS."
+    },
+    {
+      "id": "f007-t15-limites-urbanos-03",
+      "topicId": 15,
+      "conceptId": "limites-urbanos",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Circulas por una travesía sin limitación específica. Conduces un camión que transporta mercancías peligrosas. ¿Qué máximo genérico se aplica?",
+      "items": [
+        {
+          "id": "a",
+          "text": "30 km/h."
+        },
+        {
+          "id": "b",
+          "text": "40 km/h."
+        },
+        {
+          "id": "c",
+          "text": "50 km/h."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Para mercancías peligrosas se fija un máximo de 40 km/h en travesías y en vías urbanas del supuesto general de 50 km/h.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t15-limites-urbanos-04",
+      "topicId": 15,
+      "conceptId": "limites-urbanos",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Una autovía discurre dentro de poblado y no existe señalización que modifique el límite. ¿Cuál es su máximo genérico?",
+      "items": [
+        {
+          "id": "a",
+          "text": "80 km/h."
+        },
+        {
+          "id": "b",
+          "text": "50 km/h."
+        },
+        {
+          "id": "c",
+          "text": "120 km/h."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Las autopistas y autovías dentro de poblado tienen un máximo genérico de 80 km/h.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t15-limites-urbanos-05",
+      "topicId": 15,
+      "conceptId": "limites-urbanos",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Una calle de un carril general por sentido está señalizada expresamente por la autoridad municipal con un máximo de 50 km/h. ¿Puede establecerse ese límite de forma excepcional?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, en un carril por sentido 30 km/h es siempre un máximo absoluto."
+        },
+        {
+          "id": "b",
+          "text": "Sí, pero únicamente si existe una plataforma única de calzada y acera."
+        },
+        {
+          "id": "c",
+          "text": "Sí, la normativa permite elevar el máximo de 30 hasta 50 con señalización específica."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El municipio puede elevar excepcionalmente el límite de las calles de un carril por sentido hasta 50 km/h mediante señalización.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t15-minima-01",
+      "topicId": 15,
+      "conceptId": "minima",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Cuál es la velocidad mínima genérica de los vehículos a motor en autopistas y autovías, salvo razones justificadas?",
+      "items": [
+        {
+          "id": "a",
+          "text": "La mitad del máximo de cada categoría."
+        },
+        {
+          "id": "b",
+          "text": "60 km/h."
+        },
+        {
+          "id": "c",
+          "text": "80 km/h."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "En autopistas y autovías la regla del mínimo es de 60 km/h para vehículos a motor.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t15-minima-02",
+      "topicId": 15,
+      "conceptId": "minima",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Conduces un turismo con remolque por una carretera convencional cuyo máximo genérico para el conjunto es de 80 km/h. ¿Cuál es el mínimo genérico ordinario del conjunto?",
+      "items": [
+        {
+          "id": "a",
+          "text": "40 km/h."
+        },
+        {
+          "id": "b",
+          "text": "60 km/h."
+        },
+        {
+          "id": "c",
+          "text": "45 km/h."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Fuera de autopistas y autovías el mínimo se calcula como la mitad de la velocidad genérica correspondiente al vehículo y vía.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t15-minima-03",
+      "topicId": 15,
+      "conceptId": "minima",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un coche en autovía sufre una avería y no puede alcanzar la velocidad mínima exigida; existe peligro de alcance. ¿Qué señal debe utilizar durante la circulación mientras busca un lugar seguro siguiendo las normas?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Solo las luces de carretera."
+        },
+        {
+          "id": "b",
+          "text": "Solo el intermitente izquierdo."
+        },
+        {
+          "id": "c",
+          "text": "Las luces de emergencia."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El artículo 49 prevé el empleo de las luces de emergencia cuando no se alcance el mínimo y exista peligro de alcance.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t15-especifica-01",
+      "topicId": 15,
+      "conceptId": "especifica",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "Si una señal específica aplicable a tu turismo fija un máximo inferior al genérico, ¿cuál debes cumplir?",
+      "items": [
+        {
+          "id": "a",
+          "text": "El genérico por tratarse de una regla general."
+        },
+        {
+          "id": "b",
+          "text": "El promedio de ambas cifras."
+        },
+        {
+          "id": "c",
+          "text": "El máximo específico señalizado."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "La limitación específica aplicable prevalece sobre la genérica.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t15-especifica-02",
+      "topicId": 15,
+      "conceptId": "especifica",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Conduces un turismo con remolque en una autopista fuera de poblado limitada a 100 km/h. ¿Puedes circular a 100 km/h?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, la señal eleva el máximo de cualquier vehículo."
+        },
+        {
+          "id": "b",
+          "text": "No, el máximo de tu conjunto es de 90 km/h."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si el remolque pesa menos de 750 kg."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La señal de 100 no autoriza a superar los límites propios de tu categoría de vehículo.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t15-especifica-03",
+      "topicId": 15,
+      "conceptId": "especifica",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Vas a adelantar a un turismo en una carretera convencional limitada a 90 km/h. ¿Puedes alcanzar 110 km/h momentáneamente solo para adelantar?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, siempre que la carretera no tenga una señal específica de 90."
+        },
+        {
+          "id": "b",
+          "text": "Sí, si vuelves a 90 después de regresar al carril."
+        },
+        {
+          "id": "c",
+          "text": "No, la antigua excepción de 20 km/h dejó de aplicarse."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La antigua excepción de superar el máximo en 20 km/h para adelantar quedó derogada en 2022.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t15-distancias-01",
+      "topicId": 15,
+      "conceptId": "distancias",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona cada distancia con su definición.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Detención"
+        },
+        {
+          "id": "b",
+          "text": "Reacción"
+        },
+        {
+          "id": "c",
+          "text": "Frenado"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "Desde percepción del peligro hasta inicio del frenado"
+        },
+        {
+          "id": "b",
+          "text": "Suma de reacción y frenado."
+        },
+        {
+          "id": "c",
+          "text": "Desde que empiezas a frenar hasta parar"
+        }
+      ],
+      "answer": {
+        "a": "b",
+        "b": "a",
+        "c": "c"
+      },
+      "examStyle": false,
+      "explanation": "La detención completa incluye tanto el tiempo de respuesta como el frenado físico.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t15-distancias-02",
+      "topicId": 15,
+      "conceptId": "distancias",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Circulas a 72 km/h y tardas un segundo en comenzar a frenar desde que percibes un peligro. ¿Cuánto recorres aproximadamente antes de pisar el freno?",
+      "items": [
+        {
+          "id": "a",
+          "text": "20 m."
+        },
+        {
+          "id": "b",
+          "text": "72 m."
+        },
+        {
+          "id": "c",
+          "text": "36 m."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Para convertir km/h a m/s se divide por 3,6; 72 km/h equivalen a 20 m/s.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t15-distancias-03",
+      "topicId": 15,
+      "conceptId": "distancias",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "En las mismas condiciones ideales de adherencia, duplicas tu velocidad manteniendo el mismo tiempo de reacción. ¿Cómo cambian aproximadamente las distancias?",
+      "items": [
+        {
+          "id": "a",
+          "text": "La de reacción no cambia y la de frenado se duplica."
+        },
+        {
+          "id": "b",
+          "text": "Las dos se duplican."
+        },
+        {
+          "id": "c",
+          "text": "La de reacción se duplica y la de frenado se cuadruplica."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La reacción depende linealmente de la velocidad y, con desaceleración comparable, el frenado depende aproximadamente de su cuadrado.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t15-distancias-04",
+      "topicId": 15,
+      "conceptId": "distancias",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "La imagen representa el recorrido de un vehículo desde que el conductor percibe el peligro hasta que se detiene. ¿Cuántos metros ha recorrido en total?",
+      "items": [
+        {
+          "id": "a",
+          "text": "18 m."
+        },
+        {
+          "id": "b",
+          "text": "24 m."
+        },
+        {
+          "id": "c",
+          "text": "42 m."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La distancia de detención suma los dos tramos de 18 y 24 metros; el resultado es 42 metros.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-detencion-calculo.png",
+      "imageDescription": "Dos segmentos de distancia consecutivos entre el punto de percepción y la detención: reacción, 18 m; frenado, 24 m."
+    },
+    {
+      "id": "f007-t15-margen-01",
+      "topicId": 15,
+      "conceptId": "margen",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Para qué se mantiene la distancia de seguridad con el vehículo precedente?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Para mantener siempre la misma distancia en cualquier situación."
+        },
+        {
+          "id": "b",
+          "text": "Para poder detenerse sin colisionar si este frena bruscamente."
+        },
+        {
+          "id": "c",
+          "text": "Para que otros conductores no puedan incorporarse entre ambos."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "El margen debe permitir reaccionar y frenar con seguridad.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t15-margen-02",
+      "topicId": 15,
+      "conceptId": "margen",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Circulas a la misma velocidad que antes, pero la calzada se ha mojado. ¿Qué debes hacer respecto a la separación con el vehículo precedente?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Aumentarla según las condiciones de adherencia."
+        },
+        {
+          "id": "b",
+          "text": "Mantenerla porque solo cambia si aumenta la velocidad."
+        },
+        {
+          "id": "c",
+          "text": "Reducirla para seguir mejor las luces del vehículo."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La pérdida de adherencia puede aumentar la distancia de frenado aunque la velocidad no cambie.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t15-margen-03",
+      "topicId": 15,
+      "conceptId": "margen",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Dos turismos circulan a idéntica velocidad y distancia de seguimiento. Uno de los conductores tiene un tiempo de reacción mayor por fatiga. ¿Dispone del mismo margen efectivo para detenerse?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, recorrerá más distancia antes de iniciar el frenado."
+        },
+        {
+          "id": "b",
+          "text": "Sí, si los sistemas de frenado son iguales."
+        },
+        {
+          "id": "c",
+          "text": "Sí, porque los vehículos tienen la misma velocidad."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La seguridad de la separación depende también de la respuesta del conductor, no solo de la capacidad de frenado del vehículo.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514&p=20260626&tn=1",
+      "reviewDate": "2026-12-30"
     }
   ]
 }
