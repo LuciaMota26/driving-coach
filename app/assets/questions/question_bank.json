@@ -22817,6 +22817,2481 @@
       "sourceId": "rgc",
       "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
       "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t30-familias-01",
+      "topicId": 30,
+      "conceptId": "familias",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona cada vehículo con su función principal.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Turismo"
+        },
+        {
+          "id": "b",
+          "text": "Excavadora autopropulsada"
+        },
+        {
+          "id": "c",
+          "text": "Tractor agrícola"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "Transporte de personas"
+        },
+        {
+          "id": "b",
+          "text": "Trabajo agrícola"
+        },
+        {
+          "id": "c",
+          "text": "Obras"
+        }
+      ],
+      "answer": {
+        "a": "a",
+        "b": "c",
+        "c": "b"
+      },
+      "examStyle": false,
+      "explanation": "Los especiales se diseñan para realizar una tarea concreta, no principalmente para transportar personas o mercancías.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t30-familias-02",
+      "topicId": 30,
+      "conceptId": "familias",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un vehículo especial supera las dimensiones máximas ordinarias. ¿Puede circular simplemente encendiendo su luz V-2?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, debe ajustarse al régimen de autorización especial aplicable."
+        },
+        {
+          "id": "b",
+          "text": "Sí, la luz sustituye cualquier autorización."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si viaja de día."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La señal luminosa advierte de su presencia; no sustituye las autorizaciones exigibles.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t30-familias-03",
+      "topicId": 30,
+      "conceptId": "familias",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un tractor con baliza amarilla se aproxima a una intersección sin prioridad señalizada. ¿Tiene preferencia por llevarla encendida?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, como un vehículo de urgencia."
+        },
+        {
+          "id": "b",
+          "text": "Sí, siempre que vaya a trabajar."
+        },
+        {
+          "id": "c",
+          "text": "No, debe respetar las reglas de prioridad aplicables."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La V-2 advierte de un vehículo especial o de una situación de riesgo, pero no concede prioridad.",
+      "sourceId": "rgv",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t30-limites-01",
+      "topicId": 30,
+      "conceptId": "limites",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Empareja las velocidades máximas genéricas de vehículos especiales en carretera.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Capaz de superar 60 en llano y cumple requisitos"
+        },
+        {
+          "id": "b",
+          "text": "Con remolque"
+        },
+        {
+          "id": "c",
+          "text": "Sin remolque, señal de frenado y sin aptitud para 70"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "40 km/h"
+        },
+        {
+          "id": "b",
+          "text": "70 km/h"
+        },
+        {
+          "id": "c",
+          "text": "25 km/h"
+        }
+      ],
+      "answer": {
+        "a": "b",
+        "b": "c",
+        "c": "a"
+      },
+      "examStyle": false,
+      "explanation": "La categoría y las características del conjunto determinan el límite, además de las restricciones de la vía.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t30-limites-02",
+      "topicId": 30,
+      "conceptId": "limites",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un vehículo especial de 3.000 kg de MMA circula lentamente por carretera con arcén derecho transitable y suficiente. ¿Por dónde debe hacerlo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Por el arcén derecho."
+        },
+        {
+          "id": "b",
+          "text": "Por el arcén izquierdo."
+        },
+        {
+          "id": "c",
+          "text": "Por el centro de la calzada."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Los vehículos especiales de hasta 3.500 kg de MMA deben usar el arcén derecho cuando sea transitable y suficiente.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t30-limites-03",
+      "topicId": 30,
+      "conceptId": "limites",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un vehículo especial capaz de alcanzar 65 km/h en llano cumple los requisitos técnicos para circular a 70, pero arrastra un remolque. ¿Cuál es su máximo genérico en carretera?",
+      "items": [
+        {
+          "id": "a",
+          "text": "25 km/h."
+        },
+        {
+          "id": "b",
+          "text": "40 km/h."
+        },
+        {
+          "id": "c",
+          "text": "70 km/h."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La presencia del remolque hace aplicable el límite específico de 25 km/h del conjunto especial.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t30-definicion-01",
+      "topicId": 30,
+      "conceptId": "definicion",
+      "format": "multipleSelect",
+      "difficulty": "basic",
+      "prompt": "Selecciona las características generales de un VMP.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Propulsión exclusivamente eléctrica"
+        },
+        {
+          "id": "b",
+          "text": "Motor de combustión"
+        },
+        {
+          "id": "c",
+          "text": "Una sola plaza"
+        },
+        {
+          "id": "d",
+          "text": "Dos plazas obligatorias"
+        },
+        {
+          "id": "e",
+          "text": "Velocidad máxima por diseño entre 6 y 25 km/h"
+        }
+      ],
+      "answer": [
+        "a",
+        "c",
+        "e"
+      ],
+      "examStyle": false,
+      "explanation": "Un VMP es un vehículo de una o más ruedas, eléctrico y de una única plaza, dentro del intervalo de velocidad de diseño indicado.",
+      "sourceId": "vmp",
+      "sourceUrl": "https://www.dgt.es/nuestros-servicios/tu-vehiculo/vehiculos-de-movilidad-personal-vmp/",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t30-definicion-02",
+      "topicId": 30,
+      "conceptId": "definicion",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un patinete eléctrico tiene velocidad máxima por diseño de 35 km/h. ¿Encaja en la definición de VMP?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, porque solo tiene una plaza."
+        },
+        {
+          "id": "b",
+          "text": "No, supera los 25 km/h de diseño."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si circula a menos de 25 km/h."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "El límite de la definición se refiere a la velocidad por construcción, no a la elegida en un trayecto.",
+      "sourceId": "vmp",
+      "sourceUrl": "https://www.dgt.es/nuestros-servicios/tu-vehiculo/vehiculos-de-movilidad-personal-vmp/",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t30-definicion-03",
+      "topicId": 30,
+      "conceptId": "definicion",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un patinete no certificado vendido en 2023 se inscribió y aseguró. ¿Puede acogerse indefinidamente a la moratoria de certificación?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, la inscripción elimina el requisito de certificación."
+        },
+        {
+          "id": "b",
+          "text": "Sí, mientras no cambie de titular."
+        },
+        {
+          "id": "c",
+          "text": "No, a partir del 22 de enero de 2027 necesita certificación para circular."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La excepción transitoria para modelos comercializados antes del 22 de enero de 2024 tiene una fecha límite y no elimina los requisitos de registro y seguro.",
+      "sourceId": "vmp",
+      "sourceUrl": "https://www.dgt.es/nuestros-servicios/tu-vehiculo/vehiculos-de-movilidad-personal-vmp/",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t30-circulacion-01",
+      "topicId": 30,
+      "conceptId": "circulacion",
+      "format": "multipleSelect",
+      "difficulty": "basic",
+      "prompt": "Marca las reglas de circulación de VMP.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Casco de protección conforme a la normativa"
+        },
+        {
+          "id": "b",
+          "text": "Circular por cualquier acera"
+        },
+        {
+          "id": "c",
+          "text": "Conducir a los 13 años"
+        },
+        {
+          "id": "d",
+          "text": "Advertir las maniobras con el brazo"
+        },
+        {
+          "id": "e",
+          "text": "No transportar pasajeros"
+        }
+      ],
+      "answer": [
+        "a",
+        "d",
+        "e"
+      ],
+      "examStyle": false,
+      "explanation": "Las condiciones municipales se añaden a las normas generales, incluida la edad mínima de 15 años.",
+      "sourceId": "reforma",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t30-circulacion-02",
+      "topicId": 30,
+      "conceptId": "circulacion",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Una persona de 14 años quiere conducir un VMP por una vía urbana autorizada. ¿Puede hacerlo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, con casco."
+        },
+        {
+          "id": "b",
+          "text": "No, la edad mínima general es 15 años."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si tiene permiso de sus padres."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La autorización de la vía no cambia la edad mínima.",
+      "sourceId": "reforma",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t30-circulacion-03",
+      "topicId": 30,
+      "conceptId": "circulacion",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "El patinete tiene indicadores luminosos de dirección. ¿Debe su conductor advertir las maniobras también con el brazo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, debe utilizar siempre el brazo."
+        },
+        {
+          "id": "b",
+          "text": "No, las luces lo eximen."
+        },
+        {
+          "id": "c",
+          "text": "Solo cuando circule de noche."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La regulación específica de los VMP exige señalizar las maniobras mediante el brazo.",
+      "sourceId": "reforma",
+      "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-13889",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t31-curvas-01",
+      "topicId": 31,
+      "conceptId": "curvas",
+      "format": "ordering",
+      "difficulty": "basic",
+      "prompt": "Ordena la preparación de una curva de visibilidad limitada.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Observar señalización y trayectoria"
+        },
+        {
+          "id": "b",
+          "text": "Adaptar la velocidad antes de entrar"
+        },
+        {
+          "id": "c",
+          "text": "Mantener una trayectoria segura dentro del carril"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "Anticipar la reducción de velocidad permite tomar la curva sin maniobras bruscas.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t31-curvas-02",
+      "topicId": 31,
+      "conceptId": "curvas",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En la imagen, A se acerca a una curva cerrada que no permite ver la salida. ¿Qué debe hacer?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Invadir parte del carril contrario para ampliar el radio."
+        },
+        {
+          "id": "b",
+          "text": "Reducir la velocidad antes de entrar y permanecer en su carril."
+        },
+        {
+          "id": "c",
+          "text": "Mantener la velocidad y frenar solo en mitad de la curva."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La falta de visibilidad exige adaptar la velocidad y respetar el sentido de circulación.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-curva-cerrada.png",
+      "imageDescription": "Vista cenital de una carretera de doble sentido que gira hacia la izquierda detrás de una ladera; A se aproxima por su carril."
+    },
+    {
+      "id": "f007-t31-curvas-03",
+      "topicId": 31,
+      "conceptId": "curvas",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "La curva está señalizada con un límite de 60 km/h, pero el firme está mojado y apenas se ve la salida. ¿Es obligatorio tomarla a 60?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, puede ser necesario circular más despacio."
+        },
+        {
+          "id": "b",
+          "text": "Sí, salvo que haya un vehículo detenido."
+        },
+        {
+          "id": "c",
+          "text": "Sí, la señal indica la velocidad segura exacta."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "El límite máximo no equivale a una velocidad segura en todas las condiciones.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t31-visibilidad-01",
+      "topicId": 31,
+      "conceptId": "visibilidad",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué se debe poder hacer dentro del campo de visión disponible?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Detenerse ante un obstáculo previsible."
+        },
+        {
+          "id": "b",
+          "text": "Mantener la velocidad máxima de la vía."
+        },
+        {
+          "id": "c",
+          "text": "Completar siempre un adelantamiento."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "Se debe adaptar la velocidad para poder detenerse ante obstáculos previsibles.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t31-visibilidad-02",
+      "topicId": 31,
+      "conceptId": "visibilidad",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un turismo llega a un cambio de rasante sin visibilidad y pretende adelantar invadiendo el sentido contrario. ¿Puede?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, porque no puede comprobar si viene otro vehículo."
+        },
+        {
+          "id": "b",
+          "text": "Sí, si utiliza el claxon."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si el precedente circula lentamente."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La falta de visibilidad impide adelantar invadiendo el sentido contrario.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t31-visibilidad-03",
+      "topicId": 31,
+      "conceptId": "visibilidad",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Al pasar junto a una furgoneta estacionada que oculta parte de un paso de peatones, ¿qué conducta es apropiada?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Mantener la velocidad si no se ve a nadie."
+        },
+        {
+          "id": "b",
+          "text": "Acercarse a la furgoneta para que el peatón avise."
+        },
+        {
+          "id": "c",
+          "text": "Reducir la velocidad y prever que aparezca un peatón."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "Un peatón puede estar oculto; se debe anticipar esa posibilidad.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t31-firme-01",
+      "topicId": 31,
+      "conceptId": "firme",
+      "format": "multipleSelect",
+      "difficulty": "basic",
+      "prompt": "¿Qué circunstancias pueden reducir la adherencia?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Placas de hielo"
+        },
+        {
+          "id": "b",
+          "text": "Gravilla suelta"
+        },
+        {
+          "id": "c",
+          "text": "Marcas pintadas mojadas"
+        },
+        {
+          "id": "d",
+          "text": "Calzada seca y limpia en buen estado"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "Los cambios de superficie y la humedad pueden reducir la adherencia.",
+      "sourceId": "meteo",
+      "sourceUrl": "https://www.dgt.es/microdatos/doc-extra/2026/Guia_fenomenos_atmosfericos_adversos_WEB.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t31-firme-02",
+      "topicId": 31,
+      "conceptId": "firme",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Antes de entrar en una zona de gravilla suelta, ¿qué conviene hacer?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Acelerar para ganar adherencia."
+        },
+        {
+          "id": "b",
+          "text": "Frenar con fuerza al pisar la gravilla."
+        },
+        {
+          "id": "c",
+          "text": "Reducir la velocidad suavemente y evitar giros bruscos."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "Una conducción suave reduce la probabilidad de deslizamiento.",
+      "sourceId": "meteo",
+      "sourceUrl": "https://www.dgt.es/microdatos/doc-extra/2026/Guia_fenomenos_atmosfericos_adversos_WEB.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t31-firme-03",
+      "topicId": 31,
+      "conceptId": "firme",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "En una curva mojada aparece una zona de pintura vial. ¿Qué opción reduce el riesgo de perder adherencia?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Frenar al máximo al llegar a la pintura."
+        },
+        {
+          "id": "b",
+          "text": "Aumentar el giro del volante justo sobre la pintura."
+        },
+        {
+          "id": "c",
+          "text": "Evitar cambios bruscos de dirección, frenado y aceleración."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La adherencia puede ser menor sobre las marcas mojadas, especialmente en curva.",
+      "sourceId": "meteo",
+      "sourceUrl": "https://www.dgt.es/microdatos/doc-extra/2026/Guia_fenomenos_atmosfericos_adversos_WEB.pdf",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t31-peligros-01",
+      "topicId": 31,
+      "conceptId": "peligros",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona la situación con la respuesta preventiva.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Animales próximos"
+        },
+        {
+          "id": "b",
+          "text": "Viento lateral"
+        },
+        {
+          "id": "c",
+          "text": "Zona infantil"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "Prever movimientos imprevisibles"
+        },
+        {
+          "id": "b",
+          "text": "Anticipar irrupciones inesperadas"
+        },
+        {
+          "id": "c",
+          "text": "Sujetar el volante y moderar velocidad"
+        }
+      ],
+      "answer": {
+        "a": "a",
+        "b": "c",
+        "c": "b"
+      },
+      "examStyle": false,
+      "explanation": "Cada peligro requiere anticipar el riesgo y ajustar la conducción.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t31-peligros-02",
+      "topicId": 31,
+      "conceptId": "peligros",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un animal se encuentra junto al borde de la carretera. ¿Qué debe prever el conductor?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Que pueda entrar inesperadamente en la calzada."
+        },
+        {
+          "id": "b",
+          "text": "Que permanecerá inmóvil si se toca el claxon."
+        },
+        {
+          "id": "c",
+          "text": "Que siempre se apartará al ver el vehículo."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Los animales son imprevisibles; modera la marcha y evita reacciones bruscas.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t31-peligros-03",
+      "topicId": 31,
+      "conceptId": "peligros",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "En una vía con viento lateral fuerte sales de la zona protegida por un edificio. ¿Qué puede ocurrir?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Que una ráfaga desplace lateralmente el vehículo."
+        },
+        {
+          "id": "b",
+          "text": "Que únicamente cambie la distancia de frenado del vehículo."
+        },
+        {
+          "id": "c",
+          "text": "Que el viento deje de influir justo al salir."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Al desaparecer la protección, la fuerza lateral puede cambiar de forma repentina.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t31-senales-01",
+      "topicId": 31,
+      "conceptId": "senales",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Qué objetivo tiene una señal triangular de peligro?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Otorgar prioridad al conductor."
+        },
+        {
+          "id": "b",
+          "text": "Advertir con antelación de un riesgo."
+        },
+        {
+          "id": "c",
+          "text": "Imponer siempre una velocidad exacta."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "Las señales de peligro permiten anticiparse a una situación que requiere precaución.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t31-senales-02",
+      "topicId": 31,
+      "conceptId": "senales",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "¿Qué advierte la señal de la imagen?",
+      "items": [
+        {
+          "id": "a",
+          "text": "La prohibición de utilizar neumáticos de invierno."
+        },
+        {
+          "id": "b",
+          "text": "Una vía reservada a vehículos con tracción total."
+        },
+        {
+          "id": "c",
+          "text": "Una calzada que puede resultar deslizante."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La señal P-19 advierte de pavimento deslizante.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-pavimento-deslizante.png",
+      "imageDescription": "Señal triangular con borde rojo y fondo blanco, con un turismo negro y huellas onduladas detrás."
+    },
+    {
+      "id": "f007-t31-senales-03",
+      "topicId": 31,
+      "conceptId": "senales",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Después de una señal de peligro por obras, un agente ordena detenerse aunque el semáforo esté verde. ¿Qué procede?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Detenerse conforme a la orden del agente."
+        },
+        {
+          "id": "b",
+          "text": "Continuar si no se aprecia maquinaria."
+        },
+        {
+          "id": "c",
+          "text": "Continuar porque el semáforo está en verde."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Las órdenes de agentes prevalecen sobre los semáforos y demás señales.",
+      "sourceId": "senales",
+      "sourceUrl": "https://www.boe.es/eli/es/rd/2025/06/10/465",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t32-efectos-01",
+      "topicId": 32,
+      "conceptId": "efectos",
+      "format": "multipleSelect",
+      "difficulty": "basic",
+      "prompt": "Selecciona efectos del alcohol sobre la conducción.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Alteración de la visión"
+        },
+        {
+          "id": "b",
+          "text": "Mejora fiable de los reflejos"
+        },
+        {
+          "id": "c",
+          "text": "Peor valoración de riesgos"
+        },
+        {
+          "id": "d",
+          "text": "Mayor tiempo de reacción"
+        }
+      ],
+      "answer": [
+        "a",
+        "c",
+        "d"
+      ],
+      "examStyle": false,
+      "explanation": "El alcohol perjudica distintas capacidades necesarias para conducir.",
+      "sourceId": "alcohol",
+      "sourceUrl": "https://www.dgt.es/comunicacion/notas-de-prensa/20260713-intensificacion-controles-alcohol-drogas/",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t32-efectos-02",
+      "topicId": 32,
+      "conceptId": "efectos",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un conductor ha bebido y cree que conduce mejor porque se siente más seguro. ¿Qué explicación es correcta?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Si no se siente mareado, el alcohol no le afecta."
+        },
+        {
+          "id": "b",
+          "text": "La sensación de confianza puede aumentar aunque su capacidad disminuya."
+        },
+        {
+          "id": "c",
+          "text": "La confianza demuestra que su coordinación ha mejorado."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La desinhibición puede aumentar la confianza sin mejorar el rendimiento real.",
+      "sourceId": "alcohol",
+      "sourceUrl": "https://www.dgt.es/comunicacion/notas-de-prensa/20260713-intensificacion-controles-alcohol-drogas/",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t32-efectos-03",
+      "topicId": 32,
+      "conceptId": "efectos",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Tras beber, una persona toma café y decide conducir porque se siente despierta. ¿Es una garantía de seguridad?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, estar más despierta no elimina el alcohol ni sus efectos."
+        },
+        {
+          "id": "b",
+          "text": "Sí, siempre que tome el café sin azúcar."
+        },
+        {
+          "id": "c",
+          "text": "Sí, el café neutraliza el alcohol en sangre."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Los estimulantes no aceleran de forma fiable la eliminación del alcohol. La opción segura es no conducir tras beber.",
+      "sourceId": "alcohol",
+      "sourceUrl": "https://www.dgt.es/comunicacion/notas-de-prensa/20260713-intensificacion-controles-alcohol-drogas/",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t32-tasas-01",
+      "topicId": 32,
+      "conceptId": "tasas",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Cuál es la tasa máxima general de alcohol en aire espirado para un adulto con permiso B desde hace más de dos años que conduce su turismo particular?",
+      "items": [
+        {
+          "id": "a",
+          "text": "0,15 mg/l."
+        },
+        {
+          "id": "b",
+          "text": "0,50 mg/l."
+        },
+        {
+          "id": "c",
+          "text": "0,25 mg/l."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": false,
+      "explanation": "El límite general es 0,25 mg/l de aire espirado, aunque lo más seguro es no beber si se va a conducir.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t32-tasas-02",
+      "topicId": 32,
+      "conceptId": "tasas",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un conductor adulto obtuvo su primer permiso B hace 18 meses. ¿Qué tasa máxima en aire espirado le corresponde?",
+      "items": [
+        {
+          "id": "a",
+          "text": "0,50 mg/l."
+        },
+        {
+          "id": "b",
+          "text": "0,25 mg/l."
+        },
+        {
+          "id": "c",
+          "text": "0,15 mg/l."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "Durante los dos primeros años se aplica el límite reducido.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t32-tasas-03",
+      "topicId": 32,
+      "conceptId": "tasas",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Una persona de 17 años conduce un ciclomotor. ¿Qué tasa de alcohol puede presentar legalmente en aire espirado?",
+      "items": [
+        {
+          "id": "a",
+          "text": "0,15 mg/l."
+        },
+        {
+          "id": "b",
+          "text": "0,0 mg/l."
+        },
+        {
+          "id": "c",
+          "text": "0,25 mg/l."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "La Ley de Tráfico establece tasa cero a los conductores menores de edad de cualquier vehículo.",
+      "sourceId": "ley",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t32-pruebas-01",
+      "topicId": 32,
+      "conceptId": "pruebas",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Puede un conductor implicado en un siniestro estar obligado a realizar una prueba de alcohol?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, solo si reconoce haber bebido."
+        },
+        {
+          "id": "b",
+          "text": "Sí."
+        },
+        {
+          "id": "c",
+          "text": "No, solo si hay heridos graves."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "La obligación alcanza, entre otros, a los implicados en siniestros.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t32-pruebas-02",
+      "topicId": 32,
+      "conceptId": "pruebas",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Entre la primera y la segunda prueba reglamentaria de alcohol en aire espirado, ¿qué intervalo mínimo debe respetarse?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Diez minutos."
+        },
+        {
+          "id": "b",
+          "text": "Dos minutos."
+        },
+        {
+          "id": "c",
+          "text": "Treinta minutos obligatoriamente."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "El artículo 23 del RGC establece al menos diez minutos entre ambas pruebas.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t32-pruebas-03",
+      "topicId": 32,
+      "conceptId": "pruebas",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Una prueba detecta una droga prescrita con finalidad terapéutica. ¿Basta la receta para poder conducir en cualquier circunstancia?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, nunca puede conducirse tomando un medicamento prescrito."
+        },
+        {
+          "id": "b",
+          "text": "Sí, la receta autoriza conducir aunque existan efectos incapacitantes."
+        },
+        {
+          "id": "c",
+          "text": "No, también debe estar en condiciones de conducir con seguridad."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La excepción legal por prescripción terapéutica requiere estar en condiciones de conducir conforme a las obligaciones de seguridad.",
+      "sourceId": "ley",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t32-alertas-01",
+      "topicId": 32,
+      "conceptId": "alertas",
+      "format": "multipleSelect",
+      "difficulty": "basic",
+      "prompt": "Marca señales que pueden indicar fatiga o somnolencia.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Bostezos repetidos"
+        },
+        {
+          "id": "b",
+          "text": "Mayor capacidad de concentración"
+        },
+        {
+          "id": "c",
+          "text": "Párpados pesados"
+        },
+        {
+          "id": "d",
+          "text": "Dificultad para mantener la atención"
+        }
+      ],
+      "answer": [
+        "a",
+        "c",
+        "d"
+      ],
+      "examStyle": false,
+      "explanation": "La aparición de estos síntomas requiere interrumpir la conducción en un lugar seguro.",
+      "sourceId": "sueno",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/Conducir-con-sueno-o-cansancio",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t32-alertas-02",
+      "topicId": 32,
+      "conceptId": "alertas",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un conductor comienza a cabecear pero solo faltan pocos kilómetros. ¿Qué debe hacer?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Detenerse cuanto antes en un lugar seguro y descansar."
+        },
+        {
+          "id": "b",
+          "text": "Subir el volumen de la música y acelerar."
+        },
+        {
+          "id": "c",
+          "text": "Abrir la ventanilla y terminar el trayecto sin parar."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Los microsueños son peligrosos e involuntarios. La prioridad es parar y descansar.",
+      "sourceId": "sueno",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/Conducir-con-sueno-o-cansancio",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t32-alertas-03",
+      "topicId": 32,
+      "conceptId": "alertas",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Tras hora y media de viaje aparecen síntomas intensos de somnolencia. ¿Debe esperar hasta cumplir dos horas para descansar?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, si no ha recorrido 200 kilómetros."
+        },
+        {
+          "id": "b",
+          "text": "No, debe parar de forma segura cuando aparezcan los síntomas."
+        },
+        {
+          "id": "c",
+          "text": "Sí, la pausa solo es útil después de dos horas."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Las recomendaciones de pausas periódicas no sustituyen la necesidad de parar antes si aparece fatiga.",
+      "sourceId": "sueno",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/Conducir-con-sueno-o-cansancio",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t32-estado-01",
+      "topicId": 32,
+      "conceptId": "estado",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Puede un estado emocional intenso afectar a la conducción?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, solo afectan las sustancias."
+        },
+        {
+          "id": "b",
+          "text": "Sí, puede reducir atención y alterar decisiones."
+        },
+        {
+          "id": "c",
+          "text": "Solo si el conductor es novel."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "Las emociones pueden afectar a la percepción y la toma de decisiones.",
+      "sourceId": "efectos",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/consumo-de-alcohol/",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t32-estado-02",
+      "topicId": 32,
+      "conceptId": "estado",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Después de una discusión, una persona está muy alterada y no logra concentrarse. ¿Qué opción es más segura?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Posponer la conducción hasta recuperar la concentración."
+        },
+        {
+          "id": "b",
+          "text": "Conducir más rápido para terminar antes."
+        },
+        {
+          "id": "c",
+          "text": "Conducir para desahogarse."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Conviene evitar conducir si el estado emocional impide prestar la atención necesaria.",
+      "sourceId": "efectos",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/consumo-de-alcohol/",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t32-estado-03",
+      "topicId": 32,
+      "conceptId": "estado",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un conductor se encuentra indispuesto y nota que le cuesta mantener la atención. Aunque no haya bebido, ¿qué debe hacer?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No iniciar o continuar la marcha si no puede hacerlo de forma segura."
+        },
+        {
+          "id": "b",
+          "text": "Conducir porque no ha consumido alcohol."
+        },
+        {
+          "id": "c",
+          "text": "Conducir solo por vías rápidas para evitar cruces."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La aptitud para conducir depende también del estado físico y mental, no solo del consumo de sustancias.",
+      "sourceId": "efectos",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/consumo-de-alcohol/",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t32-distancia-01",
+      "topicId": 32,
+      "conceptId": "distancia",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona cada distracción con su efecto más directo.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Pensar intensamente en otra tarea"
+        },
+        {
+          "id": "b",
+          "text": "Buscar un objeto con la mano"
+        },
+        {
+          "id": "c",
+          "text": "Leer un mensaje"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "Aparta una mano de los mandos"
+        },
+        {
+          "id": "b",
+          "text": "Desvía la mirada"
+        },
+        {
+          "id": "c",
+          "text": "Desvía la atención mental"
+        }
+      ],
+      "answer": {
+        "a": "c",
+        "b": "a",
+        "c": "b"
+      },
+      "examStyle": false,
+      "explanation": "Una actividad puede combinar más de un tipo de distracción.",
+      "sourceId": "efectos",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/consumo-de-alcohol/",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t32-distancia-02",
+      "topicId": 32,
+      "conceptId": "distancia",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "A 90 km/h, si apartas la vista durante dos segundos, ¿qué distancia aproximada recorres en ese intervalo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "50 metros."
+        },
+        {
+          "id": "b",
+          "text": "5 metros."
+        },
+        {
+          "id": "c",
+          "text": "25 metros."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "90 km/h equivalen a 25 m/s, que en dos segundos son 50 metros.",
+      "sourceId": "efectos",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/consumo-de-alcohol/",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t32-distancia-03",
+      "topicId": 32,
+      "conceptId": "distancia",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "La imagen muestra una conducción a velocidad constante de 72 km/h y una distracción de tres segundos. ¿Qué distancia se recorre sin atención visual a la vía?",
+      "items": [
+        {
+          "id": "a",
+          "text": "216 metros."
+        },
+        {
+          "id": "b",
+          "text": "60 metros."
+        },
+        {
+          "id": "c",
+          "text": "20 metros."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "72 km/h son 20 m/s; multiplicando por tres se obtienen 60 m, antes de considerar una posible frenada.",
+      "sourceId": "efectos",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/consumo-de-alcohol/",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-distraccion-72.png",
+      "imageDescription": "Turismo visto desde arriba y flecha de movimiento; velocímetro a 72 km/h y duración de distracción de 3 s."
+    },
+    {
+      "id": "f007-t33-diferencia-01",
+      "topicId": 33,
+      "conceptId": "diferencia",
+      "format": "multipleSelect",
+      "difficulty": "basic",
+      "prompt": "¿Qué elementos tienen una finalidad principalmente de seguridad pasiva?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Reposacabezas"
+        },
+        {
+          "id": "b",
+          "text": "Cinturón"
+        },
+        {
+          "id": "c",
+          "text": "Control de estabilidad"
+        },
+        {
+          "id": "d",
+          "text": "ABS"
+        },
+        {
+          "id": "e",
+          "text": "Airbag"
+        }
+      ],
+      "answer": [
+        "a",
+        "b",
+        "e"
+      ],
+      "examStyle": false,
+      "explanation": "La seguridad pasiva reduce las lesiones cuando ocurre un siniestro, en lugar de tratar de evitarlo.",
+      "sourceId": "coche",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/viaja-seguro/en-coche",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t33-diferencia-02",
+      "topicId": 33,
+      "conceptId": "diferencia",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un sistema de control de estabilidad corrige una pérdida de trayectoria. ¿Qué tipo de seguridad proporciona principalmente?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Pasiva."
+        },
+        {
+          "id": "b",
+          "text": "Exclusivamente seguridad posterior al siniestro."
+        },
+        {
+          "id": "c",
+          "text": "Activa."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "Interviene para ayudar a evitar una pérdida de control.",
+      "sourceId": "coche",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/viaja-seguro/en-coche",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t33-diferencia-03",
+      "topicId": 33,
+      "conceptId": "diferencia",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un turismo cuenta con frenado automático y zonas de deformación programada. ¿Cómo se clasifican respectivamente?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Seguridad pasiva y activa."
+        },
+        {
+          "id": "b",
+          "text": "Ambos son exclusivamente seguridad activa."
+        },
+        {
+          "id": "c",
+          "text": "Seguridad activa y pasiva."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El primero intenta evitar o reducir el impacto mediante frenado; la estructura absorbe energía cuando se produce el choque.",
+      "sourceId": "coche",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/viaja-seguro/en-coche",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t33-cinturon-01",
+      "topicId": 33,
+      "conceptId": "cinturon",
+      "format": "multipleSelect",
+      "difficulty": "basic",
+      "prompt": "Selecciona las prácticas correctas con el cinturón.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Banda superior bajo el brazo"
+        },
+        {
+          "id": "b",
+          "text": "Banda superior sobre hombro y pecho"
+        },
+        {
+          "id": "c",
+          "text": "Banda inferior sobre el abdomen"
+        },
+        {
+          "id": "d",
+          "text": "Banda inferior sobre la pelvis"
+        },
+        {
+          "id": "e",
+          "text": "Sin torsiones ni holguras"
+        }
+      ],
+      "answer": [
+        "b",
+        "d",
+        "e"
+      ],
+      "examStyle": false,
+      "explanation": "La colocación adecuada distribuye fuerzas sobre zonas resistentes del cuerpo.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t33-cinturon-02",
+      "topicId": 33,
+      "conceptId": "cinturon",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Una persona viaja en el asiento trasero equipado con cinturón en un turismo por ciudad, sin excepción legal aplicable. ¿Debe abrocharlo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, solo en carretera."
+        },
+        {
+          "id": "b",
+          "text": "No, si el trayecto es corto."
+        },
+        {
+          "id": "c",
+          "text": "Sí, también es obligatorio en ciudad y plazas traseras."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La obligación alcanza a los ocupantes de plazas equipadas, salvo excepciones reglamentarias.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t33-cinturon-03",
+      "topicId": 33,
+      "conceptId": "cinturon",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Si la banda diagonal del cinturón roza el cuello, ¿cómo debe corregirse su colocación?",
+      "items": [
+        {
+          "id": "a",
+          "text": "La banda diagonal sobre hombro y pecho y la inferior sobre pelvis."
+        },
+        {
+          "id": "b",
+          "text": "Pasarla por detrás de la espalda y conservar la banda inferior."
+        },
+        {
+          "id": "c",
+          "text": "Pasar la banda diagonal bajo el brazo y dejar la inferior sobre el vientre."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La banda diagonal evita el desplazamiento del torso y la pélvica debe apoyar en la pelvis.",
+      "sourceId": "coche",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/viaja-seguro/en-coche",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t33-airbag-01",
+      "topicId": 33,
+      "conceptId": "airbag",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Para qué sirve el airbag en un choque?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Para sustituir cualquier cinturón."
+        },
+        {
+          "id": "b",
+          "text": "Para complementar la protección que proporciona el cinturón."
+        },
+        {
+          "id": "c",
+          "text": "Para aumentar la adherencia de los neumáticos."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "La bolsa de aire complementa los sistemas de retención, no los reemplaza.",
+      "sourceId": "coche",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/viaja-seguro/en-coche",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t33-airbag-02",
+      "topicId": 33,
+      "conceptId": "airbag",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un vehículo tiene airbags frontales. ¿Es correcto conducir muy cerca del volante?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, si se lleva cinturón."
+        },
+        {
+          "id": "b",
+          "text": "Sí, así se llega antes al airbag."
+        },
+        {
+          "id": "c",
+          "text": "No, debe mantenerse una postura adecuada y separación suficiente."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La proximidad excesiva puede aumentar el riesgo de lesión durante el despliegue.",
+      "sourceId": "coche",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/viaja-seguro/en-coche",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t33-airbag-03",
+      "topicId": 33,
+      "conceptId": "airbag",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un automóvil recibe un impacto por detrás. ¿Qué elemento bien ajustado ayuda especialmente a reducir el riesgo de latigazo cervical?",
+      "items": [
+        {
+          "id": "a",
+          "text": "El airbag frontal del volante."
+        },
+        {
+          "id": "b",
+          "text": "El reposacabezas."
+        },
+        {
+          "id": "c",
+          "text": "El sistema antibloqueo de frenos."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "El reposacabezas bien colocado limita el movimiento relativo de cabeza y cuello.",
+      "sourceId": "coche",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/viaja-seguro/en-coche",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t33-infantil-01",
+      "topicId": 33,
+      "conceptId": "infantil",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Hasta qué estatura inclusive deben los menores usar un sistema de retención infantil homologado y adaptado en un turismo ordinario?",
+      "items": [
+        {
+          "id": "a",
+          "text": "150 cm como obligación general."
+        },
+        {
+          "id": "b",
+          "text": "135 cm."
+        },
+        {
+          "id": "c",
+          "text": "120 cm."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "La obligación general alcanza a los menores de estatura igual o inferior a 135 cm; prolongar su uso cuando corresponda hasta 150 cm es recomendable.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t33-infantil-02",
+      "topicId": 33,
+      "conceptId": "infantil",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Viaja un menor de 130 cm y hay una plaza trasera libre donde puede instalarse su silla adecuada. ¿Dónde debe viajar?",
+      "items": [
+        {
+          "id": "a",
+          "text": "En la plaza delantera con el cinturón de adulto."
+        },
+        {
+          "id": "b",
+          "text": "En cualquier plaza sin silla si va acompañado."
+        },
+        {
+          "id": "c",
+          "text": "En la plaza trasera con su sistema de retención."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El asiento trasero es obligatorio en este supuesto, sin excepción aplicable.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t33-infantil-03",
+      "topicId": 33,
+      "conceptId": "infantil",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un menor debe usar excepcionalmente una silla a contramarcha en el asiento delantero. ¿Qué condición debe cumplirse respecto al airbag frontal de pasajero?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Debe estar activado para sujetar la silla."
+        },
+        {
+          "id": "b",
+          "text": "Debe estar desactivado."
+        },
+        {
+          "id": "c",
+          "text": "No importa si está activado o desactivado."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "No se puede utilizar un sistema orientado hacia atrás frente a un airbag frontal activo.",
+      "sourceId": "rgc",
+      "sourceUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t33-deformacion-01",
+      "topicId": 33,
+      "conceptId": "deformacion",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Cuál es la finalidad de las zonas de deformación programada?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Evitar que se desgaste la banda de rodadura."
+        },
+        {
+          "id": "b",
+          "text": "Absorber energía del impacto y proteger el habitáculo."
+        },
+        {
+          "id": "c",
+          "text": "Conseguir que todo el coche sea completamente rígido."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": false,
+      "explanation": "La deformación controlada ayuda a limitar las fuerzas transmitidas a los ocupantes.",
+      "sourceId": "coche",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/viaja-seguro/en-coche",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t33-deformacion-02",
+      "topicId": 33,
+      "conceptId": "deformacion",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Una mochila pesada va suelta en el asiento trasero. ¿Qué riesgo existe en una frenada fuerte?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Puede desplazarse y golpear a los ocupantes."
+        },
+        {
+          "id": "b",
+          "text": "Mejora la protección por absorber cualquier golpe."
+        },
+        {
+          "id": "c",
+          "text": "Permanece inmóvil si el asiento está vacío."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La inercia hace que un objeto sin sujeción pueda desplazarse violentamente.",
+      "sourceId": "coche",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/viaja-seguro/en-coche",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t33-deformacion-03",
+      "topicId": 33,
+      "conceptId": "deformacion",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "En un choque frontal, el extremo delantero se deforma mientras la zona de ocupantes conserva su espacio. ¿Significa necesariamente que el coche ha fallado?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, puede ser el comportamiento previsto para absorber energía y preservar el habitáculo."
+        },
+        {
+          "id": "b",
+          "text": "Sí, la deformación demuestra que el cinturón no funcionó."
+        },
+        {
+          "id": "c",
+          "text": "Sí, todo vehículo seguro debe quedar indeformable."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "Una estructura con zonas deformables y habitáculo resistente busca gestionar la energía del choque.",
+      "sourceId": "coche",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/viaja-seguro/en-coche",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t34-sensores-01",
+      "topicId": 34,
+      "conceptId": "sensores",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona cada sensor con una aplicación habitual.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Radar"
+        },
+        {
+          "id": "b",
+          "text": "Cámara"
+        },
+        {
+          "id": "c",
+          "text": "Ultrasonidos"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "Medición de distancia y velocidad relativa"
+        },
+        {
+          "id": "b",
+          "text": "Detección de obstáculos muy próximos"
+        },
+        {
+          "id": "c",
+          "text": "Reconocimiento de marcas y señales"
+        }
+      ],
+      "answer": {
+        "a": "a",
+        "b": "c",
+        "c": "b"
+      },
+      "examStyle": false,
+      "explanation": "Los distintos sensores pueden complementarse y sus prestaciones dependen del sistema.",
+      "sourceId": "adas",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/sistemas-avanzados-ayuda-conduccion/Sistemas-avanzados-de-ayuda-a-la-conduccion-ADAS-/",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t34-sensores-02",
+      "topicId": 34,
+      "conceptId": "sensores",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Una cámara de asistencia está cubierta de suciedad. ¿Qué puede ocurrir?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Que aumente automáticamente la distancia de frenado física del vehículo."
+        },
+        {
+          "id": "b",
+          "text": "Que disminuya la capacidad de reconocimiento del sistema."
+        },
+        {
+          "id": "c",
+          "text": "Que el sistema detecte mejor las señales."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "Una cámara obstruida puede dejar de identificar correctamente marcas, obstáculos o señales.",
+      "sourceId": "adas",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/sistemas-avanzados-ayuda-conduccion/Sistemas-avanzados-de-ayuda-a-la-conduccion-ADAS-/",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t34-sensores-03",
+      "topicId": 34,
+      "conceptId": "sensores",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "El radar está operativo, pero la nieve tapa las marcas del carril. ¿Puede el asistente de carril garantizar que seguirá bien la carretera?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, las marcas ocultas pueden limitar su funcionamiento."
+        },
+        {
+          "id": "b",
+          "text": "Sí, todos los sistemas con radar conocen siempre los límites del carril."
+        },
+        {
+          "id": "c",
+          "text": "Sí, si se activa el control de crucero."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "La detección lateral depende de las referencias disponibles y de las capacidades concretas del sistema.",
+      "sourceId": "adas",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/sistemas-avanzados-ayuda-conduccion/Sistemas-avanzados-de-ayuda-a-la-conduccion-ADAS-/",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t34-responsabilidad-01",
+      "topicId": 34,
+      "conceptId": "responsabilidad",
+      "format": "singleChoice",
+      "difficulty": "basic",
+      "prompt": "¿Quién debe seguir prestando atención a la conducción cuando están activos los ADAS de asistencia convencional?",
+      "items": [
+        {
+          "id": "a",
+          "text": "El conductor."
+        },
+        {
+          "id": "b",
+          "text": "El vehículo que circula delante."
+        },
+        {
+          "id": "c",
+          "text": "Únicamente el fabricante del vehículo."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": false,
+      "explanation": "Los sistemas de ayuda complementan la actuación humana, no la sustituyen en la conducción asistida.",
+      "sourceId": "adas",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/sistemas-avanzados-ayuda-conduccion/Sistemas-avanzados-de-ayuda-a-la-conduccion-ADAS-/",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t34-responsabilidad-02",
+      "topicId": 34,
+      "conceptId": "responsabilidad",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "El vehículo dispone de control de crucero adaptativo. ¿Puede el conductor dejar de vigilar el tráfico?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, si el sistema está activado."
+        },
+        {
+          "id": "b",
+          "text": "Sí, si la vía es una autopista."
+        },
+        {
+          "id": "c",
+          "text": "No, debe permanecer atento y preparado para intervenir."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El asistente ayuda a controlar la velocidad y la distancia, pero no libera de la responsabilidad de conducir.",
+      "sourceId": "adas",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/sistemas-avanzados-ayuda-conduccion/Sistemas-avanzados-de-ayuda-a-la-conduccion-ADAS-/",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t34-responsabilidad-03",
+      "topicId": 34,
+      "conceptId": "responsabilidad",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Circulas con el sistema de mantenimiento de carril activo y la señalización de obras contradice el trazado habitual. ¿Qué debes hacer?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Seguir las marcas antiguas porque las ha reconocido la cámara."
+        },
+        {
+          "id": "b",
+          "text": "Atender la señalización y controlar el vehículo aunque el asistente sugiera otra trayectoria."
+        },
+        {
+          "id": "c",
+          "text": "Dejar que el asistente decida qué carril utilizar."
+        }
+      ],
+      "answer": [
+        "b"
+      ],
+      "examStyle": true,
+      "explanation": "El conductor debe supervisar las ayudas y obedecer las normas y señales vigentes.",
+      "sourceId": "adas",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/sistemas-avanzados-ayuda-conduccion/Sistemas-avanzados-de-ayuda-a-la-conduccion-ADAS-/",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t34-longitudinal-01",
+      "topicId": 34,
+      "conceptId": "longitudinal",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona cada ayuda longitudinal con su función.",
+      "items": [
+        {
+          "id": "a",
+          "text": "AEB"
+        },
+        {
+          "id": "b",
+          "text": "FCW"
+        },
+        {
+          "id": "c",
+          "text": "ISA"
+        },
+        {
+          "id": "d",
+          "text": "ACC"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "Ajustar velocidad respecto al precedente"
+        },
+        {
+          "id": "b",
+          "text": "Informar o asistir respecto al límite de velocidad"
+        },
+        {
+          "id": "c",
+          "text": "Frenado automático de emergencia"
+        },
+        {
+          "id": "d",
+          "text": "Alerta de riesgo de colisión frontal"
+        }
+      ],
+      "answer": {
+        "a": "c",
+        "b": "d",
+        "c": "b",
+        "d": "a"
+      },
+      "examStyle": false,
+      "explanation": "Cada sistema cumple una función diferente, aunque algunos trabajan coordinados.",
+      "sourceId": "adas",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/sistemas-avanzados-ayuda-conduccion/Sistemas-avanzados-de-ayuda-a-la-conduccion-ADAS-/",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t34-longitudinal-02",
+      "topicId": 34,
+      "conceptId": "longitudinal",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En la imagen, el coche de delante reduce su velocidad. ¿Qué asistencia adapta automáticamente la velocidad para mantener la separación seleccionada?",
+      "items": [
+        {
+          "id": "a",
+          "text": "LDW."
+        },
+        {
+          "id": "b",
+          "text": "EDR."
+        },
+        {
+          "id": "c",
+          "text": "ACC."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El control de crucero adaptativo ajusta la velocidad con respecto al vehículo precedente.",
+      "sourceId": "adas",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/sistemas-avanzados-ayuda-conduccion/Sistemas-avanzados-de-ayuda-a-la-conduccion-ADAS-/",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-acc-precedente.png",
+      "imageDescription": "Dos turismos circulan en el mismo carril, el delantero reduce la velocidad; el trasero está a cierta distancia."
+    },
+    {
+      "id": "f007-t34-longitudinal-03",
+      "topicId": 34,
+      "conceptId": "longitudinal",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un vehículo avisa de una colisión frontal inminente mediante una alerta, sin actuar todavía sobre los frenos. ¿Qué función está describiéndose?",
+      "items": [
+        {
+          "id": "a",
+          "text": "FCW."
+        },
+        {
+          "id": "b",
+          "text": "LKA."
+        },
+        {
+          "id": "c",
+          "text": "SBR."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "FCW avisa del riesgo frontal; AEB puede intervenir mediante frenado automático.",
+      "sourceId": "adas",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/sistemas-avanzados-ayuda-conduccion/Sistemas-avanzados-de-ayuda-a-la-conduccion-ADAS-/",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t34-lateral-01",
+      "topicId": 34,
+      "conceptId": "lateral",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Asocia estas siglas con su función.",
+      "items": [
+        {
+          "id": "a",
+          "text": "LDW"
+        },
+        {
+          "id": "b",
+          "text": "RCTA"
+        },
+        {
+          "id": "c",
+          "text": "BSM"
+        },
+        {
+          "id": "d",
+          "text": "LKA"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "Aviso de salida involuntaria de carril"
+        },
+        {
+          "id": "b",
+          "text": "Aviso de tráfico transversal trasero"
+        },
+        {
+          "id": "c",
+          "text": "Asistencia sobre la dirección para mantenerse en el carril"
+        },
+        {
+          "id": "d",
+          "text": "Alerta de vehículos en ángulo muerto"
+        }
+      ],
+      "answer": {
+        "a": "a",
+        "b": "b",
+        "c": "d",
+        "d": "c"
+      },
+      "examStyle": false,
+      "explanation": "Las ayudas laterales pueden advertir o intervenir según su diseño.",
+      "sourceId": "adas",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/sistemas-avanzados-ayuda-conduccion/Sistemas-avanzados-de-ayuda-a-la-conduccion-ADAS-/",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t34-lateral-02",
+      "topicId": 34,
+      "conceptId": "lateral",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "En la imagen, el vehículo A quiere salir marcha atrás de una plaza en batería y se acerca otro por el pasillo. ¿Qué sistema está diseñado para advertir de ese tráfico transversal?",
+      "items": [
+        {
+          "id": "a",
+          "text": "RCTA."
+        },
+        {
+          "id": "b",
+          "text": "SBR."
+        },
+        {
+          "id": "c",
+          "text": "ISA."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "El RCTA alerta de tráfico que se aproxima transversalmente por detrás al salir marcha atrás.",
+      "sourceId": "adas",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/sistemas-avanzados-ayuda-conduccion/Sistemas-avanzados-de-ayuda-a-la-conduccion-ADAS-/",
+      "reviewDate": "2026-12-30",
+      "image": "assets/questions/f007-rcta-aparcamiento.png",
+      "imageDescription": "Vista cenital de estacionamiento en batería; A está aparcado de frente hacia el fondo y sale marcha atrás, mientras B circula por el pasillo transversal."
+    },
+    {
+      "id": "f007-t34-lateral-03",
+      "topicId": 34,
+      "conceptId": "lateral",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un sistema detecta que el vehículo abandona involuntariamente el carril y actúa suavemente sobre la dirección para corregirlo. ¿Cuál es la función descrita?",
+      "items": [
+        {
+          "id": "a",
+          "text": "FCW."
+        },
+        {
+          "id": "b",
+          "text": "LDW, entendido solo como aviso."
+        },
+        {
+          "id": "c",
+          "text": "LKA."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "El mantenimiento activo de carril actúa sobre la dirección, mientras que LDW es una advertencia.",
+      "sourceId": "adas",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/sistemas-avanzados-ayuda-conduccion/Sistemas-avanzados-de-ayuda-a-la-conduccion-ADAS-/",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t34-otros-01",
+      "topicId": 34,
+      "conceptId": "otros",
+      "format": "matching",
+      "difficulty": "basic",
+      "prompt": "Relaciona cada sistema con su finalidad.",
+      "items": [
+        {
+          "id": "a",
+          "text": "EDR"
+        },
+        {
+          "id": "b",
+          "text": "DDAW"
+        },
+        {
+          "id": "c",
+          "text": "ESS"
+        },
+        {
+          "id": "d",
+          "text": "SBR"
+        }
+      ],
+      "targets": [
+        {
+          "id": "a",
+          "text": "Señalizar una frenada de emergencia"
+        },
+        {
+          "id": "b",
+          "text": "Registrar determinados datos relacionados con un siniestro"
+        },
+        {
+          "id": "c",
+          "text": "Avisar de cinturón desabrochado"
+        },
+        {
+          "id": "d",
+          "text": "Advertir de somnolencia o pérdida de atención"
+        }
+      ],
+      "answer": {
+        "a": "b",
+        "b": "d",
+        "c": "a",
+        "d": "c"
+      },
+      "examStyle": false,
+      "explanation": "Estos sistemas aportan funciones distintas de aviso, registro o prevención.",
+      "sourceId": "adas",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/sistemas-avanzados-ayuda-conduccion/Sistemas-avanzados-de-ayuda-a-la-conduccion-ADAS-/",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t34-otros-02",
+      "topicId": 34,
+      "conceptId": "otros",
+      "format": "singleChoice",
+      "difficulty": "intermediate",
+      "prompt": "Un vehículo cuenta con registrador de datos de eventos EDR. ¿Evita por sí solo un choque?",
+      "items": [
+        {
+          "id": "a",
+          "text": "No, su función es registrar datos relativos al evento."
+        },
+        {
+          "id": "b",
+          "text": "Sí, activa siempre el frenado automático."
+        },
+        {
+          "id": "c",
+          "text": "Sí, actúa automáticamente sobre la dirección."
+        }
+      ],
+      "answer": [
+        "a"
+      ],
+      "examStyle": true,
+      "explanation": "El EDR registra determinados parámetros para análisis de siniestros; no es una ayuda que por sí misma evite la colisión.",
+      "sourceId": "adas",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/sistemas-avanzados-ayuda-conduccion/Sistemas-avanzados-de-ayuda-a-la-conduccion-ADAS-/",
+      "reviewDate": "2026-12-30"
+    },
+    {
+      "id": "f007-t34-otros-03",
+      "topicId": 34,
+      "conceptId": "otros",
+      "format": "singleChoice",
+      "difficulty": "advanced",
+      "prompt": "Un turismo dispone de una interfaz para instalar un dispositivo de bloqueo por alcohol. ¿Significa necesariamente que lleva instalado ese dispositivo?",
+      "items": [
+        {
+          "id": "a",
+          "text": "Sí, siempre impide arrancar si el conductor ha bebido."
+        },
+        {
+          "id": "b",
+          "text": "Sí, incluye obligatoriamente un alcoholímetro personal."
+        },
+        {
+          "id": "c",
+          "text": "No, la interfaz facilita la instalación, pero no es el dispositivo de bloqueo."
+        }
+      ],
+      "answer": [
+        "c"
+      ],
+      "examStyle": true,
+      "explanation": "La preinstalación o interfaz no implica que el sistema de bloqueo por alcohol esté instalado y operativo.",
+      "sourceId": "adas",
+      "sourceUrl": "https://www.dgt.es/muevete-con-seguridad/sistemas-avanzados-ayuda-conduccion/Sistemas-avanzados-de-ayuda-a-la-conduccion-ADAS-/",
+      "reviewDate": "2026-12-30"
     }
   ]
 }
