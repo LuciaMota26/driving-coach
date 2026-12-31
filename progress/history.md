@@ -70,3 +70,22 @@ completed features and verification results.
   tests supported acceptance without another manual error/restart session;
   final offline status and separate restart sequence were not explicitly confirmed.
 - Fast-forwarded `main` to the human-approved `0cc6edb75f18c0976cb36a25f2ccc75d25dab34b`.
+
+## 2026-12-31 - F007: Question Bank and Progressive Difficulty
+
+- Expanded the original offline question bank to 855 questions covering all
+  253 concepts across 38 topics, with three internal difficulty levels and
+  progressive objective assessment. Preserved all 76 seed question IDs and
+  grading semantics.
+- Reviewed all 306 Anki Tests notes; admitted 186 (154 corrected or clarified),
+  excluded 83 duplicates and deferred 37 unresolved notes. The optional local
+  supplement includes 29 supplied images and brings the local total to 1,041.
+  The remaining 665 notes were deferred by human-approved scope revision.
+  Private assets remain outside Git and the distributable baseline.
+- Human reported 216 passing regression tests, successful Windows release
+  build, clean analysis and focused tests after test-only import cleanup,
+  and a successful 15-minute Windows session. Native offline status and a
+  separate native simulation/restart were not explicitly confirmed; automated
+  evidence covers simulation, duration, persistence and progressive difficulty.
+- Fast-forwarded `main` to the human-approved
+  `570e4485a13189c45ff0eadc3fa8fcb93a3928b6`.

@@ -498,7 +498,7 @@
       "requiresSDD": true,
       "specPath": "specs/f007-question-bank",
       "branch": "feature/f007-question-bank",
-      "status": "awaiting_approval",
+      "status": "done",
       "approvals": [
         {
           "gate": "specification",
@@ -561,6 +561,14 @@
                 "commit": "2b8c5ca03d7aa3a7a432b5a69d6355be46d4a6f9"
               }
             ]
+          }
+        },
+        {
+          "gate": "final_acceptance",
+          "approvedBy": "Human developer",
+          "date": "2026-12-31",
+          "target": {
+            "commit": "570e4485a13189c45ff0eadc3fa8fcb93a3928b6"
           }
         }
       ],
