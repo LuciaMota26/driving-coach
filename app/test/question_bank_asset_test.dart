@@ -13,7 +13,7 @@ void main() {
   });
 
   test('bundled questions cover every topic with distinct variants', () {
-    final bank = resources.bank;
+    final bank = resources.originalBank;
     expect(resources.topics.length, 38);
     expect(bank.questions.length, greaterThanOrEqualTo(3 * resources.conceptCount));
     expect(bank.coveredConcepts.length, resources.conceptCount);
@@ -37,7 +37,7 @@ void main() {
     for (final topicId in resources.topics.keys) {
       for (final section in resources.topics[topicId]!.sections) {
         for (final concept in section.concepts) {
-          final variants = resources.bank.forConcept((
+          final variants = resources.originalBank.forConcept((
             topicId: topicId,
             conceptId: concept.id,
           ));

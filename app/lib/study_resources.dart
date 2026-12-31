@@ -6,17 +6,20 @@ import 'syllabus_catalog.dart';
 import 'topic_detail.dart';
 
 const questionBankAssetPath = 'assets/questions/question_bank.json';
+const personalBankAssetPath = 'assets/questions/personal_bank.json';
 
 class StudyResources {
   StudyResources._(
     Map<int, TopicDetail> topics,
     this.bank,
+    this.originalBank,
     Map<int, String> titles,
   ) : topics = Map.unmodifiable(topics),
       titles = Map.unmodifiable(titles);
 
   final Map<int, TopicDetail> topics;
   final QuestionBank bank;
+  final QuestionBank originalBank;
   final Map<int, String> titles;
 
   int get conceptCount => topics.values
@@ -42,13 +45,50 @@ Future<StudyResources> loadStudyResources({AssetBundle? bundle}) async {
         expectedTopicId: id,
       ),
   };
-  final bank = decodeQuestionBank(
+  final availableImages = manifest.listAssets().toSet();
+  final original = decodeQuestionBank(
     await assets.loadString(questionBankAssetPath),
     topics: topics,
-    availableImages: manifest.listAssets().toSet(),
+    availableImages: availableImages,
   );
-  return StudyResources._(topics, bank, {
+  final bank = await loadOptionalPersonalBank(
+    original,
+    topics: topics,
+    availableAssets: availableImages,
+    bundle: assets,
+  );
+  return StudyResources._(topics, bank, original, {
     for (final section in catalog)
       for (final topic in section.topics) topic.id: topic.title,
   });
+}
+
+/// Private supplement failure must never prevent access to the original coach.
+Future<QuestionBank> loadOptionalPersonalBank(
+  QuestionBank original, {
+  required Map<int, TopicDetail> topics,
+  required Set<String> availableAssets,
+  required AssetBundle bundle,
+}) async {
+  if (!availableAssets.contains(personalBankAssetPath)) return original;
+  try {
+    final merged = mergePersonalQuestionBank(
+      original,
+      await bundle.loadString(personalBankAssetPath),
+      topics: topics,
+      availableImages: availableAssets,
+    );
+    final images = merged.questions
+        .where((q) => q.personalOrigin != null && q.image != null)
+        .map((q) => q.image!)
+        .toSet();
+    for (final image in images) {
+      if ((await bundle.load(image)).lengthInBytes == 0) return original;
+    }
+    return merged;
+  } catch (_) {
+    // Includes missing or unreadable optional assets and invalid private JSON.
+    // The independently validated original bank is still available.
+    return original;
+  }
 }

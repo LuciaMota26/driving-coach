@@ -53,6 +53,7 @@ class StudyQuestion {
     required this.reviewDate,
     this.image,
     this.imageDescription,
+    this.personalOrigin,
   }) : items = List.unmodifiable(items),
        targets = List.unmodifiable(targets);
 
@@ -71,6 +72,14 @@ class StudyQuestion {
   final String reviewDate;
   final String? image;
   final String? imageDescription;
+  final PersonalQuestionOrigin? personalOrigin;
+}
+
+/// Private provenance, never used as assessment history or UI copy.
+class PersonalQuestionOrigin {
+  const PersonalQuestionOrigin(this.deck, this.noteId);
+  final String deck;
+  final String noteId;
 }
 
 class QuestionBank {
@@ -194,6 +203,7 @@ QuestionBank decodeQuestionBank(
   String text, {
   required Map<int, TopicDetail> topics,
   Set<String> availableImages = const {},
+  bool personal = false,
 }) {
   final root = _object(jsonDecode(text), 'question bank');
   if (root['version'] is! int ||
@@ -209,6 +219,22 @@ QuestionBank decodeQuestionBank(
     final q = _object(entry, 'question');
     final id = _id(q['id'], 'question ID');
     if (!seen.add(id)) throw const FormatException('Duplicate question ID.');
+    PersonalQuestionOrigin? origin;
+    if (personal) {
+      if (!id.startsWith('personal-')) {
+        throw const FormatException('Invalid personal question ID.');
+      }
+      final data = _object(q['origin'], 'personal origin');
+      final deck = _text(data['deck'], 'origin deck');
+      final noteId = _text(data['noteId'], 'origin note ID');
+      if (!RegExp(r'^\d+$').hasMatch(noteId)) {
+        throw const FormatException('Invalid personal note ID.');
+      }
+      origin = PersonalQuestionOrigin(deck, noteId);
+    } else if (id.startsWith('personal-') || q.containsKey('origin')) {
+      throw const FormatException('Personal question in original bank.');
+    }
+
     final topicId = q['topicId'];
     if (topicId is! int || !topics.containsKey(topicId)) {
       throw const FormatException('Unknown question topic.');
@@ -244,6 +270,12 @@ QuestionBank decodeQuestionBank(
       throw const FormatException('Duplicate question prompt.');
     }
     final items = _items(q['items'], 'items');
+    if (personal &&
+        items.map((item) => _normalizedPrompt(item.text)).toSet().length !=
+            items.length) {
+      throw const FormatException('Duplicate personal answer choices.');
+    }
+
     if (q['examStyle'] == true && items.length != 3) {
       throw const FormatException(
         'Exam-style question requires three choices.',
@@ -314,8 +346,45 @@ QuestionBank decodeQuestionBank(
         reviewDate: reviewDate,
         image: image,
         imageDescription: description,
+        personalOrigin: origin,
       ),
     );
   }
   return QuestionBank._(questions);
+}
+
+String _normalizedPrompt(String text) =>
+    text.trim().toLowerCase().replaceAll(RegExp(r'\s+'), ' ');
+
+/// Merge only an entirely valid private supplement. Never replace original IDs
+/// or prompts; the caller can retain the original bank if this throws.
+QuestionBank mergePersonalQuestionBank(
+  QuestionBank original,
+  String text, {
+  required Map<int, TopicDetail> topics,
+  required Set<String> availableImages,
+}) {
+  final supplement = decodeQuestionBank(
+    text,
+    topics: topics,
+    availableImages: availableImages,
+    personal: true,
+  );
+  final ids = original.byId.keys.toSet();
+  final prompts = original.questions
+      .map((q) => _normalizedPrompt(q.prompt))
+      .toSet();
+  for (final question in supplement.questions) {
+    if (!ids.add(question.id) ||
+        !prompts.add(_normalizedPrompt(question.prompt))) {
+      throw const FormatException('Duplicate question across banks.');
+    }
+    final image = question.image;
+    if (image != null &&
+        !RegExp(r'^assets/questions/personal-[a-z0-9-]+\.png$')
+            .hasMatch(image)) {
+      throw const FormatException('Invalid personal illustration path.');
+    }
+  }
+  return QuestionBank._([...original.questions, ...supplement.questions]);
 }
