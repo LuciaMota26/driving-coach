@@ -1,5 +1,4 @@
 import 'dart:convert';
-import 'dart:typed_data';
 
 import 'package:driving_coach/question_bank.dart';
 import 'package:driving_coach/study_resources.dart';

@@ -498,7 +498,7 @@
       "requiresSDD": true,
       "specPath": "specs/f007-question-bank",
       "branch": "feature/f007-question-bank",
-      "status": "in_progress",
+      "status": "awaiting_approval",
       "approvals": [
         {
           "gate": "specification",
@@ -541,9 +541,39 @@
               }
             ]
           }
+        },
+        {
+          "gate": "specification",
+          "approvedBy": "Human developer",
+          "date": "2026-12-31",
+          "target": {
+            "artifacts": [
+              {
+                "path": "specs/f007-question-bank/requirements.md",
+                "commit": "2b8c5ca03d7aa3a7a432b5a69d6355be46d4a6f9"
+              },
+              {
+                "path": "specs/f007-question-bank/design.md",
+                "commit": "2b8c5ca03d7aa3a7a432b5a69d6355be46d4a6f9"
+              },
+              {
+                "path": "specs/f007-question-bank/tasks.md",
+                "commit": "2b8c5ca03d7aa3a7a432b5a69d6355be46d4a6f9"
+              }
+            ]
+          }
         }
       ],
-      "reviews": []
+      "reviews": [
+        {
+          "phase": "implementation",
+          "target": {
+            "commit": "2b8c5ca03d7aa3a7a432b5a69d6355be46d4a6f9"
+          },
+          "verdict": "PASS",
+          "evidence": "Human developer independently exercised a real 15-minute Windows session and reported it worked well. All 216 regression tests and the release build passed; initial analysis found only an unnecessary test import, removed without application changes. Human confirmed clean analysis and passing focused private-bank tests after cleanup. Automated tests cover difficulty progression, mastery evidence, history, private-bank fallback, session budgets and simulation. Agent verified all 253 concept keys, original bank coverage at all three levels, 855 original and 186 private questions, referenced images, preserved 76 seed IDs and grading semantics, no tracked private data, diff cleanliness and fast-forward ancestry. Offline status and separate native simulation/restart were not explicitly confirmed; no additional manual sessions required under approved proportional verification. Review target is the unchanged application commit; candidate adds test-only cleanup and verification metadata. No blocking findings reported."
+        }
+      ]
     }
   ]
 }
