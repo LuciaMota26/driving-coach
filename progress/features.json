@@ -590,8 +590,30 @@
       "requiresSDD": true,
       "specPath": "specs/f008-adaptive-spaced-repetition",
       "branch": "feature/f008-adaptive-spaced-repetition",
-      "status": "specifying",
-      "approvals": [],
+      "status": "in_progress",
+      "approvals": [
+        {
+          "gate": "specification",
+          "approvedBy": "Human developer",
+          "date": "2026-12-31",
+          "target": {
+            "artifacts": [
+              {
+                "path": "specs/f008-adaptive-spaced-repetition/requirements.md",
+                "commit": "a478f0b12561c56fac9084e9851db9f2e4df0b34"
+              },
+              {
+                "path": "specs/f008-adaptive-spaced-repetition/design.md",
+                "commit": "a478f0b12561c56fac9084e9851db9f2e4df0b34"
+              },
+              {
+                "path": "specs/f008-adaptive-spaced-repetition/tasks.md",
+                "commit": "a478f0b12561c56fac9084e9851db9f2e4df0b34"
+              }
+            ]
+          }
+        }
+      ],
       "reviews": []
     }
   ]
