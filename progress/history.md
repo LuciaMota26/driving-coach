@@ -89,3 +89,19 @@ completed features and verification results.
   evidence covers simulation, duration, persistence and progressive difficulty.
 - Fast-forwarded `main` to the human-approved
   `570e4485a13189c45ff0eadc3fa8fcb93a3928b6`.
+
+## 2026-12-31 - F008: Adaptive Spaced Repetition
+
+- Added deterministic, offline concept-level review intervals of 1, 3, 7,
+  14 and 30 days, based on saved unaided answers. Errors reset the schedule
+  and require a qualifying later-session recovery. Early or same-session
+  successes and aided practice do not postpone due reviews.
+- Integrated urgent and overdue priorities with adaptive time allocation,
+  balanced new coverage, progressive difficulty and existing phase reservations.
+  No storage migration or new learner controls.
+- Human reported all 10 schedule tests and focused planner/widget tests
+  passing after fixing the explicit priority order, clean analysis, passing
+  full regression suite and functional Windows smoke check. Exact regression
+  count and build log were not supplied separately.
+- Fast-forwarded `main` to the human-approved
+  `de6e8d1793697bb9c950ae699caaf8cf2f874733`.
