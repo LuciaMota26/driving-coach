@@ -582,6 +582,17 @@
           "evidence": "Human developer independently exercised a real 15-minute Windows session and reported it worked well. All 216 regression tests and the release build passed; initial analysis found only an unnecessary test import, removed without application changes. Human confirmed clean analysis and passing focused private-bank tests after cleanup. Automated tests cover difficulty progression, mastery evidence, history, private-bank fallback, session budgets and simulation. Agent verified all 253 concept keys, original bank coverage at all three levels, 855 original and 186 private questions, referenced images, preserved 76 seed IDs and grading semantics, no tracked private data, diff cleanliness and fast-forward ancestry. Offline status and separate native simulation/restart were not explicitly confirmed; no additional manual sessions required under approved proportional verification. Review target is the unchanged application commit; candidate adds test-only cleanup and verification metadata. No blocking findings reported."
         }
       ]
+    },
+    {
+      "id": "F008",
+      "name": "Adaptive Spaced Repetition",
+      "description": "Derive adaptive per-concept review intervals from objective history and balance due reviews with new coverage in guided study.",
+      "requiresSDD": true,
+      "specPath": "specs/f008-adaptive-spaced-repetition",
+      "branch": "feature/f008-adaptive-spaced-repetition",
+      "status": "specifying",
+      "approvals": [],
+      "reviews": []
     }
   ]
 }
