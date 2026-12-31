@@ -25,8 +25,10 @@ and external AI services.
 
 - Use local JSON files for the initial knowledge base.
 - Preserve stable identifiers for topics, sections and concepts.
-- Select a local persistence solution when progress tracking
-  is implemented.
+- Store concept progress, assessment history and theme preferences locally.
+- Load 855 original offline questions from `app/assets/questions/question_bank.json`; difficulty is internal and never a visible label.
+- The optional private `personal_bank.json` and `personal-*.png` supplement in the same directory adds 186 verified Tests questions on the learner's machine (1,041 total). These files and the original Anki archive are ignored by Git. Invalid or absent personal content falls back to the original bank. The 665 notes outside Tests and 37 unresolved Tests notes are not imported.
+- Distribute only a clean build without personal Anki assets unless redistribution rights are established.
 
 ## AI Integration
 

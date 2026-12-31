@@ -252,6 +252,11 @@
               "type": "note",
               "title": "Excepciones",
               "text": "Vehículos acondicionados, transportes especiales y conjuntos euromodulares, entre otros, pueden tener límites diferentes sujetos a condiciones."
+            },
+            {
+              "type": "note",
+              "title": "Maquinaria agrícola",
+              "text": "En las máquinas agrícolas, calcula la anchura de circulación restando 0,5 m a la de la máquina parada, salvo si tiene elementos abatibles o desmontables sin recoger o desmontar (anexo IX, 3.3.3). No confundas esta regla con la de los tractores agrícolas individuales."
             }
           ],
           "sourceIds": [

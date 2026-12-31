@@ -119,6 +119,11 @@
               "type": "note",
               "title": "Gastos de retirada",
               "text": "Salvo excepciones justificadas como sustracción, los asume el titular, arrendatario o conductor habitual según el caso; deben abonarse antes de recuperar el vehículo."
+            },
+            {
+              "type": "note",
+              "title": "Traslado a un centro autorizado",
+              "text": "Cuando concurren los supuestos del artículo 106, la Administración debe requerir previamente al titular y le concede un mes para retirar el vehículo antes de ordenar el traslado al centro autorizado de tratamiento. No es lo mismo que el supuesto de dos meses de depósito sin alegaciones."
             }
           ],
           "sourceIds": [

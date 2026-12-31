@@ -51,6 +51,12 @@
       "citation": "DGT - Conducir con sueño o cansancio.",
       "url": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/Conducir-con-sueno-o-cansancio",
       "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "drogas",
+      "citation": "DGT - Consumo de drogas y medicación.",
+      "url": "https://www.dgt.es/muevete-con-seguridad/evita-conductas-de-riesgo/consumo-de-drogas-y-medicacion",
+      "reviewDate": "2026-12-31"
     }
   ],
   "sections": [
@@ -219,6 +225,11 @@
                 "Planifica tiempo suficiente, evita discusiones y descansa si no puedes concentrarte.",
                 "Si una enfermedad o malestar altera visión, consciencia o capacidad de reacción, no conduzcas."
               ]
+            },
+            {
+              "type": "note",
+              "title": "Alucinógenos",
+              "text": "El LSD puede provocar alteraciones perceptivas intensas durante muchas horas; sus efectos pueden reaparecer de forma imprevisible. No conduzcas bajo sus efectos."
             }
           ],
           "sourceIds": [
@@ -226,7 +237,8 @@
             "ley",
             "alcohol",
             "efectos",
-            "sueno"
+            "sueno",
+            "drogas"
           ]
         }
       ]

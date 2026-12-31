@@ -44,6 +44,12 @@
       "citation": "DGT - Consejos para conducir en túneles.",
       "url": "https://www.dgt.es/muevete-con-seguridad/conviertete-en-un-buen-conductor/consejos-generales/consejos-tuneles",
       "reviewDate": "2026-12-28"
+    },
+    {
+      "id": "vialidad-2026",
+      "citation": "DGT — Instrucción MOV-2026/30, Estados de Vialidad por Meteorología Adversa, 20 de noviembre de 2026.",
+      "url": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/muevete-con-seguridad/normas-de-trafico/MOV-gestion-trafico/2026/report_Instruccion_MOV_2026-30.pdf",
+      "reviewDate": "2026-12-31"
     }
   ],
   "sections": [
@@ -124,6 +130,11 @@
                 "Aumenta la distancia, reduce antes de curvas y evita frenazos. Usa limpiaparabrisas y desempañado.",
                 "Aquaplaning: una película de agua separa el neumático del asfalto. Levanta suavemente el acelerador, evita frenar o girar bruscamente y espera a recuperar adherencia."
               ]
+            },
+            {
+              "type": "note",
+              "title": "Calzada inundada",
+              "text": "No cruces una zona inundada aunque parezca poco profunda. Puede haber corriente, socavones o una pérdida total de adherencia. Busca una alternativa segura y respeta las indicaciones oficiales."
             }
           ],
           "sourceIds": [
@@ -186,13 +197,24 @@
                 "Si son obligatorias las cadenas o dispositivos autorizados, usa los adecuados como mínimo en el eje motriz, o neumáticos autorizados según la señalización.",
                 "No continúes si las autoridades cierran la vía."
               ]
+            },
+            {
+              "type": "points",
+              "title": "Estados de vialidad por nieve (DGT, noviembre de 2026)",
+              "items": [
+                "Amarillo: comienza a nevar o hay una capa ligera; prudencia.",
+                "Naranja: calzada parcialmente cubierta; restricciones adicionales.",
+                "Rojo: calzada completamente cubierta; restricciones más estrictas, cadenas o neumáticos de invierno para los turismos que puedan circular.",
+                "Negro: interrupción de la circulación. Respeta las restricciones señalizadas en cada tramo."
+              ]
             }
           ],
           "sourceIds": [
             "rgc",
             "reforma",
             "meteo",
-            "tunel"
+            "tunel",
+            "vialidad-2026"
           ]
         },
         {
