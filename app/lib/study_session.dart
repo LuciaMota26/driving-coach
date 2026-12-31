@@ -3,6 +3,7 @@ import 'dart:math' as math;
 import 'assessment_history.dart';
 import 'learning_progress.dart';
 import 'question_bank.dart';
+import 'review_schedule.dart';
 
 class PhaseBudget {
   const PhaseBudget(this.phase, this.minutes);
@@ -33,24 +34,16 @@ List<PhaseBudget> allocateStudyTime(int minutes, {int? dueConcepts}) {
   ]);
 }
 
-bool _isDue(ConceptEvidence evidence, DateTime now) {
-  if (evidence.state == EvidenceState.needsReinforcement) return true;
-  final last = evidence.lastUnaidedAt;
-  if (last == null) return false;
-  final days = evidence.state == EvidenceState.strongEvidence ? 7 : 3;
-  return now.difference(last) >= Duration(days: days);
-}
+int _reviewPriority(ReviewStatus status) => switch (status) {
+  ReviewStatus.urgent => 0,
+  ReviewStatus.due => 1,
+  ReviewStatus.unassessed => 2,
+  ReviewStatus.notDue => 3,
+};
 
-int _priority(ConceptEvidence evidence, DateTime now) {
-  if (evidence.state == EvidenceState.needsReinforcement) return 0;
-  if (_isDue(evidence, now)) return 1;
-  return switch (evidence.state) {
-    EvidenceState.notAssessed => 2,
-    EvidenceState.consolidating => 3,
-    EvidenceState.strongEvidence => 4,
-    EvidenceState.needsReinforcement => 0,
-  };
-}
+bool _needsReview(ReviewSchedule schedule) =>
+    schedule.status == ReviewStatus.urgent ||
+    schedule.status == ReviewStatus.due;
 
 /// Interleave contiguous topic bands for a broad initial diagnostic, without
 /// inventing weaknesses or depending on catalog row positions.
@@ -72,28 +65,34 @@ List<StudyQuestion> _rankedQuestions(
   QuestionBank bank,
   AssessmentHistory history,
   DateTime now, {
+  Map<ConceptKey, ReviewSchedule>? schedules,
   Set<ConceptKey> preferred = const {},
 }) {
   final evidence = summarizeEvidence(bank, history);
+  final reviews = schedules ?? deriveReviewSchedules(bank, history, now);
   final spread = _spreadTopicOrder(bank.coveredConcepts);
   final keys = evidence.keys.toList()
     ..sort((a, b) {
       if (preferred.contains(a) != preferred.contains(b)) {
         return preferred.contains(a) ? -1 : 1;
       }
-      final ea = evidence[a]!;
-      final eb = evidence[b]!;
-      final priority = _priority(ea, now).compareTo(_priority(eb, now));
+      final ra = reviews[a]!;
+      final rb = reviews[b]!;
+      final priority = _reviewPriority(ra.status).compareTo(
+        _reviewPriority(rb.status),
+      );
       if (priority != 0) return priority;
-      final dateA = ea.lastUnaidedAt;
-      final dateB = eb.lastUnaidedAt;
-      if (dateA != null && dateB != null) {
+      final dateA = ra.status == ReviewStatus.urgent
+          ? ra.lastErrorAt
+          : ra.dueAt;
+      final dateB = rb.status == ReviewStatus.urgent
+          ? rb.lastErrorAt
+          : rb.dueAt;
+      if (_needsReview(ra) && dateA != null && dateB != null) {
         final dateOrder = dateA.compareTo(dateB);
         if (dateOrder != 0) return dateOrder;
       }
-      final topic =
-          ea.state == EvidenceState.notAssessed &&
-              eb.state == EvidenceState.notAssessed
+      final topic = ra.status == ReviewStatus.unassessed
           ? spread[a.topicId]!.compareTo(spread[b.topicId]!)
           : a.topicId.compareTo(b.topicId);
       return topic != 0 ? topic : a.conceptId.compareTo(b.conceptId);
@@ -163,6 +162,79 @@ List<StudyQuestion> _pick(
   return selected;
 }
 
+/// Rebuild the round-robin in the original concept order after reserving
+/// simulation questions; a missing first variant must not hide a concept.
+List<StudyQuestion> _recallPool(
+  List<StudyQuestion> ranked,
+  Set<String> reserved,
+) {
+  final queues = <ConceptKey, List<StudyQuestion>>{};
+  for (final question in ranked) {
+    final queue = queues.putIfAbsent(question.concept, () => []);
+    if (!reserved.contains(question.id)) queue.add(question);
+  }
+  final longest = queues.values.fold<int>(
+    0,
+    (max, q) => math.max(max, q.length),
+  );
+  return [
+    for (var i = 0; i < longest; i++)
+      for (final queue in queues.values)
+        if (i < queue.length) queue[i],
+  ];
+}
+
+/// Keep greedy priorities unless they would starve one category. In that case
+/// reserve a feasible review/new pair, then fill the remaining budget without
+/// sacrificing the other required phases.
+List<StudyQuestion> _pickRecall(
+  List<StudyQuestion> candidates,
+  PhaseBudget budget,
+  int limit,
+  Map<ConceptKey, ReviewSchedule> schedules,
+) {
+  final normal = _pick(candidates, budget, limit);
+  bool review(StudyQuestion q) => _needsReview(schedules[q.concept]!);
+  bool unseen(StudyQuestion q) =>
+      schedules[q.concept]!.status == ReviewStatus.unassessed;
+  if (limit < 2 || (normal.any(review) && normal.any(unseen))) return normal;
+
+  int cost(StudyQuestion q) => estimatedQuestionSeconds(q, budget.phase);
+  final total = budget.duration.inSeconds;
+  final newQuestions = candidates.where(unseen).toList();
+  if (newQuestions.isEmpty) return normal;
+  final minNewCost = newQuestions.map(cost).reduce(math.min);
+  final firstReview = candidates
+      .where(review)
+      .where((q) => cost(q) + minNewCost <= total)
+      .firstOrNull;
+  if (firstReview == null) return normal;
+  final firstNew = newQuestions.firstWhere(
+    (q) => cost(q) + cost(firstReview) <= total,
+  );
+  final selected = [firstReview, firstNew];
+  final ids = {firstReview.id, firstNew.id};
+  final concepts = {firstReview.concept, firstNew.concept};
+  var remaining = total - cost(firstReview) - cost(firstNew);
+  // Cover distinct concepts first, then additional variants if space remains.
+  for (final distinctOnly in [true, false]) {
+    for (final q in candidates) {
+      if (selected.length >= limit) return selected;
+      if (ids.contains(q.id) ||
+          (distinctOnly && concepts.contains(q.concept))) {
+        continue;
+      }
+      final seconds = cost(q);
+      if (seconds > remaining) continue;
+      selected.add(q);
+      ids.add(q.id);
+      concepts.add(q.concept);
+      remaining -= seconds;
+    }
+  }
+  return selected;
+}
+
 /// Interleave the eligible levels, preserving ranking within each level.
 /// Intermediate and advanced go first when only a few questions fit.
 List<StudyQuestion> _mixSimulation(List<StudyQuestion> candidates) {
@@ -215,17 +287,22 @@ SessionPlan prepareStudySession({
   required AssessmentHistory history,
   required DateTime now,
 }) {
-  final evidence = summarizeEvidence(bank, history);
-  final hasUnaided = evidence.values.any((e) => e.lastUnaidedAt != null);
-  final due = hasUnaided
-      ? evidence.values.where((e) => _isDue(e, now)).length
-      : null;
+  final schedules = deriveReviewSchedules(bank, history, now);
+  final hasUnaided = schedules.values.any(
+    (s) => s.status != ReviewStatus.unassessed,
+  );
+  final due = hasUnaided ? schedules.values.where(_needsReview).length : null;
   final budgets = allocateStudyTime(minutes, dueConcepts: due);
-  final ranked = _rankedQuestions(bank, history, now);
+  final ranked = _rankedQuestions(bank, history, now, schedules: schedules);
   if (ranked.length < budgets.length) {
     throw const FormatException('Insufficient questions for requested phases.');
   }
-  final recallPreview = _pick(ranked, budgets[0], ranked.length - 1);
+  final recallPreview = _pickRecall(
+    ranked,
+    budgets[0],
+    ranked.length - 1,
+    schedules,
+  );
   final recallConcepts = recallPreview.map((q) => q.concept).toSet();
   final examCandidates = ranked.where((q) => q.examStyle).toList();
   // Leave alternative variants for recall errors to be reinforced. Prefer
@@ -241,8 +318,13 @@ SessionPlan prepareStudySession({
     throw const FormatException('No valid simulation questions.');
   }
   final reserved = simulation.map((q) => q.id).toSet();
-  final recallPool = ranked.where((q) => !reserved.contains(q.id)).toList();
-  final recall = _pick(recallPool, budgets[0], recallPool.length - 1);
+  final recallPool = _recallPool(ranked, reserved);
+  final recall = _pickRecall(
+    recallPool,
+    budgets[0],
+    recallPool.length - 1,
+    schedules,
+  );
   reserved.addAll(recall.map((q) => q.id));
   final reinforcement = _pick(
     ranked.where((q) => !reserved.contains(q.id)),

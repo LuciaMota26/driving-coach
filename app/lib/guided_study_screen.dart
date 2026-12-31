@@ -719,9 +719,7 @@ class _GuidedStudyScreenState extends State<GuidedStudyScreen> {
                 'No se han registrado errores en las respuestas guardadas. Seguiremos evaluando y repasando conceptos.',
               )
             else ...[
-              const Text(
-                'Reforzaremos los conceptos en los que has tenido dificultades:',
-              ),
+              const Text('Conceptos en los que has tenido dificultades:'),
               for (final key in recap.weakConcepts)
                 Padding(
                   padding: const EdgeInsets.only(top: 8),

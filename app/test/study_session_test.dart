@@ -171,8 +171,8 @@ void main() {
     'recent strong evidence is lower priority than unseen or overdue evidence',
     () {
       final history = [
-        old('s1', 'test-1-a', true),
-        old('s2', 'test-1-exam', true),
+        old('s1', 'test-1-a', true, daysAgo: 0),
+        old('s2', 'test-1-exam', true, daysAgo: 0),
       ];
       final recall = plan(15, history: history).phases.first.questions;
       expect(
@@ -180,6 +180,136 @@ void main() {
         EvidenceState.strongEvidence,
       );
       expect(recall.first.concept.topicId, isNot(1));
+    },
+  );
+
+  test('overdue order follows due dates rather than last answer dates', () {
+    final history = [
+      old('s1', 'test-1-a', true, daysAgo: 12),
+      old('s2', 'test-1-mid', true, daysAgo: 11),
+      old('s3', 'test-1-exam', true, daysAgo: 8),
+      old('s4', 'test-9-a', true, daysAgo: 4),
+    ];
+    final recall = plan(15, history: history).phases.first.questions;
+    expect(recall.take(2).map((q) => q.concept.topicId), [9, 1]);
+  });
+
+  test(
+    'a same-session correction stays urgent; later recovery is not due yet',
+    () {
+      final history = [
+        old('s1', 'test-16-a', false, daysAgo: 0),
+        old('s1', 'test-16-b', true, daysAgo: 0),
+        old('s2', 'test-30-a', false, daysAgo: 0),
+      ];
+      expect(
+        plan(15, history: history).phases.first.questions.first.concept.topicId,
+        16,
+      );
+      final recovered = [
+        ...history,
+        old('s3', 'test-16-mid', true, daysAgo: 0),
+      ];
+      expect(
+        plan(
+          15,
+          history: recovered,
+        ).phases.first.questions.first.concept.topicId,
+        30,
+      );
+    },
+  );
+
+  test(
+    'review backlog reserves new coverage in short and simulated sessions',
+    () {
+      final slower = decode([
+        for (final row in rows)
+          if (row['examStyle'] == true)
+            row
+          else
+            {
+              ...row,
+              'format': 'multipleSelect',
+              'answer': ['a', 'b'],
+            },
+      ]);
+      final history = [
+        for (final id in [1, 9, 16, 23, 30]) old('s$id', 'test-$id-a', false),
+      ];
+      for (final minutes in [15, 20]) {
+        final result = plan(minutes, history: history, questionBank: slower);
+        final recall = result.phases.first;
+        expect(recall.questions.first.concept.topicId, isNot(38));
+        expect(recall.questions.any((q) => q.concept.topicId == 38), isTrue);
+        expect(
+          recall.questions.fold<int>(
+            0,
+            (sum, q) => sum + estimatedQuestionSeconds(q, recall.phase),
+          ),
+          lessThanOrEqualTo(recall.budget.duration.inSeconds),
+        );
+        final ids = result.phases
+            .expand((p) => p.questions)
+            .map((q) => q.id)
+            .toList();
+        expect(ids.toSet(), hasLength(ids.length));
+        expect(result.phases.every((p) => p.questions.isNotEmpty), isTrue);
+      }
+    },
+  );
+
+  test(
+    'only one recall slot after simulation reservation prioritizes review',
+    () {
+      final small = decode(
+        rows
+            .where(
+              (r) => ['test-1-a', 'test-9-a', 'test-16-exam'].contains(r['id']),
+            )
+            .toList(),
+      );
+      final result = plan(
+        20,
+        history: [old('s1', 'test-1-a', false)],
+        questionBank: small,
+      );
+      expect(result.phases.map((p) => p.questions.single.id), [
+        'test-1-a',
+        'test-9-a',
+        'test-16-exam',
+      ]);
+    },
+  );
+
+  test(
+    'first diagnostic, recent successes and backlog drive existing budgets',
+    () {
+      expect(plan(15).phases.first.budget.minutes, 5);
+      expect(
+        plan(
+          15,
+          history: [old('s1', 'test-1-a', true, daysAgo: 0)],
+        ).phases.first.budget.minutes,
+        4,
+      );
+      final history = [
+        for (final id in [1, 9, 16, 23, 30, 38])
+          old('s$id', 'test-$id-a', true),
+      ];
+      expect(plan(15, history: history).phases.first.budget.minutes, 6);
+      expect(plan(20, history: history).phases.first.budget.minutes, 5);
+      final ids = plan(
+        20,
+        history: history,
+      ).phases.expand((p) => p.questions).map((q) => q.id);
+      expect(
+        plan(
+          20,
+          history: history,
+        ).phases.expand((p) => p.questions).map((q) => q.id),
+        ids,
+      );
     },
   );
 
